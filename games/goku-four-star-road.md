@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrows to move, Space to jump, J to hit, K for the Power Pole, hold L for Kamehameha, Shift to roll, drag to look
-- **Likes on the original post:** 1,369, counted 2026-11-28
+- **Likes on the original post:** 1,370, counted 2026-11-29
 
 Search for the four-star Dragon Ball as Kid Goku in a fan-made adventure through the Red Ribbon Army saga.
 

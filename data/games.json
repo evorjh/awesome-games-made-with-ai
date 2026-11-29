@@ -1346,13 +1346,14 @@
         "gx5hn08iw",
         "gyyq6yxhi",
         "gz3kho1g4",
-        "g0i7857j0",
-        "gt77xz1pu"
+        "gwzrs8xmg",
+        "g0i7857j0"
       ],
       "new": [
         "gx5hn08iw",
         "gyyq6yxhi",
         "gz3kho1g4",
+        "gwzrs8xmg",
         "gx3u923bt",
         "g0i7857j0",
         "gt77xz1pu",
@@ -1364,6 +1365,7 @@
         "gv4gl4zeb",
         "gv4zk9va6",
         "gbqupfras",
+        "g2xpcv10q",
         "gpwm0r0jp",
         "grywie0nb",
         "gdug4r9zk",
@@ -3548,7 +3550,7 @@
         ]
       },
       "likes": 2698,
-      "likesRead": "2026-11-28",
+      "likesRead": "2026-11-29",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125321244686029289",
       "evidence": {
@@ -3897,6 +3899,118 @@
       "pageUrl": "https://amusehall.com/games/starfall/"
     },
     {
+      "id": "gyyq6yxhi",
+      "slug": "cinderwatch",
+      "aliases": [],
+      "title": "Cinderwatch",
+      "added": "2026-11-25",
+      "updated": "2026-11-25",
+      "creators": [
+        {
+          "handle": "kevin_t_ngo",
+          "name": "Kevin Ngo",
+          "url": "https://x.com/kevin_t_ngo"
+        }
+      ],
+      "primaryHandle": "kevin_t_ngo",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click a pad to build, Space to call the next wave, C to switch commanders, drag to pan, and scroll to zoom.",
+      "brandIp": false,
+      "description": "Build towers around a beacon as waves close in, or hand command to the game and watch the battle.",
+      "notes": "A commander starts placing towers as soon as you open the game. Click a building pad to take over and pick from four tower types. You can call a wave early to earn gold or hand command back. Boss waves lead to battlefields with a different road and terrain.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Kevin Ngo used Fable 5.2 to make a tower defense game that runs from one HTML file.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The build joins the game’s JavaScript modules and inlines Three.js. The resulting file can be opened directly in a browser.",
+            "sources": [
+              "https://x.com/kevin_t_ngo/status/2125119969109418333",
+              "https://github.com/kevintngo/cinderwatch"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The game generates its models and textures in code, then uses dithering, depth-aware blur and grain to give the battle a miniature look.",
+            "sources": [
+              "https://github.com/kevintngo/cinderwatch"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The game synthesizes its sound in code alongside its generated models and textures.",
+            "sources": [
+              "https://github.com/kevintngo/cinderwatch"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/kevin_t_ngo/status/2125119969109418333",
+          "https://github.com/kevintngo/cinderwatch"
+        ]
+      },
+      "likes": 2436,
+      "likesRead": "2026-11-29",
+      "posted": "2026-11-24",
+      "sourceUrl": "https://x.com/kevin_t_ngo/status/2125119969109418333",
+      "evidence": {
+        "url": "https://x.com/kevin_t_ngo/status/2125119969109418333",
+        "quote": "I asked Fable 5.2 to make a tower defense game in a single HTML."
+      },
+      "playUrl": "https://kevintngo.github.io/cinderwatch/",
+      "price": "free",
+      "codeUrl": "https://github.com/kevintngo/cinderwatch",
+      "media": {
+        "still": "https://media.amusehall.com/cinderwatch/still.webp?v=795277c545",
+        "preview": "https://media.amusehall.com/cinderwatch/preview.webp?v=7edec82a9c",
+        "clip": "https://media.amusehall.com/cinderwatch/clip.mp4?v=89c2212471",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/cinderwatch/"
+    },
+    {
       "id": "gw96j1zcp",
       "slug": "mirror-earth",
       "aliases": [],
@@ -4063,118 +4177,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/fighting-opus/"
-    },
-    {
-      "id": "gyyq6yxhi",
-      "slug": "cinderwatch",
-      "aliases": [],
-      "title": "Cinderwatch",
-      "added": "2026-11-25",
-      "updated": "2026-11-25",
-      "creators": [
-        {
-          "handle": "kevin_t_ngo",
-          "name": "Kevin Ngo",
-          "url": "https://x.com/kevin_t_ngo"
-        }
-      ],
-      "primaryHandle": "kevin_t_ngo",
-      "credits": [
-        {
-          "label": "Claude Fable 5.2",
-          "modelId": "claude-fable-5-2",
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [
-        "claude-fable-5-2"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "strategy",
-          "name": "Strategy"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Click a pad to build, Space to call the next wave, C to switch commanders, drag to pan, and scroll to zoom.",
-      "brandIp": false,
-      "description": "Build towers around a beacon as waves close in, or hand command to the game and watch the battle.",
-      "notes": "A commander starts placing towers as soon as you open the game. Click a building pad to take over and pick from four tower types. You can call a wave early to earn gold or hand command back. Boss waves lead to battlefields with a different road and terrain.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Kevin Ngo used Fable 5.2 to make a tower defense game that runs from one HTML file.",
-        "facts": [
-          {
-            "about": "code",
-            "text": "The build joins the game’s JavaScript modules and inlines Three.js. The resulting file can be opened directly in a browser.",
-            "sources": [
-              "https://x.com/kevin_t_ngo/status/2125119969109418333",
-              "https://github.com/kevintngo/cinderwatch"
-            ]
-          },
-          {
-            "about": "art",
-            "text": "The game generates its models and textures in code, then uses dithering, depth-aware blur and grain to give the battle a miniature look.",
-            "sources": [
-              "https://github.com/kevintngo/cinderwatch"
-            ]
-          },
-          {
-            "about": "sound",
-            "text": "The game synthesizes its sound in code alongside its generated models and textures.",
-            "sources": [
-              "https://github.com/kevintngo/cinderwatch"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/kevin_t_ngo/status/2125119969109418333",
-          "https://github.com/kevintngo/cinderwatch"
-        ]
-      },
-      "likes": 2361,
-      "likesRead": "2026-11-28",
-      "posted": "2026-11-24",
-      "sourceUrl": "https://x.com/kevin_t_ngo/status/2125119969109418333",
-      "evidence": {
-        "url": "https://x.com/kevin_t_ngo/status/2125119969109418333",
-        "quote": "I asked Fable 5.2 to make a tower defense game in a single HTML."
-      },
-      "playUrl": "https://kevintngo.github.io/cinderwatch/",
-      "price": "free",
-      "codeUrl": "https://github.com/kevintngo/cinderwatch",
-      "media": {
-        "still": "https://media.amusehall.com/cinderwatch/still.webp?v=795277c545",
-        "preview": "https://media.amusehall.com/cinderwatch/preview.webp?v=7edec82a9c",
-        "clip": "https://media.amusehall.com/cinderwatch/clip.mp4?v=89c2212471",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/cinderwatch/"
     },
     {
       "id": "ghvfh9vrb",
@@ -4848,7 +4850,7 @@
         ]
       },
       "likes": 1750,
-      "likesRead": "2026-11-28",
+      "likesRead": "2026-11-29",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/Thaxnay/status/2123487166831734894",
       "evidence": {
@@ -4992,6 +4994,122 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/tiny-skies/"
+    },
+    {
+      "id": "gwzrs8xmg",
+      "slug": "8848",
+      "aliases": [],
+      "title": "8848",
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "creators": [
+        {
+          "handle": "AravSrinivas",
+          "name": "Aravind Srinivas",
+          "url": "https://x.com/AravSrinivas"
+        }
+      ],
+      "primaryHandle": "AravSrinivas",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": "perplexity"
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": "perplexity"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gemini"
+      ],
+      "modelIds": [
+        "claude-fable-5-2",
+        "gemini-4-neon"
+      ],
+      "tools": [
+        {
+          "id": "perplexity",
+          "name": "Perplexity",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD to move, Shift to push on, E to interact, Space to jump or flare, V to change view, and Esc to pause.",
+      "brandIp": false,
+      "description": "Cross snowy slopes on Everest, find supply caches and follow the waypoints in a third-person survival game.",
+      "notes": "You begin in a whiteout with a cache marked on the minimap. Follow the waypoint as the storm cuts visibility, and use the ropes along the slope to stay oriented. The controls also cover steering under a canopy for the descent.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Aravind Srinivas says Perplexity built 8848 in multi-agent effort mode, with Claude Fable 5.2 coordinating the work and Gemini Neon subagents. The game credits list Three.js and Copernicus elevation data.",
+        "facts": [
+          {
+            "about": "cost",
+            "text": "Srinivas reports a total cost of “about $1,160” in multi-agent mode.",
+            "sources": [
+              "https://x.com/AravSrinivas/status/2126731322123227495"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/AravSrinivas/status/2126731322123227495",
+          "https://everest.pplx.app/"
+        ]
+      },
+      "likes": 1598,
+      "likesRead": "2026-11-29",
+      "posted": "2026-11-28",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+      "evidence": {
+        "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+        "quote": "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848"
+      },
+      "playUrl": "https://everest.pplx.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/8848/still.webp?v=64936e3b16",
+        "preview": "https://media.amusehall.com/8848/preview.webp?v=da161adc1d",
+        "clip": "https://media.amusehall.com/8848/clip.mp4?v=2ab5d37e27",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/8848/"
     },
     {
       "id": "gfn5t9qc7",
@@ -5558,8 +5676,8 @@
           "https://x.com/aniketjart/status/2126031794395033744"
         ]
       },
-      "likes": 1369,
-      "likesRead": "2026-11-28",
+      "likes": 1370,
+      "likesRead": "2026-11-29",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/aniketjart/status/2121793239175119279",
       "evidence": {
@@ -6266,8 +6384,8 @@
           "https://x.com/MeticulAi/status/2112214629090828742"
         ]
       },
-      "likes": 1118,
-      "likesRead": "2026-11-28",
+      "likes": 1120,
+      "likesRead": "2026-11-29",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/MeticulAi/status/2111568537684955500",
       "evidence": {
@@ -6388,8 +6506,8 @@
           "https://github.com/yaoderek/littlecity/blob/main/package.json"
         ]
       },
-      "likes": 1025,
-      "likesRead": "2026-11-28",
+      "likes": 1026,
+      "likesRead": "2026-11-29",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/sprezzyyy/status/2125321545665192054",
       "evidence": {
@@ -7138,7 +7256,7 @@
         ]
       },
       "likes": 871,
-      "likesRead": "2026-11-28",
+      "likesRead": "2026-11-29",
       "posted": "2026-11-17",
       "sourceUrl": "https://x.com/Densitylucky/status/2122834417647513702",
       "evidence": {
@@ -7640,7 +7758,7 @@
         ]
       },
       "likes": 736,
-      "likesRead": "2026-11-28",
+      "likesRead": "2026-11-29",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/aymericrabot/status/2111519266898169925",
       "evidence": {
@@ -7922,8 +8040,8 @@
           "https://x.com/Rubzem/status/2124374164341735594"
         ]
       },
-      "likes": 697,
-      "likesRead": "2026-11-28",
+      "likes": 700,
+      "likesRead": "2026-11-29",
       "posted": "2026-11-21",
       "sourceUrl": "https://x.com/Rubzem/status/2124142554371502140",
       "evidence": {
@@ -8193,8 +8311,8 @@
           "https://x.com/kevin_t_ngo/status/2125011058486309236"
         ]
       },
-      "likes": 599,
-      "likesRead": "2026-11-28",
+      "likes": 600,
+      "likesRead": "2026-11-29",
       "posted": "2026-11-23",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125001629850345678",
       "evidence": {
@@ -8410,8 +8528,8 @@
           "https://x.com/kevin_t_ngo/status/2125758998255468706"
         ]
       },
-      "likes": 588,
-      "likesRead": "2026-11-28",
+      "likes": 591,
+      "likesRead": "2026-11-29",
       "posted": "2026-11-25",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125706215699460335",
       "evidence": {
@@ -9421,8 +9539,8 @@
           "https://x.com/huang18825/status/2125881671278793168"
         ]
       },
-      "likes": 404,
-      "likesRead": "2026-11-28",
+      "likes": 406,
+      "likesRead": "2026-11-29",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/huang18825/status/2125076324536762753",
       "evidence": {
@@ -11634,7 +11752,7 @@
         ]
       },
       "likes": 164,
-      "likesRead": "2026-11-28",
+      "likesRead": "2026-11-29",
       "posted": "2026-11-22",
       "sourceUrl": "https://x.com/venturetwins/status/2124568183902449764",
       "evidence": {
@@ -13374,7 +13492,7 @@
         ]
       },
       "likes": 52,
-      "likesRead": "2026-11-28",
+      "likesRead": "2026-11-29",
       "posted": "2026-11-21",
       "sourceUrl": "https://news.ycombinator.com/item?id=50589184",
       "evidence": {
@@ -16443,6 +16561,87 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/lumina/"
+    },
+    {
+      "id": "g2xpcv10q",
+      "slug": "7-deadly-sins-test",
+      "aliases": [],
+      "title": "7 Deadly Sins Test",
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "creators": [
+        {
+          "handle": "anoxia",
+          "url": "https://youraiproject.com/explore/7-deadly-sins-test"
+        }
+      ],
+      "primaryHandle": "anoxia",
+      "credits": [
+        {
+          "label": "GPT-6.2 Astra",
+          "modelId": "gpt-astra-6-2",
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-2"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click an answer, then Next dilemma. Choose Reveal my result after the seventh question.",
+      "brandIp": false,
+      "description": "Answer seven everyday dilemmas, then challenge a friend to guess which of the seven deadly sins you scored highest for.",
+      "notes": "Pick one of four answers in each scenario, from losing credit for an idea to deciding whether to miss the last train. The result shows a score for each of the seven sins and lists any that tie for first. A friend can follow your challenge link and guess the result before seeing the reveal.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": 0,
+      "likesRead": "2026-11-29",
+      "posted": "2026-11-27",
+      "sourceUrl": "https://youraiproject.com/explore/7-deadly-sins-test",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/8",
+        "quote": "I developed the game using Codex with GPT-6.2 Astra. AI wrote most of the code."
+      },
+      "playUrl": "https://7deadlysinstest.link/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/7-deadly-sins-test/still.webp?v=3c9528510b",
+        "preview": "https://media.amusehall.com/7-deadly-sins-test/preview.webp?v=83ec694758",
+        "clip": "https://media.amusehall.com/7-deadly-sins-test/clip.mp4?v=a40924dac2",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/7-deadly-sins-test/"
     },
     {
       "id": "g5camq0si",
@@ -27496,6 +27695,7 @@
     "hot": {
       "modelId": "gemini-4-neon",
       "gameIds": [
+        "gwzrs8xmg",
         "gfq2hy38b",
         "gjy8bcasd",
         "gyf6is48g",
@@ -27523,9 +27723,9 @@
           "g48m4vidg",
           "g57hyuelm",
           "g27qw9jqs",
+          "gyyq6yxhi",
           "gw96j1zcp",
           "gls4dgy15",
-          "gyyq6yxhi",
           "ghvfh9vrb",
           "gpy3pa5mk",
           "g5n1e788h",
@@ -27533,6 +27733,7 @@
           "gk98c3y8t",
           "geg91cy2q",
           "gz3kho1g4",
+          "gwzrs8xmg",
           "g9t4d43un",
           "go4slgb6w",
           "gmja9kp2v",
@@ -27721,6 +27922,7 @@
           "gicshdup0",
           "gf8t89ggq",
           "g55tfp6uh",
+          "g2xpcv10q",
           "galxnak4n",
           "gpwm0r0jp",
           "gqlllcp1l",
@@ -27779,13 +27981,14 @@
         "gx5hn08iw",
         "gyyq6yxhi",
         "gz3kho1g4",
-        "g0i7857j0",
-        "gt77xz1pu"
+        "gwzrs8xmg",
+        "g0i7857j0"
       ],
       "newIds": [
         "gx5hn08iw",
         "gyyq6yxhi",
         "gz3kho1g4",
+        "gwzrs8xmg",
         "gx3u923bt",
         "g0i7857j0",
         "gt77xz1pu",
@@ -27797,6 +28000,7 @@
         "gv4gl4zeb",
         "gv4zk9va6",
         "gbqupfras",
+        "g2xpcv10q",
         "gpwm0r0jp",
         "grywie0nb",
         "gdug4r9zk",

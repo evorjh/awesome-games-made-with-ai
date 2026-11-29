@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, Space to jump or double jump, F or click to surge, Shift for puddle, Q for ice, E for vapor
-- **Likes on the original post:** 697, counted 2026-11-28
+- **Likes on the original post:** 700, counted 2026-11-29
 
 Play as a little water creature and change form to solve 3D platforming puzzles in a conservatory, caves and beyond.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** A and D to move, Space to jump or hold to glide, and E to switch to an unlocked companion.
-- **Likes on the original post:** 404, counted 2026-11-28
+- **Likes on the original post:** 406, counted 2026-11-29
 
 Open a pop-up storybook and guide folded-paper characters through platforming levels, collecting stars and unlocking companions.
 
