@@ -1353,10 +1353,12 @@
         "gx5hn08iw",
         "gyyq6yxhi",
         "gz3kho1g4",
+        "gx3u923bt",
         "g0i7857j0",
         "gt77xz1pu",
         "g5womn6ni",
         "gqen458xd",
+        "ggvjnfet2",
         "gfq2hy38b",
         "gjy8bcasd",
         "gv4gl4zeb",
@@ -3545,8 +3547,8 @@
           "https://github.com/kevintngo/procedural-rpg/blob/main/package.json"
         ]
       },
-      "likes": 2692,
-      "likesRead": "2026-11-27",
+      "likes": 2698,
+      "likesRead": "2026-11-28",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125321244686029289",
       "evidence": {
@@ -4151,8 +4153,8 @@
           "https://github.com/kevintngo/cinderwatch"
         ]
       },
-      "likes": 2353,
-      "likesRead": "2026-11-27",
+      "likes": 2361,
+      "likesRead": "2026-11-28",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125119969109418333",
       "evidence": {
@@ -4846,7 +4848,7 @@
         ]
       },
       "likes": 1750,
-      "likesRead": "2026-11-27",
+      "likesRead": "2026-11-28",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/Thaxnay/status/2123487166831734894",
       "evidence": {
@@ -5462,6 +5464,122 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/sol-the-last-imperium/"
+    },
+    {
+      "id": "gx3u923bt",
+      "slug": "goku-four-star-road",
+      "aliases": [],
+      "title": "Goku: Four-Star Road",
+      "added": "2026-11-28",
+      "updated": "2026-11-28",
+      "creators": [
+        {
+          "handle": "aniketjart",
+          "name": "Aniket",
+          "url": "https://x.com/aniketjart"
+        }
+      ],
+      "primaryHandle": "aniketjart",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": "crayon"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "crayon",
+          "name": "Crayon",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or arrows to move, Space to jump, J to hit, K for the Power Pole, hold L for Kamehameha, Shift to roll, drag to look",
+      "brandIp": true,
+      "description": "Search for the four-star Dragon Ball as Kid Goku in a fan-made adventure through the Red Ribbon Army saga.",
+      "notes": "Start the hunt at Colonel Silver's camp, where a trail through a canyon leads toward the Red Ribbon Army. Switch between punches, the Power Pole and a charged Kamehameha, and use the minimap to look for collectibles. The level menu also offers Free Flight and marks two chapters as coming soon.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Aniket credits Claude Fable 5.2, Three.js and Crayon in the preview that shared the first two maps. The creator describes Crayon as a game-development harness and says the project also used other models and products available through it.",
+        "facts": [
+          {
+            "about": "sound",
+            "text": "Aniket says they used ElevenLabs for the gameplay audio.",
+            "sources": [
+              "https://x.com/aniketjart/status/2126031794395033744"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/aniketjart/status/2121793239175119279",
+          "https://x.com/aniketjart/status/2126032168984195546",
+          "https://x.com/aniketjart/status/2126031794395033744"
+        ]
+      },
+      "likes": 1369,
+      "likesRead": "2026-11-28",
+      "posted": "2026-11-15",
+      "sourceUrl": "https://x.com/aniketjart/status/2121793239175119279",
+      "evidence": {
+        "url": "https://x.com/aniketjart/status/2121793239175119279",
+        "quote": "Created with Fable 5.2, Threejs and @usecrayon."
+      },
+      "playUrl": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/goku-four-star-road/still.webp?v=f70091f7fd",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/goku-four-star-road/"
     },
     {
       "id": "gth5ddt8o",
@@ -6148,8 +6266,8 @@
           "https://x.com/MeticulAi/status/2112214629090828742"
         ]
       },
-      "likes": 1120,
-      "likesRead": "2026-11-27",
+      "likes": 1118,
+      "likesRead": "2026-11-28",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/MeticulAi/status/2111568537684955500",
       "evidence": {
@@ -6270,8 +6388,8 @@
           "https://github.com/yaoderek/littlecity/blob/main/package.json"
         ]
       },
-      "likes": 1023,
-      "likesRead": "2026-11-27",
+      "likes": 1025,
+      "likesRead": "2026-11-28",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/sprezzyyy/status/2125321545665192054",
       "evidence": {
@@ -7020,7 +7138,7 @@
         ]
       },
       "likes": 871,
-      "likesRead": "2026-11-27",
+      "likesRead": "2026-11-28",
       "posted": "2026-11-17",
       "sourceUrl": "https://x.com/Densitylucky/status/2122834417647513702",
       "evidence": {
@@ -7521,8 +7639,8 @@
           "https://x.com/aymericrabot/status/2111682207605805525"
         ]
       },
-      "likes": 735,
-      "likesRead": "2026-11-27",
+      "likes": 736,
+      "likesRead": "2026-11-28",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/aymericrabot/status/2111519266898169925",
       "evidence": {
@@ -7716,6 +7834,116 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/full-send/"
+    },
+    {
+      "id": "ggvjnfet2",
+      "slug": "ebb",
+      "aliases": [],
+      "title": "EBB",
+      "added": "2026-11-28",
+      "updated": "2026-11-28",
+      "creators": [
+        {
+          "handle": "Rubzem",
+          "name": "S",
+          "url": "https://x.com/Rubzem"
+        }
+      ],
+      "primaryHandle": "Rubzem",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": "tesana"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "tesana",
+          "name": "Tesana",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD to move, Space to jump or double jump, F or click to surge, Shift for puddle, Q for ice, E for vapor",
+      "brandIp": false,
+      "description": "Play as a little water creature and change form to solve 3D platforming puzzles in a conservatory, caves and beyond.",
+      "notes": "Start in the Sunken Conservatory, where you need five droplets to wake the fountain. Run and double-jump in water form, flatten into a puddle, or switch to ice or vapor as you make your way around the room. The level menu offers 34 stages, with later routes taking you through the sea and up into the sky.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Rubzem used Claude Fable 5.2 to make EBB and hosted it on Tesana, where they also built it. The creator describes the game as entirely procedural. The creator later shared an update with 10 more levels, new forms and new puzzles.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Rubzem describes the first build as taking “1 hour” and says they added 10 more levels in “about 20 minutes.”",
+            "sources": [
+              "https://x.com/Rubzem/status/2124142554371502140",
+              "https://x.com/Rubzem/status/2124915348709474735"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Rubzem reported a size of 190 KB for the November 21 build.",
+            "sources": [
+              "https://x.com/Rubzem/status/2124142554371502140"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Rubzem/status/2124142554371502140",
+          "https://x.com/Rubzem/status/2124915348709474735",
+          "https://x.com/Rubzem/status/2124374164341735594"
+        ]
+      },
+      "likes": 697,
+      "likesRead": "2026-11-28",
+      "posted": "2026-11-21",
+      "sourceUrl": "https://x.com/Rubzem/status/2124142554371502140",
+      "evidence": {
+        "url": "https://x.com/Rubzem/status/2124142554371502140",
+        "quote": "Entirely procedural. Only 190 KB. Made with Fable 5.2"
+      },
+      "playUrl": "https://ebb.tesana.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ebb/still.webp?v=2e0477f60a",
+        "preview": "https://media.amusehall.com/ebb/preview.webp?v=9a48953ebc",
+        "clip": "https://media.amusehall.com/ebb/clip.mp4?v=5356980900",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ebb/"
     },
     {
       "id": "g7k2m9q4x",
@@ -7966,7 +8194,7 @@
         ]
       },
       "likes": 599,
-      "likesRead": "2026-11-27",
+      "likesRead": "2026-11-28",
       "posted": "2026-11-23",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125001629850345678",
       "evidence": {
@@ -8182,8 +8410,8 @@
           "https://x.com/kevin_t_ngo/status/2125758998255468706"
         ]
       },
-      "likes": 585,
-      "likesRead": "2026-11-27",
+      "likes": 588,
+      "likesRead": "2026-11-28",
       "posted": "2026-11-25",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125706215699460335",
       "evidence": {
@@ -9193,8 +9421,8 @@
           "https://x.com/huang18825/status/2125881671278793168"
         ]
       },
-      "likes": 403,
-      "likesRead": "2026-11-27",
+      "likes": 404,
+      "likesRead": "2026-11-28",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/huang18825/status/2125076324536762753",
       "evidence": {
@@ -11302,107 +11530,6 @@
       "pageUrl": "https://amusehall.com/games/sangoku-rabbit-generals/"
     },
     {
-      "id": "go74usldh",
-      "slug": "gogh-strike",
-      "aliases": [],
-      "title": "Gogh Strike",
-      "added": "2026-10-30",
-      "updated": "2026-11-12",
-      "creators": [
-        {
-          "handle": "petergostev",
-          "name": "Peter Gostev",
-          "url": "https://x.com/petergostev"
-        }
-      ],
-      "primaryHandle": "petergostev",
-      "credits": [
-        {
-          "label": "GPT-6 Astra",
-          "modelId": "gpt-6-astra",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-6-astra"
-      ],
-      "tools": [
-        {
-          "id": "blender",
-          "name": "Blender",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "shooter",
-          "name": "Shooter"
-        },
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "WASD, mouse, Shift to sprint, Space to jump, C to crouch, R to reload, Q for smoke, G for a paint bomb, T to spray your art tag",
-      "brandIp": false,
-      "description": "A painterly team shooter where you pick a Post-Impressionist painter and fight a bot crew through a town made from Van Gogh's paintings.",
-      "notes": "You join The Yellow House or The Independents, then pick one of six painters per crew, each with a signature weapon, an art tag to spray on walls and a victory dance. Matches in Van Gogh's Town run to 20 eliminations or three minutes against bots, across streets and a sunflower field rendered in thick brushstroke textures, and respawns take only a couple of seconds. The source is public under the MIT license. Best on a computer: it needs a keyboard and mouse.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "The creator says they made the shooter in six hours with GPT-6 Astra Ultra. They reused a procedural Three.js town that they say they built with Astra Max by combining scenes from six Van Gogh paintings. They built the fighters with Blender scripts and captured the portraits from the same models used in the game.",
-        "sources": [
-          "https://x.com/petergostev/status/2096013280519016608",
-          "https://x.com/petergostev/status/2095776685807346105",
-          "https://github.com/petergpt/gogh-strike/blob/main/PROVENANCE.md",
-          "https://github.com/petergpt/gogh-strike/blob/main/docs/DEVELOPMENT.md"
-        ]
-      },
-      "likes": 164,
-      "likesRead": "2026-11-23",
-      "posted": "2026-09-04",
-      "sourceUrl": "https://x.com/petergostev/status/2096013280519016608",
-      "evidence": {
-        "url": "https://x.com/petergostev/status/2096013280519016608",
-        "quote": "Built with GPT-6-Astra (Ultra) over 6 hours with Blender-rendered artists/fighters."
-      },
-      "playUrl": "https://gogh-strike.surge.sh/",
-      "price": "free",
-      "codeUrl": "https://github.com/petergpt/gogh-strike",
-      "media": {
-        "still": "https://media.amusehall.com/gogh-strike/still.webp?v=670d2002f6",
-        "preview": "https://media.amusehall.com/gogh-strike/preview.webp?v=434c9ce910",
-        "clip": "https://media.amusehall.com/gogh-strike/clip.mp4?v=32e13c6a6b",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/gogh-strike/"
-    },
-    {
       "id": "gv4zk9va6",
       "slug": "sumi-gai",
       "aliases": [],
@@ -11506,8 +11633,8 @@
           "https://x.com/venturetwins/status/2124572766964003302"
         ]
       },
-      "likes": 163,
-      "likesRead": "2026-11-27",
+      "likes": 164,
+      "likesRead": "2026-11-28",
       "posted": "2026-11-22",
       "sourceUrl": "https://x.com/venturetwins/status/2124568183902449764",
       "evidence": {
@@ -11528,6 +11655,107 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/sumi-gai/"
+    },
+    {
+      "id": "go74usldh",
+      "slug": "gogh-strike",
+      "aliases": [],
+      "title": "Gogh Strike",
+      "added": "2026-10-30",
+      "updated": "2026-11-12",
+      "creators": [
+        {
+          "handle": "petergostev",
+          "name": "Peter Gostev",
+          "url": "https://x.com/petergostev"
+        }
+      ],
+      "primaryHandle": "petergostev",
+      "credits": [
+        {
+          "label": "GPT-6 Astra",
+          "modelId": "gpt-6-astra",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-6-astra"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD, mouse, Shift to sprint, Space to jump, C to crouch, R to reload, Q for smoke, G for a paint bomb, T to spray your art tag",
+      "brandIp": false,
+      "description": "A painterly team shooter where you pick a Post-Impressionist painter and fight a bot crew through a town made from Van Gogh's paintings.",
+      "notes": "You join The Yellow House or The Independents, then pick one of six painters per crew, each with a signature weapon, an art tag to spray on walls and a victory dance. Matches in Van Gogh's Town run to 20 eliminations or three minutes against bots, across streets and a sunflower field rendered in thick brushstroke textures, and respawns take only a couple of seconds. The source is public under the MIT license. Best on a computer: it needs a keyboard and mouse.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator says they made the shooter in six hours with GPT-6 Astra Ultra. They reused a procedural Three.js town that they say they built with Astra Max by combining scenes from six Van Gogh paintings. They built the fighters with Blender scripts and captured the portraits from the same models used in the game.",
+        "sources": [
+          "https://x.com/petergostev/status/2096013280519016608",
+          "https://x.com/petergostev/status/2095776685807346105",
+          "https://github.com/petergpt/gogh-strike/blob/main/PROVENANCE.md",
+          "https://github.com/petergpt/gogh-strike/blob/main/docs/DEVELOPMENT.md"
+        ]
+      },
+      "likes": 164,
+      "likesRead": "2026-11-23",
+      "posted": "2026-09-04",
+      "sourceUrl": "https://x.com/petergostev/status/2096013280519016608",
+      "evidence": {
+        "url": "https://x.com/petergostev/status/2096013280519016608",
+        "quote": "Built with GPT-6-Astra (Ultra) over 6 hours with Blender-rendered artists/fighters."
+      },
+      "playUrl": "https://gogh-strike.surge.sh/",
+      "price": "free",
+      "codeUrl": "https://github.com/petergpt/gogh-strike",
+      "media": {
+        "still": "https://media.amusehall.com/gogh-strike/still.webp?v=670d2002f6",
+        "preview": "https://media.amusehall.com/gogh-strike/preview.webp?v=434c9ce910",
+        "clip": "https://media.amusehall.com/gogh-strike/clip.mp4?v=32e13c6a6b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/gogh-strike/"
     },
     {
       "id": "g36yaqj7f",
@@ -13146,7 +13374,7 @@
         ]
       },
       "likes": 52,
-      "likesRead": "2026-11-27",
+      "likesRead": "2026-11-28",
       "posted": "2026-11-21",
       "sourceUrl": "https://news.ycombinator.com/item?id=50589184",
       "evidence": {
@@ -27308,6 +27536,7 @@
           "g9t4d43un",
           "go4slgb6w",
           "gmja9kp2v",
+          "gx3u923bt",
           "grwulo01q",
           "go98yri36",
           "gb72dv8lx",
@@ -27322,6 +27551,7 @@
           "gie0au2by",
           "g9141ggib",
           "gqen458xd",
+          "ggvjnfet2",
           "g7k2m9q4x",
           "gd0whgrdo",
           "gm1296gah",
@@ -27556,10 +27786,12 @@
         "gx5hn08iw",
         "gyyq6yxhi",
         "gz3kho1g4",
+        "gx3u923bt",
         "g0i7857j0",
         "gt77xz1pu",
         "g5womn6ni",
         "gqen458xd",
+        "ggvjnfet2",
         "gfq2hy38b",
         "gjy8bcasd",
         "gv4gl4zeb",
