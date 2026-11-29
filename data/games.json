@@ -2832,7 +2832,7 @@
         "clip": "https://media.amusehall.com/what-the-water-keeps/clip.mp4?v=4b4f61969b",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -4726,7 +4726,7 @@
         "clip": "https://media.amusehall.com/evensong/clip.mp4?v=6dbd57beb7",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -8824,7 +8824,7 @@
         "clip": "https://media.amusehall.com/valsera/clip.mp4?v=a7591d6d14",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -9971,7 +9971,7 @@
         "clip": "https://media.amusehall.com/gilt-and-gutter/clip.mp4?v=e3a2456679",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
