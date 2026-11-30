@@ -17666,7 +17666,7 @@
       "aliases": [],
       "title": "Football Krillion",
       "added": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "creators": [
         {
           "handle": "anoxia",
@@ -17715,7 +17715,7 @@
       "controls": "Type a player or team name, then press Enter or tap Lock in answer. You can pass a question.",
       "brandIp": true,
       "description": "Name a player or team for each of seven daily World Cup clues. Teams with fewer tournament appearances can earn more points.",
-      "notes": "You get one answer per clue and as long as you like to think. Each clue has fixed scoring tiers based on World Cup records, so other players’ guesses do not affect your score. The daily quiz, practice rounds and recent archive are free. Optional passes add topic training and a personal notebook.",
+      "notes": "You have three tries per clue, all on the same 30-second clock. You can turn the clock off if you need more time. Each clue has fixed scoring tiers based on World Cup records, so other players’ guesses do not affect your score. The daily quiz, practice rounds and recent archive are free. Optional passes add topic training and a personal notebook.",
       "prompt": {
         "shared": false,
         "partial": false,
