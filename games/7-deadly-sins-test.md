@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Click an answer, then Next dilemma. Choose Reveal my result after the seventh question.
-- **Likes on the original post:** 0, counted 2026-11-29
+- **Likes on the original post:** 0, counted 2026-11-30
 
 Answer seven everyday dilemmas, then challenge a friend to guess which of the seven deadly sins you scored highest for.
 

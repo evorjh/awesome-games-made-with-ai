@@ -966,6 +966,13 @@
       "kind": "ai",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "webgpu",
+      "name": "WebGPU",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1340,20 +1347,20 @@
     {
       "number": 5,
       "week_start": "2026-11-23",
-      "published": null,
+      "published": "2026-11-30",
       "game_of_the_week": "gx5hn08iw",
       "top": [
         "gx5hn08iw",
         "gyyq6yxhi",
-        "gz3kho1g4",
         "gwzrs8xmg",
+        "gz3kho1g4",
         "g0i7857j0"
       ],
       "new": [
         "gx5hn08iw",
         "gyyq6yxhi",
-        "gz3kho1g4",
         "gwzrs8xmg",
+        "gz3kho1g4",
         "gx3u923bt",
         "g0i7857j0",
         "gt77xz1pu",
@@ -1375,6 +1382,26 @@
         "gqlllcp1l",
         "g2p0yitop",
         "gse7pw9zh"
+      ]
+    },
+    {
+      "number": 6,
+      "week_start": "2026-11-30",
+      "published": null,
+      "game_of_the_week": "g4y3l2qcs",
+      "top": [
+        "g4y3l2qcs",
+        "gxdqxzgb2",
+        "gjwkd0z0o",
+        "g440sxnsq",
+        "gdisbhrqr"
+      ],
+      "new": [
+        "g4y3l2qcs",
+        "gxdqxzgb2",
+        "gjwkd0z0o",
+        "g440sxnsq",
+        "gdisbhrqr"
       ]
     }
   ],
@@ -1469,8 +1496,8 @@
           "https://x.com/ebbyamir/status/2120628728086904899"
         ]
       },
-      "likes": 17949,
-      "likesRead": "2026-11-23",
+      "likes": 17957,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/ebbyamir/status/2120284261089673376",
       "evidence": {
@@ -1569,7 +1596,7 @@
         ]
       },
       "likes": 17227,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-10-13",
       "sourceUrl": "https://x.com/Saccc_c/status/2109962425512734739",
       "evidence": {
@@ -1762,8 +1789,8 @@
           "https://x.com/xikhar/status/2119154602717348267"
         ]
       },
-      "likes": 15696,
-      "likesRead": "2026-11-23",
+      "likes": 15754,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-04",
       "sourceUrl": "https://x.com/xikhar/status/2117776295534997818",
       "evidence": {
@@ -1903,8 +1930,8 @@
           "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"
         ]
       },
-      "likes": 15046,
-      "likesRead": "2026-11-23",
+      "likes": 15090,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/felixrieseberg/status/2119925633564463609",
       "evidence": {
@@ -2009,8 +2036,8 @@
           "https://x.com/poteto/status/2119313623155888626"
         ]
       },
-      "likes": 14066,
-      "likesRead": "2026-11-23",
+      "likes": 14051,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-01",
       "sourceUrl": "https://x.com/poteto/status/2117004709198475365",
       "evidence": {
@@ -2160,8 +2187,8 @@
           "https://www.piratewires.com/p/how-to-make-a-viral-video-game-with"
         ]
       },
-      "likes": 7927,
-      "likesRead": "2026-11-23",
+      "likes": 7919,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-04",
       "sourceUrl": "https://x.com/EvanMilenko/status/2095684248220881049",
       "evidence": {
@@ -2242,8 +2269,8 @@
           "https://www.paperroute.lol/devlog/"
         ]
       },
-      "likes": 6717,
-      "likesRead": "2026-11-23",
+      "likes": 6708,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-12",
       "sourceUrl": "https://x.com/builtbysketch/status/2098777028078211283",
       "evidence": {
@@ -2264,6 +2291,109 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/paperroute/"
+    },
+    {
+      "id": "g57hyuelm",
+      "slug": "small-magic",
+      "aliases": [],
+      "title": "Small Magic",
+      "added": "2026-11-15",
+      "updated": "2026-11-15",
+      "creators": [
+        {
+          "handle": "BlendiByl",
+          "name": "Blendi",
+          "url": "https://x.com/BlendiByl"
+        }
+      ],
+      "primaryHandle": "BlendiByl",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "sandbox",
+          "name": "Sandbox"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD to move, Shift to sprint, Space to jump, left mouse button to cast (hold for more), 1 to 7 or the mouse wheel to change spell, P to pause, H to hide the help",
+      "brandIp": false,
+      "description": "Wander a sunny valley as a wizard with seven spells, from fire to frost to explosions, and try them on about 1,800 breakable physics pieces.",
+      "notes": "A first-person wizard sandbox: you walk a bright valley of meadows, streams and stone buildings with a staff, pick one of seven spells, fire, frost and explosion among them, and cast at whatever you like. The creator counts about 1,800 physics pieces to destroy, and holding the button makes a spell stronger. There are no goals or enemies, so it's a toy for trying spells on things rather than a game to finish.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Blendi says they used Claude Fable 5.2 to make the game in one day. It has no 3D models or texture files: in their words, “it's ALL CODE”. They say the code is open for others to build on.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "In the creator’s words, they made it “in 1 day”.",
+            "sources": [
+              "https://x.com/BlendiByl/status/2121594536153718972"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator says there are “zero 3D models or textures, it's ALL CODE”, with “about 1800 physics pieces to destroy”.",
+            "sources": [
+              "https://x.com/BlendiByl/status/2121594536153718972"
+            ]
+          }
+        ],
+        "tips": [
+          "Read and change the code: the creator says it’s open, and invites players to “use it build something”."
+        ],
+        "sources": [
+          "https://x.com/BlendiByl/status/2121594536153718972",
+          "https://x.com/BlendiByl/status/2121600052359827859"
+        ]
+      },
+      "likes": 4708,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-14",
+      "sourceUrl": "https://x.com/BlendiByl/status/2121594536153718972",
+      "evidence": {
+        "url": "https://x.com/BlendiByl/status/2121594536153718972",
+        "quote": "i used fable 5.2 to make this wizard sandbox game in 1 day"
+      },
+      "playUrl": "https://patch.gg/play/blendi/small-magic",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/small-magic/still.webp?v=5389f383db",
+        "preview": "https://media.amusehall.com/small-magic/preview.webp?v=66e7dd4d14",
+        "clip": "https://media.amusehall.com/small-magic/clip.mp4?v=7a5287560d",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/small-magic/"
     },
     {
       "id": "grrn1mt5i",
@@ -2329,8 +2459,8 @@
           "https://x.com/DannyLimanseta/status/2104215873120764032"
         ]
       },
-      "likes": 4642,
-      "likesRead": "2026-11-23",
+      "likes": 4639,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-27",
       "sourceUrl": "https://x.com/DannyLimanseta/status/2104215873120764032",
       "evidence": {
@@ -2351,6 +2481,106 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/wildbrush/"
+    },
+    {
+      "id": "g9q2ghtjb",
+      "slug": "neon-scramble",
+      "aliases": [],
+      "title": "Neon Scramble",
+      "added": "2026-11-20",
+      "updated": "2026-11-20",
+      "creators": [
+        {
+          "handle": "Google",
+          "url": "https://x.com/Google"
+        }
+      ],
+      "primaryHandle": "Google",
+      "credits": [
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": "google-ai-studio"
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-4-neon"
+      ],
+      "tools": [
+        {
+          "id": "google-ai-studio",
+          "name": "Google AI Studio",
+          "kind": "ai",
+          "family": "gemini",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "A and D to change lanes, Space to jump or vault, S to slide",
+      "brandIp": true,
+      "description": "Run through Shibuya as Google Maps’ Pegman, switching lanes and vaulting over traffic on the way to Google Tokyo.",
+      "notes": "The route starts at Shibuya Scramble Crossing and heads toward Google Tokyo. Switch lanes, jump over obstacles and slide beneath low barriers while the score and combo track your run. A route map shows where you are on the course.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "JY says the team started with a short brief for a Shibuya runner starring Pegman, used /swarm and /grill-me, and made a few adjustments along the way.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "Google says the team used nearly one million tokens of OpenStreetMap data to build the playable map, including 654 roads, 70 rail lines and 280 building footprints.",
+            "sources": [
+              "https://x.com/Google/status/2123548127080656938"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Google/status/2123548127080656938",
+          "https://x.com/agenticjay/status/2123433948831453539"
+        ]
+      },
+      "likes": 4514,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-19",
+      "sourceUrl": "https://x.com/Google/status/2123548127080656938",
+      "evidence": {
+        "url": "https://x.com/Google/status/2123548127080656938",
+        "quote": "Built with Gemini 4 Neon"
+      },
+      "playUrl": "https://neon-scramble.ai.studio/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/neon-scramble/still.webp?v=3f7f38565a",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/neon-scramble/"
     },
     {
       "id": "g5u1gyt9c",
@@ -2444,8 +2674,8 @@
           "https://github.com/remorses/castle-valley#sound"
         ]
       },
-      "likes": 4489,
-      "likesRead": "2026-11-23",
+      "likes": 4475,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/__morse/status/2122013410309153042",
       "evidence": {
@@ -2466,106 +2696,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/castle-valley/"
-    },
-    {
-      "id": "g9q2ghtjb",
-      "slug": "neon-scramble",
-      "aliases": [],
-      "title": "Neon Scramble",
-      "added": "2026-11-20",
-      "updated": "2026-11-20",
-      "creators": [
-        {
-          "handle": "Google",
-          "url": "https://x.com/Google"
-        }
-      ],
-      "primaryHandle": "Google",
-      "credits": [
-        {
-          "label": "Gemini 4 Neon",
-          "modelId": "gemini-4-neon",
-          "familyId": "gemini",
-          "toolId": "google-ai-studio"
-        }
-      ],
-      "primaryFamily": "gemini",
-      "familyIds": [
-        "gemini"
-      ],
-      "modelIds": [
-        "gemini-4-neon"
-      ],
-      "tools": [
-        {
-          "id": "google-ai-studio",
-          "name": "Google AI Studio",
-          "kind": "ai",
-          "family": "gemini",
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "arcade",
-          "name": "Arcade"
-        },
-        {
-          "id": "platformer",
-          "name": "Platformer"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "A and D to change lanes, Space to jump or vault, S to slide",
-      "brandIp": true,
-      "description": "Run through Shibuya as Google Maps’ Pegman, switching lanes and vaulting over traffic on the way to Google Tokyo.",
-      "notes": "The route starts at Shibuya Scramble Crossing and heads toward Google Tokyo. Switch lanes, jump over obstacles and slide beneath low barriers while the score and combo track your run. A route map shows where you are on the course.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "JY says the team started with a short brief for a Shibuya runner starring Pegman, used /swarm and /grill-me, and made a few adjustments along the way.",
-        "facts": [
-          {
-            "about": "levels",
-            "text": "Google says the team used nearly one million tokens of OpenStreetMap data to build the playable map, including 654 roads, 70 rail lines and 280 building footprints.",
-            "sources": [
-              "https://x.com/Google/status/2123548127080656938"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/Google/status/2123548127080656938",
-          "https://x.com/agenticjay/status/2123433948831453539"
-        ]
-      },
-      "likes": 4484,
-      "likesRead": "2026-11-23",
-      "posted": "2026-11-19",
-      "sourceUrl": "https://x.com/Google/status/2123548127080656938",
-      "evidence": {
-        "url": "https://x.com/Google/status/2123548127080656938",
-        "quote": "Built with Gemini 4 Neon"
-      },
-      "playUrl": "https://neon-scramble.ai.studio/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/neon-scramble/still.webp?v=3f7f38565a",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/neon-scramble/"
     },
     {
       "id": "ggfzbxt7z",
@@ -2638,8 +2768,8 @@
           "https://bubucn.com/en/ai-model-evals/storm-race"
         ]
       },
-      "likes": 4363,
-      "likesRead": "2026-11-23",
+      "likes": 4361,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-06",
       "sourceUrl": "https://x.com/BubuStd/status/2096587056755638553",
       "evidence": {
@@ -2727,8 +2857,8 @@
           "https://x.com/levelsio/status/1894395095136276616"
         ]
       },
-      "likes": 4314,
-      "likesRead": "2026-11-23",
+      "likes": 4311,
+      "likesRead": "2026-11-30",
       "posted": "2025-02-22",
       "sourceUrl": "https://x.com/levelsio/status/1893385114496766155",
       "evidence": {
@@ -2819,8 +2949,8 @@
           "https://x.com/kevin_t_ngo/status/2119880812254601655"
         ]
       },
-      "likes": 4286,
-      "likesRead": "2026-11-23",
+      "likes": 4294,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2119868968307695818",
       "evidence": {
@@ -2922,8 +3052,8 @@
           "https://x.com/Rubzem/status/2107828818165833976"
         ]
       },
-      "likes": 4019,
-      "likesRead": "2026-11-23",
+      "likes": 4016,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-27",
       "sourceUrl": "https://x.com/Rubzem/status/2104253584737230926",
       "evidence": {
@@ -3006,8 +3136,8 @@
           "https://x.com/_MaxBlade/status/2102514269745222114"
         ]
       },
-      "likes": 3942,
-      "likesRead": "2026-11-23",
+      "likes": 3939,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-22",
       "sourceUrl": "https://x.com/_MaxBlade/status/2102513817855094922",
       "evidence": {
@@ -3107,8 +3237,8 @@
           "https://github.com/achimala/TheLongSilence"
         ]
       },
-      "likes": 3654,
-      "likesRead": "2026-11-23",
+      "likes": 3652,
+      "likesRead": "2026-11-30",
       "posted": "2026-07-27",
       "sourceUrl": "https://x.com/anshuc/status/2081801966158811506",
       "evidence": {
@@ -3207,8 +3337,8 @@
           "https://github.com/bridge-mind/turbo-kart-rally"
         ]
       },
-      "likes": 3618,
-      "likesRead": "2026-11-23",
+      "likes": 3615,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-22",
       "sourceUrl": "https://x.com/bridgemindai/status/2102451997395866021",
       "evidence": {
@@ -3290,8 +3420,8 @@
           "https://x.com/photonstorm/status/2120330010112434313"
         ]
       },
-      "likes": 3113,
-      "likesRead": "2026-11-23",
+      "likes": 3120,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-11",
       "sourceUrl": "https://x.com/photonstorm/status/2120330010112434313",
       "evidence": {
@@ -3404,8 +3534,8 @@
           "https://x.com/0xRishi/status/2096672779856957719"
         ]
       },
-      "likes": 2961,
-      "likesRead": "2026-11-23",
+      "likes": 2955,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-11",
       "sourceUrl": "https://x.com/0xRishi/status/2098439358537990194",
       "evidence": {
@@ -3549,8 +3679,8 @@
           "https://github.com/kevintngo/procedural-rpg/blob/main/package.json"
         ]
       },
-      "likes": 2698,
-      "likesRead": "2026-11-29",
+      "likes": 2701,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125321244686029289",
       "evidence": {
@@ -3682,8 +3812,8 @@
           "https://tesana.com/game/getting-there"
         ]
       },
-      "likes": 2666,
-      "likesRead": "2026-11-23",
+      "likes": 2684,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/Rubzem/status/2122013352755126431",
       "evidence": {
@@ -3704,109 +3834,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/getting-there/"
-    },
-    {
-      "id": "g57hyuelm",
-      "slug": "small-magic",
-      "aliases": [],
-      "title": "Small Magic",
-      "added": "2026-11-15",
-      "updated": "2026-11-15",
-      "creators": [
-        {
-          "handle": "BlendiByl",
-          "name": "Blendi",
-          "url": "https://x.com/BlendiByl"
-        }
-      ],
-      "primaryHandle": "BlendiByl",
-      "credits": [
-        {
-          "label": "Claude Fable 5.2",
-          "modelId": "claude-fable-5-2",
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [
-        "claude-fable-5-2"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "sandbox",
-          "name": "Sandbox"
-        },
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "WASD to move, Shift to sprint, Space to jump, left mouse button to cast (hold for more), 1 to 7 or the mouse wheel to change spell, P to pause, H to hide the help",
-      "brandIp": false,
-      "description": "Wander a sunny valley as a wizard with seven spells, from fire to frost to explosions, and try them on about 1,800 breakable physics pieces.",
-      "notes": "A first-person wizard sandbox: you walk a bright valley of meadows, streams and stone buildings with a staff, pick one of seven spells, fire, frost and explosion among them, and cast at whatever you like. The creator counts about 1,800 physics pieces to destroy, and holding the button makes a spell stronger. There are no goals or enemies, so it's a toy for trying spells on things rather than a game to finish.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Blendi says they used Claude Fable 5.2 to make the game in one day. It has no 3D models or texture files: in their words, “it's ALL CODE”. They say the code is open for others to build on.",
-        "facts": [
-          {
-            "about": "time",
-            "text": "In the creator’s words, they made it “in 1 day”.",
-            "sources": [
-              "https://x.com/BlendiByl/status/2121594536153718972"
-            ]
-          },
-          {
-            "about": "art",
-            "text": "The creator says there are “zero 3D models or textures, it's ALL CODE”, with “about 1800 physics pieces to destroy”.",
-            "sources": [
-              "https://x.com/BlendiByl/status/2121594536153718972"
-            ]
-          }
-        ],
-        "tips": [
-          "Read and change the code: the creator says it’s open, and invites players to “use it build something”."
-        ],
-        "sources": [
-          "https://x.com/BlendiByl/status/2121594536153718972",
-          "https://x.com/BlendiByl/status/2121600052359827859"
-        ]
-      },
-      "likes": 2562,
-      "likesRead": "2026-11-23",
-      "posted": "2026-11-14",
-      "sourceUrl": "https://x.com/BlendiByl/status/2121594536153718972",
-      "evidence": {
-        "url": "https://x.com/BlendiByl/status/2121594536153718972",
-        "quote": "i used fable 5.2 to make this wizard sandbox game in 1 day"
-      },
-      "playUrl": "https://patch.gg/play/blendi/small-magic",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/small-magic/still.webp?v=5389f383db",
-        "preview": "https://media.amusehall.com/small-magic/preview.webp?v=66e7dd4d14",
-        "clip": "https://media.amusehall.com/small-magic/clip.mp4?v=7a5287560d",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/small-magic/"
     },
     {
       "id": "g27qw9jqs",
@@ -3875,8 +3902,8 @@
           "https://github.com/e01-ai/starfall/blob/main/prompt.md"
         ]
       },
-      "likes": 2481,
-      "likesRead": "2026-11-23",
+      "likes": 2479,
+      "likesRead": "2026-11-30",
       "posted": "2026-07-27",
       "sourceUrl": "https://x.com/mikeluan123/status/2081716631986983093",
       "evidence": {
@@ -3987,8 +4014,8 @@
           "https://github.com/kevintngo/cinderwatch"
         ]
       },
-      "likes": 2436,
-      "likesRead": "2026-11-29",
+      "likes": 2448,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125119969109418333",
       "evidence": {
@@ -4009,6 +4036,131 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/cinderwatch/"
+    },
+    {
+      "id": "ghvfh9vrb",
+      "slug": "papertrails",
+      "aliases": [],
+      "title": "Papertrails",
+      "added": "2026-11-18",
+      "updated": "2026-11-18",
+      "creators": [
+        {
+          "handle": "xikhar",
+          "name": "Shikhar",
+          "url": "https://x.com/xikhar"
+        }
+      ],
+      "primaryHandle": "xikhar",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2",
+        "claude-opus-5-5"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or click to walk, Shift to run, Ctrl to slow down, Tab for the map, N for night, M for music and V to change the view",
+      "brandIp": false,
+      "description": "Walk through a pop-up book where paper hills, trees and villages unfold ahead of you.",
+      "notes": "Take a paper traveler past little houses and over a stream, with paper trees and paths unfolding as you walk. You can open the map, switch to night or change the camera view. The point is to wander and see what unfolds along the way.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Shikhar shared the starting prompt, which sets out the look of a pop-up book and asks the agent to compare its work with visual references. The agent generated concept frames with GPT Image, collected photos of real pop-ups, and measured color, edges and lighting.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The agent assigned each part to a subagent and used blind critics to compare each build with the reference.",
+            "sources": [
+              "https://x.com/xikhar/status/2122682971664916978"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Shikhar describes generating the printed art as one atlas and cutting pieces from it for the hinged cards.",
+            "sources": [
+              "https://x.com/xikhar/status/2122682971664916978"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Shikhar describes making style guides for a target of 15 biome types and using GPT Image for weather references.",
+            "sources": [
+              "https://x.com/xikhar/status/2122682974856794385"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/xikhar/status/2122682962647122403",
+          "https://x.com/xikhar/status/2122682965247639606/photo/1",
+          "https://x.com/xikhar/status/2122682968074522767",
+          "https://x.com/xikhar/status/2122682971664916978",
+          "https://x.com/xikhar/status/2122682974856794385"
+        ]
+      },
+      "likes": 2424,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-17",
+      "sourceUrl": "https://x.com/xikhar/status/2122682962647122403",
+      "evidence": {
+        "url": "https://x.com/xikhar/status/2122682962647122403",
+        "quote": "Built with Fable 5.2 and Opus 5.5"
+      },
+      "playUrl": "https://xikhar.github.io/papertrails/",
+      "price": "free",
+      "codeUrl": "https://github.com/xikhar/papertrails",
+      "media": {
+        "still": "https://media.amusehall.com/papertrails/still.webp?v=b34b3ad180",
+        "preview": "https://media.amusehall.com/papertrails/preview.webp?v=99cfa649a6",
+        "clip": "https://media.amusehall.com/papertrails/clip.mp4?v=28b49b7693",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/papertrails/"
     },
     {
       "id": "gw96j1zcp",
@@ -4073,8 +4225,8 @@
           "https://x.com/mattshumer_/status/2119879860344766782"
         ]
       },
-      "likes": 2420,
-      "likesRead": "2026-11-23",
+      "likes": 2416,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/mattshumer_/status/2119877065701036047",
       "evidence": {
@@ -4179,131 +4331,6 @@
       "pageUrl": "https://amusehall.com/games/fighting-opus/"
     },
     {
-      "id": "ghvfh9vrb",
-      "slug": "papertrails",
-      "aliases": [],
-      "title": "Papertrails",
-      "added": "2026-11-18",
-      "updated": "2026-11-18",
-      "creators": [
-        {
-          "handle": "xikhar",
-          "name": "Shikhar",
-          "url": "https://x.com/xikhar"
-        }
-      ],
-      "primaryHandle": "xikhar",
-      "credits": [
-        {
-          "label": "Claude Fable 5.2",
-          "modelId": "claude-fable-5-2",
-          "familyId": "claude",
-          "toolId": null
-        },
-        {
-          "label": "Claude Opus 5.5",
-          "modelId": "claude-opus-5-5",
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [
-        "claude-fable-5-2",
-        "claude-opus-5-5"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "cozy",
-          "name": "Cozy"
-        },
-        {
-          "id": "exploration",
-          "name": "Exploration"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "WASD or click to walk, Shift to run, Ctrl to slow down, Tab for the map, N for night, M for music and V to change the view",
-      "brandIp": false,
-      "description": "Walk through a pop-up book where paper hills, trees and villages unfold ahead of you.",
-      "notes": "Take a paper traveler past little houses and over a stream, with paper trees and paths unfolding as you walk. You can open the map, switch to night or change the camera view. The point is to wander and see what unfolds along the way.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Shikhar shared the starting prompt, which sets out the look of a pop-up book and asks the agent to compare its work with visual references. The agent generated concept frames with GPT Image, collected photos of real pop-ups, and measured color, edges and lighting.",
-        "facts": [
-          {
-            "about": "code",
-            "text": "The agent assigned each part to a subagent and used blind critics to compare each build with the reference.",
-            "sources": [
-              "https://x.com/xikhar/status/2122682971664916978"
-            ]
-          },
-          {
-            "about": "art",
-            "text": "Shikhar describes generating the printed art as one atlas and cutting pieces from it for the hinged cards.",
-            "sources": [
-              "https://x.com/xikhar/status/2122682971664916978"
-            ]
-          },
-          {
-            "about": "levels",
-            "text": "Shikhar describes making style guides for a target of 15 biome types and using GPT Image for weather references.",
-            "sources": [
-              "https://x.com/xikhar/status/2122682974856794385"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/xikhar/status/2122682962647122403",
-          "https://x.com/xikhar/status/2122682965247639606/photo/1",
-          "https://x.com/xikhar/status/2122682968074522767",
-          "https://x.com/xikhar/status/2122682971664916978",
-          "https://x.com/xikhar/status/2122682974856794385"
-        ]
-      },
-      "likes": 2294,
-      "likesRead": "2026-11-23",
-      "posted": "2026-11-17",
-      "sourceUrl": "https://x.com/xikhar/status/2122682962647122403",
-      "evidence": {
-        "url": "https://x.com/xikhar/status/2122682962647122403",
-        "quote": "Built with Fable 5.2 and Opus 5.5"
-      },
-      "playUrl": "https://xikhar.github.io/papertrails/",
-      "price": "free",
-      "codeUrl": "https://github.com/xikhar/papertrails",
-      "media": {
-        "still": "https://media.amusehall.com/papertrails/still.webp?v=b34b3ad180",
-        "preview": "https://media.amusehall.com/papertrails/preview.webp?v=99cfa649a6",
-        "clip": "https://media.amusehall.com/papertrails/clip.mp4?v=28b49b7693",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/papertrails/"
-    },
-    {
       "id": "gpy3pa5mk",
       "slug": "pixel-plays",
       "aliases": [],
@@ -4365,7 +4392,7 @@
         ]
       },
       "likes": 2217,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-10-31",
       "sourceUrl": "https://x.com/AmirMushich/status/2116509069477621819",
       "evidence": {
@@ -4444,8 +4471,8 @@
           "https://soccar-one.vercel.app/"
         ]
       },
-      "likes": 2119,
-      "likesRead": "2026-11-23",
+      "likes": 2120,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/BlendiByl/status/2104800823620632641",
       "evidence": {
@@ -4466,6 +4493,122 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/soccar/"
+    },
+    {
+      "id": "gwzrs8xmg",
+      "slug": "8848",
+      "aliases": [],
+      "title": "8848",
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "creators": [
+        {
+          "handle": "AravSrinivas",
+          "name": "Aravind Srinivas",
+          "url": "https://x.com/AravSrinivas"
+        }
+      ],
+      "primaryHandle": "AravSrinivas",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": "perplexity"
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": "perplexity"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gemini"
+      ],
+      "modelIds": [
+        "claude-fable-5-2",
+        "gemini-4-neon"
+      ],
+      "tools": [
+        {
+          "id": "perplexity",
+          "name": "Perplexity",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD to move, Shift to push on, E to interact, Space to jump or flare, V to change view, and Esc to pause.",
+      "brandIp": false,
+      "description": "Cross snowy slopes on Everest, find supply caches and follow the waypoints in a third-person survival game.",
+      "notes": "You begin in a whiteout with a cache marked on the minimap. Follow the waypoint as the storm cuts visibility, and use the ropes along the slope to stay oriented. The controls also cover steering under a canopy for the descent.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Aravind Srinivas says Perplexity built 8848 in multi-agent effort mode, with Claude Fable 5.2 coordinating the work and Gemini Neon subagents. The game credits list Three.js and Copernicus elevation data.",
+        "facts": [
+          {
+            "about": "cost",
+            "text": "Srinivas reports a total cost of “about $1,160” in multi-agent mode.",
+            "sources": [
+              "https://x.com/AravSrinivas/status/2126731322123227495"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/AravSrinivas/status/2126731322123227495",
+          "https://everest.pplx.app/"
+        ]
+      },
+      "likes": 2050,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-28",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+      "evidence": {
+        "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+        "quote": "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848"
+      },
+      "playUrl": "https://everest.pplx.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/8848/still.webp?v=64936e3b16",
+        "preview": "https://media.amusehall.com/8848/preview.webp?v=da161adc1d",
+        "clip": "https://media.amusehall.com/8848/clip.mp4?v=2ab5d37e27",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/8848/"
     },
     {
       "id": "gpmj9q9ol",
@@ -4531,8 +4674,8 @@
           "https://github.com/lovisdotio/video-to-game"
         ]
       },
-      "likes": 1974,
-      "likesRead": "2026-11-23",
+      "likes": 1982,
+      "likesRead": "2026-11-30",
       "posted": "2026-10-28",
       "sourceUrl": "https://x.com/OdinLovis/status/2115526967802110284",
       "evidence": {
@@ -4622,8 +4765,8 @@
           "https://github.com/am-will/rl-opus/blob/main/docs/MULTIPLAYER.md"
         ]
       },
-      "likes": 1914,
-      "likesRead": "2026-11-23",
+      "likes": 1912,
+      "likesRead": "2026-11-30",
       "posted": "2026-07-24",
       "sourceUrl": "https://x.com/LLMJunky/status/2080740121398120655",
       "evidence": {
@@ -4713,8 +4856,8 @@
           "https://x.com/kevin_t_ngo/status/2120241674144415797"
         ]
       },
-      "likes": 1807,
-      "likesRead": "2026-11-23",
+      "likes": 1828,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2120238844754923874",
       "evidence": {
@@ -4849,8 +4992,8 @@
           "https://thaxnay.com/ramayana/"
         ]
       },
-      "likes": 1750,
-      "likesRead": "2026-11-29",
+      "likes": 1751,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/Thaxnay/status/2123487166831734894",
       "evidence": {
@@ -4972,8 +5115,8 @@
           "https://github.com/dannylimanseta/tinyskies/tree/cursor/globefly-multiplayer-globe-flight-game/docs/cursor-exports"
         ]
       },
-      "likes": 1661,
-      "likesRead": "2026-11-23",
+      "likes": 1659,
+      "likesRead": "2026-11-30",
       "posted": "2026-05-04",
       "sourceUrl": "https://x.com/DannyLimanseta/status/2051306060020072632",
       "evidence": {
@@ -4994,122 +5137,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/tiny-skies/"
-    },
-    {
-      "id": "gwzrs8xmg",
-      "slug": "8848",
-      "aliases": [],
-      "title": "8848",
-      "added": "2026-11-29",
-      "updated": "2026-11-29",
-      "creators": [
-        {
-          "handle": "AravSrinivas",
-          "name": "Aravind Srinivas",
-          "url": "https://x.com/AravSrinivas"
-        }
-      ],
-      "primaryHandle": "AravSrinivas",
-      "credits": [
-        {
-          "label": "Claude Fable 5.2",
-          "modelId": "claude-fable-5-2",
-          "familyId": "claude",
-          "toolId": "perplexity"
-        },
-        {
-          "label": "Gemini 4 Neon",
-          "modelId": "gemini-4-neon",
-          "familyId": "gemini",
-          "toolId": "perplexity"
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude",
-        "gemini"
-      ],
-      "modelIds": [
-        "claude-fable-5-2",
-        "gemini-4-neon"
-      ],
-      "tools": [
-        {
-          "id": "perplexity",
-          "name": "Perplexity",
-          "kind": "ai",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        },
-        {
-          "id": "exploration",
-          "name": "Exploration"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "WASD to move, Shift to push on, E to interact, Space to jump or flare, V to change view, and Esc to pause.",
-      "brandIp": false,
-      "description": "Cross snowy slopes on Everest, find supply caches and follow the waypoints in a third-person survival game.",
-      "notes": "You begin in a whiteout with a cache marked on the minimap. Follow the waypoint as the storm cuts visibility, and use the ropes along the slope to stay oriented. The controls also cover steering under a canopy for the descent.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Aravind Srinivas says Perplexity built 8848 in multi-agent effort mode, with Claude Fable 5.2 coordinating the work and Gemini Neon subagents. The game credits list Three.js and Copernicus elevation data.",
-        "facts": [
-          {
-            "about": "cost",
-            "text": "Srinivas reports a total cost of “about $1,160” in multi-agent mode.",
-            "sources": [
-              "https://x.com/AravSrinivas/status/2126731322123227495"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/AravSrinivas/status/2126731322123227495",
-          "https://everest.pplx.app/"
-        ]
-      },
-      "likes": 1598,
-      "likesRead": "2026-11-29",
-      "posted": "2026-11-28",
-      "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
-      "evidence": {
-        "url": "https://x.com/AravSrinivas/status/2126731322123227495",
-        "quote": "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848"
-      },
-      "playUrl": "https://everest.pplx.app/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/8848/still.webp?v=64936e3b16",
-        "preview": "https://media.amusehall.com/8848/preview.webp?v=da161adc1d",
-        "clip": "https://media.amusehall.com/8848/clip.mp4?v=2ab5d37e27",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/8848/"
     },
     {
       "id": "gfn5t9qc7",
@@ -5177,8 +5204,8 @@
           "https://x.com/brvchss/status/2091641571493957888"
         ]
       },
-      "likes": 1598,
-      "likesRead": "2026-11-23",
+      "likes": 1599,
+      "likesRead": "2026-11-30",
       "posted": "2026-07-18",
       "sourceUrl": "https://x.com/brvchss/status/2078421321856245846",
       "evidence": {
@@ -5274,8 +5301,8 @@
           "https://x.com/nickfromlater/status/2098215324743000317"
         ]
       },
-      "likes": 1560,
-      "likesRead": "2026-11-23",
+      "likes": 1558,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-08",
       "sourceUrl": "https://x.com/nickfromlater/status/2097355845524726084",
       "evidence": {
@@ -5355,8 +5382,8 @@
           "https://bubucn.com/en/ai-model-evals/voxel-musou"
         ]
       },
-      "likes": 1493,
-      "likesRead": "2026-11-23",
+      "likes": 1492,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-24",
       "sourceUrl": "https://x.com/BubuStd/status/2102991290568954264",
       "evidence": {
@@ -5441,8 +5468,8 @@
           "https://x.com/loktar00/status/2120212873016389683"
         ]
       },
-      "likes": 1448,
-      "likesRead": "2026-11-23",
+      "likes": 1449,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/loktar00/status/2120192761542615271",
       "evidence": {
@@ -5560,8 +5587,8 @@
           "https://x.com/Rubzem/status/2120021124566368419"
         ]
       },
-      "likes": 1429,
-      "likesRead": "2026-11-23",
+      "likes": 1410,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-05",
       "sourceUrl": "https://x.com/Rubzem/status/2118343870450954318",
       "evidence": {
@@ -5676,8 +5703,8 @@
           "https://x.com/aniketjart/status/2126031794395033744"
         ]
       },
-      "likes": 1370,
-      "likesRead": "2026-11-29",
+      "likes": 1373,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/aniketjart/status/2121793239175119279",
       "evidence": {
@@ -5763,8 +5790,8 @@
           "https://x.com/alexcooldev/status/2090031044162662672"
         ]
       },
-      "likes": 1365,
-      "likesRead": "2026-11-23",
+      "likes": 1367,
+      "likesRead": "2026-11-30",
       "posted": "2026-08-02",
       "sourceUrl": "https://x.com/alexcooldev/status/2083921916935700661",
       "evidence": {
@@ -5881,8 +5908,8 @@
           "https://x.com/AravSrinivas/status/2122338465648103676"
         ]
       },
-      "likes": 1272,
-      "likesRead": "2026-11-23",
+      "likes": 1273,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-16",
       "sourceUrl": "https://x.com/AravSrinivas/status/2122338465648103676",
       "evidence": {
@@ -5903,111 +5930,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/vice-86/"
-    },
-    {
-      "id": "go98yri36",
-      "slug": "show-of-hands",
-      "aliases": [],
-      "title": "Show of Hands",
-      "added": "2026-11-04",
-      "updated": "2026-11-12",
-      "creators": [
-        {
-          "handle": "MeticulAi",
-          "name": "Meticulai",
-          "url": "https://x.com/MeticulAi"
-        }
-      ],
-      "primaryHandle": "MeticulAi",
-      "credits": [
-        {
-          "label": "Claude Code",
-          "modelId": null,
-          "familyId": "claude",
-          "toolId": "claude-code"
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [],
-      "tools": [
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "kind": "ai",
-          "family": "claude",
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "tripo",
-          "name": "Tripo",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "arcade",
-          "name": "Arcade"
-        },
-        {
-          "id": "cozy",
-          "name": "Cozy"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Hand gestures through your webcam (wave, pinch, fist, clap), or the mouse and keyboard; each game shows its own",
-      "brandIp": false,
-      "description": "Fifteen small 3D games played with your bare hands through a webcam, from steering a starship to releasing lanterns on a night lake.",
-      "notes": "A jungle hall holds the collection: Starbreaker has you steer a starship through an asteroid field and bomb your way out, Lanterns has you cup your hands and lift a paper lantern into the night, and others take you to fireflies, a koi pond, a labyrinth and a marble jar. The camera is asked for once, and the page says the video never leaves your device. Every game also plays with the mouse, which is how we tried it, and the page says phones and tablets aren't supported yet.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "The creator made the collection with Claude Code and Three.js and used fal and Tripo in production. The games share a gesture kit the creator built on Google's MediaPipe Hand Landmarker. The kit smooths changes in hand position so gestures hold steady and includes simulated hands for testing without a webcam.",
-        "sources": [
-          "https://x.com/MeticulAi/status/2117474458671689995",
-          "https://github.com/abouchedidxcode/open-source-hands",
-          "https://github.com/abouchedidxcode/open-source-hands/blob/main/docs/MAKING-A-GAME.md"
-        ]
-      },
-      "likes": 1172,
-      "likesRead": "2026-11-23",
-      "posted": "2026-11-03",
-      "sourceUrl": "https://x.com/MeticulAi/status/2117474458671689995",
-      "evidence": {
-        "url": "https://x.com/MeticulAi/status/2117474458671689995",
-        "quote": "Here are 15 games I made with it, what will you build? 👇 - no controller, just your webcam - made with Claude Code, @fal , @threejs , @tripoai , and a dream"
-      },
-      "playUrl": "https://meticulai.com/games/show-of-hands/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/show-of-hands/still.webp?v=196942ab32",
-        "preview": "https://media.amusehall.com/show-of-hands/preview.webp?v=a519d32df3",
-        "clip": "https://media.amusehall.com/show-of-hands/clip.mp4?v=a7bb7fcbe9",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/show-of-hands/"
     },
     {
       "id": "gb72dv8lx",
@@ -6092,8 +6014,8 @@
           "https://github.com/op7418/guizang-game-skill#演示游戏雾锁山门"
         ]
       },
-      "likes": 1169,
-      "likesRead": "2026-11-23",
+      "likes": 1193,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-12",
       "sourceUrl": "https://x.com/op7418/status/2120694045299327187",
       "evidence": {
@@ -6114,6 +6036,208 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/mist-locked-gate/"
+    },
+    {
+      "id": "go98yri36",
+      "slug": "show-of-hands",
+      "aliases": [],
+      "title": "Show of Hands",
+      "added": "2026-11-04",
+      "updated": "2026-11-12",
+      "creators": [
+        {
+          "handle": "MeticulAi",
+          "name": "Meticulai",
+          "url": "https://x.com/MeticulAi"
+        }
+      ],
+      "primaryHandle": "MeticulAi",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "tripo",
+          "name": "Tripo",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hand gestures through your webcam (wave, pinch, fist, clap), or the mouse and keyboard; each game shows its own",
+      "brandIp": false,
+      "description": "Fifteen small 3D games played with your bare hands through a webcam, from steering a starship to releasing lanterns on a night lake.",
+      "notes": "A jungle hall holds the collection: Starbreaker has you steer a starship through an asteroid field and bomb your way out, Lanterns has you cup your hands and lift a paper lantern into the night, and others take you to fireflies, a koi pond, a labyrinth and a marble jar. The camera is asked for once, and the page says the video never leaves your device. Every game also plays with the mouse, which is how we tried it, and the page says phones and tablets aren't supported yet.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator made the collection with Claude Code and Three.js and used fal and Tripo in production. The games share a gesture kit the creator built on Google's MediaPipe Hand Landmarker. The kit smooths changes in hand position so gestures hold steady and includes simulated hands for testing without a webcam.",
+        "sources": [
+          "https://x.com/MeticulAi/status/2117474458671689995",
+          "https://github.com/abouchedidxcode/open-source-hands",
+          "https://github.com/abouchedidxcode/open-source-hands/blob/main/docs/MAKING-A-GAME.md"
+        ]
+      },
+      "likes": 1175,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-03",
+      "sourceUrl": "https://x.com/MeticulAi/status/2117474458671689995",
+      "evidence": {
+        "url": "https://x.com/MeticulAi/status/2117474458671689995",
+        "quote": "Here are 15 games I made with it, what will you build? 👇 - no controller, just your webcam - made with Claude Code, @fal , @threejs , @tripoai , and a dream"
+      },
+      "playUrl": "https://meticulai.com/games/show-of-hands/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/show-of-hands/still.webp?v=196942ab32",
+        "preview": "https://media.amusehall.com/show-of-hands/preview.webp?v=a519d32df3",
+        "clip": "https://media.amusehall.com/show-of-hands/clip.mp4?v=a7bb7fcbe9",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/show-of-hands/"
+    },
+    {
+      "id": "g4y3l2qcs",
+      "slug": "voidlight-depths",
+      "aliases": [],
+      "title": "Voidlight Depths",
+      "added": "2026-11-30",
+      "updated": "2026-11-30",
+      "creators": [
+        {
+          "handle": "kevin_t_ngo",
+          "name": "Kevin Ngo",
+          "url": "https://x.com/kevin_t_ngo"
+        }
+      ],
+      "primaryHandle": "kevin_t_ngo",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "rpg",
+          "name": "RPG"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or the arrow keys take over from autopilot. Space strikes, Shift dashes, and E uses a medkit.",
+      "brandIp": false,
+      "description": "Take over from autopilot to guide a knight through a derelict space dungeon in search of a command key.",
+      "notes": "The knight starts moving on its own. Use the arrow keys to take over and explore the corridors for the command key. Stop giving orders and the knight resumes its search.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Kevin Ngo asked Claude Fable 5.2 for a space dungeon crawler. He says the whole game fits in a 164 kB HTML file.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Ngo says the game generates its textures, models and sound in code.",
+            "sources": [
+              "https://x.com/kevin_t_ngo/status/2125982976483975534"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/kevin_t_ngo/status/2125982976483975534",
+          "https://github.com/kevintngo/voidlight"
+        ]
+      },
+      "likes": 1159,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-26",
+      "sourceUrl": "https://x.com/kevin_t_ngo/status/2125982976483975534",
+      "evidence": {
+        "url": "https://x.com/kevin_t_ngo/status/2125982976483975534",
+        "quote": "I asked Fable 5.2 to make a space dungeon crawler"
+      },
+      "playUrl": "https://kevintngo.github.io/voidlight/",
+      "price": "free",
+      "codeUrl": "https://github.com/kevintngo/voidlight",
+      "media": {
+        "still": "https://media.amusehall.com/voidlight-depths/still.webp?v=1cd0571bb8",
+        "preview": "https://media.amusehall.com/voidlight-depths/preview.webp?v=9b6c663141",
+        "clip": "https://media.amusehall.com/voidlight-depths/clip.mp4?v=a7c63d3094",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/voidlight-depths/"
     },
     {
       "id": "gjaguhz9t",
@@ -6184,8 +6308,8 @@
           "https://x.com/superalesha/status/2099836450216763607"
         ]
       },
-      "likes": 1156,
-      "likesRead": "2026-11-23",
+      "likes": 1155,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-15",
       "sourceUrl": "https://x.com/superalesha/status/2099836448044175427",
       "evidence": {
@@ -6268,8 +6392,8 @@
           "https://x.com/alexcooldev/status/2119596652227170604"
         ]
       },
-      "likes": 1132,
-      "likesRead": "2026-11-23",
+      "likes": 1138,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-05",
       "sourceUrl": "https://x.com/alexcooldev/status/2118446768006541800",
       "evidence": {
@@ -6384,8 +6508,8 @@
           "https://x.com/MeticulAi/status/2112214629090828742"
         ]
       },
-      "likes": 1120,
-      "likesRead": "2026-11-29",
+      "likes": 1119,
+      "likesRead": "2026-11-30",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/MeticulAi/status/2111568537684955500",
       "evidence": {
@@ -6506,8 +6630,8 @@
           "https://github.com/yaoderek/littlecity/blob/main/package.json"
         ]
       },
-      "likes": 1026,
-      "likesRead": "2026-11-29",
+      "likes": 1027,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/sprezzyyy/status/2125321545665192054",
       "evidence": {
@@ -6640,8 +6764,8 @@
           "https://x.com/KinGao476942/status/2124145202394988747"
         ]
       },
-      "likes": 983,
-      "likesRead": "2026-11-23",
+      "likes": 1016,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-21",
       "sourceUrl": "https://x.com/KinGao476942/status/2123967104601014521",
       "evidence": {
@@ -6748,7 +6872,7 @@
         ]
       },
       "likes": 974,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-05",
       "sourceUrl": "https://x.com/0xRishi/status/2096079660605997264",
       "evidence": {
@@ -6872,8 +6996,8 @@
           "https://cordon9.pplx.app/"
         ]
       },
-      "likes": 934,
-      "likesRead": "2026-11-23",
+      "likes": 935,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-11",
       "sourceUrl": "https://x.com/AravSrinivas/status/2120506245131977026",
       "evidence": {
@@ -6956,7 +7080,7 @@
         ]
       },
       "likes": 904,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/_MaxBlade/status/2104704696967368758",
       "evidence": {
@@ -7045,7 +7169,7 @@
         ]
       },
       "likes": 893,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-24",
       "sourceUrl": "https://x.com/dangreenheck/status/2103004432786993341",
       "evidence": {
@@ -7143,8 +7267,8 @@
           "https://x.com/elocat/status/2121056206404174033"
         ]
       },
-      "likes": 873,
-      "likesRead": "2026-11-23",
+      "likes": 877,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-12",
       "sourceUrl": "https://x.com/elocat/status/2120872705478308285",
       "evidence": {
@@ -7255,8 +7379,8 @@
           "https://x.com/Densitylucky/status/2122839223896256757"
         ]
       },
-      "likes": 871,
-      "likesRead": "2026-11-29",
+      "likes": 873,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-17",
       "sourceUrl": "https://x.com/Densitylucky/status/2122834417647513702",
       "evidence": {
@@ -7342,8 +7466,8 @@
           "https://x.com/mindblown_ai/status/2097089410718408881"
         ]
       },
-      "likes": 857,
-      "likesRead": "2026-11-23",
+      "likes": 858,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-07",
       "sourceUrl": "https://x.com/mindblown_ai/status/2097053892152594854",
       "evidence": {
@@ -7454,8 +7578,8 @@
           "https://github.com/jjcm/petalwake#how-it-was-made"
         ]
       },
-      "likes": 843,
-      "likesRead": "2026-11-23",
+      "likes": 844,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/pwnies/status/2119987174884143348",
       "evidence": {
@@ -7548,8 +7672,8 @@
           "https://github.com/StarKnightt/operation-ironhold/blob/main/PROMPTS.md"
         ]
       },
-      "likes": 788,
-      "likesRead": "2026-11-23",
+      "likes": 789,
+      "likesRead": "2026-11-30",
       "posted": "2026-07-25",
       "sourceUrl": "https://x.com/prasenx/status/2081022068561469715",
       "evidence": {
@@ -7758,7 +7882,7 @@
         ]
       },
       "likes": 736,
-      "likesRead": "2026-11-29",
+      "likesRead": "2026-11-30",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/aymericrabot/status/2111519266898169925",
       "evidence": {
@@ -7846,7 +7970,7 @@
         ]
       },
       "likes": 711,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2025-02-27",
       "sourceUrl": "https://x.com/jasperdeboer/status/1895139346216296611",
       "evidence": {
@@ -7930,8 +8054,8 @@
           "https://www.producthunt.com/products/full-send"
         ]
       },
-      "likes": 708,
-      "likesRead": "2026-11-23",
+      "likes": 704,
+      "likesRead": "2026-11-30",
       "posted": "2026-04-26",
       "sourceUrl": "https://x.com/dvassallo/status/2048530791190364374",
       "evidence": {
@@ -8041,7 +8165,7 @@
         ]
       },
       "likes": 700,
-      "likesRead": "2026-11-29",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-21",
       "sourceUrl": "https://x.com/Rubzem/status/2124142554371502140",
       "evidence": {
@@ -8124,8 +8248,8 @@
           "https://x.com/LexnLin/status/2102839314887442466"
         ]
       },
-      "likes": 662,
-      "likesRead": "2026-11-23",
+      "likes": 664,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-23",
       "sourceUrl": "https://x.com/LexnLin/status/2102834362530079093",
       "evidence": {
@@ -8219,7 +8343,7 @@
         ]
       },
       "likes": 634,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-08-03",
       "sourceUrl": "https://x.com/0xRishi/status/2084322235788226653",
       "evidence": {
@@ -8311,8 +8435,8 @@
           "https://x.com/kevin_t_ngo/status/2125011058486309236"
         ]
       },
-      "likes": 600,
-      "likesRead": "2026-11-29",
+      "likes": 604,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-23",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125001629850345678",
       "evidence": {
@@ -8393,8 +8517,8 @@
           "https://x.com/MozeTech/status/2123635630118998044"
         ]
       },
-      "likes": 593,
-      "likesRead": "2026-11-23",
+      "likes": 600,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-20",
       "sourceUrl": "https://x.com/MozeTech/status/2123635630118998044",
       "evidence": {
@@ -8528,8 +8652,8 @@
           "https://x.com/kevin_t_ngo/status/2125758998255468706"
         ]
       },
-      "likes": 591,
-      "likesRead": "2026-11-29",
+      "likes": 594,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-25",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125706215699460335",
       "evidence": {
@@ -8679,8 +8803,8 @@
           "https://bannerfall.itch.io/siege-wing"
         ]
       },
-      "likes": 577,
-      "likesRead": "2026-11-23",
+      "likes": 576,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/builderjaydub/status/2120223731520040966",
       "evidence": {
@@ -8701,6 +8825,137 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/siege-wing/"
+    },
+    {
+      "id": "gxdqxzgb2",
+      "slug": "frog-ferry",
+      "aliases": [],
+      "title": "Frog Ferry",
+      "added": "2026-11-30",
+      "updated": "2026-11-30",
+      "creators": [
+        {
+          "handle": "chirovisuals",
+          "name": "Chiro Visuals",
+          "url": "https://x.com/chirovisuals"
+        }
+      ],
+      "primaryHandle": "chirovisuals",
+      "credits": [
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-4-neon"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "antigravity",
+          "name": "Google Antigravity",
+          "kind": "ai",
+          "family": "gemini",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Row with WASD or drag across the water. Press Space to croak.",
+      "brandIp": false,
+      "description": "Row a wooden boat between lily pads, pick up frogs and ferry your wobbling stack home.",
+      "notes": "Pick one of four ponds, then row close enough for a frog to hop aboard. Match your passengers to their home pads to score. Day Mode gives you three minutes and Zen Mode lets you keep rowing.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Chiro Visuals worked out four environment styles before deciding what the game would be. They used Gemini 4 Neon to build Frog Ferry with Three.js and WebGPU.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Chiro gathered reference images of browser water games and asked Gemini to generate four visual styles from them.",
+            "sources": [
+              "https://x.com/chirovisuals/status/2125987564389646494",
+              "https://x.com/chirovisuals/status/2125979890696831477"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Chiro asked Claude to write the game prompt. An MCP connection they built sent the prompt and reference images to Antigravity.",
+            "sources": [
+              "https://x.com/chirovisuals/status/2125987564389646494"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Chiro reports using 2% of their five-hour Claude limit and 3% of their five-hour Antigravity limit.",
+            "sources": [
+              "https://x.com/chirovisuals/status/2125987564389646494"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/chirovisuals/status/2125938305430688004",
+          "https://x.com/chirovisuals/status/2125987564389646494",
+          "https://x.com/chirovisuals/status/2125979890696831477"
+        ]
+      },
+      "likes": 543,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-26",
+      "sourceUrl": "https://x.com/chirovisuals/status/2125938305430688004",
+      "evidence": {
+        "url": "https://x.com/chirovisuals/status/2125938305430688004",
+        "quote": "leave Gemini 4 Neon cooking a game using @threejs"
+      },
+      "playUrl": "https://frogferry.chirostudio.xyz/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/frog-ferry/still.webp?v=57fe103f83",
+        "preview": "https://media.amusehall.com/frog-ferry/preview.webp?v=ac5f23337f",
+        "clip": "https://media.amusehall.com/frog-ferry/clip.mp4?v=208d923ab2",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/frog-ferry/"
     },
     {
       "id": "g361pfe4r",
@@ -8792,7 +9047,7 @@
         ]
       },
       "likes": 528,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-26",
       "sourceUrl": "https://x.com/KenLin1985/status/2103866807954399530",
       "evidence": {
@@ -8892,8 +9147,8 @@
           "https://x.com/DeryaTR_/status/2123283700788122027"
         ]
       },
-      "likes": 526,
-      "likesRead": "2026-11-23",
+      "likes": 525,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/DeryaTR_/status/2123276863481254210",
       "evidence": {
@@ -8975,8 +9230,8 @@
           "https://x.com/emollick/status/2119876449494540554"
         ]
       },
-      "likes": 518,
-      "likesRead": "2026-11-23",
+      "likes": 521,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/emollick/status/2119876449494540554",
       "evidence": {
@@ -9154,7 +9409,7 @@
         ]
       },
       "likes": 513,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-14",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2121701020598415465",
       "evidence": {
@@ -9175,6 +9430,106 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/valsera/"
+    },
+    {
+      "id": "gjwkd0z0o",
+      "slug": "black-mass",
+      "aliases": [],
+      "title": "Black Mass — Cathedral of Ash",
+      "added": "2026-11-30",
+      "updated": "2026-11-30",
+      "creators": [
+        {
+          "handle": "Dimillian",
+          "name": "Thomas Ricouard",
+          "url": "https://x.com/Dimillian"
+        }
+      ],
+      "primaryHandle": "Dimillian",
+      "credits": [
+        {
+          "label": "GPT-6.2 Astra",
+          "modelId": "gpt-astra-6-2",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-2"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD, turn with the mouse or arrow keys, fire with F or the left mouse button, and reload with R.",
+      "brandIp": false,
+      "description": "Fight through a torchlit cathedral in a first-person survival shooter with sprite enemies.",
+      "notes": "The clock starts when you enter the cathedral. Watch the ammunition counter as the first enemies close in. The district map is on M, and the game tracks kills and survival time.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Thomas Ricouard describes Black Mass as a one-shot experiment with GPT-6.2 Astra. He wanted sprite enemies and hits that players could feel.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Ricouard says the model used Blender to make the hands and weapons in 3D, then converted them into 2D sprites.",
+            "sources": [
+              "https://x.com/Dimillian/status/2122920777276162489"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Dimillian/status/2122920777276162489"
+        ]
+      },
+      "likes": 512,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-18",
+      "sourceUrl": "https://x.com/Dimillian/status/2122920777276162489",
+      "evidence": {
+        "url": "https://x.com/Dimillian/status/2122920777276162489",
+        "quote": "Here is a fun one-shot experiment I built with GPT-6.2 Astra."
+      },
+      "playUrl": "https://black-mass-survivor.openai.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/black-mass/still.webp?v=60fb82d5b6",
+        "preview": "https://media.amusehall.com/black-mass/preview.webp?v=5664d7009c",
+        "clip": "https://media.amusehall.com/black-mass/clip.mp4?v=4c95958dd4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/black-mass/"
     },
     {
       "id": "gcvm55qzn",
@@ -9283,8 +9638,8 @@
           "https://kengoworks.itch.io/dawnlings"
         ]
       },
-      "likes": 480,
-      "likesRead": "2026-11-23",
+      "likes": 489,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-18",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2122969346935017497",
       "evidence": {
@@ -9426,8 +9781,8 @@
           "https://ashutoshai.com/showcase/d/iron-rotor"
         ]
       },
-      "likes": 453,
-      "likesRead": "2026-11-23",
+      "likes": 463,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/ai_for_success/status/2123239282626478306",
       "evidence": {
@@ -9448,6 +9803,115 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/iron-rotor/"
+    },
+    {
+      "id": "g440sxnsq",
+      "slug": "citadel-breeze",
+      "aliases": [],
+      "title": "Citadel Breeze",
+      "added": "2026-11-30",
+      "updated": "2026-11-30",
+      "creators": [
+        {
+          "handle": "thebuggeddev",
+          "name": "The Bugged Dev",
+          "url": "https://x.com/thebuggeddev"
+        }
+      ],
+      "primaryHandle": "thebuggeddev",
+      "credits": [
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-4-neon"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or the arrows steer, Space boosts, C changes the camera, and H opens the mode menu.",
+      "brandIp": false,
+      "description": "Ride across a sunlit meadow toward a white citadel, or switch to Pack Race to chase other cyclists.",
+      "notes": "Press H to switch from Endless Chill to Pack Race. Turn on the minimal HUD with T to see your speed, distance and passes. A boost helps you close the gap while the camera tracks the ride.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The Bugged Dev used a video as input for the Gemini 4 Neon ride and linked the original clip by @hi_personality in the launch post.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The game page names Three.js and WebGPU.",
+            "sources": [
+              "https://feeling-free.wasmer.app/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/thebuggeddev/status/2126560362988527728",
+          "https://feeling-free.wasmer.app/",
+          "https://x.com/hi_personality/status/2123931908027646007"
+        ]
+      },
+      "likes": 459,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-28",
+      "sourceUrl": "https://x.com/thebuggeddev/status/2126560362988527728",
+      "evidence": {
+        "url": "https://x.com/thebuggeddev/status/2126560362988527728",
+        "quote": "Video in. Game out. Gemini 4 Neon is actually nuts 😱"
+      },
+      "playUrl": "https://feeling-free.wasmer.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/citadel-breeze/still.webp?v=7812fdd39c",
+        "preview": "https://media.amusehall.com/citadel-breeze/preview.webp?v=72b1ccb55d",
+        "clip": "https://media.amusehall.com/citadel-breeze/clip.mp4?v=abaab4e443",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/citadel-breeze/"
     },
     {
       "id": "gv4gl4zeb",
@@ -9539,8 +10003,8 @@
           "https://x.com/huang18825/status/2125881671278793168"
         ]
       },
-      "likes": 406,
-      "likesRead": "2026-11-29",
+      "likes": 408,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/huang18825/status/2125076324536762753",
       "evidence": {
@@ -9647,7 +10111,7 @@
         ]
       },
       "likes": 397,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-11",
       "sourceUrl": "https://x.com/wquguru/status/2120382704030261437",
       "evidence": {
@@ -9745,8 +10209,8 @@
           "https://wen-ware.com/generate"
         ]
       },
-      "likes": 391,
-      "likesRead": "2026-11-23",
+      "likes": 390,
+      "likesRead": "2026-11-30",
       "posted": "2026-04-26",
       "sourceUrl": "https://x.com/underpaid_mom/status/2048286883080224877",
       "evidence": {
@@ -9927,7 +10391,7 @@
         ]
       },
       "likes": 361,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-07-27",
       "sourceUrl": "https://x.com/Ryancampbell/status/2081750419857133709",
       "evidence": {
@@ -10009,8 +10473,8 @@
           "https://x.com/SidraMiconi/status/2120948703095820743"
         ]
       },
-      "likes": 359,
-      "likesRead": "2026-11-23",
+      "likes": 357,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-12",
       "sourceUrl": "https://x.com/SidraMiconi/status/2120948703095820743",
       "evidence": {
@@ -10116,7 +10580,7 @@
         ]
       },
       "likes": 339,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/_nilni/status/2119977575053443467",
       "evidence": {
@@ -10207,8 +10671,8 @@
           "https://github.com/Hiraeth010/blackwater"
         ]
       },
-      "likes": 337,
-      "likesRead": "2026-11-23",
+      "likes": 338,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-04",
       "sourceUrl": "https://x.com/WoahWurdz/status/2095958882732355908",
       "evidence": {
@@ -10300,8 +10764,8 @@
           "https://x.com/kevin_t_ngo/status/2119909881516019983"
         ]
       },
-      "likes": 332,
-      "likesRead": "2026-11-23",
+      "likes": 333,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2119900487688622171",
       "evidence": {
@@ -10439,8 +10903,8 @@
           "https://lab.ytdeepsea.com/games/chongqing/"
         ]
       },
-      "likes": 326,
-      "likesRead": "2026-11-23",
+      "likes": 332,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/GaryAIytb/status/2123331645046714382",
       "evidence": {
@@ -10528,7 +10992,7 @@
         ]
       },
       "likes": 303,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/emollick/status/2120248525254742318",
       "evidence": {
@@ -10635,7 +11099,7 @@
         ]
       },
       "likes": 268,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-30",
       "sourceUrl": "https://x.com/aniketjart/status/2105102068818362637",
       "evidence": {
@@ -10724,7 +11188,7 @@
         ]
       },
       "likes": 256,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-07-30",
       "sourceUrl": "https://x.com/RicardoDeZoete/status/2082926872589918537",
       "evidence": {
@@ -10836,7 +11300,7 @@
         ]
       },
       "likes": 251,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-04-29",
       "sourceUrl": "https://x.com/leocooout/status/2049610251381756307",
       "evidence": {
@@ -10949,8 +11413,8 @@
           "https://x.com/AugustCastilIo/status/2120375511058653554"
         ]
       },
-      "likes": 215,
-      "likesRead": "2026-11-23",
+      "likes": 214,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/AugustCastilIo/status/2120302122776342865",
       "evidence": {
@@ -11051,8 +11515,8 @@
           "https://x.com/aniketjart/status/2120378493729222700"
         ]
       },
-      "likes": 205,
-      "likesRead": "2026-11-23",
+      "likes": 204,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-03",
       "sourceUrl": "https://x.com/aniketjart/status/2117508141076378029",
       "evidence": {
@@ -11073,6 +11537,98 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/skywake/"
+    },
+    {
+      "id": "g66ibbf9z",
+      "slug": "double-feature",
+      "aliases": [],
+      "title": "Double Feature",
+      "added": "2026-10-30",
+      "updated": "2026-11-12",
+      "creators": [
+        {
+          "handle": "SestinaTW",
+          "name": "Sestina",
+          "url": "https://x.com/SestinaTW"
+        }
+      ],
+      "primaryHandle": "SestinaTW",
+      "credits": [
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-5"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Arrow keys, Z to jump, X to shoot, Shift to dash; an on-screen stick and buttons on phones",
+      "brandIp": true,
+      "description": "A 1930s cartoon run-and-gun starring Kernel, a popcorn hero, with boss fights presented as films at an old movie palace.",
+      "notes": "You play Kernel, a popcorn hero, in a cartoon run-and-gun dressed up as a night at a 1930s movie palace. The first reel, based on A Trip to the Moon, has Kernel flying a capsule and shooting popcorn at a grinning Moon. The second, It Came From Planet Zog, is fought on foot. You can shoot, dash and parry pink objects to charge an EX shot, and a short rehearsal stage teaches each move first. The Matinee showing is gentler and the Premiere is harder, and both work on phones and computers.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/SestinaTW/status/2104047477573947581",
+        "text": "Make a Cuphead inspired game that uses film styles from various eras or ages and Uh, when I say Cuphead, I mean like that visual style. Your focus is very much on the visuals for this here. As well as the fun gameplay. Make one or two actually, make two full complete levels. Actually, let's start with one. Just make one full complete level here. That transitions, but ah, no, we need two. So yeah, make two full complete levels here. And consider this an homage to particular films. of those eras that you choose as well. This is not meant to be informational. It is meant to be fun and extremely polished visually. You have full creative freedom on this, but keep in mind that this is going to go on Twitter. So I want you to consider the angles first and make sure that you have all the tools that you need for this. Uh, you're going to make this into an artifact as well. And I want you to Live up to the challenge."
+      },
+      "makingOf": {
+        "summary": "The creator dictated a brief that used Cuphead as a visual reference and asked Claude Opus 5.5 to pick films for the levels to pay homage to. They gave Claude freedom over the visuals and sound, and its agents built both levels in parallel. The creator says the build took 19 hours and used 35 agents, ending in a single HTML file with the artwork drawn in code.",
+        "sources": [
+          "https://x.com/SestinaTW/status/2104045641706189192",
+          "https://x.com/SestinaTW/status/2104045740171678057",
+          "https://x.com/SestinaTW/status/2104047477573947581",
+          "https://x.com/SestinaTW/status/2104203561588658414",
+          "https://x.com/SestinaTW/status/2104290176541630701"
+        ]
+      },
+      "likes": 186,
+      "likesRead": "2026-11-30",
+      "posted": "2026-09-27",
+      "sourceUrl": "https://x.com/SestinaTW/status/2104045641706189192",
+      "evidence": {
+        "url": "https://x.com/SestinaTW/status/2104045641706189192",
+        "quote": "a Cuphead Inspired Mini-Game built with Claude Opus 5.5."
+      },
+      "playUrl": "https://claude.ai/artifact/Vos8wdB8Jenz9FopZWeRMb",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/double-feature/still.webp?v=c60fa60347",
+        "preview": null,
+        "clip": null,
+        "unrecordable": "human-verification"
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/double-feature/"
     },
     {
       "id": "go44jd756",
@@ -11168,98 +11724,6 @@
       "pageUrl": "https://amusehall.com/games/mario-kart-ruby-tour/"
     },
     {
-      "id": "g66ibbf9z",
-      "slug": "double-feature",
-      "aliases": [],
-      "title": "Double Feature",
-      "added": "2026-10-30",
-      "updated": "2026-11-12",
-      "creators": [
-        {
-          "handle": "SestinaTW",
-          "name": "Sestina",
-          "url": "https://x.com/SestinaTW"
-        }
-      ],
-      "primaryHandle": "SestinaTW",
-      "credits": [
-        {
-          "label": "Claude Opus 5.5",
-          "modelId": "claude-opus-5-5",
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [
-        "claude-opus-5-5"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "action",
-          "name": "Action"
-        },
-        {
-          "id": "platformer",
-          "name": "Platformer"
-        },
-        {
-          "id": "shooter",
-          "name": "Shooter"
-        }
-      ],
-      "devices": [
-        "desktop",
-        "phone"
-      ],
-      "controls": "Arrow keys, Z to jump, X to shoot, Shift to dash; an on-screen stick and buttons on phones",
-      "brandIp": true,
-      "description": "A 1930s cartoon run-and-gun starring Kernel, a popcorn hero, with boss fights presented as films at an old movie palace.",
-      "notes": "You play Kernel, a popcorn hero, in a cartoon run-and-gun dressed up as a night at a 1930s movie palace. The first reel, based on A Trip to the Moon, has Kernel flying a capsule and shooting popcorn at a grinning Moon. The second, It Came From Planet Zog, is fought on foot. You can shoot, dash and parry pink objects to charge an EX shot, and a short rehearsal stage teaches each move first. The Matinee showing is gentler and the Premiere is harder, and both work on phones and computers.",
-      "prompt": {
-        "shared": true,
-        "partial": false,
-        "source_url": "https://x.com/SestinaTW/status/2104047477573947581",
-        "text": "Make a Cuphead inspired game that uses film styles from various eras or ages and Uh, when I say Cuphead, I mean like that visual style. Your focus is very much on the visuals for this here. As well as the fun gameplay. Make one or two actually, make two full complete levels. Actually, let's start with one. Just make one full complete level here. That transitions, but ah, no, we need two. So yeah, make two full complete levels here. And consider this an homage to particular films. of those eras that you choose as well. This is not meant to be informational. It is meant to be fun and extremely polished visually. You have full creative freedom on this, but keep in mind that this is going to go on Twitter. So I want you to consider the angles first and make sure that you have all the tools that you need for this. Uh, you're going to make this into an artifact as well. And I want you to Live up to the challenge."
-      },
-      "makingOf": {
-        "summary": "The creator dictated a brief that used Cuphead as a visual reference and asked Claude Opus 5.5 to pick films for the levels to pay homage to. They gave Claude freedom over the visuals and sound, and its agents built both levels in parallel. The creator says the build took 19 hours and used 35 agents, ending in a single HTML file with the artwork drawn in code.",
-        "sources": [
-          "https://x.com/SestinaTW/status/2104045641706189192",
-          "https://x.com/SestinaTW/status/2104045740171678057",
-          "https://x.com/SestinaTW/status/2104047477573947581",
-          "https://x.com/SestinaTW/status/2104203561588658414",
-          "https://x.com/SestinaTW/status/2104290176541630701"
-        ]
-      },
-      "likes": 184,
-      "likesRead": "2026-11-23",
-      "posted": "2026-09-27",
-      "sourceUrl": "https://x.com/SestinaTW/status/2104045641706189192",
-      "evidence": {
-        "url": "https://x.com/SestinaTW/status/2104045641706189192",
-        "quote": "a Cuphead Inspired Mini-Game built with Claude Opus 5.5."
-      },
-      "playUrl": "https://claude.ai/artifact/Vos8wdB8Jenz9FopZWeRMb",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/double-feature/still.webp?v=c60fa60347",
-        "preview": null,
-        "clip": null,
-        "unrecordable": "human-verification"
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/double-feature/"
-    },
-    {
       "id": "gb5kg9kry",
       "slug": "last-train-to-the-sea",
       "aliases": [],
@@ -11336,7 +11800,7 @@
         ]
       },
       "likes": 182,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-22",
       "sourceUrl": "https://x.com/aniketjart/status/2102546641253478674",
       "evidence": {
@@ -11457,8 +11921,8 @@
           "https://great-taxi-assignment.netlify.app/"
         ]
       },
-      "likes": 179,
-      "likesRead": "2026-11-23",
+      "likes": 180,
+      "likesRead": "2026-11-30",
       "posted": "2025-04-11",
       "sourceUrl": "https://x.com/TomasBencko/status/1910684084168179999",
       "evidence": {
@@ -11625,7 +12089,7 @@
         ]
       },
       "likes": 167,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-23",
       "sourceUrl": "https://x.com/KanaWorks_AI/status/2102684116525437206",
       "evidence": {
@@ -11646,6 +12110,107 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/sangoku-rabbit-generals/"
+    },
+    {
+      "id": "go74usldh",
+      "slug": "gogh-strike",
+      "aliases": [],
+      "title": "Gogh Strike",
+      "added": "2026-10-30",
+      "updated": "2026-11-12",
+      "creators": [
+        {
+          "handle": "petergostev",
+          "name": "Peter Gostev",
+          "url": "https://x.com/petergostev"
+        }
+      ],
+      "primaryHandle": "petergostev",
+      "credits": [
+        {
+          "label": "GPT-6 Astra",
+          "modelId": "gpt-6-astra",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-6-astra"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD, mouse, Shift to sprint, Space to jump, C to crouch, R to reload, Q for smoke, G for a paint bomb, T to spray your art tag",
+      "brandIp": false,
+      "description": "A painterly team shooter where you pick a Post-Impressionist painter and fight a bot crew through a town made from Van Gogh's paintings.",
+      "notes": "You join The Yellow House or The Independents, then pick one of six painters per crew, each with a signature weapon, an art tag to spray on walls and a victory dance. Matches in Van Gogh's Town run to 20 eliminations or three minutes against bots, across streets and a sunflower field rendered in thick brushstroke textures, and respawns take only a couple of seconds. The source is public under the MIT license. Best on a computer: it needs a keyboard and mouse.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator says they made the shooter in six hours with GPT-6 Astra Ultra. They reused a procedural Three.js town that they say they built with Astra Max by combining scenes from six Van Gogh paintings. They built the fighters with Blender scripts and captured the portraits from the same models used in the game.",
+        "sources": [
+          "https://x.com/petergostev/status/2096013280519016608",
+          "https://x.com/petergostev/status/2095776685807346105",
+          "https://github.com/petergpt/gogh-strike/blob/main/PROVENANCE.md",
+          "https://github.com/petergpt/gogh-strike/blob/main/docs/DEVELOPMENT.md"
+        ]
+      },
+      "likes": 165,
+      "likesRead": "2026-11-30",
+      "posted": "2026-09-04",
+      "sourceUrl": "https://x.com/petergostev/status/2096013280519016608",
+      "evidence": {
+        "url": "https://x.com/petergostev/status/2096013280519016608",
+        "quote": "Built with GPT-6-Astra (Ultra) over 6 hours with Blender-rendered artists/fighters."
+      },
+      "playUrl": "https://gogh-strike.surge.sh/",
+      "price": "free",
+      "codeUrl": "https://github.com/petergpt/gogh-strike",
+      "media": {
+        "still": "https://media.amusehall.com/gogh-strike/still.webp?v=670d2002f6",
+        "preview": "https://media.amusehall.com/gogh-strike/preview.webp?v=434c9ce910",
+        "clip": "https://media.amusehall.com/gogh-strike/clip.mp4?v=32e13c6a6b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/gogh-strike/"
     },
     {
       "id": "gv4zk9va6",
@@ -11752,7 +12317,7 @@
         ]
       },
       "likes": 164,
-      "likesRead": "2026-11-29",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-22",
       "sourceUrl": "https://x.com/venturetwins/status/2124568183902449764",
       "evidence": {
@@ -11773,107 +12338,6 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/sumi-gai/"
-    },
-    {
-      "id": "go74usldh",
-      "slug": "gogh-strike",
-      "aliases": [],
-      "title": "Gogh Strike",
-      "added": "2026-10-30",
-      "updated": "2026-11-12",
-      "creators": [
-        {
-          "handle": "petergostev",
-          "name": "Peter Gostev",
-          "url": "https://x.com/petergostev"
-        }
-      ],
-      "primaryHandle": "petergostev",
-      "credits": [
-        {
-          "label": "GPT-6 Astra",
-          "modelId": "gpt-6-astra",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-6-astra"
-      ],
-      "tools": [
-        {
-          "id": "blender",
-          "name": "Blender",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "shooter",
-          "name": "Shooter"
-        },
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "WASD, mouse, Shift to sprint, Space to jump, C to crouch, R to reload, Q for smoke, G for a paint bomb, T to spray your art tag",
-      "brandIp": false,
-      "description": "A painterly team shooter where you pick a Post-Impressionist painter and fight a bot crew through a town made from Van Gogh's paintings.",
-      "notes": "You join The Yellow House or The Independents, then pick one of six painters per crew, each with a signature weapon, an art tag to spray on walls and a victory dance. Matches in Van Gogh's Town run to 20 eliminations or three minutes against bots, across streets and a sunflower field rendered in thick brushstroke textures, and respawns take only a couple of seconds. The source is public under the MIT license. Best on a computer: it needs a keyboard and mouse.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "The creator says they made the shooter in six hours with GPT-6 Astra Ultra. They reused a procedural Three.js town that they say they built with Astra Max by combining scenes from six Van Gogh paintings. They built the fighters with Blender scripts and captured the portraits from the same models used in the game.",
-        "sources": [
-          "https://x.com/petergostev/status/2096013280519016608",
-          "https://x.com/petergostev/status/2095776685807346105",
-          "https://github.com/petergpt/gogh-strike/blob/main/PROVENANCE.md",
-          "https://github.com/petergpt/gogh-strike/blob/main/docs/DEVELOPMENT.md"
-        ]
-      },
-      "likes": 164,
-      "likesRead": "2026-11-23",
-      "posted": "2026-09-04",
-      "sourceUrl": "https://x.com/petergostev/status/2096013280519016608",
-      "evidence": {
-        "url": "https://x.com/petergostev/status/2096013280519016608",
-        "quote": "Built with GPT-6-Astra (Ultra) over 6 hours with Blender-rendered artists/fighters."
-      },
-      "playUrl": "https://gogh-strike.surge.sh/",
-      "price": "free",
-      "codeUrl": "https://github.com/petergpt/gogh-strike",
-      "media": {
-        "still": "https://media.amusehall.com/gogh-strike/still.webp?v=670d2002f6",
-        "preview": "https://media.amusehall.com/gogh-strike/preview.webp?v=434c9ce910",
-        "clip": "https://media.amusehall.com/gogh-strike/clip.mp4?v=32e13c6a6b",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/gogh-strike/"
     },
     {
       "id": "g36yaqj7f",
@@ -12037,8 +12501,8 @@
           "https://www.youtube.com/watch?v=SsSKJA0EHD4&t=184s"
         ]
       },
-      "likes": 143,
-      "likesRead": "2026-11-23",
+      "likes": 144,
+      "likesRead": "2026-11-30",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/petergyang/status/2119901658394358005",
       "evidence": {
@@ -12137,8 +12601,8 @@
           "https://github.com/Rabneba/lost-cathedral#assets-and-authoring"
         ]
       },
-      "likes": 142,
-      "likesRead": "2026-11-23",
+      "likes": 143,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-17",
       "sourceUrl": "https://x.com/genex_games/status/2100586874754539672",
       "evidence": {
@@ -12241,7 +12705,7 @@
         ]
       },
       "likes": 132,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-08-21",
       "sourceUrl": "https://x.com/AndreiProvkin/status/2090810893080686996",
       "evidence": {
@@ -12326,7 +12790,7 @@
         ]
       },
       "likes": 130,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-05",
       "sourceUrl": "https://x.com/petergyang/status/2096297378584375672",
       "evidence": {
@@ -12418,7 +12882,7 @@
         ]
       },
       "likes": 112,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-01",
       "sourceUrl": "https://x.com/BenjaminDEKR/status/2117042700872802448",
       "evidence": {
@@ -12506,7 +12970,7 @@
         ]
       },
       "likes": 103,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-07",
       "sourceUrl": "https://x.com/kylebrussell/status/2118874479862419640",
       "evidence": {
@@ -12835,7 +13299,7 @@
         ]
       },
       "likes": 69,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-25",
       "sourceUrl": "https://x.com/jessinvibe/status/2103565292198838314",
       "evidence": {
@@ -13054,7 +13518,7 @@
         ]
       },
       "likes": 59,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/chongdashu/status/2104962609745428916",
       "evidence": {
@@ -13233,7 +13697,7 @@
         ]
       },
       "likes": 56,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-08",
       "sourceUrl": "https://x.com/Dimillian/status/2097188900888322323",
       "evidence": {
@@ -13340,7 +13804,7 @@
         ]
       },
       "likes": 54,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-04-19",
       "sourceUrl": "https://x.com/denisbondare/status/2045947329442718089",
       "evidence": {
@@ -13492,7 +13956,7 @@
         ]
       },
       "likes": 52,
-      "likesRead": "2026-11-29",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-21",
       "sourceUrl": "https://news.ycombinator.com/item?id=50589184",
       "evidence": {
@@ -13586,7 +14050,7 @@
         ]
       },
       "likes": 52,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-09",
       "sourceUrl": "https://x.com/OpenDesignHQ/status/2097635757917983223",
       "evidence": {
@@ -14132,8 +14596,8 @@
           "https://the-way-of-the-samurai-bay.vercel.app/"
         ]
       },
-      "likes": 42,
-      "likesRead": "2026-11-23",
+      "likes": 41,
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/knightama/status/2104880496253817021",
       "evidence": {
@@ -14234,7 +14698,7 @@
         ]
       },
       "likes": 39,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-24",
       "sourceUrl": "https://x.com/scottstts/status/2103260765847486734",
       "evidence": {
@@ -14255,6 +14719,103 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/transformer/"
+    },
+    {
+      "id": "g90ty75sw",
+      "slug": "modu-city",
+      "aliases": [],
+      "title": "魔都 City",
+      "added": "2026-11-22",
+      "updated": "2026-11-22",
+      "creators": [
+        {
+          "handle": "HelloworldRex",
+          "url": "https://x.com/Helloworldrex"
+        }
+      ],
+      "primaryHandle": "HelloworldRex",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "open-world",
+          "name": "Open world"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to move or drive, F to mount or dismount, T to take a delivery order and M to open the map.",
+      "brandIp": true,
+      "description": "Deliver food by e-bike, cruise Shanghai in a sports car or take the ferry or metro to work in Pudong.",
+      "notes": "The delivery rider starts out on the Bund with ¥300 and an e-bike. A message from the station manager explains how to take the first order. Mount the bike and open the map to find the restaurant.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "HelloworldRex says they made the game with Fable 5.2 while staying in a hotel on a business trip. They built the city in code with Three.js and Blender around the real streets between the Bund and Lujiazui. They downloaded models for pedestrians and several cars. They chose to skip Unreal Engine so players could open the game in a desktop browser.",
+        "sources": [
+          "https://x.com/Helloworldrex/status/2123463281038037124"
+        ]
+      },
+      "likes": 38,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-19",
+      "sourceUrl": "https://x.com/Helloworldrex/status/2123463281038037124",
+      "evidence": {
+        "url": "https://x.com/Helloworldrex/status/2123463281038037124",
+        "quote": "就在酒店里用 Fable 5.2 搓了一个上海版的 GTA"
+      },
+      "playUrl": "https://modu.city/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/modu-city/still.webp?v=147b67738c",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/modu-city/"
     },
     {
       "id": "g8yrk1kwa",
@@ -14373,103 +14934,6 @@
       "pageUrl": "https://amusehall.com/games/hoverline/"
     },
     {
-      "id": "g90ty75sw",
-      "slug": "modu-city",
-      "aliases": [],
-      "title": "魔都 City",
-      "added": "2026-11-22",
-      "updated": "2026-11-22",
-      "creators": [
-        {
-          "handle": "HelloworldRex",
-          "url": "https://x.com/Helloworldrex"
-        }
-      ],
-      "primaryHandle": "HelloworldRex",
-      "credits": [
-        {
-          "label": "Claude Fable 5.2",
-          "modelId": "claude-fable-5-2",
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [
-        "claude-fable-5-2"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "blender",
-          "name": "Blender",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "open-world",
-          "name": "Open world"
-        },
-        {
-          "id": "simulation",
-          "name": "Simulation"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Use WASD to move or drive, F to mount or dismount, T to take a delivery order and M to open the map.",
-      "brandIp": true,
-      "description": "Deliver food by e-bike, cruise Shanghai in a sports car or take the ferry or metro to work in Pudong.",
-      "notes": "The delivery rider starts out on the Bund with ¥300 and an e-bike. A message from the station manager explains how to take the first order. Mount the bike and open the map to find the restaurant.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "HelloworldRex says they made the game with Fable 5.2 while staying in a hotel on a business trip. They built the city in code with Three.js and Blender around the real streets between the Bund and Lujiazui. They downloaded models for pedestrians and several cars. They chose to skip Unreal Engine so players could open the game in a desktop browser.",
-        "sources": [
-          "https://x.com/Helloworldrex/status/2123463281038037124"
-        ]
-      },
-      "likes": 30,
-      "likesRead": "2026-11-23",
-      "posted": "2026-11-19",
-      "sourceUrl": "https://x.com/Helloworldrex/status/2123463281038037124",
-      "evidence": {
-        "url": "https://x.com/Helloworldrex/status/2123463281038037124",
-        "quote": "就在酒店里用 Fable 5.2 搓了一个上海版的 GTA"
-      },
-      "playUrl": "https://modu.city/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/modu-city/still.webp?v=147b67738c",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/modu-city/"
-    },
-    {
       "id": "gqojoxunu",
       "slug": "fogline",
       "aliases": [],
@@ -14538,7 +15002,7 @@
         ]
       },
       "likes": 30,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/superalesha/status/2104920915112829231",
       "evidence": {
@@ -14635,7 +15099,7 @@
         ]
       },
       "likes": 28,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-26",
       "sourceUrl": "https://x.com/Rubzem/status/2103983670034145726",
       "evidence": {
@@ -14903,7 +15367,7 @@
         ]
       },
       "likes": 12,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/EnvolDev/status/2104947552328261810",
       "evidence": {
@@ -14924,6 +15388,128 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/turbo-kart-gp/"
+    },
+    {
+      "id": "gdisbhrqr",
+      "slug": "thanes-quest",
+      "aliases": [],
+      "title": "Thane's Quest",
+      "added": "2026-11-30",
+      "updated": "2026-11-30",
+      "creators": [
+        {
+          "handle": "rdhelms",
+          "name": "Robby Helms",
+          "url": "https://github.com/rdhelms"
+        }
+      ],
+      "primaryHandle": "rdhelms",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "rpg",
+          "name": "RPG"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "open-world",
+          "name": "Open world"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Walk with the arrows, click a destination or press a numbered action. Type commands to explore, and press Space on an empty input to attack.",
+      "brandIp": false,
+      "description": "Cross a frozen valley in a pixel-art RPG where you can click your way through the story or type your own commands.",
+      "notes": "You start beside a bridge at the River Ford. Read the sign or walk north toward town. The numbered choices follow your surroundings, while the command line lets you ask about things the buttons leave out.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Robby Helms used Fable to make an adventure inspired by Skyrim and the early Sierra games. The public project credits Claude Fable 5.2 on combat and other changes.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "Helms says that beyond the valley, each scene uses its coordinates as a seed, so players reaching the same place see the same landscape.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=50622660"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "Helms asked the model to write story guidelines to use while writing the main quest. He says the guidelines helped, although some scenes and character moments still felt wrong.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=50622679"
+            ]
+          }
+        ],
+        "sources": [
+          "https://news.ycombinator.com/item?id=50606209",
+          "https://github.com/rdhelms/thanes-quest/commit/61b4de13f2eeebc48b42229c7de778472d8e64ae",
+          "https://news.ycombinator.com/item?id=50622679",
+          "https://news.ycombinator.com/item?id=50622660",
+          "https://github.com/rdhelms/thanes-quest"
+        ]
+      },
+      "likes": 11,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-23",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50606209",
+      "evidence": {
+        "url": "https://news.ycombinator.com/item?id=50606209",
+        "quote": "I used Fable to make an open source 80s-style Skyrim browser game"
+      },
+      "playUrl": "https://thanes-quest.daventry.io/",
+      "price": "free",
+      "codeUrl": "https://github.com/rdhelms/thanes-quest",
+      "media": {
+        "still": "https://media.amusehall.com/thanes-quest/still.webp?v=6e125f807e",
+        "preview": "https://media.amusehall.com/thanes-quest/preview.webp?v=1158e08b8c",
+        "clip": "https://media.amusehall.com/thanes-quest/clip.mp4?v=de4f41eefc",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/thanes-quest/"
     },
     {
       "id": "g06k8qk9l",
@@ -14995,7 +15581,7 @@
         ]
       },
       "likes": 11,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/lucataco/status/2104393224508882954",
       "evidence": {
@@ -15087,7 +15673,7 @@
         ]
       },
       "likes": 10,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/pradeepXkapoor/status/2104840409851822098",
       "evidence": {
@@ -15166,7 +15752,7 @@
       },
       "makingOf": null,
       "likes": 10,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-26",
       "sourceUrl": "https://x.com/chrisjdimarco/status/2103874824569344327",
       "evidence": {
@@ -15263,7 +15849,7 @@
         ]
       },
       "likes": 8,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2025-03-01",
       "sourceUrl": "https://x.com/nomalex_/status/1895890592179310616",
       "evidence": {
@@ -15388,7 +15974,7 @@
         ]
       },
       "likes": 8,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-23",
       "sourceUrl": "https://x.com/NicolaManzini/status/2102849288997146722",
       "evidence": {
@@ -15504,7 +16090,7 @@
         ]
       },
       "likes": 7,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2025-02-28",
       "sourceUrl": "https://x.com/hankofalltrades/status/1895422775998959945",
       "evidence": {
@@ -15684,7 +16270,7 @@
         ]
       },
       "likes": 6,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-10-07",
       "sourceUrl": "https://x.com/AlbertSimonDev/status/2107699723574595794",
       "evidence": {
@@ -15769,7 +16355,7 @@
         ]
       },
       "likes": 5,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/jani_penttinen/status/2104696554020114600",
       "evidence": {
@@ -15862,7 +16448,7 @@
         ]
       },
       "likes": 4,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/pipisonx/status/2104541322900123800",
       "evidence": {
@@ -15960,7 +16546,7 @@
         ]
       },
       "likes": 4,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-04-30",
       "sourceUrl": "https://x.com/mrsukeruton/status/2049758014568095996",
       "evidence": {
@@ -16054,7 +16640,7 @@
         ]
       },
       "likes": 3,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/KJLKurt/status/2104703514878374288",
       "evidence": {
@@ -16272,7 +16858,7 @@
         ]
       },
       "likes": 2,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-10-20",
       "sourceUrl": "https://x.com/AlbertSimonDev/status/2112396571828789329",
       "evidence": {
@@ -16366,7 +16952,7 @@
       },
       "makingOf": null,
       "likes": 2,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/awais_builds/status/2104743474549694736",
       "evidence": {
@@ -16455,7 +17041,7 @@
         ]
       },
       "likes": 2,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/agentcelldotdev/status/2104893456028160336",
       "evidence": {
@@ -16540,7 +17126,7 @@
         ]
       },
       "likes": 2,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-05",
       "sourceUrl": "https://x.com/ToolBraidComp/status/2096348348773028115",
       "evidence": {
@@ -16621,7 +17207,7 @@
       },
       "makingOf": null,
       "likes": 0,
-      "likesRead": "2026-11-29",
+      "likesRead": "2026-11-30",
       "posted": "2026-11-27",
       "sourceUrl": "https://youraiproject.com/explore/7-deadly-sins-test",
       "evidence": {
@@ -16806,7 +17392,7 @@
         ]
       },
       "likes": 0,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-30",
       "sourceUrl": "https://x.com/longmaba/status/2105154719241187809",
       "evidence": {
@@ -16919,7 +17505,7 @@
         ]
       },
       "likes": 0,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-10-06",
       "sourceUrl": "https://x.com/Billpwchan/status/2107461457936093325",
       "evidence": {
@@ -17005,7 +17591,7 @@
         ]
       },
       "likes": 0,
-      "likesRead": "2026-11-23",
+      "likesRead": "2026-11-30",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/jlager/status/2104748429192884380",
       "evidence": {
@@ -27698,6 +28284,8 @@
         "gwzrs8xmg",
         "gfq2hy38b",
         "gjy8bcasd",
+        "gxdqxzgb2",
+        "g440sxnsq",
         "gyf6is48g",
         "g5sk362p6"
       ]
@@ -27711,6 +28299,7 @@
           "gq9bdgg2i",
           "gohxe896s",
           "g7er41or1",
+          "g57hyuelm",
           "grrn1mt5i",
           "g5u1gyt9c",
           "gklib6jqo",
@@ -27721,26 +28310,26 @@
           "gifjcc37f",
           "gx5hn08iw",
           "g48m4vidg",
-          "g57hyuelm",
           "g27qw9jqs",
           "gyyq6yxhi",
+          "ghvfh9vrb",
           "gw96j1zcp",
           "gls4dgy15",
-          "ghvfh9vrb",
           "gpy3pa5mk",
           "g5n1e788h",
+          "gwzrs8xmg",
           "gpmj9q9ol",
           "gk98c3y8t",
           "geg91cy2q",
           "gz3kho1g4",
-          "gwzrs8xmg",
           "g9t4d43un",
           "go4slgb6w",
           "gmja9kp2v",
           "gx3u923bt",
           "grwulo01q",
-          "go98yri36",
           "gb72dv8lx",
+          "go98yri36",
+          "g4y3l2qcs",
           "gmewfnndy",
           "g0i7857j0",
           "gt77xz1pu",
@@ -27790,13 +28379,14 @@
           "gdkef6co7",
           "g71um5h99",
           "gvs8zscp4",
-          "g8yrk1kwa",
           "g90ty75sw",
+          "g8yrk1kwa",
           "gqojoxunu",
           "g9l4okhki",
           "gzn1npz2s",
           "g949awofn",
           "gassta9mp",
+          "gdisbhrqr",
           "g5k0r7b2n",
           "gd09hid7i",
           "g2d14ho4k",
@@ -27906,6 +28496,7 @@
           "ghr9cl8oz",
           "g5womn6ni",
           "g4slt3fal",
+          "gjwkd0z0o",
           "gnqa68iap",
           "goor334d3",
           "go44jd756",
@@ -27948,8 +28539,10 @@
           "gfq2hy38b",
           "gvvjmsrcs",
           "gjy8bcasd",
+          "gxdqxzgb2",
           "gtwxlwdgm",
           "gah31vsol",
+          "g440sxnsq",
           "gv4gl4zeb",
           "gld22k702",
           "g7lsoeejk",
@@ -27973,43 +28566,23 @@
       "g99ww49gc"
     ],
     "latestIssue": {
-      "number": 5,
-      "weekStart": "2026-11-23",
+      "number": 6,
+      "weekStart": "2026-11-30",
       "published": null,
-      "gameOfTheWeekId": "gx5hn08iw",
+      "gameOfTheWeekId": "g4y3l2qcs",
       "topIds": [
-        "gx5hn08iw",
-        "gyyq6yxhi",
-        "gz3kho1g4",
-        "gwzrs8xmg",
-        "g0i7857j0"
+        "g4y3l2qcs",
+        "gxdqxzgb2",
+        "gjwkd0z0o",
+        "g440sxnsq",
+        "gdisbhrqr"
       ],
       "newIds": [
-        "gx5hn08iw",
-        "gyyq6yxhi",
-        "gz3kho1g4",
-        "gwzrs8xmg",
-        "gx3u923bt",
-        "g0i7857j0",
-        "gt77xz1pu",
-        "g5womn6ni",
-        "gqen458xd",
-        "ggvjnfet2",
-        "gfq2hy38b",
-        "gjy8bcasd",
-        "gv4gl4zeb",
-        "gv4zk9va6",
-        "gbqupfras",
-        "g2xpcv10q",
-        "gpwm0r0jp",
-        "grywie0nb",
-        "gdug4r9zk",
-        "g9pm0riru",
-        "gyf6is48g",
-        "g5sk362p6",
-        "gqlllcp1l",
-        "g2p0yitop",
-        "gse7pw9zh"
+        "g4y3l2qcs",
+        "gxdqxzgb2",
+        "gjwkd0z0o",
+        "g440sxnsq",
+        "gdisbhrqr"
       ]
     }
   }

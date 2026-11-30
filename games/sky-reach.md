@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Mouse to steer, W and S for throttle, Shift to boost, Space to climb, click to fire, E to land
-- **Likes on the original post:** 4,019, counted 2026-11-23
+- **Likes on the original post:** 4,016, counted 2026-11-30
 
 A space-flight adventure where you skim alien hills in a starfighter, take down giant walkers and hunt for warp cores to fix your drive.
 
