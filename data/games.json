@@ -1451,7 +1451,8 @@
         "gmki1zbgc",
         "gu56dvo0a",
         "gv6dlddyg",
-        "g1jukhbs7"
+        "g1jukhbs7",
+        "gqyecl5ia"
       ]
     }
   ],
@@ -18585,6 +18586,83 @@
       "pageUrl": "https://amusehall.com/games/parcel-routes/"
     },
     {
+      "id": "gqyecl5ia",
+      "slug": "vesper-atlas",
+      "aliases": [],
+      "title": "Vesper Atlas — Air & Sea",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "gatoprd",
+          "url": "https://gatoprd.itch.io/"
+        }
+      ],
+      "primaryHandle": "gatoprd",
+      "credits": [
+        {
+          "label": "AI assistance (coding role unconfirmed)",
+          "modelId": null,
+          "familyId": "",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "",
+      "familyIds": [],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "In the glider, bank with A/D, dive with W, climb with S and boost with Shift. On the boat, steer with A/D, set throttle with W/S and open the chart with M. Set the throttle to neutral and hold Space to work at the quay.",
+      "brandIp": false,
+      "description": "Race a glider through six gates above an inlet, or take the helm of a mail boat and bring a stranded crew home.",
+      "notes": "Copper Run times your flight through a string of survey gates. In Harbour Post, carry a mailbag from Copper Roads to Glass Ferry before heading back out on a rescue. Both demos are free in the browser. The full air and sea campaigns are sold together as an offline download. We included this game as an editorial exception because the creator reports AI assistance without identifying the tool or confirming that AI wrote most of the code.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-11-30",
+      "sourceUrl": "https://itch.io/t/7569847/vesper-atlas-locate-a-missing-boat-from-the-air-using-two-radio-bearings",
+      "evidence": {
+        "url": "https://itch.io/t/7569847/vesper-atlas-locate-a-missing-boat-from-the-air-using-two-radio-bearings",
+        "quote": "The game was developed with AI assistance."
+      },
+      "playUrl": "https://gatoprd.itch.io/vesper-atlas",
+      "price": "free-demo",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/vesper-atlas/still.webp?v=35bbac5490",
+        "preview": "https://media.amusehall.com/vesper-atlas/preview.webp?v=5a8f54e3fc",
+        "clip": "https://media.amusehall.com/vesper-atlas/clip.mp4?v=cc27370327",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/vesper-atlas/"
+    },
+    {
       "id": "gpwm0r0jp",
       "slug": "deepcut-duel",
       "aliases": [],
@@ -29541,6 +29619,7 @@
       "gvosn1v6w",
       "g10dwuh0n",
       "g0egemz92",
+      "gqyecl5ia",
       "g9pm0riru",
       "g99ww49gc"
     ],
@@ -29569,7 +29648,8 @@
         "gmki1zbgc",
         "gu56dvo0a",
         "gv6dlddyg",
-        "g1jukhbs7"
+        "g1jukhbs7",
+        "gqyecl5ia"
       ]
     }
   }
