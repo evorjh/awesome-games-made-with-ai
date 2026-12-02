@@ -18631,7 +18631,7 @@
       "controls": "In the glider, bank with A/D, dive with W, climb with S and boost with Shift. On the boat, steer with A/D, set throttle with W/S and open the chart with M. Set the throttle to neutral and hold Space to work at the quay.",
       "brandIp": false,
       "description": "Race a glider through six gates above an inlet, or take the helm of a mail boat and bring a stranded crew home.",
-      "notes": "Copper Run times your flight through a string of survey gates. In Harbour Post, carry a mailbag from Copper Roads to Glass Ferry before heading back out on a rescue. Both demos are free in the browser. The full air and sea campaigns are sold together as an offline download. We included this game as an editorial exception because the creator reports AI assistance without identifying the tool or confirming that AI wrote most of the code.",
+      "notes": "Copper Run times your flight through a string of survey gates. In Harbour Post, carry a mailbag from Copper Roads to Glass Ferry before heading back out on a rescue. Both demos are free in the browser. The full air and sea campaigns are sold together as an offline download.",
       "prompt": {
         "shared": false,
         "partial": false,
