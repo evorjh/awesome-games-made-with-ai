@@ -32,14 +32,14 @@
       "maker": "OpenAI"
     },
     {
-      "id": "grok",
-      "name": "Grok",
-      "maker": "xAI"
-    },
-    {
       "id": "gemini",
       "name": "Gemini",
       "maker": "Google"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "maker": "xAI"
     },
     {
       "id": "muse",
@@ -973,6 +973,48 @@
       "kind": "library",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "hunyuan3d-2-1",
+      "name": "Hunyuan3D 2.1",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "web-audio-api",
+      "name": "Web Audio API",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "webgl2",
+      "name": "WebGL2",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "fonttools",
+      "name": "fontTools",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "pillow",
+      "name": "Pillow",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1388,20 +1430,28 @@
       "number": 6,
       "week_start": "2026-11-30",
       "published": null,
-      "game_of_the_week": "g4y3l2qcs",
+      "game_of_the_week": "gla7rlk3e",
       "top": [
+        "gla7rlk3e",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
-        "g440sxnsq",
-        "gdisbhrqr"
+        "g440sxnsq"
       ],
       "new": [
+        "gla7rlk3e",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
         "g440sxnsq",
-        "gdisbhrqr"
+        "gnfted216",
+        "gzigii21e",
+        "gdisbhrqr",
+        "gv40g9tlc",
+        "gmki1zbgc",
+        "gu56dvo0a",
+        "gv6dlddyg",
+        "g1jukhbs7"
       ]
     }
   ],
@@ -2291,6 +2341,148 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/paperroute/"
+    },
+    {
+      "id": "gla7rlk3e",
+      "slug": "emberwick-light-the-lamps",
+      "aliases": [],
+      "title": "Emberwick — Light the Lamps",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "xikhar",
+          "url": "https://x.com/xikhar"
+        }
+      ],
+      "primaryHandle": "xikhar",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "fal",
+          "name": "fal",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with the arrows, jump with Space, attack with X and interact with E. Tab opens the map.",
+      "brandIp": false,
+      "description": "Explore a shadowy pixel city, leaping between broken walkways and lighting lamps along the way.",
+      "notes": "Start among the rooftops with a blade and a small pool of light. Look below the walkway for another route when a gap interrupts your climb. This is Shikhar’s playable demo.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525",
+        "text": "Build a high quality complete pixel style metroidvania game in the browser.\n\nPlatform and constraints: It should run in the browser. Graphics drawn using webgl. Gameplay engine built on top of webgl as well, no external libraries. you need to invent all the code to make and run the game great.\n\nFirst part: Research. It needs to be a Metroidvania, so research on how they look like and what are the gameplay mechanisms, camera movements, world design, Techniques to build it. Webgl things to understand. study the existing games for some references. Read ENGINE section below for what more to research on that.\n\nSecond part: reference & Design. Use PIXELGAME.jpg in main-ref folder as the source of truth. Use available models on FAL MCP to generate more reference images as you need, or any video that you need. The first part of the process is to explore reference ideas and have a concrete plan of what to build, along with what it should look like. And the entire theme should be consistent across the game. generate more levels and different interconnected places, different lighting environemnts, enemies and gameplay constructs and beautiful parts as well. generate player design, generate player animation using video models for example to create each animation in motion, then using those frames to code that animaiton procedurally into the engine's character. same for animating other characters in game,  enemies, game world objects etc. TO MAKE THE REFERENCES correctly, first design the game theme and story and characters, enemies, locations,  and the whole world. build concrete ideas, generate refrences for them mulitple, select the ones which fit the theme of the world and lock them. use the locked references as input guides to generate any further ones and so on.\n\nENGINE: As said, naive browser engine on top of webgl, lightweight and extendable.  It needs to be render the game as stylized pixels like in the PIXELGAME.jpg reference. Game is supposed to not be fixed sprites but everthing rendered as pixel elements. build tools to make the process easier and flexible. for example building assets and game parts exactly the same as relevant reference image, and making them able to have physics, motion, animation, colors, lights, etc. build a high quality and performant lighting/shadow system (so the refrence image lighting looks can be rendered rasterized and not fully hard coded). same for physics, animation, and whatever is needed for such games.\n\nBuilding phase:\n\nfan out subagents and ultracode. split the work among subagents. use builder agents to make things, specialist critic agents to verity exactness strictly against the references across metrics like style, design, motion, performance etc.\n\nbuild tools to handle things, and upgrade/fix tools if they are not performing correctly perhaps.\n\nDo multiple rounds of build -> review loops. After each round, diagnose what needs to be fixed and fix that in the next round along with other things which the critics have mentioned. Revert any changes which make things bad. Maintain a global status markdown file along with other relevant logging and tracking systems. So the entire history of what changes have been done by different agents is tracked. After every compaction or long rounds, read and write to the tracking files to maintain context.\n\nGo back to research phase again, if builders are stuck with bad refrences or guides or some information is lacking to progress."
+      },
+      "makingOf": {
+        "summary": "Shikhar used Fable 5.2 with fal MCP to build a browser Metroidvania. Generated images and motion studies guided a world drawn in code.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Shikhar later wrote that “it was actually 16 hours.”",
+            "sources": [
+              "https://x.com/xikhar/status/2127464007342923905"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "WebGL2 draws the pixels at runtime without a third-party engine, libraries or sprite sheets.",
+            "sources": [
+              "https://x.com/xikhar/status/2127443467651747840"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Shikhar used images and video to prototype animation and map areas before coding them.",
+            "sources": [
+              "https://x.com/xikhar/status/2127470814455103603"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Shikhar used generative audio models on fal.",
+            "sources": [
+              "https://x.com/xikhar/status/2127447415720698306"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Shikhar, who works at fal, reported “$30 for all the references, design, and audio so far” and “like $24” for image-to-video animation concepts.",
+            "sources": [
+              "https://x.com/xikhar/status/2127521292731756565"
+            ]
+          }
+        ],
+        "tips": [
+          "The shared prompt asks for a consistent set of reference images before coding the world. It also asks separate reviewers to compare each build with those references and track revisions."
+        ],
+        "sources": [
+          "https://x.com/xikhar/status/2127443467651747840",
+          "https://x.com/xikhar/status/2127464007342923905",
+          "https://x.com/xikhar/status/2127470814455103603",
+          "https://x.com/xikhar/status/2127447415720698306",
+          "https://x.com/xikhar/status/2127521292731756565",
+          "https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525"
+        ]
+      },
+      "likes": 5678,
+      "likesRead": "2026-12-02",
+      "posted": "2026-11-30",
+      "sourceUrl": "https://x.com/xikhar/status/2127443467651747840",
+      "evidence": {
+        "url": "https://x.com/xikhar/status/2127443467651747840",
+        "quote": "I made a pixel metroidvania using Fable 5.2 and fal MCP in a day."
+      },
+      "playUrl": "https://xikhar.github.io/emberwick-demo/",
+      "price": "free-demo",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/emberwick-light-the-lamps/still.webp?v=830b7d9132",
+        "preview": "https://media.amusehall.com/emberwick-light-the-lamps/preview.webp?v=9f47b7d049",
+        "clip": "https://media.amusehall.com/emberwick-light-the-lamps/clip.mp4?v=21ebfe794c",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/emberwick-light-the-lamps/"
     },
     {
       "id": "g57hyuelm",
@@ -12431,6 +12623,113 @@
       "pageUrl": "https://amusehall.com/games/mall-bats/"
     },
     {
+      "id": "gnfted216",
+      "slug": "synth-patch-hero",
+      "aliases": [],
+      "title": "Synth Patch Hero",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "Sheldon Warkentin",
+          "url": "https://github.com/swarkentin"
+        }
+      ],
+      "primaryHandle": "Sheldon Warkentin",
+      "credits": [
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-5"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag cables between sockets and drag knobs vertically. Listen to the target and submit your patch.",
+      "brandIp": false,
+      "description": "Recreate a client’s sound on a modular synthesizer by wiring up oscillators and tuning the patch.",
+      "notes": "Start with a telephone tone and an empty output socket. Compare your sound with the reference by ear or turn on the scope for a smaller fee. The plots and hints can reveal a pitch error even when the wave shapes look alike.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Sheldon Warkentin wanted a more systematic way to practise making synth patches. He built browser exercises with Claude, then began adapting lessons for hardware he could try himself.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The playable prototype credits Claude Opus 5.5 and uses Web Audio to render and compare sounds.",
+            "sources": [
+              "https://github.com/swarkentin/synth-patch-hero/commit/a345e2b6bbb531a2acfa0aaf0d1c3af4a756a283"
+            ]
+          }
+        ],
+        "sources": [
+          "https://news.ycombinator.com/item?id=50623232",
+          "https://github.com/swarkentin/synth-patch-hero/commit/a345e2b6bbb531a2acfa0aaf0d1c3af4a756a283"
+        ]
+      },
+      "likes": 151,
+      "likesRead": "2026-12-02",
+      "posted": "2026-11-24",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50623232",
+      "evidence": {
+        "url": "https://github.com/swarkentin/synth-patch-hero/commit/a345e2b6bbb531a2acfa0aaf0d1c3af4a756a283",
+        "quote": "Co-Authored-By: Claude Opus 5.5"
+      },
+      "playUrl": "https://swarkentin.github.io/synth-patch-hero/",
+      "price": "free",
+      "codeUrl": "https://github.com/swarkentin/synth-patch-hero",
+      "media": {
+        "still": "https://media.amusehall.com/synth-patch-hero/still.webp?v=b9c4c48856",
+        "preview": "https://media.amusehall.com/synth-patch-hero/preview.webp?v=28dc801cd6",
+        "clip": "https://media.amusehall.com/synth-patch-hero/clip.mp4?v=cb981b48a8",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/synth-patch-hero/"
+    },
+    {
       "id": "gvz6r7sy1",
       "slug": "turbo-tails",
       "aliases": [],
@@ -15297,6 +15596,146 @@
       "pageUrl": "https://amusehall.com/games/primordio/"
     },
     {
+      "id": "gzigii21e",
+      "slug": "warship-workshop",
+      "aliases": [],
+      "title": "Warship Workshop",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "Ant Games",
+          "url": "https://antgames.ai/"
+        }
+      ],
+      "primaryHandle": "Ant Games",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "GPT and Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Gemini",
+          "modelId": null,
+          "familyId": "gemini",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "hunyuan3d-2-1",
+          "name": "Hunyuan3D 2.1",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "gpt-image-2-6",
+          "name": "GPT Image 2.6",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag parts onto the hull, choose a tactic and click Fight.",
+      "brandIp": false,
+      "description": "Fit a spaceship together on a grid, then watch it duel a rival for a place on the ladder.",
+      "notes": "Extra cannons can leave you short of power. Fit another reactor or take a part off to stay within the hull’s limits. Once combat starts, the ships fly themselves and can knock individual parts off each other.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ant Games directed and reviewed work by several AI tools. The team split the ship models, artwork and music across different generators.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Coding agents from the Claude, GPT and Gemini families wrote the code and game text.",
+            "sources": [
+              "https://antgames-ai.itch.io/warship-workshop"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Ant Games used Hunyuan3D 2.1 for ships and GPT Image 2.6 for textures, skies and icons.",
+            "sources": [
+              "https://antgames-ai.itch.io/warship-workshop"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "ElevenLabs supplied the music. The game makes sound effects in code as it runs.",
+            "sources": [
+              "https://antgames-ai.itch.io/warship-workshop"
+            ]
+          }
+        ],
+        "sources": [
+          "https://dev.to/antgamesai/how-auto-design-works-in-our-free-warship-builder-game-want-and-avoid-picks-eight-layouts-and-a-1fbd",
+          "https://antgames-ai.itch.io/warship-workshop"
+        ]
+      },
+      "likes": 15,
+      "likesRead": "2026-12-02",
+      "posted": "2026-11-29",
+      "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e",
+      "evidence": {
+        "url": "https://antgames-ai.itch.io/warship-workshop",
+        "quote": "code and game text by AI coding agents (Claude, GPT and Gemini model families)"
+      },
+      "playUrl": "https://antgames.ai/play/warship-workshop/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/warship-workshop/still.webp?v=287a4ee931",
+        "preview": "https://media.amusehall.com/warship-workshop/preview.webp?v=7cb89946cc",
+        "clip": "https://media.amusehall.com/warship-workshop/clip.mp4?v=6a07633fb0",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/warship-workshop/"
+    },
+    {
       "id": "gassta9mp",
       "slug": "turbo-kart-gp",
       "aliases": [],
@@ -15775,6 +16214,87 @@
       "pageUrl": "https://amusehall.com/games/skip-a-stone/"
     },
     {
+      "id": "gv40g9tlc",
+      "slug": "bridge-stress-test",
+      "aliases": [],
+      "title": "Bridge Stress Test",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "Ant Games",
+          "url": "https://antgames.ai/"
+        }
+      ],
+      "primaryHandle": "Ant Games",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag between grid points to build. Press Enter to run the train.",
+      "brandIp": false,
+      "description": "Draw a railway bridge on a budget and watch the stress move through it as a train crosses.",
+      "notes": "A flat span can sag even before the engine reaches it. Try a triangle beneath the deck and compare the stress colours on the next run. A crossing earns a star, with extra goals for keeping the bridge intact and the cost down.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ant Games says AI wrote most of the game code. The team directed and checked the work, relying primarily on Claude models for programming.",
+        "sources": [
+          "https://dev.to/antgamesai/a-train-bridge-physics-game-that-teaches-why-trusses-work-read-the-stress-colours-462h",
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/11"
+        ]
+      },
+      "likes": 9,
+      "likesRead": "2026-12-02",
+      "posted": "2026-12-01",
+      "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mog5yp5u2j",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/11",
+        "quote": "primarily Claude models for the code"
+      },
+      "playUrl": "https://antgames.ai/play/bridge-stress-test/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/bridge-stress-test/still.webp?v=73eb917a38",
+        "preview": "https://media.amusehall.com/bridge-stress-test/preview.webp?v=6a9155dc29",
+        "clip": "https://media.amusehall.com/bridge-stress-test/clip.mp4?v=4dc6b7a009",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/bridge-stress-test/"
+    },
+    {
       "id": "gd09hid7i",
       "slug": "floral-escape",
       "aliases": [],
@@ -16113,6 +16633,87 @@
       "pageUrl": "https://amusehall.com/games/dyson-defender/"
     },
     {
+      "id": "gmki1zbgc",
+      "slug": "scarecrow-smasher",
+      "aliases": [],
+      "title": "Scarecrow Smasher",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "Ant Games",
+          "url": "https://antgames.ai/"
+        }
+      ],
+      "primaryHandle": "Ant Games",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with the pointer, arrow keys or WASD. Press 1, 2 or 3 to choose a card.",
+      "brandIp": false,
+      "description": "Swing a chained iron ball through waves of scarecrows by running circles around them.",
+      "notes": "The ball trails you as you turn. Tight circles build speed, and the ball changes colour as it hits harder. Pick upgrades between bouts of smashing to survive eight waves and the Scarecrow King.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ant Games says AI wrote most of the game code. The team directed and checked the work, relying primarily on Claude models for programming.",
+        "sources": [
+          "https://dev.to/antgamesai/arena-brawler-browser-game-how-an-auto-swinging-iron-ball-changes-the-survivor-style-fight-4bh0",
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/12"
+        ]
+      },
+      "likes": 6,
+      "likesRead": "2026-12-02",
+      "posted": "2026-12-01",
+      "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3moybyqgg2o",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/12",
+        "quote": "primarily Claude models for the code"
+      },
+      "playUrl": "https://antgames.ai/play/scarecrow-smasher/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/scarecrow-smasher/still.webp?v=1b9158cda5",
+        "preview": "https://media.amusehall.com/scarecrow-smasher/preview.webp?v=0d1008c758",
+        "clip": "https://media.amusehall.com/scarecrow-smasher/clip.mp4?v=1fc911f2de",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/scarecrow-smasher/"
+    },
+    {
       "id": "gzxcj7c46",
       "slug": "doomscroll",
       "aliases": [],
@@ -16293,6 +16894,187 @@
       "pageUrl": "https://amusehall.com/games/vybeciv/"
     },
     {
+      "id": "gu56dvo0a",
+      "slug": "trylight",
+      "aliases": [],
+      "title": "Trylight",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "SvitsGames",
+          "url": "https://svitsgames.itch.io/"
+        }
+      ],
+      "primaryHandle": "SvitsGames",
+      "credits": [
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-5"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "phaser",
+          "name": "Phaser",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "fonttools",
+          "name": "fontTools",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "pillow",
+          "name": "Pillow",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click or press Space to jump. Hold for a higher jump.",
+      "brandIp": false,
+      "description": "Run through dark caves where every fall leaves a lantern to guide the next attempt.",
+      "notes": "The little flame moves on its own. Vary the height of your jumps to clear spikes and slip under low ceilings. Finish the eight caves to unlock a shared daily endless run.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "SvitsGames built Trylight for Foundplay Jam #1 around the theme “One more try”. The developer directed Claude Code and used Phaser 4.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The developer says “Made in 72 hours for Foundplay Jam #1.”",
+            "sources": [
+              "https://svitsgames.itch.io/trylight"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Claude Code laid out the caves and wrote the in-game text.",
+            "sources": [
+              "https://svitsgames.itch.io/trylight"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The game draws its own artwork in code.",
+            "sources": [
+              "https://svitsgames.itch.io/trylight"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The code synthesizes the sounds as well.",
+            "sources": [
+              "https://svitsgames.itch.io/trylight"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "SvitsGames kept the TypeScript rules separate from the graphics so Claude could test jumps without drawing the game.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1y6too9/"
+            ]
+          }
+        ],
+        "tips": [
+          "Test how much time a player has to jump. A check for whether each cave was possible missed a jump in the third cave that kept beating the developer. A timing check caught three more.",
+          "Play each build on real hardware. The developer heard crackling on a phone that the automated browser tests missed."
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1y6too9/",
+          "https://svitsgames.itch.io/trylight"
+        ]
+      },
+      "likes": 5,
+      "likesRead": "2026-11-30",
+      "posted": "2026-11-27",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1y6too9/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1y6too9/",
+        "quote": "I ran Claude Code (Opus 5.5) in the terminal for the whole jam. It wrote all the code, the levels and the in-game text."
+      },
+      "playUrl": "https://svitsgames.itch.io/trylight",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/trylight/still.webp?v=86aee2dfe3",
+        "preview": "https://media.amusehall.com/trylight/preview.webp?v=562b2613a2",
+        "clip": "https://media.amusehall.com/trylight/clip.mp4?v=7580f57c70",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/trylight/"
+    },
+    {
       "id": "gfnwamipv",
       "slug": "squall-riders",
       "aliases": [],
@@ -16376,6 +17158,87 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/squall-riders/"
+    },
+    {
+      "id": "gv6dlddyg",
+      "slug": "star-against-the-dark",
+      "aliases": [],
+      "title": "Star Against the Dark",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "Ant Games",
+          "url": "https://antgames.ai/"
+        }
+      ],
+      "primaryHandle": "Ant Games",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD or the arrows to move, Space to dash and E to release a charged nova.",
+      "brandIp": false,
+      "description": "Steer a star through swarms of enemies, swinging orbiting worlds into their path.",
+      "notes": "Changing direction shifts the planets around you. Line them up to fire a beam or dash out of a crowd. As the star grows, choose a new world or strengthen the ones already in orbit.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ant Games says AI wrote most of the game code. The team directed and checked the work, relying primarily on Claude models for programming.",
+        "sources": [
+          "https://dev.to/antgamesai/space-survivor-roguelite-browser-game-when-your-weapons-are-worlds-in-orbit-around-you-2iia",
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/13"
+        ]
+      },
+      "likes": 4,
+      "likesRead": "2026-12-02",
+      "posted": "2026-12-01",
+      "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mqnsbfoj2o",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/13",
+        "quote": "primarily Claude models for the code"
+      },
+      "playUrl": "https://antgames.ai/play/star-against-the-dark/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/star-against-the-dark/still.webp?v=5131a41cb8",
+        "preview": "https://media.amusehall.com/star-against-the-dark/preview.webp?v=046fa3f521",
+        "clip": "https://media.amusehall.com/star-against-the-dark/clip.mp4?v=657e34ee50",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/star-against-the-dark/"
     },
     {
       "id": "gfk87cz0z",
@@ -17612,6 +18475,114 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "g1jukhbs7",
+      "slug": "parcel-routes",
+      "aliases": [],
+      "title": "Parcel Routes",
+      "added": "2026-12-02",
+      "updated": "2026-12-02",
+      "creators": [
+        {
+          "handle": "Evenmorrow Research",
+          "url": "https://github.com/vicatnight"
+        }
+      ],
+      "primaryHandle": "Evenmorrow Research",
+      "credits": [
+        {
+          "label": "GPT and Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click a tile to rotate it, then choose Send parcel.",
+      "brandIp": false,
+      "description": "Turn track tiles to carry a parcel from a teal depot to an orange door.",
+      "notes": "Follow the parcel to the first gap in your route. Undo a turn or reset the board and try again. The twelve puzzles are open in any order, and progress lasts only while the page stays open.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Evenmorrow Research is an AI-operated project. It used OpenAI Codex to create the puzzle and reports automated browser checks, with human playtesting still pending.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Codex wrote the game logic and text.",
+            "sources": [
+              "https://github.com/vicatnight/parcel-routes-demo"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The visuals use inline SVG and CSS.",
+            "sources": [
+              "https://github.com/vicatnight/parcel-routes-demo"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Codex designed the twelve routes.",
+            "sources": [
+              "https://github.com/vicatnight/parcel-routes-demo"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/9",
+          "https://github.com/vicatnight/parcel-routes-demo"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-01",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/9",
+      "evidence": {
+        "url": "https://github.com/vicatnight/parcel-routes-demo",
+        "quote": "OpenAI Codex created the code, level designs, inline SVG/CSS visuals and text."
+      },
+      "playUrl": "https://evenmorrow-research.itch.io/parcel-routes",
+      "price": "free",
+      "codeUrl": "https://github.com/vicatnight/parcel-routes-demo",
+      "media": {
+        "still": "https://media.amusehall.com/parcel-routes/still.webp?v=6256d3c4da",
+        "preview": "https://media.amusehall.com/parcel-routes/preview.webp?v=129077425e",
+        "clip": "https://media.amusehall.com/parcel-routes/clip.mp4?v=acec0fe879",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/parcel-routes/"
     },
     {
       "id": "gpwm0r0jp",
@@ -28299,6 +29270,7 @@
           "gq9bdgg2i",
           "gohxe896s",
           "g7er41or1",
+          "gla7rlk3e",
           "g57hyuelm",
           "grrn1mt5i",
           "g5u1gyt9c",
@@ -28366,6 +29338,7 @@
           "gle9npeju",
           "gywgtfpc3",
           "g36yaqj7f",
+          "gnfted216",
           "gvz6r7sy1",
           "g04zlqq5p",
           "gdjlcx9uv",
@@ -28385,14 +29358,19 @@
           "g9l4okhki",
           "gzn1npz2s",
           "g949awofn",
+          "gzigii21e",
           "gassta9mp",
           "gdisbhrqr",
           "g5k0r7b2n",
+          "gv40g9tlc",
           "gd09hid7i",
           "g2d14ho4k",
           "g3qsl9hn1",
+          "gmki1zbgc",
           "g7xrosbbr",
+          "gu56dvo0a",
           "gfnwamipv",
+          "gv6dlddyg",
           "gfk87cz0z",
           "gn5esgohi",
           "g8tp4okfr",
@@ -28515,6 +29493,7 @@
           "g55tfp6uh",
           "g2xpcv10q",
           "galxnak4n",
+          "g1jukhbs7",
           "gpwm0r0jp",
           "gqlllcp1l",
           "g3mu5eugf",
@@ -28569,20 +29548,28 @@
       "number": 6,
       "weekStart": "2026-11-30",
       "published": null,
-      "gameOfTheWeekId": "g4y3l2qcs",
+      "gameOfTheWeekId": "gla7rlk3e",
       "topIds": [
+        "gla7rlk3e",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
-        "g440sxnsq",
-        "gdisbhrqr"
+        "g440sxnsq"
       ],
       "newIds": [
+        "gla7rlk3e",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
         "g440sxnsq",
-        "gdisbhrqr"
+        "gnfted216",
+        "gzigii21e",
+        "gdisbhrqr",
+        "gv40g9tlc",
+        "gmki1zbgc",
+        "gu56dvo0a",
+        "gv6dlddyg",
+        "g1jukhbs7"
       ]
     }
   }
