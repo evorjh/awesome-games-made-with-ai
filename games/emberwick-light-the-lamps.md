@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free demo; the full game is paid
 - **Controls:** Move with the arrows, jump with Space, attack with X and interact with E. Tab opens the map.
-- **Likes on the original post:** 5,678, counted 2026-12-02
+- **Likes on the original post:** 5,763, counted 2026-12-03
 
 Explore a shadowy pixel city, leaping between broken walkways and lighting lamps along the way.
 

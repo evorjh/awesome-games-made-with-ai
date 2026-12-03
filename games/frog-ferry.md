@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Row with WASD or drag across the water. Press Space to croak.
-- **Likes on the original post:** 543, counted 2026-11-30
+- **Likes on the original post:** 551, counted 2026-12-03
 
 Row a wooden boat between lily pads, pick up frogs and ferry your wobbling stack home.
 
