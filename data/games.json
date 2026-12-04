@@ -1499,7 +1499,6 @@
       "new": [
         "gla7rlk3e",
         "gxgbofa9c",
-        "gzyra4v5n",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
@@ -5307,88 +5306,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/evensong/"
-    },
-    {
-      "id": "gzyra4v5n",
-      "slug": "20-0",
-      "aliases": [],
-      "title": "20-0",
-      "added": "2026-12-04",
-      "updated": "2026-12-04",
-      "creators": [
-        {
-          "handle": "nickbomb_",
-          "name": "Nick Baumeyer",
-          "url": "https://x.com/nickbomb_"
-        }
-      ],
-      "primaryHandle": "nickbomb_",
-      "credits": [
-        {
-          "label": "Claude",
-          "modelId": null,
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [],
-      "tools": [],
-      "genres": [
-        {
-          "id": "sports",
-          "name": "Sports"
-        },
-        {
-          "id": "strategy",
-          "name": "Strategy"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Click to spin for a team and era, select a player, then click a highlighted roster slot",
-      "brandIp": true,
-      "description": "Draft an all-time NFL roster from random team-and-era spins and see if your lineup can sail through a simulated season undefeated.",
-      "notes": "Each spin gives you one NFL franchise and era to draft from. Pick a player and assign them to an open slot, then repeat until both sides of the ball are filled. Classic mode shows player stats, and you have limited rerolls when a pool leaves you little to work with. The solo draft is free without an account, and the site offers an optional supporter pass.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Nick Baumeyer says AI coding agents built most of his sports draft games. He planned the shared architecture and gave Claude implementation work. For the football game, he moved game logic into the browser, prerendered static pages and added CDN caching. He added server-side validation after players tried to game the leaderboard.",
-        "sources": [
-          "https://x.com/nickbomb_/status/2068329186767327660",
-          "https://www.linkedin.com/posts/nicholas-baumeyer_20-0-challenge-fantasy-football-roster-activity-7468387473543368704-MC_1"
-        ]
-      },
-      "likes": 1822,
-      "likesRead": "2026-12-04",
-      "posted": "2026-06-03",
-      "sourceUrl": "https://x.com/nickbomb_/status/2062273505551360224",
-      "evidence": {
-        "url": "https://x.com/nickbomb_/status/2068329186767327660",
-        "quote": "I laid out the architectural design, and let Claude work as an army of junior devs."
-      },
-      "playUrl": "https://www.20-0.com/play?mode=classic&scope=full&variants=0",
-      "price": "free-with-purchases",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/20-0/still.webp?v=72e23c64ea",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/20-0/"
     },
     {
       "id": "gz3kho1g4",
@@ -29820,7 +29737,6 @@
           "gpmj9q9ol",
           "gk98c3y8t",
           "geg91cy2q",
-          "gzyra4v5n",
           "gz3kho1g4",
           "g9t4d43un",
           "go4slgb6w",
@@ -30089,7 +30005,6 @@
       "newIds": [
         "gla7rlk3e",
         "gxgbofa9c",
-        "gzyra4v5n",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
