@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD or the arrows to move, Space to dash and E to release a charged nova.
-- **Likes on the original post:** 4, counted 2026-12-03
+- **Likes on the original post:** 4, counted 2026-12-04
 
 Steer a star through swarms of enemies, swinging orbiting worlds into their path.
 

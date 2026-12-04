@@ -60,9 +60,25 @@
       "id": "amazon",
       "name": "Amazon",
       "maker": "Amazon"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "maker": "MiniMax"
     }
   ],
   "models": [
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "family": "minimax",
+      "released": "2026-12-03",
+      "major": true,
+      "aliases": [
+        "minimax m4"
+      ],
+      "firstSeen": null
+    },
     {
       "id": "amazon-ergo",
       "name": "Amazon Ergo",
@@ -489,6 +505,13 @@
       "name": "Cursor",
       "kind": "ai",
       "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "minimax-code",
+      "name": "MiniMax Code",
+      "kind": "ai",
+      "family": "minimax",
       "referral_url": null
     },
     {
@@ -1476,10 +1499,12 @@
       "new": [
         "gla7rlk3e",
         "gxgbofa9c",
+        "gzyra4v5n",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
         "g440sxnsq",
+        "giswxhrh4",
         "gnfted216",
         "gzigii21e",
         "gdisbhrqr",
@@ -2498,8 +2523,8 @@
           "https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525"
         ]
       },
-      "likes": 5763,
-      "likesRead": "2026-12-03",
+      "likes": 5793,
+      "likesRead": "2026-12-04",
       "posted": "2026-11-30",
       "sourceUrl": "https://x.com/xikhar/status/2127443467651747840",
       "evidence": {
@@ -3938,8 +3963,8 @@
           "https://github.com/deqwreew-oss/haruko-waits/blob/main/prompt/MISIDEen_30k.md"
         ]
       },
-      "likes": 2758,
-      "likesRead": "2026-12-03",
+      "likes": 2902,
+      "likesRead": "2026-12-04",
       "posted": "2026-12-02",
       "sourceUrl": "https://x.com/Waguri_Kaoruko8/status/2128031691650498838",
       "evidence": {
@@ -5284,6 +5309,88 @@
       "pageUrl": "https://amusehall.com/games/evensong/"
     },
     {
+      "id": "gzyra4v5n",
+      "slug": "20-0",
+      "aliases": [],
+      "title": "20-0",
+      "added": "2026-12-04",
+      "updated": "2026-12-04",
+      "creators": [
+        {
+          "handle": "nickbomb_",
+          "name": "Nick Baumeyer",
+          "url": "https://x.com/nickbomb_"
+        }
+      ],
+      "primaryHandle": "nickbomb_",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click to spin for a team and era, select a player, then click a highlighted roster slot",
+      "brandIp": true,
+      "description": "Draft an all-time NFL roster from random team-and-era spins and see if your lineup can sail through a simulated season undefeated.",
+      "notes": "Each spin gives you one NFL franchise and era to draft from. Pick a player and assign them to an open slot, then repeat until both sides of the ball are filled. Classic mode shows player stats, and you have limited rerolls when a pool leaves you little to work with. The solo draft is free without an account, and the site offers an optional supporter pass.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Nick Baumeyer says AI coding agents built most of his sports draft games. He planned the shared architecture and gave Claude implementation work. For the football game, he moved game logic into the browser, prerendered static pages and added CDN caching. He added server-side validation after players tried to game the leaderboard.",
+        "sources": [
+          "https://x.com/nickbomb_/status/2068329186767327660",
+          "https://www.linkedin.com/posts/nicholas-baumeyer_20-0-challenge-fantasy-football-roster-activity-7468387473543368704-MC_1"
+        ]
+      },
+      "likes": 1822,
+      "likesRead": "2026-12-04",
+      "posted": "2026-06-03",
+      "sourceUrl": "https://x.com/nickbomb_/status/2062273505551360224",
+      "evidence": {
+        "url": "https://x.com/nickbomb_/status/2068329186767327660",
+        "quote": "I laid out the architectural design, and let Claude work as an army of junior devs."
+      },
+      "playUrl": "https://www.20-0.com/play?mode=classic&scope=full&variants=0",
+      "price": "free-with-purchases",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/20-0/still.webp?v=72e23c64ea",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/20-0/"
+    },
+    {
       "id": "gz3kho1g4",
       "slug": "ramayana-the-sacred-fires",
       "aliases": [],
@@ -6620,8 +6727,8 @@
           "https://github.com/kevintngo/voidlight"
         ]
       },
-      "likes": 1169,
-      "likesRead": "2026-12-03",
+      "likes": 1172,
+      "likesRead": "2026-12-04",
       "posted": "2026-11-26",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125982976483975534",
       "evidence": {
@@ -9338,8 +9445,8 @@
           "https://x.com/chirovisuals/status/2125979890696831477"
         ]
       },
-      "likes": 551,
-      "likesRead": "2026-12-03",
+      "likes": 555,
+      "likesRead": "2026-12-04",
       "posted": "2026-11-26",
       "sourceUrl": "https://x.com/chirovisuals/status/2125938305430688004",
       "evidence": {
@@ -9912,8 +10019,8 @@
           "https://x.com/Dimillian/status/2122920777276162489"
         ]
       },
-      "likes": 511,
-      "likesRead": "2026-12-03",
+      "likes": 510,
+      "likesRead": "2026-12-04",
       "posted": "2026-11-18",
       "sourceUrl": "https://x.com/Dimillian/status/2122920777276162489",
       "evidence": {
@@ -10151,8 +10258,8 @@
           "https://x.com/hi_personality/status/2123931908027646007"
         ]
       },
-      "likes": 465,
-      "likesRead": "2026-12-03",
+      "likes": 468,
+      "likesRead": "2026-12-04",
       "posted": "2026-11-28",
       "sourceUrl": "https://x.com/thebuggeddev/status/2126560362988527728",
       "evidence": {
@@ -10316,6 +10423,136 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/iron-rotor/"
+    },
+    {
+      "id": "giswxhrh4",
+      "slug": "crashterra",
+      "aliases": [],
+      "title": "CRASHTERRA",
+      "added": "2026-12-04",
+      "updated": "2026-12-04",
+      "creators": [
+        {
+          "handle": "iamchuck504",
+          "name": "Chuck López",
+          "url": "https://x.com/iamchuck504"
+        }
+      ],
+      "primaryHandle": "iamchuck504",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "GPT-6.2 Astra",
+          "modelId": "gpt-astra-6-2",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "gpt-astra-6-2"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD to move, mouse to aim and fire",
+      "brandIp": false,
+      "description": "Hold off waves of alien creatures around a crashed ship while its rescue beacon charges in a first-person survival shooter.",
+      "notes": "You start beside a wreck on a hostile planet. Keep moving as creatures close in from the crater and watch the rescue beacon climb toward full charge. Swap between three weapons and visit the wreck's resupply point when you run low on ammunition. The game uses a desktop keyboard and mouse.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Chuck started with a single prompt and used Claude Fable 5.2 to coordinate Opus 5.5 and GPT-6.2 Astra. The in-game credits also list Codex for systems review and gameplay modules. The game generates its terrain, ship, creatures, weapons and audio at runtime using TypeScript and Three.js.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Chuck reports a build time of “2 hours 40 minutes”.",
+            "sources": [
+              "https://x.com/iamchuck504/status/2128353925380080013"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/iamchuck504/status/2128353925380080013",
+          "https://crashterra.vercel.app/"
+        ]
+      },
+      "likes": 419,
+      "likesRead": "2026-12-04",
+      "posted": "2026-12-03",
+      "sourceUrl": "https://x.com/iamchuck504/status/2128353925380080013",
+      "evidence": {
+        "url": "https://x.com/iamchuck504/status/2128353925380080013",
+        "quote": "using Claude Fable 5.2 as the orchestrator with Opus 5.5 and Astra 6.2 working alongside it."
+      },
+      "playUrl": "https://crashterra.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/crashterra/still.webp?v=7b67611268",
+        "preview": "https://media.amusehall.com/crashterra/preview.webp?v=3c3d101cf4",
+        "clip": "https://media.amusehall.com/crashterra/clip.mp4?v=d65e693cd3",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/crashterra/"
     },
     {
       "id": "gv4gl4zeb",
@@ -12919,7 +13156,7 @@
         ]
       },
       "likes": 151,
-      "likesRead": "2026-12-03",
+      "likesRead": "2026-12-04",
       "posted": "2026-11-24",
       "sourceUrl": "https://news.ycombinator.com/item?id=50623232",
       "evidence": {
@@ -15925,7 +16162,7 @@
         ]
       },
       "likes": 15,
-      "likesRead": "2026-12-03",
+      "likesRead": "2026-12-04",
       "posted": "2026-11-29",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e",
       "evidence": {
@@ -16140,7 +16377,7 @@
         ]
       },
       "likes": 11,
-      "likesRead": "2026-12-03",
+      "likesRead": "2026-12-04",
       "posted": "2026-11-23",
       "sourceUrl": "https://news.ycombinator.com/item?id=50606209",
       "evidence": {
@@ -16484,7 +16721,7 @@
         ]
       },
       "likes": 9,
-      "likesRead": "2026-12-03",
+      "likesRead": "2026-12-04",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mog5yp5u2j",
       "evidence": {
@@ -16903,7 +17140,7 @@
         ]
       },
       "likes": 6,
-      "likesRead": "2026-12-03",
+      "likesRead": "2026-12-04",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3moybyqgg2o",
       "evidence": {
@@ -17430,7 +17667,7 @@
         ]
       },
       "likes": 4,
-      "likesRead": "2026-12-03",
+      "likesRead": "2026-12-04",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mqnsbfoj2o",
       "evidence": {
@@ -29583,6 +29820,7 @@
           "gpmj9q9ol",
           "gk98c3y8t",
           "geg91cy2q",
+          "gzyra4v5n",
           "gz3kho1g4",
           "g9t4d43un",
           "go4slgb6w",
@@ -29612,6 +29850,7 @@
           "g8svijhf1",
           "glxawhstw",
           "gcvm55qzn",
+          "giswxhrh4",
           "gy7oawf0w",
           "gserfbtbt",
           "g19fvejgd",
@@ -29850,10 +30089,12 @@
       "newIds": [
         "gla7rlk3e",
         "gxgbofa9c",
+        "gzyra4v5n",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
         "g440sxnsq",
+        "giswxhrh4",
         "gnfted216",
         "gzigii21e",
         "gdisbhrqr",
