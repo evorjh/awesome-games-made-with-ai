@@ -18916,9 +18916,9 @@
       "price": "free",
       "codeUrl": null,
       "media": {
-        "still": null,
+        "still": "https://media.amusehall.com/aimon-battle-tower/still.webp?v=433d261075",
         "preview": null,
-        "clip": null,
+        "clip": "https://media.amusehall.com/aimon-battle-tower/clip.mp4?v=c75309a2a4",
         "unrecordable": null
       },
       "availability": "available",
