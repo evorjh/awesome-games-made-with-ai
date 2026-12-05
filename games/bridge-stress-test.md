@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drag between grid points to build. Press Enter to run the train.
-- **Likes on the original post:** 9, counted 2026-12-04
+- **Likes on the original post:** 9, counted 2026-12-05
 
 Draw a railway bridge on a budget and watch the stress move through it as a train crosses.
 

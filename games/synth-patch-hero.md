@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drag cables between sockets and drag knobs vertically. Listen to the target and submit your patch.
-- **Likes on the original post:** 151, counted 2026-12-04
+- **Likes on the original post:** 151, counted 2026-12-05
 
 Recreate a client’s sound on a modular synthesizer by wiring up oscillators and tuning the patch.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with the pointer, arrow keys or WASD. Press 1, 2 or 3 to choose a card.
-- **Likes on the original post:** 6, counted 2026-12-04
+- **Likes on the original post:** 6, counted 2026-12-05
 
 Swing a chained iron ball through waves of scarecrows by running circles around them.
 

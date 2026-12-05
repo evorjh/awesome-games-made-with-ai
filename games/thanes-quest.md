@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Walk with the arrows, click a destination or press a numbered action. Type commands to explore, and press Space on an empty input to attack.
-- **Likes on the original post:** 11, counted 2026-12-04
+- **Likes on the original post:** 11, counted 2026-12-05
 
 Cross a frozen valley in a pixel-art RPG where you can click your way through the story or type your own commands.
 

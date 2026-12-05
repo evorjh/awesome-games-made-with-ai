@@ -22,6 +22,11 @@
   },
   "families": [
     {
+      "id": "minimax",
+      "name": "MiniMax",
+      "maker": "MiniMax"
+    },
+    {
       "id": "claude",
       "name": "Claude",
       "maker": "Anthropic"
@@ -60,11 +65,6 @@
       "id": "amazon",
       "name": "Amazon",
       "maker": "Amazon"
-    },
-    {
-      "id": "minimax",
-      "name": "MiniMax",
-      "maker": "MiniMax"
     }
   ],
   "models": [
@@ -77,7 +77,7 @@
       "aliases": [
         "minimax m4"
       ],
-      "firstSeen": null
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "amazon-ergo",
@@ -1491,20 +1491,22 @@
       "game_of_the_week": "gla7rlk3e",
       "top": [
         "gla7rlk3e",
+        "g40ido65r",
         "g4y3l2qcs",
         "gxdqxzgb2",
-        "gjwkd0z0o",
-        "g440sxnsq"
+        "gjwkd0z0o"
       ],
       "new": [
         "gla7rlk3e",
         "gxgbofa9c",
+        "g40ido65r",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
         "g440sxnsq",
         "giswxhrh4",
         "gnfted216",
+        "gxqo9j6y7",
         "gzigii21e",
         "gdisbhrqr",
         "gv40g9tlc",
@@ -2523,8 +2525,8 @@
           "https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525"
         ]
       },
-      "likes": 5793,
-      "likesRead": "2026-12-04",
+      "likes": 5809,
+      "likesRead": "2026-12-05",
       "posted": "2026-11-30",
       "sourceUrl": "https://x.com/xikhar/status/2127443467651747840",
       "evidence": {
@@ -3963,8 +3965,8 @@
           "https://github.com/deqwreew-oss/haruko-waits/blob/main/prompt/MISIDEen_30k.md"
         ]
       },
-      "likes": 2902,
-      "likesRead": "2026-12-04",
+      "likes": 2908,
+      "likesRead": "2026-12-05",
       "posted": "2026-12-02",
       "sourceUrl": "https://x.com/Waguri_Kaoruko8/status/2128031691650498838",
       "evidence": {
@@ -3985,6 +3987,89 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/haruko-waits/"
+    },
+    {
+      "id": "g40ido65r",
+      "slug": "number-five-over-the-valley",
+      "aliases": [],
+      "title": "Number Five Over the Valley",
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "creators": [
+        {
+          "handle": "Nyxera0x",
+          "name": "Nyxera",
+          "url": "https://x.com/Nyxera0x"
+        }
+      ],
+      "primaryHandle": "Nyxera0x",
+      "credits": [
+        {
+          "label": "MiniMax M4",
+          "modelId": "minimax-m4",
+          "familyId": "minimax",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "minimax",
+      "familyIds": [
+        "minimax"
+      ],
+      "modelIds": [
+        "minimax-m4"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or arrows to steer, Space to boost, C to change camera, R to restart",
+      "brandIp": false,
+      "description": "Fly a cat's red biplane through a bright mountain valley and steer through hoops to collect golden lanterns.",
+      "notes": "Climb or dive to line up with lanterns above the valley. Tap boost for a burst of speed, or switch the camera for another view of the route. The public build shows 26 collectibles and tracks your time.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Nyxera used early access to MiniMax M4 to request a 3D game about a cat flying a red biplane. The creator singled out the plane's banking, the light over the valley and the water beneath the wheels when describing the result.",
+        "sources": [
+          "https://x.com/Nyxera0x/status/2128490792872292373"
+        ]
+      },
+      "likes": 2756,
+      "likesRead": "2026-12-05",
+      "posted": "2026-12-03",
+      "sourceUrl": "https://x.com/Nyxera0x/status/2128490792872292373",
+      "evidence": {
+        "url": "https://x.com/Nyxera0x/status/2128490792872292373",
+        "quote": "I got early access to MiniMax M4 and wanted to see how good it really is, so I asked it for a 3D game about a cat flying a red biplane."
+      },
+      "playUrl": "https://cat-over-the-valley.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/number-five-over-the-valley/still.webp?v=4e300435bc",
+        "preview": "https://media.amusehall.com/number-five-over-the-valley/preview.webp?v=baccb8773b",
+        "clip": "https://media.amusehall.com/number-five-over-the-valley/clip.mp4?v=087ea13fbe",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/number-five-over-the-valley/"
     },
     {
       "id": "gx5hn08iw",
@@ -6646,7 +6731,7 @@
         ]
       },
       "likes": 1172,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-11-26",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125982976483975534",
       "evidence": {
@@ -9363,8 +9448,8 @@
           "https://x.com/chirovisuals/status/2125979890696831477"
         ]
       },
-      "likes": 555,
-      "likesRead": "2026-12-04",
+      "likes": 557,
+      "likesRead": "2026-12-05",
       "posted": "2026-11-26",
       "sourceUrl": "https://x.com/chirovisuals/status/2125938305430688004",
       "evidence": {
@@ -9937,8 +10022,8 @@
           "https://x.com/Dimillian/status/2122920777276162489"
         ]
       },
-      "likes": 510,
-      "likesRead": "2026-12-04",
+      "likes": 509,
+      "likesRead": "2026-12-05",
       "posted": "2026-11-18",
       "sourceUrl": "https://x.com/Dimillian/status/2122920777276162489",
       "evidence": {
@@ -10176,8 +10261,8 @@
           "https://x.com/hi_personality/status/2123931908027646007"
         ]
       },
-      "likes": 468,
-      "likesRead": "2026-12-04",
+      "likes": 469,
+      "likesRead": "2026-12-05",
       "posted": "2026-11-28",
       "sourceUrl": "https://x.com/thebuggeddev/status/2126560362988527728",
       "evidence": {
@@ -10449,8 +10534,8 @@
           "https://crashterra.vercel.app/"
         ]
       },
-      "likes": 419,
-      "likesRead": "2026-12-04",
+      "likes": 424,
+      "likesRead": "2026-12-05",
       "posted": "2026-12-03",
       "sourceUrl": "https://x.com/iamchuck504/status/2128353925380080013",
       "evidence": {
@@ -13074,7 +13159,7 @@
         ]
       },
       "likes": 151,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-11-24",
       "sourceUrl": "https://news.ycombinator.com/item?id=50623232",
       "evidence": {
@@ -13569,6 +13654,129 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/harbourline/"
+    },
+    {
+      "id": "gxqo9j6y7",
+      "slug": "monsoon-rally",
+      "aliases": [],
+      "title": "Monsoon Rally",
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "creators": [
+        {
+          "handle": "exploraX_",
+          "name": "m0h",
+          "url": "https://x.com/exploraX_"
+        }
+      ],
+      "primaryHandle": "exploraX_",
+      "credits": [
+        {
+          "label": "MiniMax M4",
+          "modelId": "minimax-m4",
+          "familyId": "minimax",
+          "toolId": "minimax-code"
+        }
+      ],
+      "primaryFamily": "minimax",
+      "familyIds": [
+        "minimax"
+      ],
+      "modelIds": [
+        "minimax-m4"
+      ],
+      "tools": [
+        {
+          "id": "minimax-code",
+          "name": "MiniMax Code",
+          "kind": "ai",
+          "family": "minimax",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or arrows to drive, Space for handbrake, C to change camera, N for night, T to reset on the road",
+      "brandIp": false,
+      "description": "Race a fictional 1990s hatchback against the clock on a rain-soaked gravel stage through a hillside tea estate.",
+      "notes": "Follow the pace notes across a single timed stage with two splits. Switch between chase, bonnet, cockpit and bumper views, or turn dusk into night. Press T to put the car back on the road after a missed turn.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "m0h used MiniMax M4 in MiniMax Code to build the stage in JavaScript and published the source. The game generates the car, road, rain and audio in code at runtime.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator reports a build time of “10 hours”.",
+            "sources": [
+              "https://x.com/exploraX_/status/2128583593773473993"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator says the model used subagents to build and test the game and fix issues.",
+            "sources": [
+              "https://x.com/exploraX_/status/2128761239320859026"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The README describes Web Audio for engine, gravel, rain and splash sounds.",
+            "sources": [
+              "https://github.com/Moh4696/monsoon-rally#readme"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/exploraX_/status/2128583593773473993",
+          "https://x.com/exploraX_/status/2128761239320859026",
+          "https://github.com/Moh4696/monsoon-rally#readme"
+        ]
+      },
+      "likes": 106,
+      "likesRead": "2026-12-05",
+      "posted": "2026-12-03",
+      "sourceUrl": "https://x.com/exploraX_/status/2128583593773473993",
+      "evidence": {
+        "url": "https://x.com/exploraX_/status/2128761239320859026",
+        "quote": "MiniMax M4 built this entire rally game inside MiniMax Code in just 10 hours."
+      },
+      "playUrl": "https://moh4696.github.io/monsoon-rally/",
+      "price": "free",
+      "codeUrl": "https://github.com/Moh4696/monsoon-rally",
+      "media": {
+        "still": "https://media.amusehall.com/monsoon-rally/still.webp?v=b4769cc3db",
+        "preview": "https://media.amusehall.com/monsoon-rally/preview.webp?v=4cd2417567",
+        "clip": "https://media.amusehall.com/monsoon-rally/clip.mp4?v=3da965fa95",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/monsoon-rally/"
     },
     {
       "id": "gh79jcfs0",
@@ -16080,7 +16288,7 @@
         ]
       },
       "likes": 15,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-11-29",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e",
       "evidence": {
@@ -16295,7 +16503,7 @@
         ]
       },
       "likes": 11,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-11-23",
       "sourceUrl": "https://news.ycombinator.com/item?id=50606209",
       "evidence": {
@@ -16639,7 +16847,7 @@
         ]
       },
       "likes": 9,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mog5yp5u2j",
       "evidence": {
@@ -17058,7 +17266,7 @@
         ]
       },
       "likes": 6,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3moybyqgg2o",
       "evidence": {
@@ -17585,7 +17793,7 @@
         ]
       },
       "likes": 4,
-      "likesRead": "2026-12-04",
+      "likesRead": "2026-12-05",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mqnsbfoj2o",
       "evidence": {
@@ -30066,12 +30274,14 @@
     "other": [
       "gxtq68mg8",
       "g477dj0wj",
+      "g40ido65r",
       "g8p6ybzyp",
       "gth5ddt8o",
       "guawsizlo",
       "gvosn1v6w",
       "g10dwuh0n",
       "g0egemz92",
+      "gxqo9j6y7",
       "gqyecl5ia",
       "g9pm0riru",
       "g99ww49gc"
@@ -30083,20 +30293,22 @@
       "gameOfTheWeekId": "gla7rlk3e",
       "topIds": [
         "gla7rlk3e",
+        "g40ido65r",
         "g4y3l2qcs",
         "gxdqxzgb2",
-        "gjwkd0z0o",
-        "g440sxnsq"
+        "gjwkd0z0o"
       ],
       "newIds": [
         "gla7rlk3e",
         "gxgbofa9c",
+        "g40ido65r",
         "g4y3l2qcs",
         "gxdqxzgb2",
         "gjwkd0z0o",
         "g440sxnsq",
         "giswxhrh4",
         "gnfted216",
+        "gxqo9j6y7",
         "gzigii21e",
         "gdisbhrqr",
         "gv40g9tlc",
