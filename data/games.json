@@ -3979,8 +3979,8 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-05",
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/haruko-waits/"
@@ -16654,7 +16654,7 @@
         "clip": "https://media.amusehall.com/bridge-stress-test/clip.mp4?v=4dc6b7a009",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -17073,7 +17073,7 @@
         "clip": "https://media.amusehall.com/scarecrow-smasher/clip.mp4?v=1fc911f2de",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -17600,7 +17600,7 @@
         "clip": "https://media.amusehall.com/star-against-the-dark/clip.mp4?v=657e34ee50",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -19907,7 +19907,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
@@ -28573,7 +28573,7 @@
         "clip": "https://media.amusehall.com/silent-meridian/clip.mp4?v=cddfcf1f5e",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
