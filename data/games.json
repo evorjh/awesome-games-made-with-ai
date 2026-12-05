@@ -1511,6 +1511,7 @@
         "gmki1zbgc",
         "gu56dvo0a",
         "gv6dlddyg",
+        "gw33e3my0",
         "g1jukhbs7",
         "gqyecl5ia"
       ]
@@ -18843,6 +18844,90 @@
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
     },
     {
+      "id": "gw33e3my0",
+      "slug": "aimon-battle-tower",
+      "aliases": [],
+      "title": "AIMON: Battle Tower",
+      "added": "2026-12-05",
+      "updated": "2026-12-05",
+      "creators": [
+        {
+          "handle": "Lucid Twins",
+          "url": "https://aimon.gg/"
+        }
+      ],
+      "primaryHandle": "Lucid Twins",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "rpg",
+          "name": "RPG"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Mouse or touch to choose moves and switch creatures",
+      "brandIp": true,
+      "description": "Draft three AI-themed creatures and climb a tower of turn-based battles where type matchups shape each fight.",
+      "notes": "The opening battle teaches you to choose moves based on the opponent's type. In the Tower, draft a team of three and take it from floor to floor, healing between fights. Nuzlocke runs make each knockout permanent for that run. Guest play is free, with limits on Tower and Nuzlocke runs.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": null,
+      "likesRead": null,
+      "posted": null,
+      "sourceUrl": "https://aimon.gg/press-kit/",
+      "evidence": {
+        "url": null,
+        "quote": "Claude Code assisted development"
+      },
+      "playUrl": "https://aimon.gg/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": null,
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/aimon-battle-tower/"
+    },
+    {
       "id": "g1jukhbs7",
       "slug": "parcel-routes",
       "aliases": [],
@@ -29824,6 +29909,7 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "gw33e3my0",
           "grywie0nb",
           "gdug4r9zk",
           "g2p0yitop",
@@ -30017,6 +30103,7 @@
         "gmki1zbgc",
         "gu56dvo0a",
         "gv6dlddyg",
+        "gw33e3my0",
         "g1jukhbs7",
         "gqyecl5ia"
       ]
