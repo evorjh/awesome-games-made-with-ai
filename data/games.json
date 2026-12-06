@@ -3984,7 +3984,7 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-05",
-      "dropped": false,
+      "dropped": true,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/haruko-waits/"
     },
@@ -30016,7 +30016,6 @@
           "g0u52kl87",
           "gjh98608z",
           "gifjcc37f",
-          "gxgbofa9c",
           "gx5hn08iw",
           "g48m4vidg",
           "g27qw9jqs",
@@ -30300,7 +30299,6 @@
       ],
       "newIds": [
         "gla7rlk3e",
-        "gxgbofa9c",
         "g40ido65r",
         "g4y3l2qcs",
         "gxdqxzgb2",
