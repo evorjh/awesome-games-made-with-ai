@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD to move and the mouse to look. E interacts, Space advances dialogue and Tab opens your pockets.
-- **Likes on the original post:** 2,908, counted 2026-12-05
+- **Likes on the original post:** 2,905, counted 2026-12-07
 
 A file on your computer pleads for its life. Open it and Haruko welcomes you into her pastel apartment, where she has tea and bunny slippers waiting.
 

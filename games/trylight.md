@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Click or press Space to jump. Hold for a higher jump.
-- **Likes on the original post:** 5, counted 2026-11-30
+- **Likes on the original post:** 5, counted 2026-12-07
 
 Run through dark caves where every fall leaves a lantern to guide the next attempt.
 

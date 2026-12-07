@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrows to steer, Space to boost, C to change camera, R to restart
-- **Likes on the original post:** 2,756, counted 2026-12-05
+- **Likes on the original post:** 2,774, counted 2026-12-07
 
 Fly a cat&#39;s red biplane through a bright mountain valley and steer through hoops to collect golden lanterns.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, E to mine or repair, Space to swing, 1–3 to build
-- **Likes on the original post:** 525, counted 2026-11-30
+- **Likes on the original post:** 525, counted 2026-12-07
 
 Mine crystals, place shields and turrets, and defend a canyon outpost while deflecting enemy fire with a saber.
 

@@ -22,14 +22,14 @@
   },
   "families": [
     {
-      "id": "minimax",
-      "name": "MiniMax",
-      "maker": "MiniMax"
-    },
-    {
       "id": "claude",
       "name": "Claude",
       "maker": "Anthropic"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "maker": "MiniMax"
     },
     {
       "id": "gpt",
@@ -489,6 +489,13 @@
     {
       "id": "google-ai-studio",
       "name": "Google AI Studio",
+      "kind": "ai",
+      "family": "gemini",
+      "referral_url": null
+    },
+    {
+      "id": "google-pillowfort",
+      "name": "Google Pillowfort",
       "kind": "ai",
       "family": "gemini",
       "referral_url": null
@@ -1073,6 +1080,13 @@
       "kind": "app",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "model-salt",
+      "name": "Model Salt",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1487,7 +1501,7 @@
     {
       "number": 6,
       "week_start": "2026-11-30",
-      "published": null,
+      "published": "2026-12-07",
       "game_of_the_week": "gla7rlk3e",
       "top": [
         "gla7rlk3e",
@@ -1516,6 +1530,20 @@
         "gw33e3my0",
         "g1jukhbs7",
         "gqyecl5ia"
+      ]
+    },
+    {
+      "number": 7,
+      "week_start": "2026-12-07",
+      "published": null,
+      "game_of_the_week": "g5rh4w236",
+      "top": [
+        "g5rh4w236",
+        "gb5j9de7w"
+      ],
+      "new": [
+        "g5rh4w236",
+        "gb5j9de7w"
       ]
     }
   ],
@@ -1610,8 +1638,8 @@
           "https://x.com/ebbyamir/status/2120628728086904899"
         ]
       },
-      "likes": 17957,
-      "likesRead": "2026-11-30",
+      "likes": 17950,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/ebbyamir/status/2120284261089673376",
       "evidence": {
@@ -1709,8 +1737,8 @@
           "https://x.com/Saccc_c/status/2110694725640474759"
         ]
       },
-      "likes": 17227,
-      "likesRead": "2026-11-30",
+      "likes": 17217,
+      "likesRead": "2026-12-07",
       "posted": "2026-10-13",
       "sourceUrl": "https://x.com/Saccc_c/status/2109962425512734739",
       "evidence": {
@@ -1903,8 +1931,8 @@
           "https://x.com/xikhar/status/2119154602717348267"
         ]
       },
-      "likes": 15754,
-      "likesRead": "2026-11-30",
+      "likes": 15794,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-04",
       "sourceUrl": "https://x.com/xikhar/status/2117776295534997818",
       "evidence": {
@@ -2044,8 +2072,8 @@
           "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"
         ]
       },
-      "likes": 15090,
-      "likesRead": "2026-11-30",
+      "likes": 15105,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/felixrieseberg/status/2119925633564463609",
       "evidence": {
@@ -2150,8 +2178,8 @@
           "https://x.com/poteto/status/2119313623155888626"
         ]
       },
-      "likes": 14051,
-      "likesRead": "2026-11-30",
+      "likes": 14035,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-01",
       "sourceUrl": "https://x.com/poteto/status/2117004709198475365",
       "evidence": {
@@ -2301,8 +2329,8 @@
           "https://www.piratewires.com/p/how-to-make-a-viral-video-game-with"
         ]
       },
-      "likes": 7919,
-      "likesRead": "2026-11-30",
+      "likes": 7908,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-04",
       "sourceUrl": "https://x.com/EvanMilenko/status/2095684248220881049",
       "evidence": {
@@ -2383,8 +2411,8 @@
           "https://www.paperroute.lol/devlog/"
         ]
       },
-      "likes": 6708,
-      "likesRead": "2026-11-30",
+      "likes": 6707,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-12",
       "sourceUrl": "https://x.com/builtbysketch/status/2098777028078211283",
       "evidence": {
@@ -2525,8 +2553,8 @@
           "https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525"
         ]
       },
-      "likes": 5809,
-      "likesRead": "2026-12-05",
+      "likes": 6292,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-30",
       "sourceUrl": "https://x.com/xikhar/status/2127443467651747840",
       "evidence": {
@@ -2628,8 +2656,8 @@
           "https://x.com/BlendiByl/status/2121600052359827859"
         ]
       },
-      "likes": 4708,
-      "likesRead": "2026-11-30",
+      "likes": 4786,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-14",
       "sourceUrl": "https://x.com/BlendiByl/status/2121594536153718972",
       "evidence": {
@@ -2715,8 +2743,8 @@
           "https://x.com/DannyLimanseta/status/2104215873120764032"
         ]
       },
-      "likes": 4639,
-      "likesRead": "2026-11-30",
+      "likes": 4628,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-27",
       "sourceUrl": "https://x.com/DannyLimanseta/status/2104215873120764032",
       "evidence": {
@@ -2815,8 +2843,8 @@
           "https://x.com/agenticjay/status/2123433948831453539"
         ]
       },
-      "likes": 4514,
-      "likesRead": "2026-11-30",
+      "likes": 4523,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/Google/status/2123548127080656938",
       "evidence": {
@@ -2930,8 +2958,8 @@
           "https://github.com/remorses/castle-valley#sound"
         ]
       },
-      "likes": 4475,
-      "likesRead": "2026-11-30",
+      "likes": 4460,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/__morse/status/2122013410309153042",
       "evidence": {
@@ -3024,8 +3052,8 @@
           "https://bubucn.com/en/ai-model-evals/storm-race"
         ]
       },
-      "likes": 4361,
-      "likesRead": "2026-11-30",
+      "likes": 4358,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-06",
       "sourceUrl": "https://x.com/BubuStd/status/2096587056755638553",
       "evidence": {
@@ -3113,8 +3141,8 @@
           "https://x.com/levelsio/status/1894395095136276616"
         ]
       },
-      "likes": 4311,
-      "likesRead": "2026-11-30",
+      "likes": 4310,
+      "likesRead": "2026-12-07",
       "posted": "2025-02-22",
       "sourceUrl": "https://x.com/levelsio/status/1893385114496766155",
       "evidence": {
@@ -3205,8 +3233,8 @@
           "https://x.com/kevin_t_ngo/status/2119880812254601655"
         ]
       },
-      "likes": 4294,
-      "likesRead": "2026-11-30",
+      "likes": 4292,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2119868968307695818",
       "evidence": {
@@ -3308,8 +3336,8 @@
           "https://x.com/Rubzem/status/2107828818165833976"
         ]
       },
-      "likes": 4016,
-      "likesRead": "2026-11-30",
+      "likes": 4009,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-27",
       "sourceUrl": "https://x.com/Rubzem/status/2104253584737230926",
       "evidence": {
@@ -3392,8 +3420,8 @@
           "https://x.com/_MaxBlade/status/2102514269745222114"
         ]
       },
-      "likes": 3939,
-      "likesRead": "2026-11-30",
+      "likes": 3933,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-22",
       "sourceUrl": "https://x.com/_MaxBlade/status/2102513817855094922",
       "evidence": {
@@ -3493,8 +3521,8 @@
           "https://github.com/achimala/TheLongSilence"
         ]
       },
-      "likes": 3652,
-      "likesRead": "2026-11-30",
+      "likes": 3649,
+      "likesRead": "2026-12-07",
       "posted": "2026-07-27",
       "sourceUrl": "https://x.com/anshuc/status/2081801966158811506",
       "evidence": {
@@ -3593,8 +3621,8 @@
           "https://github.com/bridge-mind/turbo-kart-rally"
         ]
       },
-      "likes": 3615,
-      "likesRead": "2026-11-30",
+      "likes": 3613,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-22",
       "sourceUrl": "https://x.com/bridgemindai/status/2102451997395866021",
       "evidence": {
@@ -3676,8 +3704,8 @@
           "https://x.com/photonstorm/status/2120330010112434313"
         ]
       },
-      "likes": 3120,
-      "likesRead": "2026-11-30",
+      "likes": 3119,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-11",
       "sourceUrl": "https://x.com/photonstorm/status/2120330010112434313",
       "evidence": {
@@ -3791,7 +3819,7 @@
         ]
       },
       "likes": 2955,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-11",
       "sourceUrl": "https://x.com/0xRishi/status/2098439358537990194",
       "evidence": {
@@ -3965,8 +3993,8 @@
           "https://github.com/deqwreew-oss/haruko-waits/blob/main/prompt/MISIDEen_30k.md"
         ]
       },
-      "likes": 2908,
-      "likesRead": "2026-12-05",
+      "likes": 2905,
+      "likesRead": "2026-12-07",
       "posted": "2026-12-02",
       "sourceUrl": "https://x.com/Waguri_Kaoruko8/status/2128031691650498838",
       "evidence": {
@@ -4048,8 +4076,8 @@
           "https://x.com/Nyxera0x/status/2128490792872292373"
         ]
       },
-      "likes": 2756,
-      "likesRead": "2026-12-05",
+      "likes": 2774,
+      "likesRead": "2026-12-07",
       "posted": "2026-12-03",
       "sourceUrl": "https://x.com/Nyxera0x/status/2128490792872292373",
       "evidence": {
@@ -4193,8 +4221,8 @@
           "https://github.com/kevintngo/procedural-rpg/blob/main/package.json"
         ]
       },
-      "likes": 2701,
-      "likesRead": "2026-11-30",
+      "likes": 2705,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125321244686029289",
       "evidence": {
@@ -4326,8 +4354,8 @@
           "https://tesana.com/game/getting-there"
         ]
       },
-      "likes": 2684,
-      "likesRead": "2026-11-30",
+      "likes": 2685,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/Rubzem/status/2122013352755126431",
       "evidence": {
@@ -4416,8 +4444,8 @@
           "https://github.com/e01-ai/starfall/blob/main/prompt.md"
         ]
       },
-      "likes": 2479,
-      "likesRead": "2026-11-30",
+      "likes": 2477,
+      "likesRead": "2026-12-07",
       "posted": "2026-07-27",
       "sourceUrl": "https://x.com/mikeluan123/status/2081716631986983093",
       "evidence": {
@@ -4528,8 +4556,8 @@
           "https://github.com/kevintngo/cinderwatch"
         ]
       },
-      "likes": 2448,
-      "likesRead": "2026-11-30",
+      "likes": 2454,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125119969109418333",
       "evidence": {
@@ -4653,8 +4681,8 @@
           "https://x.com/xikhar/status/2122682974856794385"
         ]
       },
-      "likes": 2424,
-      "likesRead": "2026-11-30",
+      "likes": 2445,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-17",
       "sourceUrl": "https://x.com/xikhar/status/2122682962647122403",
       "evidence": {
@@ -4739,8 +4767,8 @@
           "https://x.com/mattshumer_/status/2119879860344766782"
         ]
       },
-      "likes": 2416,
-      "likesRead": "2026-11-30",
+      "likes": 2415,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/mattshumer_/status/2119877065701036047",
       "evidence": {
@@ -4905,8 +4933,8 @@
           "https://github.com/amirmushichge/pixel-plays"
         ]
       },
-      "likes": 2217,
-      "likesRead": "2026-11-30",
+      "likes": 2231,
+      "likesRead": "2026-12-07",
       "posted": "2026-10-31",
       "sourceUrl": "https://x.com/AmirMushich/status/2116509069477621819",
       "evidence": {
@@ -4985,8 +5013,8 @@
           "https://soccar-one.vercel.app/"
         ]
       },
-      "likes": 2120,
-      "likesRead": "2026-11-30",
+      "likes": 2116,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/BlendiByl/status/2104800823620632641",
       "evidence": {
@@ -5101,8 +5129,8 @@
           "https://everest.pplx.app/"
         ]
       },
-      "likes": 2050,
-      "likesRead": "2026-11-30",
+      "likes": 2091,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-28",
       "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
       "evidence": {
@@ -5188,8 +5216,8 @@
           "https://github.com/lovisdotio/video-to-game"
         ]
       },
-      "likes": 1982,
-      "likesRead": "2026-11-30",
+      "likes": 1992,
+      "likesRead": "2026-12-07",
       "posted": "2026-10-28",
       "sourceUrl": "https://x.com/OdinLovis/status/2115526967802110284",
       "evidence": {
@@ -5279,8 +5307,8 @@
           "https://github.com/am-will/rl-opus/blob/main/docs/MULTIPLAYER.md"
         ]
       },
-      "likes": 1912,
-      "likesRead": "2026-11-30",
+      "likes": 1909,
+      "likesRead": "2026-12-07",
       "posted": "2026-07-24",
       "sourceUrl": "https://x.com/LLMJunky/status/2080740121398120655",
       "evidence": {
@@ -5371,7 +5399,7 @@
         ]
       },
       "likes": 1828,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2120238844754923874",
       "evidence": {
@@ -5506,8 +5534,8 @@
           "https://thaxnay.com/ramayana/"
         ]
       },
-      "likes": 1751,
-      "likesRead": "2026-11-30",
+      "likes": 1750,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/Thaxnay/status/2123487166831734894",
       "evidence": {
@@ -5629,8 +5657,8 @@
           "https://github.com/dannylimanseta/tinyskies/tree/cursor/globefly-multiplayer-globe-flight-game/docs/cursor-exports"
         ]
       },
-      "likes": 1659,
-      "likesRead": "2026-11-30",
+      "likes": 1660,
+      "likesRead": "2026-12-07",
       "posted": "2026-05-04",
       "sourceUrl": "https://x.com/DannyLimanseta/status/2051306060020072632",
       "evidence": {
@@ -5718,8 +5746,8 @@
           "https://x.com/brvchss/status/2091641571493957888"
         ]
       },
-      "likes": 1599,
-      "likesRead": "2026-11-30",
+      "likes": 1596,
+      "likesRead": "2026-12-07",
       "posted": "2026-07-18",
       "sourceUrl": "https://x.com/brvchss/status/2078421321856245846",
       "evidence": {
@@ -5815,8 +5843,8 @@
           "https://x.com/nickfromlater/status/2098215324743000317"
         ]
       },
-      "likes": 1558,
-      "likesRead": "2026-11-30",
+      "likes": 1561,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-08",
       "sourceUrl": "https://x.com/nickfromlater/status/2097355845524726084",
       "evidence": {
@@ -5896,8 +5924,8 @@
           "https://bubucn.com/en/ai-model-evals/voxel-musou"
         ]
       },
-      "likes": 1492,
-      "likesRead": "2026-11-30",
+      "likes": 1498,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-24",
       "sourceUrl": "https://x.com/BubuStd/status/2102991290568954264",
       "evidence": {
@@ -5982,8 +6010,8 @@
           "https://x.com/loktar00/status/2120212873016389683"
         ]
       },
-      "likes": 1449,
-      "likesRead": "2026-11-30",
+      "likes": 1450,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/loktar00/status/2120192761542615271",
       "evidence": {
@@ -6101,8 +6129,8 @@
           "https://x.com/Rubzem/status/2120021124566368419"
         ]
       },
-      "likes": 1410,
-      "likesRead": "2026-11-30",
+      "likes": 1403,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-05",
       "sourceUrl": "https://x.com/Rubzem/status/2118343870450954318",
       "evidence": {
@@ -6217,8 +6245,8 @@
           "https://x.com/aniketjart/status/2126031794395033744"
         ]
       },
-      "likes": 1373,
-      "likesRead": "2026-11-30",
+      "likes": 1375,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-15",
       "sourceUrl": "https://x.com/aniketjart/status/2121793239175119279",
       "evidence": {
@@ -6304,8 +6332,8 @@
           "https://x.com/alexcooldev/status/2090031044162662672"
         ]
       },
-      "likes": 1367,
-      "likesRead": "2026-11-30",
+      "likes": 1366,
+      "likesRead": "2026-12-07",
       "posted": "2026-08-02",
       "sourceUrl": "https://x.com/alexcooldev/status/2083921916935700661",
       "evidence": {
@@ -6422,8 +6450,8 @@
           "https://x.com/AravSrinivas/status/2122338465648103676"
         ]
       },
-      "likes": 1273,
-      "likesRead": "2026-11-30",
+      "likes": 1270,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-16",
       "sourceUrl": "https://x.com/AravSrinivas/status/2122338465648103676",
       "evidence": {
@@ -6529,7 +6557,7 @@
         ]
       },
       "likes": 1193,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-12",
       "sourceUrl": "https://x.com/op7418/status/2120694045299327187",
       "evidence": {
@@ -6633,8 +6661,8 @@
           "https://github.com/abouchedidxcode/open-source-hands/blob/main/docs/MAKING-A-GAME.md"
         ]
       },
-      "likes": 1175,
-      "likesRead": "2026-11-30",
+      "likes": 1176,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-03",
       "sourceUrl": "https://x.com/MeticulAi/status/2117474458671689995",
       "evidence": {
@@ -6731,7 +6759,7 @@
         ]
       },
       "likes": 1172,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-26",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125982976483975534",
       "evidence": {
@@ -6822,8 +6850,8 @@
           "https://x.com/superalesha/status/2099836450216763607"
         ]
       },
-      "likes": 1155,
-      "likesRead": "2026-11-30",
+      "likes": 1156,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-15",
       "sourceUrl": "https://x.com/superalesha/status/2099836448044175427",
       "evidence": {
@@ -6906,8 +6934,8 @@
           "https://x.com/alexcooldev/status/2119596652227170604"
         ]
       },
-      "likes": 1138,
-      "likesRead": "2026-11-30",
+      "likes": 1140,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-05",
       "sourceUrl": "https://x.com/alexcooldev/status/2118446768006541800",
       "evidence": {
@@ -7023,7 +7051,7 @@
         ]
       },
       "likes": 1119,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/MeticulAi/status/2111568537684955500",
       "evidence": {
@@ -7144,8 +7172,8 @@
           "https://github.com/yaoderek/littlecity/blob/main/package.json"
         ]
       },
-      "likes": 1027,
-      "likesRead": "2026-11-30",
+      "likes": 1034,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/sprezzyyy/status/2125321545665192054",
       "evidence": {
@@ -7278,8 +7306,8 @@
           "https://x.com/KinGao476942/status/2124145202394988747"
         ]
       },
-      "likes": 1016,
-      "likesRead": "2026-11-30",
+      "likes": 1014,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-21",
       "sourceUrl": "https://x.com/KinGao476942/status/2123967104601014521",
       "evidence": {
@@ -7385,8 +7413,8 @@
           "https://x.com/0xRishi/status/2096079664603406451"
         ]
       },
-      "likes": 974,
-      "likesRead": "2026-11-30",
+      "likes": 973,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-05",
       "sourceUrl": "https://x.com/0xRishi/status/2096079660605997264",
       "evidence": {
@@ -7510,8 +7538,8 @@
           "https://cordon9.pplx.app/"
         ]
       },
-      "likes": 935,
-      "likesRead": "2026-11-30",
+      "likes": 931,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-11",
       "sourceUrl": "https://x.com/AravSrinivas/status/2120506245131977026",
       "evidence": {
@@ -7593,8 +7621,8 @@
           "https://x.com/_MaxBlade/status/2104704696967368758"
         ]
       },
-      "likes": 904,
-      "likesRead": "2026-11-30",
+      "likes": 902,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/_MaxBlade/status/2104704696967368758",
       "evidence": {
@@ -7682,8 +7710,8 @@
           "https://github.com/dgreenheck/tidewater"
         ]
       },
-      "likes": 893,
-      "likesRead": "2026-11-30",
+      "likes": 891,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-24",
       "sourceUrl": "https://x.com/dangreenheck/status/2103004432786993341",
       "evidence": {
@@ -7782,7 +7810,7 @@
         ]
       },
       "likes": 877,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-12",
       "sourceUrl": "https://x.com/elocat/status/2120872705478308285",
       "evidence": {
@@ -7893,8 +7921,8 @@
           "https://x.com/Densitylucky/status/2122839223896256757"
         ]
       },
-      "likes": 873,
-      "likesRead": "2026-11-30",
+      "likes": 872,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-17",
       "sourceUrl": "https://x.com/Densitylucky/status/2122834417647513702",
       "evidence": {
@@ -7981,7 +8009,7 @@
         ]
       },
       "likes": 858,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-07",
       "sourceUrl": "https://x.com/mindblown_ai/status/2097053892152594854",
       "evidence": {
@@ -8092,8 +8120,8 @@
           "https://github.com/jjcm/petalwake#how-it-was-made"
         ]
       },
-      "likes": 844,
-      "likesRead": "2026-11-30",
+      "likes": 842,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/pwnies/status/2119987174884143348",
       "evidence": {
@@ -8186,8 +8214,8 @@
           "https://github.com/StarKnightt/operation-ironhold/blob/main/PROMPTS.md"
         ]
       },
-      "likes": 789,
-      "likesRead": "2026-11-30",
+      "likes": 788,
+      "likesRead": "2026-12-07",
       "posted": "2026-07-25",
       "sourceUrl": "https://x.com/prasenx/status/2081022068561469715",
       "evidence": {
@@ -8395,8 +8423,8 @@
           "https://x.com/aymericrabot/status/2111682207605805525"
         ]
       },
-      "likes": 736,
-      "likesRead": "2026-11-30",
+      "likes": 733,
+      "likesRead": "2026-12-07",
       "posted": "2026-10-17",
       "sourceUrl": "https://x.com/aymericrabot/status/2111519266898169925",
       "evidence": {
@@ -8483,8 +8511,8 @@
           "https://x.com/jasperdeboer/status/1899906819578806550"
         ]
       },
-      "likes": 711,
-      "likesRead": "2026-11-30",
+      "likes": 712,
+      "likesRead": "2026-12-07",
       "posted": "2025-02-27",
       "sourceUrl": "https://x.com/jasperdeboer/status/1895139346216296611",
       "evidence": {
@@ -8568,8 +8596,8 @@
           "https://www.producthunt.com/products/full-send"
         ]
       },
-      "likes": 704,
-      "likesRead": "2026-11-30",
+      "likes": 703,
+      "likesRead": "2026-12-07",
       "posted": "2026-04-26",
       "sourceUrl": "https://x.com/dvassallo/status/2048530791190364374",
       "evidence": {
@@ -8679,7 +8707,7 @@
         ]
       },
       "likes": 700,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-21",
       "sourceUrl": "https://x.com/Rubzem/status/2124142554371502140",
       "evidence": {
@@ -8763,7 +8791,7 @@
         ]
       },
       "likes": 664,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-23",
       "sourceUrl": "https://x.com/LexnLin/status/2102834362530079093",
       "evidence": {
@@ -8857,7 +8885,7 @@
         ]
       },
       "likes": 634,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-08-03",
       "sourceUrl": "https://x.com/0xRishi/status/2084322235788226653",
       "evidence": {
@@ -8949,8 +8977,8 @@
           "https://x.com/kevin_t_ngo/status/2125011058486309236"
         ]
       },
-      "likes": 604,
-      "likesRead": "2026-11-30",
+      "likes": 605,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-23",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125001629850345678",
       "evidence": {
@@ -8971,88 +8999,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/torchlight-depths/"
-    },
-    {
-      "id": "gvvjmsrcs",
-      "slug": "pokekart-gp",
-      "aliases": [],
-      "title": "PokéKart GP",
-      "added": "2026-11-21",
-      "updated": "2026-11-21",
-      "creators": [
-        {
-          "handle": "MozeTech",
-          "url": "https://x.com/MozeTech"
-        }
-      ],
-      "primaryHandle": "MozeTech",
-      "credits": [
-        {
-          "label": "Gemini 4 Neon",
-          "modelId": "gemini-4-neon",
-          "familyId": "gemini",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gemini",
-      "familyIds": [
-        "gemini"
-      ],
-      "modelIds": [
-        "gemini-4-neon"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "racing",
-          "name": "Racing"
-        },
-        {
-          "id": "arcade",
-          "name": "Arcade"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Use WASD or the arrows to ride, Shift to drift, Space to hop, and Enter or Escape for the menu",
-      "brandIp": true,
-      "description": "Ride through Pokémon routes in a fan kart racer with drifts, hops, items and special moves.",
-      "notes": "Pick a rider and course in this unofficial Pokémon and Mario Kart crossover. You can drift around corners and use items or a rider’s special move.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "MozeTech says they made the Pokémon and Mario Kart crossover with Gemini Neon in “one shot.” The creator posted the playable browser build with the announcement.",
-        "sources": [
-          "https://x.com/MozeTech/status/2123635630118998044"
-        ]
-      },
-      "likes": 600,
-      "likesRead": "2026-11-30",
-      "posted": "2026-11-20",
-      "sourceUrl": "https://x.com/MozeTech/status/2123635630118998044",
-      "evidence": {
-        "url": "https://x.com/MozeTech/status/2123635630118998044",
-        "quote": "using Gemini Neon in just one shot!"
-      },
-      "playUrl": "https://poke-kart.pages.dev/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/pokekart-gp/still.webp?v=044faad84c",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/pokekart-gp/"
     },
     {
       "id": "gjy8bcasd",
@@ -9166,8 +9112,8 @@
           "https://x.com/kevin_t_ngo/status/2125758998255468706"
         ]
       },
-      "likes": 594,
-      "likesRead": "2026-11-30",
+      "likes": 599,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-25",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2125706215699460335",
       "evidence": {
@@ -9188,6 +9134,88 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/starwatch/"
+    },
+    {
+      "id": "gvvjmsrcs",
+      "slug": "pokekart-gp",
+      "aliases": [],
+      "title": "PokéKart GP",
+      "added": "2026-11-21",
+      "updated": "2026-11-21",
+      "creators": [
+        {
+          "handle": "MozeTech",
+          "url": "https://x.com/MozeTech"
+        }
+      ],
+      "primaryHandle": "MozeTech",
+      "credits": [
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-4-neon"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD or the arrows to ride, Shift to drift, Space to hop, and Enter or Escape for the menu",
+      "brandIp": true,
+      "description": "Ride through Pokémon routes in a fan kart racer with drifts, hops, items and special moves.",
+      "notes": "Pick a rider and course in this unofficial Pokémon and Mario Kart crossover. You can drift around corners and use items or a rider’s special move.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "MozeTech says they made the Pokémon and Mario Kart crossover with Gemini Neon in “one shot.” The creator posted the playable browser build with the announcement.",
+        "sources": [
+          "https://x.com/MozeTech/status/2123635630118998044"
+        ]
+      },
+      "likes": 598,
+      "likesRead": "2026-12-07",
+      "posted": "2026-11-20",
+      "sourceUrl": "https://x.com/MozeTech/status/2123635630118998044",
+      "evidence": {
+        "url": "https://x.com/MozeTech/status/2123635630118998044",
+        "quote": "using Gemini Neon in just one shot!"
+      },
+      "playUrl": "https://poke-kart.pages.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/pokekart-gp/still.webp?v=044faad84c",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/pokekart-gp/"
     },
     {
       "id": "gm1296gah",
@@ -9318,7 +9346,7 @@
         ]
       },
       "likes": 576,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/builderjaydub/status/2120223731520040966",
       "evidence": {
@@ -9449,7 +9477,7 @@
         ]
       },
       "likes": 557,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-26",
       "sourceUrl": "https://x.com/chirovisuals/status/2125938305430688004",
       "evidence": {
@@ -9561,7 +9589,7 @@
         ]
       },
       "likes": 528,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-26",
       "sourceUrl": "https://x.com/KenLin1985/status/2103866807954399530",
       "evidence": {
@@ -9662,7 +9690,7 @@
         ]
       },
       "likes": 525,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/DeryaTR_/status/2123276863481254210",
       "evidence": {
@@ -9744,8 +9772,8 @@
           "https://x.com/emollick/status/2119876449494540554"
         ]
       },
-      "likes": 521,
-      "likesRead": "2026-11-30",
+      "likes": 519,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/emollick/status/2119876449494540554",
       "evidence": {
@@ -9922,8 +9950,8 @@
           "https://x.com/kevin_t_ngo/status/2121701020598415465"
         ]
       },
-      "likes": 513,
-      "likesRead": "2026-11-30",
+      "likes": 515,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-14",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2121701020598415465",
       "evidence": {
@@ -10023,7 +10051,7 @@
         ]
       },
       "likes": 509,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-18",
       "sourceUrl": "https://x.com/Dimillian/status/2122920777276162489",
       "evidence": {
@@ -10153,7 +10181,7 @@
         ]
       },
       "likes": 489,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-18",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2122969346935017497",
       "evidence": {
@@ -10261,8 +10289,8 @@
           "https://x.com/hi_personality/status/2123931908027646007"
         ]
       },
-      "likes": 469,
-      "likesRead": "2026-12-05",
+      "likes": 468,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-28",
       "sourceUrl": "https://x.com/thebuggeddev/status/2126560362988527728",
       "evidence": {
@@ -10404,8 +10432,8 @@
           "https://ashutoshai.com/showcase/d/iron-rotor"
         ]
       },
-      "likes": 463,
-      "likesRead": "2026-11-30",
+      "likes": 462,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/ai_for_success/status/2123239282626478306",
       "evidence": {
@@ -10535,7 +10563,7 @@
         ]
       },
       "likes": 424,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-12-03",
       "sourceUrl": "https://x.com/iamchuck504/status/2128353925380080013",
       "evidence": {
@@ -10647,8 +10675,8 @@
           "https://x.com/huang18825/status/2125881671278793168"
         ]
       },
-      "likes": 408,
-      "likesRead": "2026-11-30",
+      "likes": 409,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-24",
       "sourceUrl": "https://x.com/huang18825/status/2125076324536762753",
       "evidence": {
@@ -10754,8 +10782,8 @@
           "https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/04-fps.md"
         ]
       },
-      "likes": 397,
-      "likesRead": "2026-11-30",
+      "likes": 396,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-11",
       "sourceUrl": "https://x.com/wquguru/status/2120382704030261437",
       "evidence": {
@@ -10854,7 +10882,7 @@
         ]
       },
       "likes": 390,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-04-26",
       "sourceUrl": "https://x.com/underpaid_mom/status/2048286883080224877",
       "evidence": {
@@ -10875,6 +10903,97 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/wenware/"
+    },
+    {
+      "id": "g19fvejgd",
+      "slug": "kart-royale",
+      "aliases": [],
+      "title": "Kart Royale",
+      "added": "2026-10-31",
+      "updated": "2026-11-12",
+      "creators": [
+        {
+          "handle": "Ryancampbell",
+          "name": "Ryan Campbell",
+          "url": "https://x.com/Ryancampbell"
+        }
+      ],
+      "primaryHandle": "Ryancampbell",
+      "credits": [
+        {
+          "label": "Claude Opus 5",
+          "modelId": "claude-opus-5",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Arrow keys or WASD, Shift to drift, Space, E or Enter to use an item, Q to look back, or a gamepad",
+      "brandIp": true,
+      "description": "An eight-kart racer on a seaside circuit with drift boosts and items, where bots fill empty seats and other players can join mid-race.",
+      "notes": "Pressing Play puts you in a public room on a sunlit seaside circuit with a full grid of eight karts: bots drive the karts nobody has, and anyone who arrives takes one over mid-race. Its page says you hold a drift through corners to charge a boost, pick up items from boxes to use on rival karts, and race two laps for points before the next grid lines up. A big-screen mode shows the race on a TV, with phones as the controllers. Its page says it also plays on phones, which we haven't tried.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://github.com/ryancampbell/kart-royale/blob/main/README.md",
+        "text": "I want you to build a kat racing game at the level of the most recent Mario Kart games. It should be utterly perfect, visually beautiful, with every single thing done at AAA quality—from textures to physics to anything you could think of.\n\nFan out sub-agents and have sub-agents tackle each one individually so that the game is utterly perfect. You should /loop on each item and have a separate sub-agent check it visually to ensure it looks triple A. That separate sub-agent should be a really harsh critic, and if it doesn't look triple A, it should keep going.\n\nDon't stop until each sub-agent is utterly wowed with the quality when compared with the actual Mario Kart game. It should literally compare them side by side blind and say which one looks better. Do this in ThreeJS. /loop until it's utterly perfect. Fan out sub-agents and ultracode."
+      },
+      "makingOf": {
+        "summary": "The creator says one prompt to Claude Opus 5 started the Three.js racer, which generates its meshes, textures and sound in code. They used the Gauntlet Loop, with agents building separate systems against a shared art guide and other agents scoring screenshots from a running build. The project's write-up says those reviewers missed play problems such as inverted steering and a phone crash, which surfaced when the creator played. The creator later used Opus 5.5 to add online multiplayer.",
+        "sources": [
+          "https://x.com/Ryancampbell/status/2081750419857133709",
+          "https://x.com/Ryancampbell/status/2082169213238817228",
+          "https://github.com/ryancampbell/kart-royale#the-prompt",
+          "https://www.ryancampbell.com/kart-royale",
+          "https://x.com/Ryancampbell/status/2104674816569876741"
+        ]
+      },
+      "likes": 362,
+      "likesRead": "2026-12-07",
+      "posted": "2026-07-27",
+      "sourceUrl": "https://x.com/Ryancampbell/status/2081750419857133709",
+      "evidence": {
+        "url": "https://x.com/Ryancampbell/status/2081750419857133709",
+        "quote": "Thought I'd try getting Opus 5 to build a Kart racing game after seeing what @mattshumer_ did."
+      },
+      "playUrl": "https://official.homie.rocks/kart-royale/",
+      "price": "free",
+      "codeUrl": "https://github.com/ryancampbell/kart-royale",
+      "media": {
+        "still": "https://media.amusehall.com/kart-royale/still.webp?v=2f10c09955",
+        "preview": null,
+        "clip": null,
+        "unrecordable": "multiplayer-join"
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/kart-royale/"
     },
     {
       "id": "gserfbtbt",
@@ -10967,97 +11086,6 @@
       "pageUrl": "https://amusehall.com/games/night-market-runner/"
     },
     {
-      "id": "g19fvejgd",
-      "slug": "kart-royale",
-      "aliases": [],
-      "title": "Kart Royale",
-      "added": "2026-10-31",
-      "updated": "2026-11-12",
-      "creators": [
-        {
-          "handle": "Ryancampbell",
-          "name": "Ryan Campbell",
-          "url": "https://x.com/Ryancampbell"
-        }
-      ],
-      "primaryHandle": "Ryancampbell",
-      "credits": [
-        {
-          "label": "Claude Opus 5",
-          "modelId": "claude-opus-5",
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [
-        "claude-opus-5"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "racing",
-          "name": "Racing"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Arrow keys or WASD, Shift to drift, Space, E or Enter to use an item, Q to look back, or a gamepad",
-      "brandIp": true,
-      "description": "An eight-kart racer on a seaside circuit with drift boosts and items, where bots fill empty seats and other players can join mid-race.",
-      "notes": "Pressing Play puts you in a public room on a sunlit seaside circuit with a full grid of eight karts: bots drive the karts nobody has, and anyone who arrives takes one over mid-race. Its page says you hold a drift through corners to charge a boost, pick up items from boxes to use on rival karts, and race two laps for points before the next grid lines up. A big-screen mode shows the race on a TV, with phones as the controllers. Its page says it also plays on phones, which we haven't tried.",
-      "prompt": {
-        "shared": true,
-        "partial": false,
-        "source_url": "https://github.com/ryancampbell/kart-royale/blob/main/README.md",
-        "text": "I want you to build a kat racing game at the level of the most recent Mario Kart games. It should be utterly perfect, visually beautiful, with every single thing done at AAA quality—from textures to physics to anything you could think of.\n\nFan out sub-agents and have sub-agents tackle each one individually so that the game is utterly perfect. You should /loop on each item and have a separate sub-agent check it visually to ensure it looks triple A. That separate sub-agent should be a really harsh critic, and if it doesn't look triple A, it should keep going.\n\nDon't stop until each sub-agent is utterly wowed with the quality when compared with the actual Mario Kart game. It should literally compare them side by side blind and say which one looks better. Do this in ThreeJS. /loop until it's utterly perfect. Fan out sub-agents and ultracode."
-      },
-      "makingOf": {
-        "summary": "The creator says one prompt to Claude Opus 5 started the Three.js racer, which generates its meshes, textures and sound in code. They used the Gauntlet Loop, with agents building separate systems against a shared art guide and other agents scoring screenshots from a running build. The project's write-up says those reviewers missed play problems such as inverted steering and a phone crash, which surfaced when the creator played. The creator later used Opus 5.5 to add online multiplayer.",
-        "sources": [
-          "https://x.com/Ryancampbell/status/2081750419857133709",
-          "https://x.com/Ryancampbell/status/2082169213238817228",
-          "https://github.com/ryancampbell/kart-royale#the-prompt",
-          "https://www.ryancampbell.com/kart-royale",
-          "https://x.com/Ryancampbell/status/2104674816569876741"
-        ]
-      },
-      "likes": 361,
-      "likesRead": "2026-11-30",
-      "posted": "2026-07-27",
-      "sourceUrl": "https://x.com/Ryancampbell/status/2081750419857133709",
-      "evidence": {
-        "url": "https://x.com/Ryancampbell/status/2081750419857133709",
-        "quote": "Thought I'd try getting Opus 5 to build a Kart racing game after seeing what @mattshumer_ did."
-      },
-      "playUrl": "https://official.homie.rocks/kart-royale/",
-      "price": "free",
-      "codeUrl": "https://github.com/ryancampbell/kart-royale",
-      "media": {
-        "still": "https://media.amusehall.com/kart-royale/still.webp?v=2f10c09955",
-        "preview": null,
-        "clip": null,
-        "unrecordable": "multiplayer-join"
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/kart-royale/"
-    },
-    {
       "id": "gld22k702",
       "slug": "light-a-star",
       "aliases": [],
@@ -11117,8 +11145,8 @@
           "https://x.com/SidraMiconi/status/2120948703095820743"
         ]
       },
-      "likes": 357,
-      "likesRead": "2026-11-30",
+      "likes": 356,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-12",
       "sourceUrl": "https://x.com/SidraMiconi/status/2120948703095820743",
       "evidence": {
@@ -11224,7 +11252,7 @@
         ]
       },
       "likes": 339,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/_nilni/status/2119977575053443467",
       "evidence": {
@@ -11316,7 +11344,7 @@
         ]
       },
       "likes": 338,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-04",
       "sourceUrl": "https://x.com/WoahWurdz/status/2095958882732355908",
       "evidence": {
@@ -11408,8 +11436,8 @@
           "https://x.com/kevin_t_ngo/status/2119909881516019983"
         ]
       },
-      "likes": 333,
-      "likesRead": "2026-11-30",
+      "likes": 334,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2119900487688622171",
       "evidence": {
@@ -11547,8 +11575,8 @@
           "https://lab.ytdeepsea.com/games/chongqing/"
         ]
       },
-      "likes": 332,
-      "likesRead": "2026-11-30",
+      "likes": 331,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/GaryAIytb/status/2123331645046714382",
       "evidence": {
@@ -11635,8 +11663,8 @@
           "https://dread-and-district.netlify.app/"
         ]
       },
-      "likes": 303,
-      "likesRead": "2026-11-30",
+      "likes": 301,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/emollick/status/2120248525254742318",
       "evidence": {
@@ -11743,7 +11771,7 @@
         ]
       },
       "likes": 268,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-30",
       "sourceUrl": "https://x.com/aniketjart/status/2105102068818362637",
       "evidence": {
@@ -11831,8 +11859,8 @@
           "https://x.com/RicardoDeZoete/status/2082036643662365081"
         ]
       },
-      "likes": 256,
-      "likesRead": "2026-11-30",
+      "likes": 255,
+      "likesRead": "2026-12-07",
       "posted": "2026-07-30",
       "sourceUrl": "https://x.com/RicardoDeZoete/status/2082926872589918537",
       "evidence": {
@@ -11943,8 +11971,8 @@
           "https://leocoout.medium.com/how-i-made-25k-in-15-days-with-a-game-built-entirely-by-claude-code-94b3b817f0ce"
         ]
       },
-      "likes": 251,
-      "likesRead": "2026-11-30",
+      "likes": 250,
+      "likesRead": "2026-12-07",
       "posted": "2026-04-29",
       "sourceUrl": "https://x.com/leocooout/status/2049610251381756307",
       "evidence": {
@@ -12057,8 +12085,8 @@
           "https://x.com/AugustCastilIo/status/2120375511058653554"
         ]
       },
-      "likes": 214,
-      "likesRead": "2026-11-30",
+      "likes": 213,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-10",
       "sourceUrl": "https://x.com/AugustCastilIo/status/2120302122776342865",
       "evidence": {
@@ -12159,8 +12187,8 @@
           "https://x.com/aniketjart/status/2120378493729222700"
         ]
       },
-      "likes": 204,
-      "likesRead": "2026-11-30",
+      "likes": 203,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-03",
       "sourceUrl": "https://x.com/aniketjart/status/2117508141076378029",
       "evidence": {
@@ -12251,8 +12279,8 @@
           "https://x.com/SestinaTW/status/2104290176541630701"
         ]
       },
-      "likes": 186,
-      "likesRead": "2026-11-30",
+      "likes": 185,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-27",
       "sourceUrl": "https://x.com/SestinaTW/status/2104045641706189192",
       "evidence": {
@@ -12443,8 +12471,8 @@
           "https://x.com/aniketjart/status/2103136097333309623"
         ]
       },
-      "likes": 182,
-      "likesRead": "2026-11-30",
+      "likes": 181,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-22",
       "sourceUrl": "https://x.com/aniketjart/status/2102546641253478674",
       "evidence": {
@@ -12566,7 +12594,7 @@
         ]
       },
       "likes": 180,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2025-04-11",
       "sourceUrl": "https://x.com/TomasBencko/status/1910684084168179999",
       "evidence": {
@@ -12733,7 +12761,7 @@
         ]
       },
       "likes": 167,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-23",
       "sourceUrl": "https://x.com/KanaWorks_AI/status/2102684116525437206",
       "evidence": {
@@ -12833,8 +12861,8 @@
           "https://github.com/petergpt/gogh-strike/blob/main/docs/DEVELOPMENT.md"
         ]
       },
-      "likes": 165,
-      "likesRead": "2026-11-30",
+      "likes": 163,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-04",
       "sourceUrl": "https://x.com/petergostev/status/2096013280519016608",
       "evidence": {
@@ -12960,8 +12988,8 @@
           "https://x.com/venturetwins/status/2124572766964003302"
         ]
       },
-      "likes": 164,
-      "likesRead": "2026-11-30",
+      "likes": 161,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-22",
       "sourceUrl": "https://x.com/venturetwins/status/2124568183902449764",
       "evidence": {
@@ -13159,7 +13187,7 @@
         ]
       },
       "likes": 151,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-24",
       "sourceUrl": "https://news.ycombinator.com/item?id=50623232",
       "evidence": {
@@ -13253,7 +13281,7 @@
         ]
       },
       "likes": 144,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-09",
       "sourceUrl": "https://x.com/petergyang/status/2119901658394358005",
       "evidence": {
@@ -13353,7 +13381,7 @@
         ]
       },
       "likes": 143,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-17",
       "sourceUrl": "https://x.com/genex_games/status/2100586874754539672",
       "evidence": {
@@ -13455,8 +13483,8 @@
           "https://x.com/AndreiProvkin/status/2105028422141428086"
         ]
       },
-      "likes": 132,
-      "likesRead": "2026-11-30",
+      "likes": 131,
+      "likesRead": "2026-12-07",
       "posted": "2026-08-21",
       "sourceUrl": "https://x.com/AndreiProvkin/status/2090810893080686996",
       "evidence": {
@@ -13540,8 +13568,8 @@
           "https://x.com/petergyang/status/2097073151519916048"
         ]
       },
-      "likes": 130,
-      "likesRead": "2026-11-30",
+      "likes": 129,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-05",
       "sourceUrl": "https://x.com/petergyang/status/2096297378584375672",
       "evidence": {
@@ -13633,7 +13661,7 @@
         ]
       },
       "likes": 112,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-01",
       "sourceUrl": "https://x.com/BenjaminDEKR/status/2117042700872802448",
       "evidence": {
@@ -13755,8 +13783,8 @@
           "https://github.com/Moh4696/monsoon-rally#readme"
         ]
       },
-      "likes": 106,
-      "likesRead": "2026-12-05",
+      "likes": 108,
+      "likesRead": "2026-12-07",
       "posted": "2026-12-03",
       "sourceUrl": "https://x.com/exploraX_/status/2128583593773473993",
       "evidence": {
@@ -13844,7 +13872,7 @@
         ]
       },
       "likes": 103,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-07",
       "sourceUrl": "https://x.com/kylebrussell/status/2118874479862419640",
       "evidence": {
@@ -14172,8 +14200,8 @@
           "https://x.com/jessinvibe/status/2103565292198838314"
         ]
       },
-      "likes": 69,
-      "likesRead": "2026-11-30",
+      "likes": 68,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-25",
       "sourceUrl": "https://x.com/jessinvibe/status/2103565292198838314",
       "evidence": {
@@ -14392,7 +14420,7 @@
         ]
       },
       "likes": 59,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/chongdashu/status/2104962609745428916",
       "evidence": {
@@ -14571,7 +14599,7 @@
         ]
       },
       "likes": 56,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-08",
       "sourceUrl": "https://x.com/Dimillian/status/2097188900888322323",
       "evidence": {
@@ -14678,7 +14706,7 @@
         ]
       },
       "likes": 54,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-04-19",
       "sourceUrl": "https://x.com/denisbondare/status/2045947329442718089",
       "evidence": {
@@ -14924,7 +14952,7 @@
         ]
       },
       "likes": 52,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-09",
       "sourceUrl": "https://x.com/OpenDesignHQ/status/2097635757917983223",
       "evidence": {
@@ -15470,8 +15498,8 @@
           "https://the-way-of-the-samurai-bay.vercel.app/"
         ]
       },
-      "likes": 41,
-      "likesRead": "2026-11-30",
+      "likes": 42,
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/knightama/status/2104880496253817021",
       "evidence": {
@@ -15572,7 +15600,7 @@
         ]
       },
       "likes": 39,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-24",
       "sourceUrl": "https://x.com/scottstts/status/2103260765847486734",
       "evidence": {
@@ -15669,7 +15697,7 @@
         ]
       },
       "likes": 38,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-19",
       "sourceUrl": "https://x.com/Helloworldrex/status/2123463281038037124",
       "evidence": {
@@ -15808,6 +15836,120 @@
       "pageUrl": "https://amusehall.com/games/hoverline/"
     },
     {
+      "id": "g5rh4w236",
+      "slug": "fast-fable",
+      "aliases": [],
+      "title": "Fast & Fable",
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "creators": [
+        {
+          "handle": "Benjaminsen",
+          "name": "Chris Benjaminsen",
+          "url": "https://www.reddit.com/user/Benjaminsen/"
+        }
+      ],
+      "primaryHandle": "Benjaminsen",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "model-salt",
+          "name": "Model Salt",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Arrows or WASD to drive, Space to drift, Shift for nitro and C to change the camera.",
+      "brandIp": false,
+      "description": "Drift through a 15-event arcade racing career with unlockable cars and upgrades.",
+      "notes": "Start with a one-lap race on the Hill Road. Steer into a turn and press Space to make the car slide. Later events change the route and weather, and the garage keeps track of the cars you unlock.",
+      "prompt": {
+        "shared": true,
+        "partial": true,
+        "source_url": "https://compo.tv/w/fast-fable?theater",
+        "text": "Take the after rain demo we did already and flesh it out to a full racing game with all the features"
+      },
+      "makingOf": {
+        "summary": "Chris Benjaminsen says he gave Claude Fable 5.2 feedback over several weeks as it expanded After Rain, the demo it had made for him, into a full racing game. He picked among versions the model generated.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Benjaminsen says Fable wrote the engine and most of the game is generated procedurally on demand. Compo.tv lists v10 at 503,844 bytes after Zopfli compression.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=50713782",
+              "https://www.reddit.com/r/ClaudeAI/comments/1y99lhx/fast_and_fable_drifting_game_in_half_a_megabyte/",
+              "https://compo.tv/w/fast-fable?theater"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Benjaminsen used Model Salt to ask Fable for several versions per track and iterated from the ones he preferred.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeAI/comments/1y99lhx/fast_and_fable_drifting_game_in_half_a_megabyte/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeAI/comments/1y99lhx/fast_and_fable_drifting_game_in_half_a_megabyte/",
+          "https://news.ycombinator.com/item?id=50713782",
+          "https://compo.tv/w/fast-fable?theater"
+        ]
+      },
+      "likes": 31,
+      "likesRead": "2026-12-07",
+      "posted": "2026-11-30",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1y99lhx/fast_and_fable_drifting_game_in_half_a_megabyte/",
+      "evidence": {
+        "url": "https://news.ycombinator.com/item?id=50713782",
+        "quote": "Custom game engine written by Fable 5.2 for the purpose"
+      },
+      "playUrl": "https://compo.tv/w/fast-fable?theater",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/fast-fable/still.webp?v=74b115e52a",
+        "preview": "https://media.amusehall.com/fast-fable/preview.webp?v=9181fbeb7c",
+        "clip": "https://media.amusehall.com/fast-fable/clip.mp4?v=f958c17610",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/fast-fable/"
+    },
+    {
       "id": "gqojoxunu",
       "slug": "fogline",
       "aliases": [],
@@ -15876,7 +16018,7 @@
         ]
       },
       "likes": 30,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/superalesha/status/2104920915112829231",
       "evidence": {
@@ -15973,7 +16115,7 @@
         ]
       },
       "likes": 28,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-26",
       "sourceUrl": "https://x.com/Rubzem/status/2103983670034145726",
       "evidence": {
@@ -16078,6 +16220,103 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/grand-theft-wuhu/"
+    },
+    {
+      "id": "gb5j9de7w",
+      "slug": "pro-racer-26",
+      "aliases": [],
+      "title": "Pro Racer 26",
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "creators": [
+        {
+          "handle": "shockwarktonic",
+          "url": "https://www.reddit.com/user/shockwarktonic/"
+        }
+      ],
+      "primaryHandle": "shockwarktonic",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use arrows or WASD to drive. Space also brakes. T toggles the race engineer's radio.",
+      "brandIp": false,
+      "description": "Race open-wheel cars against 19 computer-controlled rivals across a season of 3D circuits.",
+      "notes": "The opening challenge drops you in fifth on the final lap at Valfrassina. The race engineer talks you through the controls, and the HUD shows gaps to nearby cars. The track map helps you judge where to brake before a corner.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "shockwarktonic directed Claude Code agents working on separate areas such as physics, rival behavior and pit stops. Lead agents planned and reviewed changes while other agents implemented them in separate Git worktrees.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator says the physics runs without rendering in Node, so agents could simulate races. Debug overlays showed what a rival was trying to do so its behavior could be adjusted.",
+            "sources": [
+              "https://www.reddit.com/r/vibecoding/comments/1ybr2y1/i_built_a_3d_racing_game_with_claude_code_agents/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/vibecoding/comments/1ybr2y1/i_built_a_3d_racing_game_with_claude_code_agents/"
+        ]
+      },
+      "likes": 22,
+      "likesRead": "2026-12-07",
+      "posted": "2026-12-03",
+      "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybr2y1/i_built_a_3d_racing_game_with_claude_code_agents/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/vibecoding/comments/1ybr2y1/i_built_a_3d_racing_game_with_claude_code_agents/",
+        "quote": "I built a 3D racing game with Claude Code agents."
+      },
+      "playUrl": "https://playproracer.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/pro-racer-26/still.webp?v=e220989638",
+        "preview": "https://media.amusehall.com/pro-racer-26/preview.webp?v=8a9dc13243",
+        "clip": "https://media.amusehall.com/pro-racer-26/clip.mp4?v=5a26767465",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/pro-racer-26/"
     },
     {
       "id": "g949awofn",
@@ -16287,8 +16526,8 @@
           "https://antgames-ai.itch.io/warship-workshop"
         ]
       },
-      "likes": 15,
-      "likesRead": "2026-12-05",
+      "likes": 14,
+      "likesRead": "2026-12-07",
       "posted": "2026-11-29",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e",
       "evidence": {
@@ -16381,7 +16620,7 @@
         ]
       },
       "likes": 12,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/EnvolDev/status/2104947552328261810",
       "evidence": {
@@ -16503,7 +16742,7 @@
         ]
       },
       "likes": 11,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-23",
       "sourceUrl": "https://news.ycombinator.com/item?id=50606209",
       "evidence": {
@@ -16595,7 +16834,7 @@
         ]
       },
       "likes": 11,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/lucataco/status/2104393224508882954",
       "evidence": {
@@ -16687,7 +16926,7 @@
         ]
       },
       "likes": 10,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/pradeepXkapoor/status/2104840409851822098",
       "evidence": {
@@ -16766,7 +17005,7 @@
       },
       "makingOf": null,
       "likes": 10,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-26",
       "sourceUrl": "https://x.com/chrisjdimarco/status/2103874824569344327",
       "evidence": {
@@ -16847,7 +17086,7 @@
         ]
       },
       "likes": 9,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mog5yp5u2j",
       "evidence": {
@@ -16944,7 +17183,7 @@
         ]
       },
       "likes": 8,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2025-03-01",
       "sourceUrl": "https://x.com/nomalex_/status/1895890592179310616",
       "evidence": {
@@ -17069,7 +17308,7 @@
         ]
       },
       "likes": 8,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-23",
       "sourceUrl": "https://x.com/NicolaManzini/status/2102849288997146722",
       "evidence": {
@@ -17185,7 +17424,7 @@
         ]
       },
       "likes": 7,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2025-02-28",
       "sourceUrl": "https://x.com/hankofalltrades/status/1895422775998959945",
       "evidence": {
@@ -17266,7 +17505,7 @@
         ]
       },
       "likes": 6,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3moybyqgg2o",
       "evidence": {
@@ -17446,7 +17685,7 @@
         ]
       },
       "likes": 6,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-10-07",
       "sourceUrl": "https://x.com/AlbertSimonDev/status/2107699723574595794",
       "evidence": {
@@ -17627,7 +17866,7 @@
         ]
       },
       "likes": 5,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-11-27",
       "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1y6too9/",
       "evidence": {
@@ -17648,6 +17887,104 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/trylight/"
+    },
+    {
+      "id": "gicshdup0",
+      "slug": "kanso",
+      "aliases": [],
+      "title": "Kansō",
+      "added": "2026-10-31",
+      "updated": "2026-11-12",
+      "creators": [
+        {
+          "handle": "mrsukeruton",
+          "name": "skelly",
+          "url": "https://x.com/mrsukeruton"
+        }
+      ],
+      "primaryHandle": "mrsukeruton",
+      "credits": [
+        {
+          "label": "GPT-5.5",
+          "modelId": "gpt-5-5",
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-5-5"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "suno",
+          "name": "Suno",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Mouse; drag to rotate, scroll to zoom, click tools and branches",
+      "brandIp": false,
+      "description": "Pick a young bonsai from a nursery, then water, prune, trim and wire it as it grows from seedling to ancient tree.",
+      "notes": "You choose a tree from a nursery of maples, pines, cherries and more, then tend it on a bench with five tools: water, prune, trim, wire and decorate. Time runs or pauses at your command, and the tree's color, fullness and a health readout show how stressed it is, so overwatering or cutting too much at once can make it wither. Pruning mode strips the foliage back to show the branches and buds, and you can switch the scene between a zen garden, misty dawn, cherry dusk and moonlit night. Best on a computer: it needs a mouse.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used Claude Opus 4.7 to design the 3D assets, Suno for the music and GPT-5.5 in Codex for the rest. They say they built it for Vibe Jam in about three days.",
+        "sources": [
+          "https://x.com/mrsukeruton/status/2049758014568095996"
+        ]
+      },
+      "likes": 5,
+      "likesRead": "2026-12-07",
+      "posted": "2026-04-30",
+      "sourceUrl": "https://x.com/mrsukeruton/status/2049758014568095996",
+      "evidence": {
+        "url": "https://x.com/mrsukeruton/status/2049758014568095996",
+        "quote": "Opus 4.7 for 3d asset design, @suno music, @OpenAI Codex w/ GPT 5.5 for everything else."
+      },
+      "playUrl": "https://www.kansogame.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kanso/still.webp?v=03b14d251a",
+        "preview": "https://media.amusehall.com/kanso/preview.webp?v=803603c164",
+        "clip": "https://media.amusehall.com/kanso/clip.mp4?v=9e6caf0d7e",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kanso/"
     },
     {
       "id": "gfnwamipv",
@@ -17712,7 +18049,7 @@
         ]
       },
       "likes": 5,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/jani_penttinen/status/2104696554020114600",
       "evidence": {
@@ -17793,7 +18130,7 @@
         ]
       },
       "likes": 4,
-      "likesRead": "2026-12-05",
+      "likesRead": "2026-12-07",
       "posted": "2026-12-01",
       "sourceUrl": "https://bsky.app/profile/antgames.bsky.social/post/3n3mqnsbfoj2o",
       "evidence": {
@@ -17886,7 +18223,7 @@
         ]
       },
       "likes": 4,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/pipisonx/status/2104541322900123800",
       "evidence": {
@@ -17907,104 +18244,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/flintwhistles-folly/"
-    },
-    {
-      "id": "gicshdup0",
-      "slug": "kanso",
-      "aliases": [],
-      "title": "Kansō",
-      "added": "2026-10-31",
-      "updated": "2026-11-12",
-      "creators": [
-        {
-          "handle": "mrsukeruton",
-          "name": "skelly",
-          "url": "https://x.com/mrsukeruton"
-        }
-      ],
-      "primaryHandle": "mrsukeruton",
-      "credits": [
-        {
-          "label": "GPT-5.5",
-          "modelId": "gpt-5-5",
-          "familyId": "gpt",
-          "toolId": "codex"
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-5-5"
-      ],
-      "tools": [
-        {
-          "id": "codex",
-          "name": "Codex",
-          "kind": "ai",
-          "family": "gpt",
-          "referral_url": null
-        },
-        {
-          "id": "suno",
-          "name": "Suno",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "cozy",
-          "name": "Cozy"
-        },
-        {
-          "id": "simulation",
-          "name": "Simulation"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Mouse; drag to rotate, scroll to zoom, click tools and branches",
-      "brandIp": false,
-      "description": "Pick a young bonsai from a nursery, then water, prune, trim and wire it as it grows from seedling to ancient tree.",
-      "notes": "You choose a tree from a nursery of maples, pines, cherries and more, then tend it on a bench with five tools: water, prune, trim, wire and decorate. Time runs or pauses at your command, and the tree's color, fullness and a health readout show how stressed it is, so overwatering or cutting too much at once can make it wither. Pruning mode strips the foliage back to show the branches and buds, and you can switch the scene between a zen garden, misty dawn, cherry dusk and moonlit night. Best on a computer: it needs a mouse.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "The creator used Claude Opus 4.7 to design the 3D assets, Suno for the music and GPT-5.5 in Codex for the rest. They say they built it for Vibe Jam in about three days.",
-        "sources": [
-          "https://x.com/mrsukeruton/status/2049758014568095996"
-        ]
-      },
-      "likes": 4,
-      "likesRead": "2026-11-30",
-      "posted": "2026-04-30",
-      "sourceUrl": "https://x.com/mrsukeruton/status/2049758014568095996",
-      "evidence": {
-        "url": "https://x.com/mrsukeruton/status/2049758014568095996",
-        "quote": "Opus 4.7 for 3d asset design, @suno music, @OpenAI Codex w/ GPT 5.5 for everything else."
-      },
-      "playUrl": "https://www.kansogame.com/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/kanso/still.webp?v=03b14d251a",
-        "preview": "https://media.amusehall.com/kanso/preview.webp?v=803603c164",
-        "clip": "https://media.amusehall.com/kanso/clip.mp4?v=9e6caf0d7e",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/kanso/"
     },
     {
       "id": "gf8t89ggq",
@@ -18078,7 +18317,7 @@
         ]
       },
       "likes": 3,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-28",
       "sourceUrl": "https://x.com/KJLKurt/status/2104703514878374288",
       "evidence": {
@@ -18296,7 +18535,7 @@
         ]
       },
       "likes": 2,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-10-20",
       "sourceUrl": "https://x.com/AlbertSimonDev/status/2112396571828789329",
       "evidence": {
@@ -18390,7 +18629,7 @@
       },
       "makingOf": null,
       "likes": 2,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/awais_builds/status/2104743474549694736",
       "evidence": {
@@ -18479,7 +18718,7 @@
         ]
       },
       "likes": 2,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/agentcelldotdev/status/2104893456028160336",
       "evidence": {
@@ -18564,7 +18803,7 @@
         ]
       },
       "likes": 2,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-05",
       "sourceUrl": "https://x.com/ToolBraidComp/status/2096348348773028115",
       "evidence": {
@@ -18830,7 +19069,7 @@
         ]
       },
       "likes": 0,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-30",
       "sourceUrl": "https://x.com/longmaba/status/2105154719241187809",
       "evidence": {
@@ -18943,7 +19182,7 @@
         ]
       },
       "likes": 0,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-10-06",
       "sourceUrl": "https://x.com/Billpwchan/status/2107461457936093325",
       "evidence": {
@@ -19029,7 +19268,7 @@
         ]
       },
       "likes": 0,
-      "likesRead": "2026-11-30",
+      "likesRead": "2026-12-07",
       "posted": "2026-09-29",
       "sourceUrl": "https://x.com/jlager/status/2104748429192884380",
       "evidence": {
@@ -30060,8 +30299,8 @@
           "gcvm55qzn",
           "giswxhrh4",
           "gy7oawf0w",
-          "gserfbtbt",
           "g19fvejgd",
+          "gserfbtbt",
           "gvwa4zwg2",
           "gxshani2z",
           "g9n2oq4z1",
@@ -30091,9 +30330,11 @@
           "gvs8zscp4",
           "g90ty75sw",
           "g8yrk1kwa",
+          "g5rh4w236",
           "gqojoxunu",
           "g9l4okhki",
           "gzn1npz2s",
+          "gb5j9de7w",
           "g949awofn",
           "gzigii21e",
           "gassta9mp",
@@ -30254,8 +30495,8 @@
         "gameIds": [
           "g9q2ghtjb",
           "gfq2hy38b",
-          "gvvjmsrcs",
           "gjy8bcasd",
+          "gvvjmsrcs",
           "gxdqxzgb2",
           "gtwxlwdgm",
           "g440sxnsq",
@@ -30286,36 +30527,17 @@
       "g99ww49gc"
     ],
     "latestIssue": {
-      "number": 6,
-      "weekStart": "2026-11-30",
+      "number": 7,
+      "weekStart": "2026-12-07",
       "published": null,
-      "gameOfTheWeekId": "gla7rlk3e",
+      "gameOfTheWeekId": "g5rh4w236",
       "topIds": [
-        "gla7rlk3e",
-        "g40ido65r",
-        "g4y3l2qcs",
-        "gxdqxzgb2",
-        "gjwkd0z0o"
+        "g5rh4w236",
+        "gb5j9de7w"
       ],
       "newIds": [
-        "gla7rlk3e",
-        "g40ido65r",
-        "g4y3l2qcs",
-        "gxdqxzgb2",
-        "gjwkd0z0o",
-        "g440sxnsq",
-        "giswxhrh4",
-        "gnfted216",
-        "gxqo9j6y7",
-        "gzigii21e",
-        "gdisbhrqr",
-        "gv40g9tlc",
-        "gmki1zbgc",
-        "gu56dvo0a",
-        "gv6dlddyg",
-        "gw33e3my0",
-        "g1jukhbs7",
-        "gqyecl5ia"
+        "g5rh4w236",
+        "gb5j9de7w"
       ]
     }
   }

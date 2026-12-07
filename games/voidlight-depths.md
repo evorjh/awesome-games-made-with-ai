@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or the arrow keys take over from autopilot. Space strikes, Shift dashes, and E uses a medkit.
-- **Likes on the original post:** 1,172, counted 2026-12-05
+- **Likes on the original post:** 1,172, counted 2026-12-07
 
 Take over from autopilot to guide a knight through a derelict space dungeon in search of a command key.
 

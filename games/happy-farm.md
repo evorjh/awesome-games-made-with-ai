@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Mouse
-- **Likes on the original post:** 1,138, counted 2026-11-30
+- **Likes on the original post:** 1,140, counted 2026-12-07
 
 A cozy farm that teaches a language as you play: grow crops, fill orders and chat with villagers in the language you&#39;re learning.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Arrow keys to drive, Space to brake, R to restart the lap; touch buttons on phones
-- **Likes on the original post:** 704, counted 2026-11-30
+- **Likes on the original post:** 703, counted 2026-12-07
 
 A top-down racer on real-world circuits, where you chase lap records in time trials or race others in rooms you share by code.
 

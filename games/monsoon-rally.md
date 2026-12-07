@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrows to drive, Space for handbrake, C to change camera, N for night, T to reset on the road
-- **Likes on the original post:** 106, counted 2026-12-05
+- **Likes on the original post:** 108, counted 2026-12-07
 
 Race a fictional 1990s hatchback against the clock on a rain-soaked gravel stage through a hillside tea estate.
 

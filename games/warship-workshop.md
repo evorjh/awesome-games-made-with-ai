@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drag parts onto the hull, choose a tactic and click Fight.
-- **Likes on the original post:** 15, counted 2026-12-05
+- **Likes on the original post:** 14, counted 2026-12-07
 
 Fit a spaceship together on a grid, then watch it duel a rival for a place on the ladder.
 
