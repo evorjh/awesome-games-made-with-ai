@@ -27,14 +27,14 @@
       "maker": "Anthropic"
     },
     {
-      "id": "minimax",
-      "name": "MiniMax",
-      "maker": "MiniMax"
-    },
-    {
       "id": "gpt",
       "name": "GPT and Codex",
       "maker": "OpenAI"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "maker": "MiniMax"
     },
     {
       "id": "gemini",
@@ -1087,6 +1087,62 @@
       "kind": "app",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "gpt-image",
+      "name": "GPT Image",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "kling",
+      "name": "Kling",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "flux-2-klein",
+      "name": "FLUX.2 [klein] 4B",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "hunyuan3d-2mini",
+      "name": "Hunyuan3D-2mini",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "lyria-3",
+      "name": "Lyria 3",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "ace-step-1-5",
+      "name": "ACE-Step 1.5",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "gemini-tts",
+      "name": "Gemini text-to-speech",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "qwen3-tts",
+      "name": "Qwen3-TTS",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1536,14 +1592,21 @@
       "number": 7,
       "week_start": "2026-12-07",
       "published": null,
-      "game_of_the_week": "g5rh4w236",
+      "game_of_the_week": "gjwgs22tu",
       "top": [
+        "gjwgs22tu",
         "g5rh4w236",
-        "gb5j9de7w"
+        "gb5j9de7w",
+        "gffbkh3ro",
+        "geu4jz0j0"
       ],
       "new": [
+        "gjwgs22tu",
         "g5rh4w236",
-        "gb5j9de7w"
+        "gb5j9de7w",
+        "gffbkh3ro",
+        "geu4jz0j0",
+        "grmobi0ar"
       ]
     }
   ],
@@ -12617,6 +12680,102 @@
       "pageUrl": "https://amusehall.com/games/great-taxi-assignment/"
     },
     {
+      "id": "gjwgs22tu",
+      "slug": "kindle",
+      "aliases": [],
+      "title": "Kindle",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "creators": [
+        {
+          "handle": "chirovisuals",
+          "name": "Chiro Visuals",
+          "url": "https://x.com/chirovisuals"
+        }
+      ],
+      "primaryHandle": "chirovisuals",
+      "credits": [
+        {
+          "label": "MiniMax M4",
+          "modelId": "minimax-m4",
+          "familyId": "minimax",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "minimax",
+      "familyIds": [
+        "minimax"
+      ],
+      "modelIds": [
+        "minimax-m4"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD or hold the mouse. Hold Space to spray water, Shift to dash and C to tiptoe.",
+      "brandIp": false,
+      "description": "Carry foxes to safety as a water spirit and use river water to hold back a spreading forest fire.",
+      "notes": "Fern Hollow starts a countdown as soon as you enter. Approach foxes to pick them up, then bring them to the glade. Slow down if you’re carrying several, and wade into the river to refill your water.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Chiro Visuals credits MiniMax M4 for the Three.js scene, game mechanics and polish. The creator used detailed prompts with image references.",
+        "tips": [
+          "Give the model image references and ask it to keep iterating."
+        ],
+        "sources": [
+          "https://x.com/chirovisuals/status/2129908793073172548",
+          "https://x.com/chirovisuals/status/2129955098822373841",
+          "https://x.com/chirovisuals/status/2130282754478846230"
+        ]
+      },
+      "likes": 178,
+      "likesRead": "2026-12-09",
+      "posted": "2026-12-07",
+      "sourceUrl": "https://x.com/chirovisuals/status/2129908793073172548",
+      "evidence": {
+        "url": "https://x.com/chirovisuals/status/2129908793073172548",
+        "quote": "I built this browser game with MiniMax M4"
+      },
+      "playUrl": "https://kindle.chirostudio.xyz/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kindle/still.webp?v=a6eb821c0c",
+        "preview": "https://media.amusehall.com/kindle/preview.webp?v=6468348ce3",
+        "clip": "https://media.amusehall.com/kindle/clip.mp4?v=f1ca5fce7b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kindle/"
+    },
+    {
       "id": "gle9npeju",
       "slug": "hexplorers",
       "aliases": [],
@@ -15927,7 +16086,7 @@
         ]
       },
       "likes": 31,
-      "likesRead": "2026-12-07",
+      "likesRead": "2026-12-09",
       "posted": "2026-11-30",
       "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1y99lhx/fast_and_fable_drifting_game_in_half_a_megabyte/",
       "evidence": {
@@ -16296,7 +16455,7 @@
         ]
       },
       "likes": 22,
-      "likesRead": "2026-12-07",
+      "likesRead": "2026-12-09",
       "posted": "2026-12-03",
       "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybr2y1/i_built_a_3d_racing_game_with_claude_code_agents/",
       "evidence": {
@@ -18826,6 +18985,160 @@
       "pageUrl": "https://amusehall.com/games/lumina/"
     },
     {
+      "id": "gffbkh3ro",
+      "slug": "cursed-arsenal",
+      "aliases": [],
+      "title": "CURSED ARSENAL",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "creators": [
+        {
+          "handle": "GoodJunghee",
+          "url": "https://goodjunghee.itch.io/"
+        }
+      ],
+      "primaryHandle": "GoodJunghee",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "godot",
+          "name": "Godot",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "pixellab",
+          "name": "PixelLab",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "higgsfield",
+          "name": "Higgsfield",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "gpt-image",
+          "name": "GPT Image",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "kling",
+          "name": "Kling",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "rpg",
+          "name": "RPG"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD or the arrow keys. Press Space to dash and Q to switch aim modes. Use the number keys to pick a card.",
+      "brandIp": false,
+      "description": "Feed a cursed sword by cutting through skeletons and combine curse cards to evolve your weapon before Hunger runs out.",
+      "notes": "Your weapon attacks automatically, so movement is how you steer the fight. Cuts restore Hunger, and avoiding every enemy can end the run even if you stay clear of their attacks. The free browser demo covers ten chapters and lets you unlock a cursed axe.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "GoodJunghee handled design, balance, QA and art cleanup, and made the opening film with Kling. The itch.io listing credits Godot.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Claude Code and Codex wrote most of the code. GoodJunghee used Claude Code for combat, saves, card logic and balance passes, and Codex for build and data tooling.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/15"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "PixelLab made and refined sprites and animation frames. The creator scaled down and cleaned up art made with Higgsfield and GPT Image.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/15"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/15",
+          "https://goodjunghee.itch.io/cursed-arsenal"
+        ]
+      },
+      "likes": 1,
+      "likesRead": "2026-12-09",
+      "posted": "2026-12-07",
+      "sourceUrl": "https://www.reddit.com/r/playmygame/comments/1yf1oy8/cursed_arsenal_youre_the_hungry_cursed_weapon_not/",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/15",
+        "quote": "Claude Code and Codex wrote most of the code"
+      },
+      "playUrl": "https://goodjunghee.itch.io/cursed-arsenal",
+      "price": "free-demo",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/cursed-arsenal/still.webp?v=27bf748152",
+        "preview": "https://media.amusehall.com/cursed-arsenal/preview.webp?v=4562222c08",
+        "clip": "https://media.amusehall.com/cursed-arsenal/clip.mp4?v=2f3578b2a7",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/cursed-arsenal/"
+    },
+    {
       "id": "g2xpcv10q",
       "slug": "7-deadly-sins-test",
       "aliases": [],
@@ -19289,6 +19602,282 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "geu4jz0j0",
+      "slug": "grand-theft-tractor",
+      "aliases": [],
+      "title": "Grand Theft Tractor",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "creators": [
+        {
+          "handle": "HertzMC",
+          "url": "https://github.com/jaydenhertz"
+        }
+      ],
+      "primaryHandle": "HertzMC",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "fflate",
+          "name": "fflate",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "flux-2-klein",
+          "name": "FLUX.2 [klein] 4B",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "hunyuan3d-2mini",
+          "name": "Hunyuan3D-2mini",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "lyria-3",
+          "name": "Lyria 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "ace-step-1-5",
+          "name": "ACE-Step 1.5",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "gemini-tts",
+          "name": "Gemini text-to-speech",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "qwen3-tts",
+          "name": "Qwen3-TTS",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "open-world",
+          "name": "Open world"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move or drive with WASD or the arrow keys. Use E to interact or get into a vehicle, and M to open the map.",
+      "brandIp": false,
+      "description": "Take jobs and sell stolen rides to buy back your family’s farm in an open-world parody set in Gonzales, Texas.",
+      "notes": "Follow the yellow marker to Cousin Cletus to start. Deliver a ride to the chop shop for cash, then use your garage to work on vehicles. The creator offers an optional $1 Keep Playing pass.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "HertzMC used Claude Code for most of the code and Codex for a smaller part. The game runs in Three.js. HertzMC credits OpenStreetMap for the streets, river banks, Gonzales Dam, parks and land use.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "For many props, FLUX.2 [klein] 4B generated pictures and Hunyuan3D-2mini turned them into 3D shapes. HertzMC then ran scripts to simplify and color them.",
+            "sources": [
+              "https://redneck.hertzmc.com/NOTICE.txt"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Most radio tracks used Lyria 3, with newer ones made locally using ACE-Step 1.5. The talk and swap-shop stations used Gemini text-to-speech. The storm desk bulletin used Qwen3-TTS VoiceDesign.",
+            "sources": [
+              "https://redneck.hertzmc.com/NOTICE.txt"
+            ]
+          }
+        ],
+        "sources": [
+          "https://redneck.hertzmc.com/NOTICE.txt"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": null,
+      "sourceUrl": "https://redneck.hertzmc.com/NOTICE.txt",
+      "evidence": {
+        "url": "https://redneck.hertzmc.com/NOTICE.txt",
+        "quote": "Claude Code (Anthropic) wrote most of it and OpenAI Codex a small part."
+      },
+      "playUrl": "https://redneck.hertzmc.com/",
+      "price": "free-with-purchases",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/grand-theft-tractor/still.webp?v=40dbfaa1ed",
+        "preview": "https://media.amusehall.com/grand-theft-tractor/preview.webp?v=fed4b618fb",
+        "clip": "https://media.amusehall.com/grand-theft-tractor/clip.mp4?v=c190944a36",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/grand-theft-tractor/"
+    },
+    {
+      "id": "grmobi0ar",
+      "slug": "xialifornia",
+      "aliases": [],
+      "title": "XIALIFORNIA",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "creators": [
+        {
+          "handle": "6Yolo6",
+          "url": "https://github.com/6Yolo6"
+        }
+      ],
+      "primaryHandle": "6Yolo6",
+      "credits": [
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gemini"
+      ],
+      "modelIds": [
+        "claude-fable-5-2",
+        "gemini-4-neon"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "open-world",
+          "name": "Open world"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose 自由探索 to free roam. Use WASD to move or ride, E to mount or dismount, and M for the map.",
+      "brandIp": false,
+      "description": "Ride along Xiamen’s waterfront or explore the city by ferry, subway and aircraft in this 3D city sim.",
+      "notes": "Free roam starts you on an electric bike by the Siming waterfront. The map lets you jump to other parts of the city. The menus are in Chinese and also offer job and airport simulations.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "6Yolo6 credits Claude Fable 5.2 and Gemini 4 Neon. The game credits OpenStreetMap contributors for the roads and mapped buildings and labels its gray and white building blocks as procedurally generated.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/14",
+          "https://xialifornia.vercel.app/"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-07",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/14",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/14",
+        "quote": "claude fable5.2 with gemini-4-neon"
+      },
+      "playUrl": "https://xialifornia.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/xialifornia/still.webp?v=8dd1321940",
+        "preview": "https://media.amusehall.com/xialifornia/preview.webp?v=7d5c4a06cc",
+        "clip": "https://media.amusehall.com/xialifornia/clip.mp4?v=a7ae00cabe",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/xialifornia/"
     },
     {
       "id": "gw33e3my0",
@@ -30225,15 +30814,11 @@
   ],
   "sections": {
     "hot": {
-      "modelId": "gemini-4-neon",
+      "modelId": "minimax-m4",
       "gameIds": [
-        "gwzrs8xmg",
-        "gfq2hy38b",
-        "gjy8bcasd",
-        "gxdqxzgb2",
-        "g440sxnsq",
-        "gyf6is48g",
-        "g5sk362p6"
+        "g40ido65r",
+        "gjwgs22tu",
+        "gxqo9j6y7"
       ]
     },
     "families": [
@@ -30354,9 +30939,12 @@
           "g8tp4okfr",
           "guks7mvrv",
           "ghuag4909",
+          "gffbkh3ro",
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "geu4jz0j0",
+          "grmobi0ar",
           "gw33e3my0",
           "grywie0nb",
           "gdug4r9zk",
@@ -30491,6 +31079,14 @@
         ]
       },
       {
+        "familyId": "minimax",
+        "gameIds": [
+          "g40ido65r",
+          "gjwgs22tu",
+          "gxqo9j6y7"
+        ]
+      },
+      {
         "familyId": "gemini",
         "gameIds": [
           "g9q2ghtjb",
@@ -30514,14 +31110,12 @@
     "other": [
       "gxtq68mg8",
       "g477dj0wj",
-      "g40ido65r",
       "g8p6ybzyp",
       "gth5ddt8o",
       "guawsizlo",
       "gvosn1v6w",
       "g10dwuh0n",
       "g0egemz92",
-      "gxqo9j6y7",
       "gqyecl5ia",
       "g9pm0riru",
       "g99ww49gc"
@@ -30530,14 +31124,21 @@
       "number": 7,
       "weekStart": "2026-12-07",
       "published": null,
-      "gameOfTheWeekId": "g5rh4w236",
+      "gameOfTheWeekId": "gjwgs22tu",
       "topIds": [
+        "gjwgs22tu",
         "g5rh4w236",
-        "gb5j9de7w"
+        "gb5j9de7w",
+        "gffbkh3ro",
+        "geu4jz0j0"
       ],
       "newIds": [
+        "gjwgs22tu",
         "g5rh4w236",
-        "gb5j9de7w"
+        "gb5j9de7w",
+        "gffbkh3ro",
+        "geu4jz0j0",
+        "grmobi0ar"
       ]
     }
   }

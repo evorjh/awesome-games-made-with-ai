@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use arrows or WASD to drive. Space also brakes. T toggles the race engineer&#39;s radio.
-- **Likes on the original post:** 22, counted 2026-12-07
+- **Likes on the original post:** 22, counted 2026-12-09
 
 Race open-wheel cars against 19 computer-controlled rivals across a season of 3D circuits.
 

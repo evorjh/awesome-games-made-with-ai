@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Arrows or WASD to drive, Space to drift, Shift for nitro and C to change the camera.
-- **Likes on the original post:** 31, counted 2026-12-07
+- **Likes on the original post:** 31, counted 2026-12-09
 
 Drift through a 15-event arcade racing career with unlockable cars and upgrades.
 
