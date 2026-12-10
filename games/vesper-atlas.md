@@ -4,7 +4,7 @@
 
 <a href="https://amusehall.com/games/vesper-atlas/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/vesper-atlas/preview.webp?v=5a8f54e3fc" alt="Vesper Atlas — Air &amp; Sea by @gatoprd" width="100%"></a>
 
-- **Made with:** AI assistance (coding role unconfirmed)
+- **Made with:** AI assistance (tool not named)
 - **Creator’s AI disclosure:** [“The game was developed with AI assistance.”](https://itch.io/t/7569847/vesper-atlas-locate-a-missing-boat-from-the-air-using-two-radio-bearings)
 - **Creator:** [@gatoprd](https://gatoprd.itch.io/)
 - **Genre:** Flight, Simulation, Exploration

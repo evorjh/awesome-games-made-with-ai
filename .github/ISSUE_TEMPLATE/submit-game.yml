@@ -11,14 +11,15 @@ body:
     id: play-link
     attributes: { label: Play link, description: "Where it plays in a web browser, or where to buy it if it's paid." }
     validations: { required: true }
-  - type: input
+  - type: textarea
     id: creator-post
-    attributes: { label: The creator's post, description: The post where the creator says which AI made it. }
+    attributes:
+      label: Creator's AI disclosure
+      description: If you made it, tell us you used AI to develop the game. If you found it, link to a public statement where the creator names the AI or tool they used.
     validations: { required: true }
   - type: input
     id: ai
-    attributes: { label: Which AI and tool, placeholder: "Claude Opus 5.5 with Claude Code" }
-    validations: { required: true }
+    attributes: { label: AI model or tool (if known), placeholder: "Claude Code" }
   - type: input
     id: prompt
     attributes: { label: Prompt link (optional), description: "Where the creator shared the prompt, if they did." }
@@ -33,7 +34,7 @@ body:
     attributes:
       label: What gets in
       options:
-        - label: AI wrote most of the code.
+        - label: The creator says they used AI to develop the game.
           required: true
         - label: It plays in a web browser, free or paid.
           required: true

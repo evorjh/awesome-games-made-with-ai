@@ -6,18 +6,18 @@ Every game is checked against the rules below before it's added.
 
 A game is listed when all of these are true:
 
-- **AI wrote most of the code,** by the creator's own account, and the creator names the AI or the AI tool they used. A tool that belongs to one AI maker (Claude Code, Codex, Grok Build, Gemini CLI) credits that maker's AI. A tool that can run several makers' AIs, like Cursor, is credited as it is, and if the creator doesn't say which model, the entry says "model not named". Games where AI only made the art or music don't qualify.
+- **The creator says they used AI to develop the game.** A submission from the creator can provide that disclosure. When recommending someone else's game, link to the creator's public statement naming the AI or tool. We credit the AI or tool when the creator names it.
 - **It plays in a web browser now,** free or paid. Its entry says what it costs: free, free with in-game purchases, a free demo of a paid game, or paid. Video-only demos wait until something playable is out, and download-only games aren't listed yet.
 - **It runs on its own.** Mods and ports that need another company's game files are left out.
 - **It works:** it runs in desktop Chrome without game-breaking bugs.
 - **It's good:** its original post has at least 1,000 likes, or it's worth at least a couple of minutes of play.
-- **The creator is credited,** with a link to their original post.
+- **The creator is credited,** with a link to their post or website.
 
-Games that borrow a famous game's style are fine. Games that use another company's characters, names or brands are listed with a still image and a link, but are never featured.
+Games that borrow a famous game’s style or refer to a brand by name can receive gameplay previews. Games that use another company’s characters, logos, artwork or other branded assets are listed with a still image and a link and are excluded from featured spots.
 
 ## Submitting a game
 
-[Open a submission](../../issues/new?template=submit-game.yml) with the play link and the post where the creator says which AI made it. Your own games are welcome.
+[Open a submission](../../issues/new?template=submit-game.yml) with the play link and the creator's AI disclosure. If you made the game, tell us you used AI to develop it. You can name the model or tool if you want it credited.
 
 ## Asking for a change or removal
 
