@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD or hold the mouse. Hold Space to spray water, Shift to dash and C to tiptoe.
-- **Likes on the original post:** 178, counted 2026-12-09
+- **Likes on the original post:** 182, counted 2026-12-10
 
 Carry foxes to safety as a water spirit and use river water to hold back a spreading forest fire.
 

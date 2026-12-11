@@ -22,6 +22,11 @@
   },
   "families": [
     {
+      "id": "gemini",
+      "name": "Gemini",
+      "maker": "Google"
+    },
+    {
       "id": "claude",
       "name": "Claude",
       "maker": "Anthropic"
@@ -35,11 +40,6 @@
       "id": "minimax",
       "name": "MiniMax",
       "maker": "MiniMax"
-    },
-    {
-      "id": "gemini",
-      "name": "Gemini",
-      "maker": "Google"
     },
     {
       "id": "grok",
@@ -324,6 +324,15 @@
         "gpt 5"
       ],
       "firstSeen": "2025-08-08"
+    },
+    {
+      "id": "gemini-4-nano",
+      "name": "Gemini 4 Nano (creator-reported)",
+      "family": "gemini",
+      "released": null,
+      "major": false,
+      "aliases": [],
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "gemini-4-argon",
@@ -657,6 +666,13 @@
     {
       "id": "meshy",
       "name": "Meshy",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
       "kind": "app",
       "family": null,
       "referral_url": null
@@ -1592,15 +1608,17 @@
       "number": 7,
       "week_start": "2026-12-07",
       "published": null,
-      "game_of_the_week": "gjwgs22tu",
+      "game_of_the_week": "gmvjz9k28",
       "top": [
+        "gmvjz9k28",
+        "gwv5ahow8",
         "gjwgs22tu",
         "g5rh4w236",
-        "gb5j9de7w",
-        "gffbkh3ro",
-        "geu4jz0j0"
+        "gb5j9de7w"
       ],
       "new": [
+        "gmvjz9k28",
+        "gwv5ahow8",
         "gjwgs22tu",
         "g5rh4w236",
         "gb5j9de7w",
@@ -10762,6 +10780,93 @@
       "pageUrl": "https://amusehall.com/games/origami-storybook/"
     },
     {
+      "id": "gmvjz9k28",
+      "slug": "the-water-road",
+      "aliases": [],
+      "title": "the water road",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "creators": [
+        {
+          "handle": "buildwithsid",
+          "name": "siddharth",
+          "url": "https://x.com/buildwithsid"
+        }
+      ],
+      "primaryHandle": "buildwithsid",
+      "credits": [
+        {
+          "label": "MiniMax M4",
+          "modelId": "minimax-m4",
+          "familyId": "minimax",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "minimax",
+      "familyIds": [
+        "minimax"
+      ],
+      "modelIds": [
+        "minimax-m4"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "open-world",
+          "name": "Open world"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press any key to start. Use W to pedal, A or D to steer, Shift to sprint and Space to hop.",
+      "brandIp": false,
+      "description": "Pedal along a lakeside track beside a stone aqueduct and pick up seeds as you explore.",
+      "notes": "Follow the path beside the water or steer off into the grass. Pick up floating seeds along the way. The distance counter tracks how far you’ve ridden. The opening route takes you past trees and the arches of an aqueduct.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Siddharth used MiniMax M4 to make the bicycle game. The creator singled out the grass, architecture and lighting as parts of the game’s look they liked.",
+        "sources": [
+          "https://x.com/buildwithsid/status/2130680102354858048"
+        ]
+      },
+      "likes": 405,
+      "likesRead": "2026-12-10",
+      "posted": "2026-12-09",
+      "sourceUrl": "https://x.com/buildwithsid/status/2130680102354858048",
+      "evidence": {
+        "url": "https://x.com/buildwithsid/status/2130680102354858048",
+        "quote": "made this open world bicycle game with MiniMax M4"
+      },
+      "playUrl": "https://bike-road.apps.siddz.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/the-water-road/still.webp?v=dd17eb8c9d",
+        "preview": "https://media.amusehall.com/the-water-road/preview.webp?v=fcd32a7a1e",
+        "clip": "https://media.amusehall.com/the-water-road/clip.mp4?v=633cb7653e",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/the-water-road/"
+    },
+    {
       "id": "gy7oawf0w",
       "slug": "sublevel-07",
       "aliases": [],
@@ -11521,6 +11626,139 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/gilt-and-gutter/"
+    },
+    {
+      "id": "gwv5ahow8",
+      "slug": "kurohana",
+      "aliases": [],
+      "title": "KUROHANA 黒花",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "creators": [
+        {
+          "handle": "majidmanzarpour",
+          "name": "Majid Manzarpour",
+          "url": "https://x.com/majidmanzarpour"
+        }
+      ],
+      "primaryHandle": "majidmanzarpour",
+      "credits": [
+        {
+          "label": "Gemini 4 Nano (creator-reported)",
+          "modelId": "gemini-4-nano",
+          "familyId": "gemini",
+          "toolId": "antigravity"
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-4-nano"
+      ],
+      "tools": [
+        {
+          "id": "antigravity",
+          "name": "Google Antigravity",
+          "kind": "ai",
+          "family": "gemini",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "tripo",
+          "name": "Tripo",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to move, C to lock on, J to attack, U for a heavy strike and K to parry.",
+      "brandIp": false,
+      "description": "Practice sword moves on training posts, then fight one samurai or a group of three in a lantern-lit shrine.",
+      "notes": "Start at the practice posts to learn the difference between a combo and a heavy strike. Choose 1v1 Duel to test them against a single opponent. The controls also let you jump, dodge and parry.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Majid Manzarpour built KUROHANA as an interactive demo using his Three.js game-development agent skills. In his post, he credits Gemini 4 Nano in Google Antigravity for the code.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Manzarpour names Tripo 3.5 for the 3D models and Nano Banana 3 for the textures.",
+            "sources": [
+              "https://x.com/majidmanzarpour/status/2130851204565483679"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "He names ElevenLabs for the sound.",
+            "sources": [
+              "https://x.com/majidmanzarpour/status/2130851204565483679"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/majidmanzarpour/status/2130851204565483679",
+          "https://x.com/majidmanzarpour/status/2130864813576475122",
+          "https://github.com/majidmanzarpour/threejs-game-skills"
+        ]
+      },
+      "likes": 331,
+      "likesRead": "2026-12-10",
+      "posted": "2026-12-10",
+      "sourceUrl": "https://x.com/majidmanzarpour/status/2130851204565483679",
+      "evidence": {
+        "url": "https://x.com/majidmanzarpour/status/2130851204565483679",
+        "quote": "Gemini 4 Nano @antigravity code"
+      },
+      "playUrl": "https://kuro-hana.netlify.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kurohana/still.webp?v=ea29620c55",
+        "preview": "https://media.amusehall.com/kurohana/preview.webp?v=b7a35da0d5",
+        "clip": "https://media.amusehall.com/kurohana/clip.mp4?v=e7aeb371a3",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kurohana/"
     },
     {
       "id": "g9n2oq4z1",
@@ -12459,6 +12697,102 @@
       "pageUrl": "https://amusehall.com/games/mario-kart-ruby-tour/"
     },
     {
+      "id": "gjwgs22tu",
+      "slug": "kindle",
+      "aliases": [],
+      "title": "Kindle",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "creators": [
+        {
+          "handle": "chirovisuals",
+          "name": "Chiro Visuals",
+          "url": "https://x.com/chirovisuals"
+        }
+      ],
+      "primaryHandle": "chirovisuals",
+      "credits": [
+        {
+          "label": "MiniMax M4",
+          "modelId": "minimax-m4",
+          "familyId": "minimax",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "minimax",
+      "familyIds": [
+        "minimax"
+      ],
+      "modelIds": [
+        "minimax-m4"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD or hold the mouse. Hold Space to spray water, Shift to dash and C to tiptoe.",
+      "brandIp": false,
+      "description": "Carry foxes to safety as a water spirit and use river water to hold back a spreading forest fire.",
+      "notes": "Fern Hollow starts a countdown as soon as you enter. Approach foxes to pick them up, then bring them to the glade. Slow down if you’re carrying several, and wade into the river to refill your water.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Chiro Visuals credits MiniMax M4 for the Three.js scene, game mechanics and polish. The creator used detailed prompts with image references.",
+        "tips": [
+          "Give the model image references and ask it to keep iterating."
+        ],
+        "sources": [
+          "https://x.com/chirovisuals/status/2129908793073172548",
+          "https://x.com/chirovisuals/status/2129955098822373841",
+          "https://x.com/chirovisuals/status/2130282754478846230"
+        ]
+      },
+      "likes": 182,
+      "likesRead": "2026-12-10",
+      "posted": "2026-12-07",
+      "sourceUrl": "https://x.com/chirovisuals/status/2129908793073172548",
+      "evidence": {
+        "url": "https://x.com/chirovisuals/status/2129908793073172548",
+        "quote": "I built this browser game with MiniMax M4"
+      },
+      "playUrl": "https://kindle.chirostudio.xyz/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kindle/still.webp?v=a6eb821c0c",
+        "preview": "https://media.amusehall.com/kindle/preview.webp?v=6468348ce3",
+        "clip": "https://media.amusehall.com/kindle/clip.mp4?v=c3719cbfb3",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kindle/"
+    },
+    {
       "id": "gb5kg9kry",
       "slug": "last-train-to-the-sea",
       "aliases": [],
@@ -12678,102 +13012,6 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/great-taxi-assignment/"
-    },
-    {
-      "id": "gjwgs22tu",
-      "slug": "kindle",
-      "aliases": [],
-      "title": "Kindle",
-      "added": "2026-12-09",
-      "updated": "2026-12-09",
-      "creators": [
-        {
-          "handle": "chirovisuals",
-          "name": "Chiro Visuals",
-          "url": "https://x.com/chirovisuals"
-        }
-      ],
-      "primaryHandle": "chirovisuals",
-      "credits": [
-        {
-          "label": "MiniMax M4",
-          "modelId": "minimax-m4",
-          "familyId": "minimax",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "minimax",
-      "familyIds": [
-        "minimax"
-      ],
-      "modelIds": [
-        "minimax-m4"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "action",
-          "name": "Action"
-        },
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Move with WASD or hold the mouse. Hold Space to spray water, Shift to dash and C to tiptoe.",
-      "brandIp": false,
-      "description": "Carry foxes to safety as a water spirit and use river water to hold back a spreading forest fire.",
-      "notes": "Fern Hollow starts a countdown as soon as you enter. Approach foxes to pick them up, then bring them to the glade. Slow down if you’re carrying several, and wade into the river to refill your water.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Chiro Visuals credits MiniMax M4 for the Three.js scene, game mechanics and polish. The creator used detailed prompts with image references.",
-        "tips": [
-          "Give the model image references and ask it to keep iterating."
-        ],
-        "sources": [
-          "https://x.com/chirovisuals/status/2129908793073172548",
-          "https://x.com/chirovisuals/status/2129955098822373841",
-          "https://x.com/chirovisuals/status/2130282754478846230"
-        ]
-      },
-      "likes": 178,
-      "likesRead": "2026-12-09",
-      "posted": "2026-12-07",
-      "sourceUrl": "https://x.com/chirovisuals/status/2129908793073172548",
-      "evidence": {
-        "url": "https://x.com/chirovisuals/status/2129908793073172548",
-        "quote": "I built this browser game with MiniMax M4"
-      },
-      "playUrl": "https://kindle.chirostudio.xyz/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/kindle/still.webp?v=a6eb821c0c",
-        "preview": "https://media.amusehall.com/kindle/preview.webp?v=6468348ce3",
-        "clip": "https://media.amusehall.com/kindle/clip.mp4?v=c3719cbfb3",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/kindle/"
     },
     {
       "id": "gle9npeju",
@@ -30817,11 +31055,33 @@
       "modelId": "minimax-m4",
       "gameIds": [
         "g40ido65r",
+        "gmvjz9k28",
         "gjwgs22tu",
         "gxqo9j6y7"
       ]
     },
     "families": [
+      {
+        "familyId": "gemini",
+        "gameIds": [
+          "g9q2ghtjb",
+          "gfq2hy38b",
+          "gjy8bcasd",
+          "gvvjmsrcs",
+          "gxdqxzgb2",
+          "gtwxlwdgm",
+          "g440sxnsq",
+          "gah31vsol",
+          "gv4gl4zeb",
+          "gld22k702",
+          "gwv5ahow8",
+          "g7lsoeejk",
+          "gv4zk9va6",
+          "gyf6is48g",
+          "g5sk362p6",
+          "g4yrw77l6"
+        ]
+      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -31082,28 +31342,9 @@
         "familyId": "minimax",
         "gameIds": [
           "g40ido65r",
+          "gmvjz9k28",
           "gjwgs22tu",
           "gxqo9j6y7"
-        ]
-      },
-      {
-        "familyId": "gemini",
-        "gameIds": [
-          "g9q2ghtjb",
-          "gfq2hy38b",
-          "gjy8bcasd",
-          "gvvjmsrcs",
-          "gxdqxzgb2",
-          "gtwxlwdgm",
-          "g440sxnsq",
-          "gah31vsol",
-          "gv4gl4zeb",
-          "gld22k702",
-          "g7lsoeejk",
-          "gv4zk9va6",
-          "gyf6is48g",
-          "g5sk362p6",
-          "g4yrw77l6"
         ]
       }
     ],
@@ -31124,15 +31365,17 @@
       "number": 7,
       "weekStart": "2026-12-07",
       "published": null,
-      "gameOfTheWeekId": "gjwgs22tu",
+      "gameOfTheWeekId": "gmvjz9k28",
       "topIds": [
+        "gmvjz9k28",
+        "gwv5ahow8",
         "gjwgs22tu",
         "g5rh4w236",
-        "gb5j9de7w",
-        "gffbkh3ro",
-        "geu4jz0j0"
+        "gb5j9de7w"
       ],
       "newIds": [
+        "gmvjz9k28",
+        "gwv5ahow8",
         "gjwgs22tu",
         "g5rh4w236",
         "gb5j9de7w",
