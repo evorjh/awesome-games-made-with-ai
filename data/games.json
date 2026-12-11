@@ -14929,7 +14929,7 @@
         "clip": "https://media.amusehall.com/origami-world/clip.mp4?v=6c3e46f980",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -29607,7 +29607,7 @@
         "clip": "https://media.amusehall.com/rogue-memory/clip.mp4?v=93f86408dd",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
