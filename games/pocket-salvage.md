@@ -2,11 +2,11 @@
 
 **[▶ Play Pocket Salvage](https://amusehall.com/games/pocket-salvage/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/49)
 
-<a href="https://amusehall.com/games/pocket-salvage/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/pocket-salvage/preview.webp?v=e62d69c2b8" alt="Pocket Salvage by @RaresKeY" width="100%"></a>
+<a href="https://amusehall.com/games/pocket-salvage/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/pocket-salvage/preview.webp?v=e62d69c2b8" alt="Pocket Salvage by @RaresKeY and @dalejmooney" width="100%"></a>
 
 - **Made with:** Claude, Codex
 - **Where they name the AI:** [“Claude, Codex, Dale&#39;s custom https://bitwright.app/ for art”](https://github.com/lappemic/awesome-ai-built-games/issues/49)
-- **Creator:** [@RaresKeY](https://github.com/RaresKeY), [@dalejmooney](https://github.com/dalejmooney)
+- **Creators:** [@RaresKeY](https://github.com/RaresKeY), [@dalejmooney](https://github.com/dalejmooney)
 - **Genre:** Arcade, Puzzle
 - **Plays on:** Computer
 - **Price:** Free
@@ -31,4 +31,4 @@ This is part of the prompt; the creator didn't share all of it.
 
 [Where the creator shared it](https://github.com/RaresKeY/pocket-salvage/blob/main/prompts/source/pocket-salvage.md)
 
-<sub>The game and its prompt belong to @RaresKeY. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>
+<sub>The game and its prompt belong to @RaresKeY and @dalejmooney. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

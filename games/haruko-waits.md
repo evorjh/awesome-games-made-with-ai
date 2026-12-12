@@ -2,11 +2,11 @@
 
 **[▶ Play Haruko Waits](https://amusehall.com/games/haruko-waits/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/Waguri_Kaoruko8/status/2128031691650498838)
 
-<a href="https://amusehall.com/games/haruko-waits/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/haruko-waits/still.webp?v=7074390de8" alt="Haruko Waits by @Waguri_Kaoruko8" width="100%"></a>
+<a href="https://amusehall.com/games/haruko-waits/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/haruko-waits/still.webp?v=7074390de8" alt="Haruko Waits by @Waguri_Kaoruko8, @uiduqwer, @doldol22312 and @Kleymir_Art" width="100%"></a>
 
 - **Made with:** Sonnet Next (creator-reported), Gemini 4 Neon
 - **Where they name the AI:** [“One-shot with Sonnet Next:”](https://github.com/deqwreew-oss/haruko-waits#how-it-was-made)
-- **Creator:** [@Waguri\_Kaoruko8](https://x.com/Waguri_Kaoruko8), [@uiduqwer](https://t.me/uiduqwer), [@doldol22312](https://github.com/doldol22312), [@Kleymir\_Art](https://x.com/Kleymir_Art)
+- **Creators:** [@Waguri\_Kaoruko8](https://x.com/Waguri_Kaoruko8), [@uiduqwer](https://t.me/uiduqwer), [@doldol22312](https://github.com/doldol22312), [@Kleymir\_Art](https://x.com/Kleymir_Art)
 - **Genre:** Horror, Adventure
 - **Plays on:** Computer
 - **Price:** Free
@@ -342,4 +342,4 @@ Deliver a complete, visually captivating, logically airtight, Steam-ready Russia
 
 [Where the creator shared it](https://github.com/deqwreew-oss/haruko-waits/blob/main/prompt/MISIDEen_30k.md)
 
-<sub>The game and its prompt belong to @Waguri_Kaoruko8. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>
+<sub>The game and its prompt belong to @Waguri_Kaoruko8, @uiduqwer, @doldol22312 and @Kleymir_Art. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>
