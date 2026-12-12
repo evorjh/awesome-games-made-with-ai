@@ -5,14 +5,14 @@
     "media_base_url": "https://media.amusehall.com",
     "repo_url": "https://github.com/evorjh/awesome-games-made-with-ai",
     "contact_email": "hello@amusehall.com",
-    "mosaic": "mosaic.webp?v=ea979d15b1",
+    "mosaic": "mosaic.webp?v=ce2dd3c374",
     "mosaic_games": [
       "gqsly543o",
       "gq9bdgg2i",
       "gohxe896s",
       "gxtq68mg8",
-      "g7er41or1",
-      "g1bjx9y59"
+      "gvuh0gnk0",
+      "g7er41or1"
     ],
     "utm": {
       "source": "github",
@@ -21,11 +21,6 @@
     }
   },
   "families": [
-    {
-      "id": "gemini",
-      "name": "Gemini",
-      "maker": "Google"
-    },
     {
       "id": "claude",
       "name": "Claude",
@@ -37,6 +32,16 @@
       "maker": "OpenAI"
     },
     {
+      "id": "muse",
+      "name": "Muse",
+      "maker": "Meta"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "maker": "Google"
+    },
+    {
       "id": "minimax",
       "name": "MiniMax",
       "maker": "MiniMax"
@@ -45,11 +50,6 @@
       "id": "grok",
       "name": "Grok",
       "maker": "xAI"
-    },
-    {
-      "id": "muse",
-      "name": "Muse",
-      "maker": "Meta"
     },
     {
       "id": "deepseek",
@@ -68,6 +68,22 @@
     }
   ],
   "models": [
+    {
+      "id": "gpt-astra-6-3",
+      "name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "released": "2026-12-11",
+      "major": true,
+      "aliases": [
+        "astra6.3",
+        "astra 6.3",
+        "6.3 astra",
+        "gpt astra 6.3",
+        "gpt 6.3 astra",
+        "gpt-6.3-astra"
+      ],
+      "firstSeen": "2026-12-11"
+    },
     {
       "id": "minimax-m4",
       "name": "MiniMax M4",
@@ -229,6 +245,17 @@
         "claude sonnet 3.5"
       ],
       "firstSeen": "2026-09-23"
+    },
+    {
+      "id": "gpt-6",
+      "name": "GPT-6",
+      "family": "gpt",
+      "released": null,
+      "major": false,
+      "aliases": [
+        "gpt 6"
+      ],
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "gpt-astra-6-2",
@@ -1159,6 +1186,55 @@
       "kind": "app",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "kokoro-82m",
+      "name": "Kokoro-82M",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "cycles",
+      "name": "Cycles",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "maplibre-gl",
+      "name": "MapLibre GL",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "world-taste",
+      "name": "world-taste",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "sharp",
+      "name": "Sharp",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "ffprobe",
+      "name": "ffprobe",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "poly-haven",
+      "name": "Poly Haven",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1608,21 +1684,34 @@
       "number": 7,
       "week_start": "2026-12-07",
       "published": null,
-      "game_of_the_week": "gmvjz9k28",
+      "game_of_the_week": "gvuh0gnk0",
       "top": [
-        "gmvjz9k28",
-        "gwv5ahow8",
-        "gjwgs22tu",
-        "g5rh4w236",
-        "gb5j9de7w"
+        "gvuh0gnk0",
+        "g7dekgcfp",
+        "gkv8u8wr6",
+        "ghjfqajoj",
+        "g827sphzm"
       ],
       "new": [
+        "gvuh0gnk0",
+        "g7dekgcfp",
+        "gkv8u8wr6",
+        "ghjfqajoj",
+        "g827sphzm",
+        "goqwwtnrf",
         "gmvjz9k28",
         "gwv5ahow8",
+        "gp6l0k54q",
         "gjwgs22tu",
+        "g6w4n1ki2",
+        "g0650c218",
+        "gvhk21o9b",
+        "grt16d21c",
+        "g9lmjnrjj",
         "g5rh4w236",
         "gb5j9de7w",
         "gffbkh3ro",
+        "g1w1j1i1o",
         "geu4jz0j0",
         "grmobi0ar"
       ]
@@ -2283,6 +2372,91 @@
       "pageUrl": "https://amusehall.com/games/tibo-dog/"
     },
     {
+      "id": "gvuh0gnk0",
+      "slug": "slopwater",
+      "aliases": [],
+      "title": "Slopwater",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "theo",
+          "name": "Theo - t3.gg",
+          "url": "https://x.com/theo"
+        }
+      ],
+      "primaryHandle": "theo",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use W to move forward and steer with the mouse. Follow the glow of the next ring.",
+      "brandIp": false,
+      "description": "Pilot a tiny submarine through schools of glowing fish and bright rings on the ocean floor.",
+      "notes": "A huge creature passes overhead as your submarine approaches the reef. Follow the first ring down between the corals and watch for the next patch of light. Give the opening sequence a few seconds to bring the camera behind the sub.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Theo introduced Slopwater after testing GPT-6.3 Astra on an earlier game, Fishslop. The creator wanted something between Subnautica, Outer Wilds and Journey.",
+        "sources": [
+          "https://x.com/theo/status/2131472985521607127",
+          "https://x.com/theo/status/2131473050340393137",
+          "https://x.com/theo/status/2131473257660654022"
+        ]
+      },
+      "likes": 8351,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-11",
+      "sourceUrl": "https://x.com/theo/status/2131472985521607127",
+      "evidence": {
+        "url": "https://x.com/theo/status/2131472985521607127",
+        "quote": "Fishslop was too easy for GPT-6.3 Astra. So I went further."
+      },
+      "playUrl": "https://games.tslop.org/slopwater/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/slopwater/still.webp?v=86df1b2310",
+        "preview": "https://media.amusehall.com/slopwater/preview.webp?v=b1d2799106",
+        "clip": "https://media.amusehall.com/slopwater/clip.mp4?v=10c320b66d",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/slopwater/"
+    },
+    {
       "id": "g7er41or1",
       "slug": "doodle-district",
       "aliases": [],
@@ -2432,6 +2606,168 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/doodle-district/"
+    },
+    {
+      "id": "g7dekgcfp",
+      "slug": "black-rain-requiem",
+      "aliases": [],
+      "title": "Black Rain: Requiem",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "TokenGremlin",
+          "name": "Token Gremlin",
+          "url": "https://x.com/TokenGremlin"
+        }
+      ],
+      "primaryHandle": "TokenGremlin",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click Deploy to start. Use WASD to move and drag to look around.",
+      "brandIp": false,
+      "description": "Survive waves of infected in a city where the burning cars are easier to spot than the figures moving through the rain.",
+      "notes": "The first wave opens in a street between a hotel and a row of shuttered shops. Lightning briefly lights up the figures coming through the fog. A counter in the corner shows how many are left in the wave.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Token Gremlin used GPT-6.3 Astra in ChatGPT Work to build the game for a browser. The creator says the city and characters were made without outside assets.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator reports “50 minutes” for the build.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2131546330287784256"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The game runs in Three.js. Astra wrote Python scripts to generate the 3D shapes in Blender.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2131546330287784256"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator counts 80 original meshes and describes the fog and reflections in the rain.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2131546330287784256"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The infected move through code that animates a skeleton with 19 bones.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2131546330287784256"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator says the game generates the thunder as you play.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2131546330287784256"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "The creator reports using “2% of the $200 Pro plan quota”.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2131546330287784256"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/TokenGremlin/status/2131546330287784256",
+          "https://x.com/TokenGremlin/status/2131546394578014664",
+          "https://x.com/TokenGremlin/status/2131721285264683174"
+        ]
+      },
+      "likes": 7239,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/TokenGremlin/status/2131546330287784256",
+      "evidence": {
+        "url": "https://x.com/TokenGremlin/status/2131546330287784256",
+        "quote": "GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota."
+      },
+      "playUrl": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/black-rain-requiem/still.webp?v=ddd0f5a8e5",
+        "preview": "https://media.amusehall.com/black-rain-requiem/preview.webp?v=03cba4c50a",
+        "clip": "https://media.amusehall.com/black-rain-requiem/clip.mp4?v=fb74a4251f",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/black-rain-requiem/"
     },
     {
       "id": "g1bjx9y59",
@@ -4457,6 +4793,92 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/getting-there/"
+    },
+    {
+      "id": "gkv8u8wr6",
+      "slug": "koharu-village",
+      "aliases": [],
+      "title": "Koharu Village",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "paarangatrai",
+          "name": "Paarangat",
+          "url": "https://x.com/paarangatrai"
+        }
+      ],
+      "primaryHandle": "paarangatrai",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD, drag to turn the camera and press E when a nearby person or sign has a prompt.",
+      "brandIp": false,
+      "description": "Wander a Japanese village under pink blossoms, stop to chat and cross a red bridge toward the mountain.",
+      "notes": "Look for speech bubbles to find someone to talk to. You can rest by the river or ring the shrine bell. A notice board near the start advertises sponsorships.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://www.youtube.com/shorts/MSAOoi15Twk",
+        "text": "Create a 3D mini Japan countryside village game. Make it playable from a character."
+      },
+      "makingOf": {
+        "summary": "Paarangat asked GPT-6.3 Astra for a Japanese village the player could explore as a character. The creator says one prompt produced the first version and a second added villagers and a larger map.",
+        "sources": [
+          "https://x.com/paarangatrai/status/2131505196941680846",
+          "https://x.com/paarangatrai/status/2131740476562985093",
+          "https://x.com/paarangatrai/status/2131718341836603646",
+          "https://www.youtube.com/shorts/MSAOoi15Twk"
+        ]
+      },
+      "likes": 2650,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-11",
+      "sourceUrl": "https://x.com/paarangatrai/status/2131505196941680846",
+      "evidence": {
+        "url": "https://x.com/paarangatrai/status/2131505196941680846",
+        "quote": "gpt-6.3 astra one shotted this"
+      },
+      "playUrl": "https://playkoharu.online/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/koharu-village/still.webp?v=70e5425a34",
+        "preview": "https://media.amusehall.com/koharu-village/preview.webp?v=5355bba111",
+        "clip": "https://media.amusehall.com/koharu-village/clip.mp4?v=4f98458e3e",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/koharu-village/"
     },
     {
       "id": "g27qw9jqs",
@@ -6555,6 +6977,97 @@
       "pageUrl": "https://amusehall.com/games/vice-86/"
     },
     {
+      "id": "ghjfqajoj",
+      "slug": "metro-paris",
+      "aliases": [],
+      "title": "Métro Paris",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "Dimillian",
+          "name": "Thomas Ricouard",
+          "url": "https://x.com/Dimillian"
+        }
+      ],
+      "primaryHandle": "Dimillian",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Play now, then Ride as passenger or Drive train. Use the map to follow the route.",
+      "brandIp": false,
+      "description": "Ride the Paris Métro from inside a carriage or take the driver’s seat and follow the line from station to station.",
+      "notes": "Look at the platform sign before boarding to see where the train is heading. Passenger view puts you among the seats and handrails. The next stop and departure countdown stay on screen as you wait for the train to pull away.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/Dimillian/status/2131480914714931497",
+        "text": "I want a 1:1 simulation of the Paris Métro, playable in the browser. All 16 lines, the real tracks and stations, and the right trains for each line. Connect it to live traffic data. Give me a nice map and a HUD so I can follow traffic in real time, pick any train and hop on as a passenger or drive it myself.\n\nIt has to look really, really good. Photorealistic trains inside and out, stations and tunnels, with proper materials, textures and dynamic lighting.\n\nAnd it should sound like the Métro, too. I want to hear the doors close, the motors wind up, the wheels on the rails and the brakes as we pull into a station."
+      },
+      "makingOf": {
+        "summary": "Thomas Ricouard shared Métro Paris as an example of GPT-6.3 Astra working in persistent mode. The initial prompt asks for all 16 lines, the right trains for each line and a map following live traffic.",
+        "facts": [
+          {
+            "about": "sound",
+            "text": "Ricouard says Astra studied video and audio references. The prompt calls out the doors closing, the motors speeding up and the brakes as a train reaches a station.",
+            "sources": [
+              "https://x.com/Dimillian/status/2131480911921520688",
+              "https://x.com/Dimillian/status/2131480914714931497"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Dimillian/status/2131480908460957867",
+          "https://x.com/Dimillian/status/2131480911921520688",
+          "https://x.com/Dimillian/status/2131480914714931497"
+        ]
+      },
+      "likes": 1241,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-11",
+      "sourceUrl": "https://x.com/Dimillian/status/2131480908460957867",
+      "evidence": {
+        "url": "https://x.com/Dimillian/status/2131480908460957867",
+        "quote": "My favorite demo of the new GPT-6.3 Astra persistent mode is probably Paris Métro, an 1:1 simulation of the Paris Métro, with live data!"
+      },
+      "playUrl": "https://metro-paris-simulator.openai.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/metro-paris/still.webp?v=b914b7ea96",
+        "preview": "https://media.amusehall.com/metro-paris/preview.webp?v=851a027ef7",
+        "clip": "https://media.amusehall.com/metro-paris/clip.mp4?v=f570228fe9",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/metro-paris/"
+    },
+    {
       "id": "gb72dv8lx",
       "slug": "mist-locked-gate",
       "aliases": [],
@@ -7516,6 +8029,130 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/astral-war/"
+    },
+    {
+      "id": "g827sphzm",
+      "slug": "mossmere",
+      "aliases": [],
+      "title": "Mossmere",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "emollick",
+          "name": "Ethan Mollick",
+          "url": "https://x.com/emollick"
+        }
+      ],
+      "primaryHandle": "emollick",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Pick a location along the top, press I for interiors, Space to pause and M for sound. Keys 1 to 4 change the pace.",
+      "brandIp": false,
+      "description": "Follow a miniature fantasy town through its seasons, from a ship arriving in the harbor to supper in the local inn.",
+      "notes": "Speed up the days and watch the town light up at night. Open the harbor to see what a ship has brought in, then go inside the inn to follow individual residents. Much of the fun comes from watching their stories unfold while the town runs itself.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/emollick/status/2131560241426825364",
+        "text": "build a fantasy town simulator, it should look like a stunning precious diorama (use blender if you want), and be procedurally generated, with events occurring, town growing, people having relationships, hero parties showing up, wars, monsters, dramatic magic, unique people, nearby ruins, an economy, etc. the graphics should be stunning, you should put it all on netlify when done. i should have limited controls over the town (maybe just a couple things to influence). make it amazing. every character, every monster, every building, every moment should all be amazing\n\nthis is too cartoony, i wanted it to look like a real diorama. everything should be procedurally generated. the terrain should obviously change as the city grows as monsters attack, etc  it should be a full living world. each building should look unique. i want to be able to see the economics, relationships, etc also. and of course the fantasy elements. people should have relationships to that, maybe some use magic, maybe they have hatred or love for certain monsters, think about how emergent stories happen.  monster species should be also procedural, as are named members of that species. they should have their own behaviors\n\ndo seasons change? trees mature? does the environment change as monsters move in? pollution? rivers are dammed? you need to build this out much more. even more beautiful, even more of a simulation\n\nmuch more elaborate and beautiful\n\ni love the idea of having a menu of interesting moments, keep make everything better\n\nkeep iterating and improving it, and also make things even better\n\nmore improvements please\n\nis there even more you can do to make it more amazing and interesting"
+      },
+      "makingOf": {
+        "summary": "Ethan Mollick asked GPT-6.3 Astra for a miniature town that could grow on its own. After the first result looked too much like a cartoon, Mollick asked for a more realistic model and ways to see the economy and relationships.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The browser version draws the town in Three.js with WebGL 2.",
+            "sources": [
+              "https://github.com/emollick/mossmere"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Mollick steered the model away from image generators. The interiors and flying whales were made in code.",
+            "sources": [
+              "https://x.com/emollick/status/2131476060667801840"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The prompts ask how the people relate to each other and to the fantasy creatures around them.",
+            "sources": [
+              "https://x.com/emollick/status/2131560241426825364"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/emollick/status/2131471744556802165",
+          "https://x.com/emollick/status/2131476060667801840",
+          "https://x.com/emollick/status/2131560241426825364",
+          "https://github.com/emollick/mossmere"
+        ]
+      },
+      "likes": 947,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-11",
+      "sourceUrl": "https://x.com/emollick/status/2131471744556802165",
+      "evidence": {
+        "url": "https://x.com/emollick/status/2131471744556802165",
+        "quote": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant."
+      },
+      "playUrl": "https://mossmere.netlify.app/",
+      "price": "free",
+      "codeUrl": "https://github.com/emollick/mossmere",
+      "media": {
+        "still": "https://media.amusehall.com/mossmere/still.webp?v=c1178f7136",
+        "preview": "https://media.amusehall.com/mossmere/preview.webp?v=c20ae5501f",
+        "clip": "https://media.amusehall.com/mossmere/clip.mp4?v=2d8a6f561a",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/mossmere/"
     },
     {
       "id": "g0iluqdib",
@@ -9450,6 +10087,100 @@
       "pageUrl": "https://amusehall.com/games/siege-wing/"
     },
     {
+      "id": "goqwwtnrf",
+      "slug": "sudestada",
+      "aliases": [],
+      "title": "Sudestada",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "maxifirtman",
+          "name": "Maximiliano Firtman",
+          "url": "https://x.com/maxifirtman"
+        }
+      ],
+      "primaryHandle": "maxifirtman",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Select Start Campaign. Move with WASD and use the mouse to look around.",
+      "brandIp": false,
+      "description": "Climb onto the rooftops of Buenos Aires to restore an emergency network as a swarm of drones closes in.",
+      "notes": "The first mission opens above Avenida 9 de Julio with the Obelisk on the skyline. Drones rise above the roofline as the storm gathers over the city. A wave counter tracks the current part of the mission.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/maxifirtman/status/2131556582773362758",
+        "text": "Make an FPS game based in Buenos Aires, everything should be ultra realistic. Then make a trailer in MP4"
+      },
+      "makingOf": {
+        "summary": "Maximiliano Firtman asked GPT-6.3 Astra for a first-person game set in Buenos Aires. The same request also asked the model to make a trailer.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Firtman reports “1 hora y 12 minutos” for the game and its 4K trailer together.",
+            "sources": [
+              "https://x.com/maxifirtman/status/2131550554119655506"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/maxifirtman/status/2131550554119655506",
+          "https://x.com/maxifirtman/status/2131550557215027407",
+          "https://x.com/maxifirtman/status/2131556582773362758"
+        ]
+      },
+      "likes": 574,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/maxifirtman/status/2131550554119655506",
+      "evidence": {
+        "url": "https://x.com/maxifirtman/status/2131550554119655506",
+        "quote": "🔥 GPT-6.3 ASTRA ES EXCELENTE"
+      },
+      "playUrl": "https://sudestada.firt.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/sudestada/still.webp?v=19b8fab358",
+        "preview": "https://media.amusehall.com/sudestada/preview.webp?v=5057171e42",
+        "clip": "https://media.amusehall.com/sudestada/clip.mp4?v=7bca8c791c",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/sudestada/"
+    },
+    {
       "id": "gxdqxzgb2",
       "slug": "frog-ferry",
       "aliases": [],
@@ -10843,8 +11574,8 @@
           "https://x.com/buildwithsid/status/2130680102354858048"
         ]
       },
-      "likes": 405,
-      "likesRead": "2026-12-10",
+      "likes": 407,
+      "likesRead": "2026-12-12",
       "posted": "2026-12-09",
       "sourceUrl": "https://x.com/buildwithsid/status/2130680102354858048",
       "evidence": {
@@ -10972,6 +11703,139 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/sublevel-07/"
+    },
+    {
+      "id": "gwv5ahow8",
+      "slug": "kurohana",
+      "aliases": [],
+      "title": "KUROHANA 黒花",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "creators": [
+        {
+          "handle": "majidmanzarpour",
+          "name": "Majid Manzarpour",
+          "url": "https://x.com/majidmanzarpour"
+        }
+      ],
+      "primaryHandle": "majidmanzarpour",
+      "credits": [
+        {
+          "label": "Gemini 4 Nano (creator-reported)",
+          "modelId": "gemini-4-nano",
+          "familyId": "gemini",
+          "toolId": "antigravity"
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-4-nano"
+      ],
+      "tools": [
+        {
+          "id": "antigravity",
+          "name": "Google Antigravity",
+          "kind": "ai",
+          "family": "gemini",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "tripo",
+          "name": "Tripo",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to move, C to lock on, J to attack, U for a heavy strike and K to parry.",
+      "brandIp": false,
+      "description": "Practice sword moves on training posts, then fight one samurai or a group of three in a lantern-lit shrine.",
+      "notes": "Start at the practice posts to learn the difference between a combo and a heavy strike. Choose 1v1 Duel to test them against a single opponent. The controls also let you jump, dodge and parry.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Majid Manzarpour built KUROHANA as an interactive demo using his Three.js game-development agent skills. In his post, he credits Gemini 4 Nano in Google Antigravity for the code.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Manzarpour names Tripo 3.5 for the 3D models and Nano Banana 3 for the textures.",
+            "sources": [
+              "https://x.com/majidmanzarpour/status/2130851204565483679"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "He names ElevenLabs for the sound.",
+            "sources": [
+              "https://x.com/majidmanzarpour/status/2130851204565483679"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/majidmanzarpour/status/2130851204565483679",
+          "https://x.com/majidmanzarpour/status/2130864813576475122",
+          "https://github.com/majidmanzarpour/threejs-game-skills"
+        ]
+      },
+      "likes": 393,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-10",
+      "sourceUrl": "https://x.com/majidmanzarpour/status/2130851204565483679",
+      "evidence": {
+        "url": "https://x.com/majidmanzarpour/status/2130851204565483679",
+        "quote": "Gemini 4 Nano @antigravity code"
+      },
+      "playUrl": "https://kuro-hana.netlify.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kurohana/still.webp?v=ea29620c55",
+        "preview": "https://media.amusehall.com/kurohana/preview.webp?v=b7a35da0d5",
+        "clip": "https://media.amusehall.com/kurohana/clip.mp4?v=e7aeb371a3",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kurohana/"
     },
     {
       "id": "gnqa68iap",
@@ -11162,6 +12026,113 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/kart-royale/"
+    },
+    {
+      "id": "gp6l0k54q",
+      "slug": "japan-municipalities",
+      "aliases": [],
+      "title": "全国市町村征服ゲーム",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "PRRDcqZDGb93218",
+          "name": "地理系になれた一般の高専生",
+          "url": "https://x.com/PRRDcqZDGb93218"
+        }
+      ],
+      "primaryHandle": "PRRDcqZDGb93218",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Muse",
+          "modelId": null,
+          "familyId": "muse",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "muse"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "maplibre-gl",
+          "name": "MapLibre GL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Select プレイモード, then choose a town on the map or use おまかせ for a random start. Confirm with この自治体で確定 and advance with 次のターン.",
+      "brandIp": false,
+      "description": "Choose one of 1,896 Japanese municipalities and manage local finances, alliances and expansion on a detailed map.",
+      "notes": "The interface is in Japanese. Close the introductory guide and return to play mode to select a starting town. Switch maps to compare local conditions and investment options. Neighboring towns can offer agreements as the turns advance. The creator recommends a computer because the phone interface has bugs.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator gave Claude and MUSE data from Japan’s national land information site and e-Stat. Road data determines the routes between towns. Separate land-use records describe the industrial land available in each municipality.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "The project notes explain how the game uses two kinds of public road data to plot routes between towns.",
+            "sources": [
+              "https://github.com/geography-japancities/japan-game-road-1896"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/PRRDcqZDGb93218/status/2131704825230610757",
+          "https://x.com/PRRDcqZDGb93218/status/2131706399004803233",
+          "https://github.com/geography-japancities/japan-game-road-1896"
+        ]
+      },
+      "likes": 361,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/PRRDcqZDGb93218/status/2131704825230610757",
+      "evidence": {
+        "url": "https://x.com/PRRDcqZDGb93218/status/2131704825230610757",
+        "quote": "ちなみに制作は国土数値情報サイトとe-statからのデータをAI(Claude・MUSE)に読み込ませてます。"
+      },
+      "playUrl": "https://geography-japancities.github.io/japan-game-road-1896/",
+      "price": "free",
+      "codeUrl": "https://github.com/geography-japancities/japan-game-road-1896",
+      "media": {
+        "still": "https://media.amusehall.com/japan-municipalities/still.webp?v=37b777d83e",
+        "preview": "https://media.amusehall.com/japan-municipalities/preview.webp?v=77793afde3",
+        "clip": "https://media.amusehall.com/japan-municipalities/clip.mp4?v=d8a81fc3f8",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/japan-municipalities/"
     },
     {
       "id": "gserfbtbt",
@@ -11626,139 +12597,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/gilt-and-gutter/"
-    },
-    {
-      "id": "gwv5ahow8",
-      "slug": "kurohana",
-      "aliases": [],
-      "title": "KUROHANA 黒花",
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "creators": [
-        {
-          "handle": "majidmanzarpour",
-          "name": "Majid Manzarpour",
-          "url": "https://x.com/majidmanzarpour"
-        }
-      ],
-      "primaryHandle": "majidmanzarpour",
-      "credits": [
-        {
-          "label": "Gemini 4 Nano (creator-reported)",
-          "modelId": "gemini-4-nano",
-          "familyId": "gemini",
-          "toolId": "antigravity"
-        }
-      ],
-      "primaryFamily": "gemini",
-      "familyIds": [
-        "gemini"
-      ],
-      "modelIds": [
-        "gemini-4-nano"
-      ],
-      "tools": [
-        {
-          "id": "antigravity",
-          "name": "Google Antigravity",
-          "kind": "ai",
-          "family": "gemini",
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "tripo",
-          "name": "Tripo",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "nano-banana-3",
-          "name": "Nano Banana 3",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "elevenlabs",
-          "name": "ElevenLabs",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Use WASD to move, C to lock on, J to attack, U for a heavy strike and K to parry.",
-      "brandIp": false,
-      "description": "Practice sword moves on training posts, then fight one samurai or a group of three in a lantern-lit shrine.",
-      "notes": "Start at the practice posts to learn the difference between a combo and a heavy strike. Choose 1v1 Duel to test them against a single opponent. The controls also let you jump, dodge and parry.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Majid Manzarpour built KUROHANA as an interactive demo using his Three.js game-development agent skills. In his post, he credits Gemini 4 Nano in Google Antigravity for the code.",
-        "facts": [
-          {
-            "about": "art",
-            "text": "Manzarpour names Tripo 3.5 for the 3D models and Nano Banana 3 for the textures.",
-            "sources": [
-              "https://x.com/majidmanzarpour/status/2130851204565483679"
-            ]
-          },
-          {
-            "about": "sound",
-            "text": "He names ElevenLabs for the sound.",
-            "sources": [
-              "https://x.com/majidmanzarpour/status/2130851204565483679"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/majidmanzarpour/status/2130851204565483679",
-          "https://x.com/majidmanzarpour/status/2130864813576475122",
-          "https://github.com/majidmanzarpour/threejs-game-skills"
-        ]
-      },
-      "likes": 331,
-      "likesRead": "2026-12-10",
-      "posted": "2026-12-10",
-      "sourceUrl": "https://x.com/majidmanzarpour/status/2130851204565483679",
-      "evidence": {
-        "url": "https://x.com/majidmanzarpour/status/2130851204565483679",
-        "quote": "Gemini 4 Nano @antigravity code"
-      },
-      "playUrl": "https://kuro-hana.netlify.app/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/kurohana/still.webp?v=ea29620c55",
-        "preview": "https://media.amusehall.com/kurohana/preview.webp?v=b7a35da0d5",
-        "clip": "https://media.amusehall.com/kurohana/clip.mp4?v=e7aeb371a3",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/kurohana/"
     },
     {
       "id": "g9n2oq4z1",
@@ -12769,8 +13607,8 @@
           "https://x.com/chirovisuals/status/2130282754478846230"
         ]
       },
-      "likes": 182,
-      "likesRead": "2026-12-10",
+      "likes": 183,
+      "likesRead": "2026-12-12",
       "posted": "2026-12-07",
       "sourceUrl": "https://x.com/chirovisuals/status/2129908793073172548",
       "evidence": {
@@ -12791,6 +13629,99 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/kindle/"
+    },
+    {
+      "id": "g6w4n1ki2",
+      "slug": "corvin-56",
+      "aliases": [],
+      "title": "Corvin ’56",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "bella_artur",
+          "name": "arthur",
+          "url": "https://x.com/bella_artur"
+        }
+      ],
+      "primaryHandle": "bella_artur",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Start Game, use WASD to move and drag to look around. The menu offers English and Hungarian.",
+      "brandIp": false,
+      "description": "Survive successive waves outside the Corvin cinema in a game set during the 1956 Hungarian Revolution.",
+      "notes": "You start in a Budapest street facing the lit cinema marquee. The approach is short, so the first wave reaches you quickly. The menu keeps a best wave and score and includes a history section.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Arthur asked GPT-6.3 Astra for a game about the Hungarian Revolution of 1956. The first version came from one prompt. Further prompts asked for access to the cinema and its roof.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Arthur puts the first version at “about an hour” and the one in the video at “about 1.5 hours from the start I think”.",
+            "sources": [
+              "https://x.com/bella_artur/status/2131758990283743450"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/bella_artur/status/2131719671632306414",
+          "https://x.com/bella_artur/status/2131758990283743450"
+        ]
+      },
+      "likes": 182,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/bella_artur/status/2131719671632306414",
+      "evidence": {
+        "url": "https://x.com/bella_artur/status/2131719671632306414",
+        "quote": "I asked 6.3 Astra to make a game about the 1956 Hungarian revolution and I think it turned out pretty great for a one shot!"
+      },
+      "playUrl": "https://1956.litbase.hu/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/corvin-56/still.webp?v=f3fdbe6428",
+        "preview": "https://media.amusehall.com/corvin-56/preview.webp?v=04fc1197df",
+        "clip": "https://media.amusehall.com/corvin-56/clip.mp4?v=bd9d65676d",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/corvin-56/"
     },
     {
       "id": "gb5kg9kry",
@@ -13607,6 +14538,214 @@
       "pageUrl": "https://amusehall.com/games/synth-patch-hero/"
     },
     {
+      "id": "g0650c218",
+      "slug": "jeep-pass",
+      "aliases": [],
+      "title": "Jeep Pass",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "prasenx",
+          "name": "Prasenjit",
+          "url": "https://x.com/prasenx"
+        }
+      ],
+      "primaryHandle": "prasenx",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "world-taste",
+          "name": "world-taste",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-js",
+          "name": "Node.js",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "sharp",
+          "name": "Sharp",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "ffmpeg",
+          "name": "FFmpeg",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "ffprobe",
+          "name": "ffprobe",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drive with WASD or the arrow keys. Press C to change the camera, R to restart and M to mute.",
+      "brandIp": false,
+      "description": "Tow a camper up a snowy Alpine road with five hairpin bends and a choice of two driving views.",
+      "notes": "Look past the trailer to judge the next bend, then press C for a view over the hood. The camper swings behind you as the road curves. Ease off before the tighter turns because the snow at the edges slows you down.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://github.com/StarKnightt/jeep-pass/blob/main/PROMPT.md",
+        "text": "# Jeep Pass — goal\n\nBuild a photoreal, drivable browser scene in three.js: an old off-road jeep towing a small camping trailer up a winding snowy mountain pass road at golden hour.\n\nEnd state (the goal is met only when ALL are true):\n- Runs from `npm run dev`, 60 fps on an RTX 4060 at 1080p, no console errors.\n- The jeep drives with WASD/arrows: real suspension bounce, wheels steer and spin, the trailer follows on a hitch and swings on turns. Chase camera, plus C to cycle to a hood cam.\n- The road climbs about 2 km of switchbacks between snow-covered peaks, pines, rock walls, guard rails, packed snow and tyre tracks on the road. Low sun, long shadows, warm light on peaks, cold blue shade.\n- Snow kicks up from the tyres, exhaust in the cold air, engine sound that follows the throttle.\n- A 60-75 s cinematic recording at 1080p60 in `media/` (frame 0 already a strong shot, no black start).\n\nMethod:\n1. Use the world-taste skill. Download real reference photos (mountain pass roads in snow, old jeeps, camping trailers, golden-hour alpine light) into `refs/` before building.\n2. After each major pass, take screenshots from 6 fixed viewpoints into `checks/round-N/`.\n3. Critic: a separate pass (a sub-agent if you can, otherwise a fresh review with no memory of the code) compares each screenshot against the reference photos and lists what reads fake, as MAJOR or minor. It does not edit code.\n4. Fix every MAJOR, then repeat. Stop when the critic finds 0 MAJOR issues or after 6 rounds, whichever comes first.\n5. Write README.md and PROMPT.md (this goal, verbatim). Commit with the repo's local git config. Do not push.\n\nWrite progress to PROGRESS.md after each round so the work can resume if the PC shuts down."
+      },
+      "makingOf": {
+        "summary": "Prasenjit used GPT-6.3 Astra and Three.js to build the drive. The creator’s world-taste instructions directed Astra to check the scene against 26 real photographs.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Prasenjit says the project took “44 minutes”.",
+            "sources": [
+              "https://x.com/prasenx/status/2131745326801498354"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The road surface determines how high each wheel sits. The trailer follows the direction of its axle while staying attached to the car.",
+            "sources": [
+              "https://github.com/StarKnightt/jeep-pass"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator credits Poly Haven for textures. The reference photos were for comparison, and the vehicles were built for the scene.",
+            "sources": [
+              "https://github.com/StarKnightt/jeep-pass"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The motor sound is synthesized. The creator says the game uses no recorded samples.",
+            "sources": [
+              "https://github.com/StarKnightt/jeep-pass"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Prasenjit says the run used the “entire 5 hour limit” on the “$20 chatgpt plan”.",
+            "sources": [
+              "https://x.com/prasenx/status/2131745326801498354"
+            ]
+          }
+        ],
+        "steps": [
+          "Gather reference photos of the road, vehicles and light before building.",
+          "Take screenshots from six fixed viewpoints after each major pass.",
+          "Compare the screenshots with the photos in a fresh review, using another agent if available. List problems by severity without editing the code.",
+          "Fix the major problems and repeat until none remain or six rounds are complete.",
+          "Save the instructions and project notes with the code."
+        ],
+        "sources": [
+          "https://x.com/prasenx/status/2131745326801498354",
+          "https://x.com/prasenx/status/2131746909400531096",
+          "https://github.com/StarKnightt/jeep-pass",
+          "https://github.com/StarKnightt/jeep-pass/blob/main/PROMPT.md"
+        ]
+      },
+      "likes": 147,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/prasenx/status/2131745326801498354",
+      "evidence": {
+        "url": "https://x.com/prasenx/status/2131745326801498354",
+        "quote": "gpt 6.3 astra built a drivable snowy mountain pass in three.js."
+      },
+      "playUrl": "https://starknightt.github.io/jeep-pass/",
+      "price": "free",
+      "codeUrl": "https://github.com/StarKnightt/jeep-pass",
+      "media": {
+        "still": "https://media.amusehall.com/jeep-pass/still.webp?v=db7e95bf46",
+        "preview": "https://media.amusehall.com/jeep-pass/preview.webp?v=85350f405e",
+        "clip": "https://media.amusehall.com/jeep-pass/clip.mp4?v=8d79a31e91",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/jeep-pass/"
+    },
+    {
       "id": "gvz6r7sy1",
       "slug": "turbo-tails",
       "aliases": [],
@@ -13989,6 +15128,181 @@
       "pageUrl": "https://amusehall.com/games/no-moat/"
     },
     {
+      "id": "gvhk21o9b",
+      "slug": "summit-valley",
+      "aliases": [],
+      "title": "Summit Valley",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "nateliason",
+          "name": "Nat Eliason",
+          "url": "https://x.com/nateliason"
+        }
+      ],
+      "primaryHandle": "nateliason",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Lifts or Runs on the bottom bar. Use the top controls to pause or speed up time and the side buttons to zoom.",
+      "brandIp": false,
+      "description": "Manage a ski resort, plan lifts and runs, and watch guests wind down the slopes on their way back to the village.",
+      "notes": "Watch how skiers move between the lifts and the village before spending your opening cash. The first goal pays a bonus once guests complete 25 runs. The finance panel lets you check what the resort brings in as the day goes on.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Nat Eliason asked GPT-6.3 Astra for a tycoon game and woke up to a ski resort. Eliason said in a reply that he had barely played it himself and had yet to tune it.",
+        "sources": [
+          "https://x.com/nateliason/status/2131740942574973122",
+          "https://x.com/nateliason/status/2131757606460895283"
+        ]
+      },
+      "likes": 125,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/nateliason/status/2131740942574973122",
+      "evidence": {
+        "url": "https://x.com/nateliason/status/2131740942574973122",
+        "quote": "I asked Astra 6.3 to make a tycoon game for me."
+      },
+      "playUrl": "https://summit-valley.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/summit-valley/still.webp?v=5c090ed459",
+        "preview": "https://media.amusehall.com/summit-valley/preview.webp?v=6fdcd4a025",
+        "clip": "https://media.amusehall.com/summit-valley/clip.mp4?v=46ce3feb89",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/summit-valley/"
+    },
+    {
+      "id": "grt16d21c",
+      "slug": "konbini",
+      "aliases": [],
+      "title": "Konbini",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "ann_nnng",
+          "name": "Ann Nguyen",
+          "url": "https://x.com/ann_nnng"
+        }
+      ],
+      "primaryHandle": "ann_nnng",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to move, E to enter the store or inspect a shelf and B to open the basket.",
+      "brandIp": true,
+      "description": "Step inside a seaside convenience store with a ¥2,000 budget, shelves full of snacks and a cat behind the counter.",
+      "notes": "Cross the road to the shop, then look for a meal, a drink or something sweet. Choose a shelf to see what it holds. Keep an eye on the basket and your budget as you browse.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ann Nguyen tried Blender with GPT-6.3 Astra for the first time on this scene. Nguyen credits the model with designing both the shop setting and the characters.",
+        "sources": [
+          "https://x.com/ann_nnng/status/2131697001763148184"
+        ]
+      },
+      "likes": 118,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/ann_nnng/status/2131697001763148184",
+      "evidence": {
+        "url": "https://x.com/ann_nnng/status/2131697001763148184",
+        "quote": "whoaaa, first time using blender with gpt 6.3 astra and lowkey it went crazy"
+      },
+      "playUrl": "https://www.bubbbly.com/games/konbini.html",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/konbini/still.webp?v=9820804659",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/konbini/"
+    },
+    {
       "id": "gdjlcx9uv",
       "slug": "harbourline",
       "aliases": [],
@@ -14202,6 +15516,99 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/monsoon-rally/"
+    },
+    {
+      "id": "g9lmjnrjj",
+      "slug": "kowloon-afterimage",
+      "aliases": [],
+      "title": "九龙夜摄 · Kowloon Afterimage",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "0xTanlang",
+          "name": "贪狼",
+          "url": "https://x.com/0xTanlang"
+        }
+      ],
+      "primaryHandle": "0xTanlang",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press Enter to start. Move with WASD, frame the faces with the mouse, click to take a picture and press R to change film.",
+      "brandIp": false,
+      "description": "Photograph the ghosts in a neon alley before they get too close. A single frame can catch more than one.",
+      "notes": "The signs and menus are in Chinese. Wait for several faces to line up before you take the shot. The film counter drops with every exposure, and the charms track how many close calls you have left.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "贪狼 credits GPT-6.3 Astra for the night photography game. The creator highlighted how small the result was, reporting a size of 604 KB.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator reports “18 分钟” for the build.",
+            "sources": [
+              "https://x.com/0xTanlang/status/2131690583085527332"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/0xTanlang/status/2131690583085527332",
+          "https://x.com/0xTanlang/status/2131690630426595758"
+        ]
+      },
+      "likes": 103,
+      "likesRead": "2026-12-12",
+      "posted": "2026-12-12",
+      "sourceUrl": "https://x.com/0xTanlang/status/2131690583085527332",
+      "evidence": {
+        "url": "https://x.com/0xTanlang/status/2131690583085527332",
+        "quote": "你敢信使用 6.3 Astra 仅仅耗时 18 分钟就能做出这样的游戏来 ？"
+      },
+      "playUrl": "https://kowloon-afterimage.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kowloon-afterimage/still.webp?v=57d97cc78c",
+        "preview": "https://media.amusehall.com/kowloon-afterimage/preview.webp?v=c9a01e8eea",
+        "clip": "https://media.amusehall.com/kowloon-afterimage/clip.mp4?v=49bb9cd025",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kowloon-afterimage/"
     },
     {
       "id": "gh79jcfs0",
@@ -19840,6 +21247,213 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "g1w1j1i1o",
+      "slug": "pusula-arena",
+      "aliases": [],
+      "title": "Pusula Arena",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "cxkki",
+          "url": "https://github.com/cxkki"
+        }
+      ],
+      "primaryHandle": "cxkki",
+      "credits": [
+        {
+          "label": "GPT-6",
+          "modelId": "gpt-6",
+          "familyId": "gpt",
+          "toolId": "codex"
+        },
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-6"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "cycles",
+          "name": "Cycles",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "kokoro-82m",
+          "name": "Kokoro-82M",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-js",
+          "name": "Node.js",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "ffmpeg",
+          "name": "FFmpeg",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Move with WASD, jump with Space and dash with Shift. Use Q, E and R for your captain’s moves. On touchscreens use the stick and ability buttons.",
+      "brandIp": false,
+      "description": "Pick one of 15 pirate captains to defend a harbor through six waves or challenge a friend on the same keyboard.",
+      "notes": "Press V to start a Harbor Raid or try your moves against a practice opponent. From the second wave, a gold marker shows which rival you’re facing. Wait for the group to close in before using Runa’s whirlwind. You recover some health between waves, but running out of time ends the raid.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "cxkki directed the game and tested how the fights felt. ChatGPT and Codex helped throughout development. The creator identifies GPT-6 in Codex for the release work and leaves the earlier model versions unspecified.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Several Codex agents worked on the rules, animation, visuals and tests. During play, programmed rules tell the opponents when to move and which rival to target.",
+            "sources": [
+              "https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The dock and flying dragon are Blender models. One cloud texture rendered in Cycles supplies the sky under three different lighting conditions.",
+            "sources": [
+              "https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "Each captain is built from Three.js shapes. Code moves the joints, and the volume of each cry drives the jaw.",
+            "sources": [
+              "https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "An early prototype used Kokoro-82M for speech. Version 1.4 replaced those lines with recordings, varying the pitch and timing by captain and adding effects with Web Audio.",
+            "sources": [
+              "https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md",
+              "https://github.com/cxkki/pusula-arena/blob/main/assets/performances/CREDITS.md"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/18",
+          "https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md",
+          "https://github.com/cxkki/pusula-arena/blob/main/assets/performances/CREDITS.md"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-12",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/18",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/18",
+        "quote": "I used Codex and ChatGPT throughout development, including the Three.js animation code, move timing and Blender scripts."
+      },
+      "playUrl": "https://cxkki.github.io/pusula-arena/",
+      "price": "free",
+      "codeUrl": "https://github.com/cxkki/pusula-arena",
+      "media": {
+        "still": "https://media.amusehall.com/pusula-arena/still.webp?v=37868fe013",
+        "preview": "https://media.amusehall.com/pusula-arena/preview.webp?v=5552b605ba",
+        "clip": "https://media.amusehall.com/pusula-arena/clip.mp4?v=d9c498de34",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/pusula-arena/"
     },
     {
       "id": "geu4jz0j0",
@@ -31052,36 +32666,20 @@
   ],
   "sections": {
     "hot": {
-      "modelId": "minimax-m4",
+      "modelId": "gpt-astra-6-3",
       "gameIds": [
-        "g40ido65r",
-        "gmvjz9k28",
-        "gjwgs22tu",
-        "gxqo9j6y7"
+        "gvuh0gnk0",
+        "g7dekgcfp",
+        "gkv8u8wr6",
+        "ghjfqajoj",
+        "g827sphzm",
+        "goqwwtnrf",
+        "g6w4n1ki2",
+        "g0650c218",
+        "gvhk21o9b"
       ]
     },
     "families": [
-      {
-        "familyId": "gemini",
-        "gameIds": [
-          "g9q2ghtjb",
-          "gfq2hy38b",
-          "gjy8bcasd",
-          "gvvjmsrcs",
-          "gxdqxzgb2",
-          "gtwxlwdgm",
-          "g440sxnsq",
-          "gah31vsol",
-          "gv4gl4zeb",
-          "gld22k702",
-          "gwv5ahow8",
-          "g7lsoeejk",
-          "gv4zk9va6",
-          "gyf6is48g",
-          "g5sk362p6",
-          "g4yrw77l6"
-        ]
-      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -31145,6 +32743,7 @@
           "giswxhrh4",
           "gy7oawf0w",
           "g19fvejgd",
+          "gp6l0k54q",
           "gserfbtbt",
           "gvwa4zwg2",
           "gxshani2z",
@@ -31292,22 +32891,33 @@
       {
         "familyId": "gpt",
         "gameIds": [
+          "gvuh0gnk0",
+          "g7dekgcfp",
           "g1bjx9y59",
           "ggfzbxt7z",
           "gbb6qnox9",
+          "gkv8u8wr6",
           "gfn5t9qc7",
           "gw6g09v6h",
+          "ghjfqajoj",
           "gjaguhz9t",
           "ghr9cl8oz",
+          "g827sphzm",
           "g5womn6ni",
           "g4slt3fal",
+          "goqwwtnrf",
           "gjwkd0z0o",
           "gnqa68iap",
           "goor334d3",
           "go44jd756",
+          "g6w4n1ki2",
           "go74usldh",
+          "g0650c218",
           "g0licbu6a",
           "g6av67v0c",
+          "gvhk21o9b",
+          "grt16d21c",
+          "g9lmjnrjj",
           "gmxiswqhb",
           "g3v8d1w6z",
           "gbqupfras",
@@ -31320,6 +32930,7 @@
           "g55tfp6uh",
           "g2xpcv10q",
           "galxnak4n",
+          "g1w1j1i1o",
           "g1jukhbs7",
           "gpwm0r0jp",
           "gqlllcp1l",
@@ -31336,6 +32947,27 @@
           "gdk176s3l",
           "g1oxzxukr",
           "g2r51p2c2"
+        ]
+      },
+      {
+        "familyId": "gemini",
+        "gameIds": [
+          "g9q2ghtjb",
+          "gfq2hy38b",
+          "gjy8bcasd",
+          "gvvjmsrcs",
+          "gxdqxzgb2",
+          "gtwxlwdgm",
+          "g440sxnsq",
+          "gah31vsol",
+          "gv4gl4zeb",
+          "gwv5ahow8",
+          "gld22k702",
+          "g7lsoeejk",
+          "gv4zk9va6",
+          "gyf6is48g",
+          "g5sk362p6",
+          "g4yrw77l6"
         ]
       },
       {
@@ -31365,21 +32997,34 @@
       "number": 7,
       "weekStart": "2026-12-07",
       "published": null,
-      "gameOfTheWeekId": "gmvjz9k28",
+      "gameOfTheWeekId": "gvuh0gnk0",
       "topIds": [
-        "gmvjz9k28",
-        "gwv5ahow8",
-        "gjwgs22tu",
-        "g5rh4w236",
-        "gb5j9de7w"
+        "gvuh0gnk0",
+        "g7dekgcfp",
+        "gkv8u8wr6",
+        "ghjfqajoj",
+        "g827sphzm"
       ],
       "newIds": [
+        "gvuh0gnk0",
+        "g7dekgcfp",
+        "gkv8u8wr6",
+        "ghjfqajoj",
+        "g827sphzm",
+        "goqwwtnrf",
         "gmvjz9k28",
         "gwv5ahow8",
+        "gp6l0k54q",
         "gjwgs22tu",
+        "g6w4n1ki2",
+        "g0650c218",
+        "gvhk21o9b",
+        "grt16d21c",
+        "g9lmjnrjj",
         "g5rh4w236",
         "gb5j9de7w",
         "gffbkh3ro",
+        "g1w1j1i1o",
         "geu4jz0j0",
         "grmobi0ar"
       ]
