@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Lifts or Runs on the bottom bar. Use the top controls to pause or speed up time and the side buttons to zoom.
-- **Likes on the original post:** 125, counted 2026-12-12
+- **Likes on the original post:** 204, counted 2026-12-13
 
 Manage a ski resort, plan lifts and runs, and watch guests wind down the slopes on their way back to the village.
 

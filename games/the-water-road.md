@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Press any key to start. Use W to pedal, A or D to steer, Shift to sprint and Space to hop.
-- **Likes on the original post:** 407, counted 2026-12-12
+- **Likes on the original post:** 406, counted 2026-12-13
 
 Pedal along a lakeside track beside a stone aqueduct and pick up seeds as you explore.
 

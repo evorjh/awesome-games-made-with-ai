@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD to move, E to enter the store or inspect a shelf and B to open the basket.
-- **Likes on the original post:** 118, counted 2026-12-12
+- **Likes on the original post:** 280, counted 2026-12-13
 
 Step inside a seaside convenience store with a ¥2,000 budget, shelves full of snacks and a cat behind the counter.
 

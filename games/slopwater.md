@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use W to move forward and steer with the mouse. Follow the glow of the next ring.
-- **Likes on the original post:** 8,351, counted 2026-12-12
+- **Likes on the original post:** 9,093, counted 2026-12-13
 
 Pilot a tiny submarine through schools of glowing fish and bright rings on the ocean floor.
 

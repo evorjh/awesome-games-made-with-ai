@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drive with WASD or the arrow keys. Press C to change the camera, R to restart and M to mute.
-- **Likes on the original post:** 147, counted 2026-12-12
+- **Likes on the original post:** 441, counted 2026-12-13
 
 Tow a camper up a snowy Alpine road with five hairpin bends and a choice of two driving views.
 
