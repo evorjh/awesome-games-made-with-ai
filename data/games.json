@@ -24768,11 +24768,13 @@
     },
     {
       "id": "g99ww49gc",
-      "slug": "ai-axis-allies",
-      "aliases": [],
-      "title": "AI Axis & Allies",
+      "slug": "ai-five-powers-1942",
+      "aliases": [
+        "ai-axis-allies"
+      ],
+      "title": "AI Five Powers: 1942",
       "added": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-13",
       "creators": [
         {
           "handle": "hayneian000",
@@ -24844,9 +24846,9 @@
         "url": "https://github.com/lappemic/awesome-ai-built-games/pull/140",
         "quote": "most of the code was written by \"buddy\", an AI coding agent built on Muse (Muse Spark)"
       },
-      "playUrl": "https://hayneian000.github.io/axis-allies-ai/",
+      "playUrl": "https://hayneian000.github.io/five-powers-ai/",
       "price": "free",
-      "codeUrl": "https://github.com/hayneian000/axis-allies-ai",
+      "codeUrl": "https://github.com/hayneian000/five-powers-ai",
       "media": {
         "still": "https://media.amusehall.com/ai-axis-allies/still.webp?v=9e4b6f5757",
         "preview": null,
@@ -24857,7 +24859,7 @@
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
-      "pageUrl": "https://amusehall.com/games/ai-axis-allies/"
+      "pageUrl": "https://amusehall.com/games/ai-five-powers-1942/"
     },
     {
       "id": "gxq8j3d43",
