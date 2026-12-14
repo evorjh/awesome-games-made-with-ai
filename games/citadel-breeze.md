@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or the arrows steer, Space boosts, C changes the camera, and H opens the mode menu.
-- **Likes on the original post:** 468, counted 2026-12-07
+- **Likes on the original post:** 466, counted 2026-12-14
 
 Ride across a sunlit meadow toward a white citadel, or switch to Pack Race to chase other cyclists.
 

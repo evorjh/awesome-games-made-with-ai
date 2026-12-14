@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Select プレイモード, then choose a town on the map or use おまかせ for a random start. Confirm with この自治体で確定 and advance with 次のターン.
-- **Likes on the original post:** 784, counted 2026-12-13
+- **Likes on the original post:** 808, counted 2026-12-14
 
 Choose one of 1,896 Japanese municipalities and manage local finances, alliances and expansion on a detailed map.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD and the mouse, hold Shift to sprint, tap Space twice to double jump, press C to slide and E to dash.
-- **Likes on the original post:** 131, counted 2026-12-13
+- **Likes on the original post:** 544, counted 2026-12-14
 
 Chain double jumps, slides and dashes across industrial rooftops on the way to a blue exit gate.
 

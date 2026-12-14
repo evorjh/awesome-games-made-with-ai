@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD, mouse, Space to jump or glide, Shift to sprint, 1-4 or Tab to pick a paint, F to interact
-- **Likes on the original post:** 4,628, counted 2026-12-07
+- **Likes on the original post:** 4,626, counted 2026-12-14
 
 Explore a grayed-out island with a giant paintbrush, using fire, ice, bounce and vine paints to fight, climb and clear trials.
 

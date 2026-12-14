@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Play now, then Ride as passenger or Drive train. Use the map to follow the route.
-- **Likes on the original post:** 1,435, counted 2026-12-13
+- **Likes on the original post:** 1,458, counted 2026-12-14
 
 Ride the Paris Métro from inside a carriage or take the driver’s seat and follow the line from station to station.
 

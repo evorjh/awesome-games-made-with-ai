@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, drag to look around, Shift to sprint and Space to dodge. Press J to attack, Q to cast and E to interact.
-- **Likes on the original post:** 5,598, counted 2026-12-13
+- **Likes on the original post:** 5,652, counted 2026-12-14
 
 Guide a knight through a flooded courtyard and light three blue flames to open the cathedral.
 

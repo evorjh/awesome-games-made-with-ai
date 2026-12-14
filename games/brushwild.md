@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or click to move, Space to evade, right-drag to turn the camera, and 1–4 to use assigned skills.
-- **Likes on the original post:** 2,705, counted 2026-12-07
+- **Likes on the original post:** 2,699, counted 2026-12-14
 
 Choose a class and set out from Hearthmere into a growing world drawn to look like pen and coloured pencil.
 

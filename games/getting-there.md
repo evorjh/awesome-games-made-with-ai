@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Arrow keys to walk, Shift to run, Space to interact
-- **Likes on the original post:** 2,685, counted 2026-12-07
+- **Likes on the original post:** 2,683, counted 2026-12-14
 
 Take the long way home with a kid and a dog named Moss, by foot, canoe, train and more across fourteen storybook chapters.
 

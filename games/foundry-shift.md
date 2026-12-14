@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD. As the Runner, press Q for a dash and E for a boost.
-- **Likes on the original post:** 165, counted 2026-12-13
+- **Likes on the original post:** 165, counted 2026-12-14
 
 Pick one of six robots, dash through a shipyard and bring the other team’s core home before they get yours.
 

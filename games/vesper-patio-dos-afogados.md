@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, turn with the arrow keys or drag, and press Space to dodge. Use J to attack, Q for fire and E to interact.
-- **Likes on the original post:** 162, counted 2026-12-13
+- **Likes on the original post:** 165, counted 2026-12-14
 
 Cross a flooded courtyard, find the sentinels marked on your compass and light three seals in this Portuguese fantasy game.
 

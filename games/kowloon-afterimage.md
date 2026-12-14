@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Press Enter to start. Move with WASD, frame the faces with the mouse, click to take a picture and press R to change film.
-- **Likes on the original post:** 241, counted 2026-12-13
+- **Likes on the original post:** 243, counted 2026-12-14
 
 Photograph the ghosts in a neon alley before they get too close. A single frame can catch more than one.
 

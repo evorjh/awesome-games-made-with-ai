@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD to move, C to lock on, J to attack, U for a heavy strike and K to parry.
-- **Likes on the original post:** 398, counted 2026-12-13
+- **Likes on the original post:** 401, counted 2026-12-14
 
 Practice sword moves on training posts, then fight one samurai or a group of three in a lantern-lit shrine.
 

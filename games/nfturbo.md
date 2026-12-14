@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrow keys, Space to drift, Enter or click to use an item, R to respawn
-- **Likes on the original post:** 1,596, counted 2026-12-07
+- **Likes on the original post:** 1,595, counted 2026-12-14
 
 A low-poly racer where you play as a guest and run three-lap races against up to five computer cars on three tracks.
 

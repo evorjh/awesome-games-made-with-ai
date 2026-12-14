@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use W and S for speed, A and D to turn, E and Q to climb and descend, F to land or take off and G for automatic flight.
-- **Likes on the original post:** 478, counted 2026-12-13
+- **Likes on the original post:** 1,124, counted 2026-12-14
 
 Pilot a winged robot above a sea of clouds, banking between mountain peaks and the towers of Emerald Gate.
 

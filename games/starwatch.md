@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Click a slot to build. Drag to pan, right-drag to rotate, and scroll to zoom.
-- **Likes on the original post:** 599, counted 2026-12-07
+- **Likes on the original post:** 601, counted 2026-12-14
 
 Build towers on a floating battlefield and protect your base with strikes, stasis and drop pods.
 

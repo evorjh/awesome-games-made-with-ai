@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drag back and release, hold and release, or click, depending on the game; arrow keys and Space work too
-- **Likes on the original post:** 2,231, counted 2026-12-07
+- **Likes on the original post:** 2,233, counted 2026-12-14
 
 Five tiny games in isometric pixel dioramas, from bocce against a bot to diving off an old bridge, a tennis tie-break and a minute on a skate ramp.
 

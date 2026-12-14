@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, mouse to aim and fire
-- **Likes on the original post:** 424, counted 2026-12-07
+- **Likes on the original post:** 427, counted 2026-12-14
 
 Hold off waves of alien creatures around a crashed ship while its rescue beacon charges in a first-person survival shooter.
 

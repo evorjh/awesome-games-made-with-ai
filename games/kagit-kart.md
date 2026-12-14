@@ -1,8 +1,8 @@
-# Kâğıt Kart
+# Pop-Up Racers
 
-**[▶ Play Kâğıt Kart](https://amusehall.com/games/kagit-kart/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/BurakErdemci/kagit-kart)
+**[▶ Play Pop-Up Racers](https://amusehall.com/games/kagit-kart/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/BurakErdemci/kagit-kart)
 
-<a href="https://amusehall.com/games/kagit-kart/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/kagit-kart/preview.webp?v=8ae1e72ad2" alt="Kâğıt Kart by @BurakErdemci" width="100%"></a>
+<a href="https://amusehall.com/games/kagit-kart/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/kagit-kart/preview.webp?v=8ae1e72ad2" alt="Pop-Up Racers by @BurakErdemci" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“gave Claude (Opus 5.5, in Claude Code) a single brief”](https://github.com/BurakErdemci/kagit-kart)

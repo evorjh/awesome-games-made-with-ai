@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Each game shows its own keys; Paper Moon Stairs uses the arrow keys to walk and Space to jump
-- **Likes on the original post:** 1,992, counted 2026-12-07
+- **Likes on the original post:** 2,015, counted 2026-12-14
 
 Thirty-one short WebGL games that Claude rebuilt from AI-generated gameplay videos, each with its own art, music and one simple idea.
 

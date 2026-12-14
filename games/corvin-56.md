@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Start Game, use WASD to move and drag to look around. The menu offers English and Hungarian.
-- **Likes on the original post:** 502, counted 2026-12-13
+- **Likes on the original post:** 557, counted 2026-12-14
 
 Survive successive waves outside the Corvin cinema in a game set during the 1956 Hungarian Revolution.
 

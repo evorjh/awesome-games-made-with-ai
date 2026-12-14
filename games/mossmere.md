@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Pick a location along the top, press I for interiors, Space to pause and M for sound. Keys 1 to 4 change the pace.
-- **Likes on the original post:** 1,006, counted 2026-12-13
+- **Likes on the original post:** 1,020, counted 2026-12-14
 
 Follow a miniature fantasy town through its seasons, from a ship arriving in the harbor to supper in the local inn.
 
