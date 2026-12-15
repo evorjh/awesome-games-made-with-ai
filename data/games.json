@@ -23198,6 +23198,78 @@
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
     },
     {
+      "id": "g0qomdoyv",
+      "slug": "bagrik-construction-simulator",
+      "aliases": [],
+      "title": "Bagřík – Construction Simulator",
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "creators": [
+        {
+          "handle": "libor-prokes",
+          "name": "Libor Prokeš",
+          "url": "https://autodoprava-prokes.cz/"
+        }
+      ],
+      "primaryHandle": "libor-prokes",
+      "credits": [
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use the arrow keys and Space together to move and dig in the excavation job.",
+      "brandIp": false,
+      "description": "Plan a utility trench, decide where the excavated soil goes, then take the controls and watch the job’s budget change.",
+      "notes": "Czech excavation operator Libor Prokeš based the game on his day job and built it with help from ChatGPT. Choose Excavation and Play manually to try the trench job.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": null,
+      "likesRead": null,
+      "posted": null,
+      "sourceUrl": "https://autodoprava-prokes.cz/objednavka",
+      "evidence": {
+        "url": null,
+        "quote": "ChatGPT helped me develop the game, inspired by my real-life work in excavation and construction."
+      },
+      "playUrl": "https://autodoprava-prokes.cz/objednavka?lang=en",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/bagrik-construction-simulator/creator-still.jpg?v=2e3a624db3",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/bagrik-construction-simulator/"
+    },
+    {
       "id": "gjt6j1gez",
       "slug": "firework-letters",
       "aliases": [],
@@ -35121,6 +35193,7 @@
           "g55tfp6uh",
           "g2xpcv10q",
           "galxnak4n",
+          "g0qomdoyv",
           "gjt6j1gez",
           "g6jpod628",
           "g1w1j1i1o",
