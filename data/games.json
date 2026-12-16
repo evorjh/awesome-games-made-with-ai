@@ -10427,7 +10427,7 @@
         "clip": "https://media.amusehall.com/island-adventure/clip.mp4?v=1b87a60ab3",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -17068,7 +17068,7 @@
         "clip": "https://media.amusehall.com/lost-cathedral/clip.mp4?v=0dd45fab95",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
