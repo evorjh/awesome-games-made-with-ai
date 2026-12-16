@@ -12171,7 +12171,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
@@ -14540,7 +14540,7 @@
         "clip": "https://media.amusehall.com/chongqing/clip.mp4?v=ebb02202f8",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -17068,7 +17068,7 @@
         "clip": "https://media.amusehall.com/lost-cathedral/clip.mp4?v=0dd45fab95",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -20296,7 +20296,7 @@
         "clip": "https://media.amusehall.com/warship-workshop/clip.mp4?v=6a07633fb0",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -22726,7 +22726,7 @@
         "clip": "https://media.amusehall.com/cursed-arsenal/clip.mp4?v=be11031666",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -22910,7 +22910,7 @@
         "clip": "https://media.amusehall.com/aftershock-online/clip.mp4?v=46845c887b",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -24412,7 +24412,7 @@
         "clip": "https://media.amusehall.com/froobaloo/clip.mp4?v=41528f2eb7",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25399,7 +25399,7 @@
         "clip": "https://media.amusehall.com/a-guilda/clip.mp4?v=0eb3d27747",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -26036,7 +26036,7 @@
         "clip": "https://media.amusehall.com/firestarter-let-it-burn/clip.mp4?v=3a43f3b826",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -27186,7 +27186,7 @@
         "clip": "https://media.amusehall.com/harbor-signal/clip.mp4?v=cec88c9a56",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -28150,7 +28150,7 @@
         "clip": "https://media.amusehall.com/black-figure-the-stolen-flame/clip.mp4?v=e0d1572432",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -28652,7 +28652,7 @@
         "clip": null,
         "unrecordable": "human-verification"
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -30670,7 +30670,7 @@
         "clip": "https://media.amusehall.com/cookiesaner/clip.mp4?v=b9b8c3728d",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -33387,7 +33387,7 @@
         "clip": "https://media.amusehall.com/pyramid-wars/clip.mp4?v=1fd20a0244",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
