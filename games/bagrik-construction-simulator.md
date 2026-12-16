@@ -8,9 +8,9 @@
 - **From the creator’s email submission:** “ChatGPT helped me develop the game, inspired by my real-life work in excavation and construction.”
 - **Creator:** [@libor-prokes](https://autodoprava-prokes.cz/)
 - **Genre:** Simulation
-- **Plays on:** Computer
+- **Plays on:** Computer and phone
 - **Price:** Free
-- **Controls:** Use the arrow keys and Space together to move and dig in the excavation job.
+- **Controls:** In Excavation, hold Left or Right together with Dig on the touchscreen. On a computer, hold an arrow key and Space together.
 - **Likes on the original post:** Unknown
 
 Plan a utility trench, decide where the excavated soil goes, then take the controls and watch the job’s budget change.

@@ -22,14 +22,14 @@
   },
   "families": [
     {
-      "id": "claude",
-      "name": "Claude",
-      "maker": "Anthropic"
-    },
-    {
       "id": "gpt",
       "name": "GPT and Codex",
       "maker": "OpenAI"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic"
     },
     {
       "id": "muse",
@@ -1291,6 +1291,34 @@
       "kind": "app",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "makehuman",
+      "name": "MakeHuman",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "mpfb",
+      "name": "MPFB",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "mint-3d",
+      "name": "Mint",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "freesound",
+      "name": "Freesound",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1790,17 +1818,22 @@
       "top": [
         "gm33ocm18",
         "gnx6j31ov",
+        "gzaxm1ahr",
         "gngb89yyb",
-        "g3jzz81ho",
         "gfncva4fj"
       ],
       "new": [
         "gm33ocm18",
         "gnx6j31ov",
+        "gzaxm1ahr",
         "gngb89yyb",
-        "g3jzz81ho",
         "gfncva4fj",
+        "g3jzz81ho",
         "gs9c9or6i",
+        "gm43fk702",
+        "glp8r37wk",
+        "g4226stbq",
+        "g0qomdoyv",
         "gjt6j1gez"
       ]
     }
@@ -4764,6 +4797,123 @@
       "pageUrl": "https://amusehall.com/games/turbo-kart-rally/"
     },
     {
+      "id": "gm33ocm18",
+      "slug": "starglade",
+      "aliases": [],
+      "title": "Starglade",
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "creators": [
+        {
+          "handle": "kevin_t_ngo",
+          "name": "Kevin Ngo",
+          "url": "https://x.com/kevin_t_ngo"
+        }
+      ],
+      "primaryHandle": "kevin_t_ngo",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "fal",
+          "name": "fal",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Right-click the ground to move or a target to attack. Hold Q, W, E or R, aim and release to use a skill. Press P to shop. On touchscreens, drag the stick and skill buttons.",
+      "brandIp": false,
+      "description": "Pick one of 200 pilots and lead four computer teammates down three lanes to destroy the other team’s base.",
+      "notes": "Start in Aster Reach and try a skill on the pilot screen before you commit. Follow your teammates out of the base and take down the pylons blocking the way. The whole five-on-five match runs on your device. You can change the computer players’ difficulty before the match.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Kevin Ngo built Starglade with GPT-6.3 Astra, Three.js and fal. Ngo credits Astra with adding ten characters, a hotel plaza and new outfits for every character.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "The three settings change the scenery and outfits while keeping the same paths, rules and stats.",
+            "sources": [
+              "https://github.com/kevintngo/starglade-astra"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/kevin_t_ngo/status/2132577679430037902",
+          "https://x.com/kevin_t_ngo/status/2132721218138866059",
+          "https://github.com/kevintngo/starglade-astra"
+        ]
+      },
+      "likes": 3260,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-14",
+      "sourceUrl": "https://x.com/kevin_t_ngo/status/2132577679430037902",
+      "evidence": {
+        "url": "https://x.com/kevin_t_ngo/status/2132577679430037902",
+        "quote": "GPT-6.3 Astra + three.js + fal"
+      },
+      "playUrl": "https://kevintngo.github.io/starglade-astra/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/starglade/still.webp?v=5e8580ebd0",
+        "preview": "https://media.amusehall.com/starglade/preview.webp?v=2085d95502",
+        "clip": "https://media.amusehall.com/starglade/clip.mp4?v=3c9258b187",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/starglade/"
+    },
+    {
       "id": "gifjcc37f",
       "slug": "tennis",
       "aliases": [],
@@ -5134,123 +5284,6 @@
       "dropped": true,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/haruko-waits/"
-    },
-    {
-      "id": "gm33ocm18",
-      "slug": "starglade",
-      "aliases": [],
-      "title": "Starglade",
-      "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "creators": [
-        {
-          "handle": "kevin_t_ngo",
-          "name": "Kevin Ngo",
-          "url": "https://x.com/kevin_t_ngo"
-        }
-      ],
-      "primaryHandle": "kevin_t_ngo",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "fal",
-          "name": "fal",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "webgl2",
-          "name": "WebGL2",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "strategy",
-          "name": "Strategy"
-        },
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop",
-        "phone"
-      ],
-      "controls": "Right-click the ground to move or a target to attack. Hold Q, W, E or R, aim and release to use a skill. Press P to shop. On touchscreens, drag the stick and skill buttons.",
-      "brandIp": false,
-      "description": "Pick one of 200 pilots and lead four computer teammates down three lanes to destroy the other team’s base.",
-      "notes": "Start in Aster Reach and try a skill on the pilot screen before you commit. Follow your teammates out of the base and take down the pylons blocking the way. The whole five-on-five match runs on your device. You can change the computer players’ difficulty before the match.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Kevin Ngo built Starglade with GPT-6.3 Astra, Three.js and fal. Ngo credits Astra with adding ten characters, a hotel plaza and new outfits for every character.",
-        "facts": [
-          {
-            "about": "levels",
-            "text": "The three settings change the scenery and outfits while keeping the same paths, rules and stats.",
-            "sources": [
-              "https://github.com/kevintngo/starglade-astra"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/kevin_t_ngo/status/2132577679430037902",
-          "https://x.com/kevin_t_ngo/status/2132721218138866059",
-          "https://github.com/kevintngo/starglade-astra"
-        ]
-      },
-      "likes": 2833,
-      "likesRead": "2026-12-15",
-      "posted": "2026-12-14",
-      "sourceUrl": "https://x.com/kevin_t_ngo/status/2132577679430037902",
-      "evidence": {
-        "url": "https://x.com/kevin_t_ngo/status/2132577679430037902",
-        "quote": "GPT-6.3 Astra + three.js + fal"
-      },
-      "playUrl": "https://kevintngo.github.io/starglade-astra/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/starglade/still.webp?v=5e8580ebd0",
-        "preview": "https://media.amusehall.com/starglade/preview.webp?v=2085d95502",
-        "clip": "https://media.amusehall.com/starglade/clip.mp4?v=3c9258b187",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/starglade/"
     },
     {
       "id": "g40ido65r",
@@ -9592,6 +9625,151 @@
       "pageUrl": "https://amusehall.com/games/dusk-patrol-astra/"
     },
     {
+      "id": "gnx6j31ov",
+      "slug": "afterlight",
+      "aliases": [],
+      "title": "Afterlight",
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "creators": [
+        {
+          "handle": "Dimillian",
+          "url": "https://x.com/Dimillian"
+        }
+      ],
+      "primaryHandle": "Dimillian",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl",
+          "name": "WebGL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "cpp",
+          "name": "C++",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "glsl",
+          "name": "GLSL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt-sites",
+          "name": "ChatGPT Sites",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press Enter or choose Explore. Walk with WASD, look with the mouse and toggle the flashlight with F. Escape opens the room selector.",
+      "brandIp": false,
+      "description": "Walk through an abandoned swimming pool after dark. A diner sign casts pink streaks across wet tiles all the way to the deep end.",
+      "notes": "Start at La Nocturne and walk along the edge of the empty pool. Switch on the flashlight to pick out details under the diving boards. Try the original sunlit pool from the room selector to see how the same materials change in daylight. You can explore at your own pace.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Thomas Ricouard tested the lighting by walking through each room and sending Astra screenshots of details that looked wrong. When squares appeared on a wet floor, he kept exploring while Astra worked, then returned to the same spot to check the fix. His article includes a sample prompt he wrote after building the game.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Ricouard got a playable workshop “28 minutes after my first prompt in Persistent mode.” The pool came later.",
+            "sources": [
+              "https://developers.openai.com/blog/building-afterlight-with-astra"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Three.js handles the scene and cameras. Astra wrote a C++ program to calculate bounced light ahead of time and shaders to update puddle reflections as you move.",
+            "sources": [
+              "https://developers.openai.com/blog/building-afterlight-with-astra"
+            ]
+          }
+        ],
+        "tips": [
+          "Compare lighting changes from the same spot with exposure fixed. Automatic exposure can hide the difference in shadow detail."
+        ],
+        "sources": [
+          "https://x.com/Dimillian/status/2132519915836088373",
+          "https://developers.openai.com/blog/building-afterlight-with-astra"
+        ]
+      },
+      "likes": 860,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-14",
+      "sourceUrl": "https://x.com/Dimillian/status/2132519915836088373",
+      "evidence": {
+        "url": "https://x.com/Dimillian/status/2132519915836088373",
+        "quote": "Still trying to push photorealism with GPT-6.3 Astra and a mix of three.js + custom engine as far as I can with various vibes."
+      },
+      "playUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/afterlight/still.webp?v=f21909c981",
+        "preview": "https://media.amusehall.com/afterlight/preview.webp?v=a31e85c419",
+        "clip": "https://media.amusehall.com/afterlight/clip.mp4?v=2f0f6017b0",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/afterlight/"
+    },
+    {
       "id": "g4slt3fal",
       "slug": "apex-coast-run",
       "aliases": [],
@@ -9896,151 +10074,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/japan-municipalities/"
-    },
-    {
-      "id": "gnx6j31ov",
-      "slug": "afterlight",
-      "aliases": [],
-      "title": "Afterlight",
-      "added": "2026-12-14",
-      "updated": "2026-12-14",
-      "creators": [
-        {
-          "handle": "Dimillian",
-          "url": "https://x.com/Dimillian"
-        }
-      ],
-      "primaryHandle": "Dimillian",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "webgl",
-          "name": "WebGL",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "cpp",
-          "name": "C++",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "glsl",
-          "name": "GLSL",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "chatgpt-sites",
-          "name": "ChatGPT Sites",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "exploration",
-          "name": "Exploration"
-        },
-        {
-          "id": "simulation",
-          "name": "Simulation"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Press Enter or choose Explore. Walk with WASD, look with the mouse and toggle the flashlight with F. Escape opens the room selector.",
-      "brandIp": false,
-      "description": "Walk through an abandoned swimming pool after dark. A diner sign casts pink streaks across wet tiles all the way to the deep end.",
-      "notes": "Start at La Nocturne and walk along the edge of the empty pool. Switch on the flashlight to pick out details under the diving boards. Try the original sunlit pool from the room selector to see how the same materials change in daylight. You can explore at your own pace.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Thomas Ricouard tested the lighting by walking through each room and sending Astra screenshots of details that looked wrong. When squares appeared on a wet floor, he kept exploring while Astra worked, then returned to the same spot to check the fix. His article includes a sample prompt he wrote after building the game.",
-        "facts": [
-          {
-            "about": "time",
-            "text": "Ricouard got a playable workshop “28 minutes after my first prompt in Persistent mode.” The pool came later.",
-            "sources": [
-              "https://developers.openai.com/blog/building-afterlight-with-astra"
-            ]
-          },
-          {
-            "about": "code",
-            "text": "Three.js handles the scene and cameras. Astra wrote a C++ program to calculate bounced light ahead of time and shaders to update puddle reflections as you move.",
-            "sources": [
-              "https://developers.openai.com/blog/building-afterlight-with-astra"
-            ]
-          }
-        ],
-        "tips": [
-          "Compare lighting changes from the same spot with exposure fixed. Automatic exposure can hide the difference in shadow detail."
-        ],
-        "sources": [
-          "https://x.com/Dimillian/status/2132519915836088373",
-          "https://developers.openai.com/blog/building-afterlight-with-astra"
-        ]
-      },
-      "likes": 791,
-      "likesRead": "2026-12-15",
-      "posted": "2026-12-14",
-      "sourceUrl": "https://x.com/Dimillian/status/2132519915836088373",
-      "evidence": {
-        "url": "https://x.com/Dimillian/status/2132519915836088373",
-        "quote": "Still trying to push photorealism with GPT-6.3 Astra and a mix of three.js + custom engine as far as I can with various vibes."
-      },
-      "playUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/afterlight/still.webp?v=f21909c981",
-        "preview": "https://media.amusehall.com/afterlight/preview.webp?v=a31e85c419",
-        "clip": "https://media.amusehall.com/afterlight/clip.mp4?v=2f0f6017b0",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/afterlight/"
     },
     {
       "id": "g9141ggib",
@@ -10807,6 +10840,214 @@
       "pageUrl": "https://amusehall.com/games/arkenfall/"
     },
     {
+      "id": "gzaxm1ahr",
+      "slug": "no-flat-ground",
+      "aliases": [],
+      "title": "No Flat Ground",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "creators": [
+        {
+          "handle": "Split82",
+          "name": "Jan Ilavsky",
+          "url": "https://x.com/Split82"
+        }
+      ],
+      "primaryHandle": "Split82",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana",
+          "name": "Nano Banana",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "suno",
+          "name": "Suno",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "makehuman",
+          "name": "MakeHuman",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "mpfb",
+          "name": "MPFB",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "mint-3d",
+          "name": "Mint",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "freesound",
+          "name": "Freesound",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Pedal with Up, steer with Left and Right, and brake with Down or Space. R restarts the run. C toggles Steady Cam. On a phone, steer on the left and hold Pedal or Brake on the right.",
+      "brandIp": false,
+      "description": "Race a mountain bike down 427 metres of steps, alleys and jumps in a fictional Genoa. The first bend comes almost as soon as you leave the gate.",
+      "notes": "Allow time for a download of about 210 MB after you choose Run game. Try Assisted first, which brakes for corners but leaves the steering to you. Start turning left before you reach the first wall. Switch to Manual when you want to choose exactly how fast to take each bend.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Jan Ilavsky used YouTube footage of urban downhill racing as his reference for a second test of ChatGPT Astra 6.3. He built the course with Three.js, Blender and Vite.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Ilavsky says the game took “about two days to make.”",
+            "sources": [
+              "https://x.com/Split82/status/2133258388536701074"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Ilavsky credits AI assistance with the code as well as the visuals.",
+            "sources": [
+              "https://split82.itch.io/no-flat-ground"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "He generated textures with Nano Banana and adapted tree models from Poly Haven.",
+            "sources": [
+              "https://split82.itch.io/no-flat-ground"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The spectators use assets from MakeHuman and Mint.",
+            "sources": [
+              "https://split82.itch.io/no-flat-ground"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Ilavsky wrote the prompt for Suno. He credits Suno for two tracks and Freesound contributors for the crowd and bike recordings.",
+            "sources": [
+              "https://x.com/Split82/status/2133289667797922272",
+              "https://x.com/Split82/status/2133291679138644189",
+              "https://split82.itch.io/no-flat-ground"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Split82/status/2133258388536701074",
+          "https://x.com/Split82/status/2133289667797922272",
+          "https://x.com/Split82/status/2133291679138644189",
+          "https://split82.itch.io/no-flat-ground"
+        ]
+      },
+      "likes": 662,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-16",
+      "sourceUrl": "https://x.com/Split82/status/2133258388536701074",
+      "evidence": {
+        "url": "https://x.com/Split82/status/2133258388536701074",
+        "quote": "My second test of ChatGPT Astra 6.3. This time I tried to recreate urban downhill bike racing, based on youtube videos."
+      },
+      "playUrl": "https://split82.itch.io/no-flat-ground",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/no-flat-ground/still.webp?v=dd286c5215",
+        "preview": "https://media.amusehall.com/no-flat-ground/preview.webp?v=a7df1df51f",
+        "clip": "https://media.amusehall.com/no-flat-ground/clip.mp4?v=3d15321cc4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/no-flat-ground/"
+    },
+    {
       "id": "goy7a4hif",
       "slug": "emberfall-the-hollow-below",
       "aliases": [],
@@ -10897,6 +11138,134 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/emberfall-the-hollow-below/"
+    },
+    {
+      "id": "gngb89yyb",
+      "slug": "the-house-of-velvet",
+      "aliases": [],
+      "title": "The House of Velvet",
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "creators": [
+        {
+          "handle": "thieerrr",
+          "name": "Fathir",
+          "url": "https://x.com/thieerrr"
+        }
+      ],
+      "primaryHandle": "thieerrr",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana",
+          "name": "Nano Banana",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Walk with A and D or the arrow keys. Hold Shift to run and press E to inspect an object or advance the dialogue. Escape pauses.",
+      "brandIp": false,
+      "description": "Footsteps are coming up the stairs. Decide what to do about the light in Elise’s room in this pixel art mystery.",
+      "notes": "Listen for footsteps outside the door, then check the lamp and the window. The demo covers the prologue and Chapter 1. You can choose Indonesian or try the English beta, which still has some Indonesian dialogue. The story deals with drowning, confinement and a controlling relationship.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Fathir tried making a story game with Claude. The idea for the story came from Fathir’s partner.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Fathir used ChatGPT and Nano Banana to generate images.",
+            "sources": [
+              "https://x.com/thieerrr/status/2132746415650770982"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Asked about the background sounds and effects, Fathir credited ElevenLabs.",
+            "sources": [
+              "https://x.com/thieerrr/status/2132719575771062508"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/thieerrr/status/2132708890643165298",
+          "https://x.com/thieerrr/status/2132746415650770982",
+          "https://x.com/thieerrr/status/2132719575771062508"
+        ]
+      },
+      "likes": 637,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-15",
+      "sourceUrl": "https://x.com/thieerrr/status/2132708890643165298",
+      "evidence": {
+        "url": "https://x.com/thieerrr/status/2132708890643165298",
+        "quote": "minggu lalu gue coba eksperimen bikin narrative game pake claude, terus pacar gue ngasih ide ceritanya.. nah gue baru aja deploy demo storynya nih... bisa dicobain ya.."
+      },
+      "playUrl": "https://the-house-of-velvet-demo.vercel.app/",
+      "price": "free-demo",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/the-house-of-velvet/still.webp?v=f67bcc4a08",
+        "preview": "https://media.amusehall.com/the-house-of-velvet/preview.webp?v=9992413447",
+        "clip": "https://media.amusehall.com/the-house-of-velvet/clip.mp4?v=f0b9328348",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/the-house-of-velvet/"
     },
     {
       "id": "gd0whgrdo",
@@ -12756,6 +13125,151 @@
       "pageUrl": "https://amusehall.com/games/iron-rotor/"
     },
     {
+      "id": "gfncva4fj",
+      "slug": "low-sun",
+      "aliases": [],
+      "title": "Low Sun",
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "creators": [
+        {
+          "handle": "OdinLovis",
+          "url": "https://x.com/OdinLovis"
+        }
+      ],
+      "primaryHandle": "OdinLovis",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt",
+        "claude"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "fal",
+          "name": "fal",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "glsl",
+          "name": "GLSL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Steer with the arrow keys. Accelerate with Up and brake or drift with Space. Press J for junctions or Tab to switch worlds. On a phone, hold one finger down and swipe to steer.",
+      "brandIp": false,
+      "description": "Weave through sunset traffic in a green coupe or aim for the biggest chain reaction at eight busy intersections.",
+      "notes": "Choose Drive for an open road or Crash Junctions to chase a medal. When cars pile up, watch how the panels bend and break away. A bronze medal opens the next junction. Your records stay in this browser.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Lovis Odin built Low Sun on a custom engine. Odin credits Claude and fal on an earlier version and names Astra 6.3 and fal for version 3.0.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The simulation runs 120 times a second. The player’s car and nearby traffic use different 3D techniques, but the same code dents both. A panel keeps its dents when it flies off.",
+            "sources": [
+              "https://github.com/lovisdotio/low-sun"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Odin used Nano Banana 3 for the title art and interface graphics.",
+            "sources": [
+              "https://github.com/lovisdotio/low-sun"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Odin used fal for sound and visual effects on the earlier version.",
+            "sources": [
+              "https://x.com/OdinLovis/status/2127504953560510605"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/OdinLovis/status/2132738320530919862",
+          "https://x.com/OdinLovis/status/2127503576696287687",
+          "https://x.com/OdinLovis/status/2127504953560510605",
+          "https://github.com/lovisdotio/low-sun"
+        ]
+      },
+      "likes": 452,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-15",
+      "sourceUrl": "https://x.com/OdinLovis/status/2132738320530919862",
+      "evidence": {
+        "url": "https://x.com/OdinLovis/status/2132738320530919862",
+        "quote": "Made with fal + Astra 6.3"
+      },
+      "playUrl": "https://low-sun-five.vercel.app/",
+      "price": "free",
+      "codeUrl": "https://github.com/lovisdotio/low-sun",
+      "media": {
+        "still": "https://media.amusehall.com/low-sun/still.webp?v=6cdc605e78",
+        "preview": "https://media.amusehall.com/low-sun/preview.webp?v=00269f99d1",
+        "clip": "https://media.amusehall.com/low-sun/clip.mp4?v=2fd9df68ae",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/low-sun/"
+    },
+    {
       "id": "g0650c218",
       "slug": "jeep-pass",
       "aliases": [],
@@ -13092,134 +13606,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/crashterra/"
-    },
-    {
-      "id": "gngb89yyb",
-      "slug": "the-house-of-velvet",
-      "aliases": [],
-      "title": "The House of Velvet",
-      "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "creators": [
-        {
-          "handle": "thieerrr",
-          "name": "Fathir",
-          "url": "https://x.com/thieerrr"
-        }
-      ],
-      "primaryHandle": "thieerrr",
-      "credits": [
-        {
-          "label": "Claude",
-          "modelId": null,
-          "familyId": "claude",
-          "toolId": null
-        },
-        {
-          "label": "ChatGPT",
-          "modelId": null,
-          "familyId": "gpt",
-          "toolId": "chatgpt"
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude",
-        "gpt"
-      ],
-      "modelIds": [],
-      "tools": [
-        {
-          "id": "chatgpt",
-          "name": "ChatGPT",
-          "kind": "ai",
-          "family": "gpt",
-          "referral_url": null
-        },
-        {
-          "id": "nano-banana",
-          "name": "Nano Banana",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "elevenlabs",
-          "name": "ElevenLabs",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        },
-        {
-          "id": "puzzle",
-          "name": "Puzzle"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Walk with A and D or the arrow keys. Hold Shift to run and press E to inspect an object or advance the dialogue. Escape pauses.",
-      "brandIp": false,
-      "description": "Footsteps are coming up the stairs. Decide what to do about the light in Elise’s room in this pixel art mystery.",
-      "notes": "Listen for footsteps outside the door, then check the lamp and the window. The demo covers the prologue and Chapter 1. You can choose Indonesian or try the English beta, which still has some Indonesian dialogue. The story deals with drowning, confinement and a controlling relationship.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Fathir tried making a story game with Claude. The idea for the story came from Fathir’s partner.",
-        "facts": [
-          {
-            "about": "art",
-            "text": "Fathir used ChatGPT and Nano Banana to generate images.",
-            "sources": [
-              "https://x.com/thieerrr/status/2132746415650770982"
-            ]
-          },
-          {
-            "about": "sound",
-            "text": "Asked about the background sounds and effects, Fathir credited ElevenLabs.",
-            "sources": [
-              "https://x.com/thieerrr/status/2132719575771062508"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/thieerrr/status/2132708890643165298",
-          "https://x.com/thieerrr/status/2132746415650770982",
-          "https://x.com/thieerrr/status/2132719575771062508"
-        ]
-      },
-      "likes": 417,
-      "likesRead": "2026-12-15",
-      "posted": "2026-12-15",
-      "sourceUrl": "https://x.com/thieerrr/status/2132708890643165298",
-      "evidence": {
-        "url": "https://x.com/thieerrr/status/2132708890643165298",
-        "quote": "minggu lalu gue coba eksperimen bikin narrative game pake claude, terus pacar gue ngasih ide ceritanya.. nah gue baru aja deploy demo storynya nih... bisa dicobain ya.."
-      },
-      "playUrl": "https://the-house-of-velvet-demo.vercel.app/",
-      "price": "free-demo",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/the-house-of-velvet/still.webp?v=f67bcc4a08",
-        "preview": "https://media.amusehall.com/the-house-of-velvet/preview.webp?v=9992413447",
-        "clip": "https://media.amusehall.com/the-house-of-velvet/clip.mp4?v=f0b9328348",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/the-house-of-velvet/"
     },
     {
       "id": "gv4gl4zeb",
@@ -13942,6 +14328,98 @@
       "pageUrl": "https://amusehall.com/games/kart-royale/"
     },
     {
+      "id": "g3jzz81ho",
+      "slug": "yanliu",
+      "aliases": [],
+      "title": "烟柳",
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "creators": [
+        {
+          "handle": "elidlicom",
+          "url": "https://x.com/elidlicom"
+        }
+      ],
+      "primaryHandle": "elidlicom",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to move and drag to look around. Space toggles flight. Use E to climb, Q to descend and Shift to speed up.",
+      "brandIp": false,
+      "description": "Take off on a flying sword from a lantern-lit market and follow the waterfall up to a bell above the clouds.",
+      "notes": "Follow the canal to the stone bridge, then lift off to see the rooftops drop away. The marker points to a bell tower where you can call a dragon. Follow the river back to town to see the lanterns after dark. The on-screen directions are in Chinese.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Litany grew up wanting to fly out of the village in Chinese Paladin. For 烟柳, the creator wanted to build a town worth flying back to, down to the bun seller who warns you about the hot food if you linger.",
+        "facts": [
+          {
+            "about": "cost",
+            "text": "Asked about usage, Litany estimated “接近30亿token” (nearly three billion tokens) and described upgrading the subscription (“先开100刀，然后升级200刀订阅”).",
+            "sources": [
+              "https://x.com/elidlicom/status/2132514254477763033"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/elidlicom/status/2132486090645000647",
+          "https://x.com/elidlicom/status/2132514254477763033"
+        ]
+      },
+      "likes": 357,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-14",
+      "sourceUrl": "https://x.com/elidlicom/status/2132486090645000647",
+      "evidence": {
+        "url": "https://x.com/elidlicom/status/2132486090645000647",
+        "quote": "我用 GPT-6.3 Astra，花了不少功夫，做了一个能召唤中国东方神龙的仙侠风游戏——乘风御剑、骑着神龙，四处看仙界风景。"
+      },
+      "playUrl": "https://yanliu.life-benchmark.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/yanliu/still.webp?v=071461ce6c",
+        "preview": "https://media.amusehall.com/yanliu/preview.webp?v=1426926579",
+        "clip": "https://media.amusehall.com/yanliu/clip.mp4?v=848bb917e0",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/yanliu/"
+    },
+    {
       "id": "gld22k702",
       "slug": "light-a-star",
       "aliases": [],
@@ -14023,98 +14501,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/light-a-star/"
-    },
-    {
-      "id": "g3jzz81ho",
-      "slug": "yanliu",
-      "aliases": [],
-      "title": "烟柳",
-      "added": "2026-12-14",
-      "updated": "2026-12-14",
-      "creators": [
-        {
-          "handle": "elidlicom",
-          "url": "https://x.com/elidlicom"
-        }
-      ],
-      "primaryHandle": "elidlicom",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "flight",
-          "name": "Flight"
-        },
-        {
-          "id": "exploration",
-          "name": "Exploration"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Use WASD to move and drag to look around. Space toggles flight. Use E to climb, Q to descend and Shift to speed up.",
-      "brandIp": false,
-      "description": "Take off on a flying sword from a lantern-lit market and follow the waterfall up to a bell above the clouds.",
-      "notes": "Follow the canal to the stone bridge, then lift off to see the rooftops drop away. The marker points to a bell tower where you can call a dragon. Follow the river back to town to see the lanterns after dark. The on-screen directions are in Chinese.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Litany grew up wanting to fly out of the village in Chinese Paladin. For 烟柳, the creator wanted to build a town worth flying back to, down to the bun seller who warns you about the hot food if you linger.",
-        "facts": [
-          {
-            "about": "cost",
-            "text": "Asked about usage, Litany estimated “接近30亿token” (nearly three billion tokens) and described upgrading the subscription (“先开100刀，然后升级200刀订阅”).",
-            "sources": [
-              "https://x.com/elidlicom/status/2132514254477763033"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/elidlicom/status/2132486090645000647",
-          "https://x.com/elidlicom/status/2132514254477763033"
-        ]
-      },
-      "likes": 352,
-      "likesRead": "2026-12-15",
-      "posted": "2026-12-14",
-      "sourceUrl": "https://x.com/elidlicom/status/2132486090645000647",
-      "evidence": {
-        "url": "https://x.com/elidlicom/status/2132486090645000647",
-        "quote": "我用 GPT-6.3 Astra，花了不少功夫，做了一个能召唤中国东方神龙的仙侠风游戏——乘风御剑、骑着神龙，四处看仙界风景。"
-      },
-      "playUrl": "https://yanliu.life-benchmark.com/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/yanliu/still.webp?v=071461ce6c",
-        "preview": "https://media.amusehall.com/yanliu/preview.webp?v=1426926579",
-        "clip": "https://media.amusehall.com/yanliu/clip.mp4?v=848bb917e0",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/yanliu/"
     },
     {
       "id": "gvwa4zwg2",
@@ -15427,151 +15813,6 @@
       "pageUrl": "https://amusehall.com/games/skywake/"
     },
     {
-      "id": "gfncva4fj",
-      "slug": "low-sun",
-      "aliases": [],
-      "title": "Low Sun",
-      "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "creators": [
-        {
-          "handle": "OdinLovis",
-          "url": "https://x.com/OdinLovis"
-        }
-      ],
-      "primaryHandle": "OdinLovis",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        },
-        {
-          "label": "Claude",
-          "modelId": null,
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt",
-        "claude"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [
-        {
-          "id": "fal",
-          "name": "fal",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "nano-banana-3",
-          "name": "Nano Banana 3",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "glsl",
-          "name": "GLSL",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "webgl2",
-          "name": "WebGL2",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "arcade",
-          "name": "Arcade"
-        },
-        {
-          "id": "racing",
-          "name": "Racing"
-        }
-      ],
-      "devices": [
-        "desktop",
-        "phone"
-      ],
-      "controls": "Steer with the arrow keys. Accelerate with Up and brake or drift with Space. Press J for junctions or Tab to switch worlds. On a phone, hold one finger down and swipe to steer.",
-      "brandIp": false,
-      "description": "Weave through sunset traffic in a green coupe or aim for the biggest chain reaction at eight busy intersections.",
-      "notes": "Choose Drive for an open road or Crash Junctions to chase a medal. When cars pile up, watch how the panels bend and break away. A bronze medal opens the next junction. Your records stay in this browser.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Lovis Odin built Low Sun on a custom engine. Odin credits Claude and fal on an earlier version and names Astra 6.3 and fal for version 3.0.",
-        "facts": [
-          {
-            "about": "code",
-            "text": "The simulation runs 120 times a second. The player’s car and nearby traffic use different 3D techniques, but the same code dents both. A panel keeps its dents when it flies off.",
-            "sources": [
-              "https://github.com/lovisdotio/low-sun"
-            ]
-          },
-          {
-            "about": "art",
-            "text": "Odin used Nano Banana 3 for the title art and interface graphics.",
-            "sources": [
-              "https://github.com/lovisdotio/low-sun"
-            ]
-          },
-          {
-            "about": "sound",
-            "text": "Odin used fal for sound and visual effects on the earlier version.",
-            "sources": [
-              "https://x.com/OdinLovis/status/2127504953560510605"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/OdinLovis/status/2132738320530919862",
-          "https://x.com/OdinLovis/status/2127503576696287687",
-          "https://x.com/OdinLovis/status/2127504953560510605",
-          "https://github.com/lovisdotio/low-sun"
-        ]
-      },
-      "likes": 199,
-      "likesRead": "2026-12-15",
-      "posted": "2026-12-15",
-      "sourceUrl": "https://x.com/OdinLovis/status/2132738320530919862",
-      "evidence": {
-        "url": "https://x.com/OdinLovis/status/2132738320530919862",
-        "quote": "Made with fal + Astra 6.3"
-      },
-      "playUrl": "https://low-sun-five.vercel.app/",
-      "price": "free",
-      "codeUrl": "https://github.com/lovisdotio/low-sun",
-      "media": {
-        "still": "https://media.amusehall.com/low-sun/still.webp?v=6cdc605e78",
-        "preview": "https://media.amusehall.com/low-sun/preview.webp?v=00269f99d1",
-        "clip": "https://media.amusehall.com/low-sun/clip.mp4?v=2fd9df68ae",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/low-sun/"
-    },
-    {
       "id": "g66ibbf9z",
       "slug": "double-feature",
       "aliases": [],
@@ -16072,6 +16313,88 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/great-taxi-assignment/"
+    },
+    {
+      "id": "gs9c9or6i",
+      "slug": "redline-gp",
+      "aliases": [],
+      "title": "Redline GP",
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "creators": [
+        {
+          "handle": "ameeetgaikwad",
+          "url": "https://x.com/ameeetgaikwad"
+        }
+      ],
+      "primaryHandle": "ameeetgaikwad",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Single Player and Free Practice. Use W to accelerate, A and D to steer and S to brake. In a race, hold Shift and W, then release Shift when the red lights go out.",
+      "brandIp": true,
+      "description": "Learn Sepang from the cockpit of a Formula car, then line up against seven computer drivers.",
+      "notes": "Try Free Practice to learn the turns without traffic. The line on the track shows where to aim as you build speed. In a race, releasing the clutch too early costs five seconds. You can choose a single lap or a longer race.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Amit says GPT-6.3 Astra made the game in one attempt. Amit shared the playable version and asked players to compare lap times.",
+        "sources": [
+          "https://x.com/ameeetgaikwad/status/2132552883430146392"
+        ]
+      },
+      "likes": 177,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-14",
+      "sourceUrl": "https://x.com/ameeetgaikwad/status/2132552883430146392",
+      "evidence": {
+        "url": "https://x.com/ameeetgaikwad/status/2132552883430146392",
+        "quote": "GPT-6.3 Astra one-shotted this unreal f1 game that feels like i'm on my ps5 again."
+      },
+      "playUrl": "https://f1.ameeet.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/redline-gp/still.webp?v=a0076ad651",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/redline-gp/"
     },
     {
       "id": "gle9npeju",
@@ -17075,6 +17398,154 @@
       "pageUrl": "https://amusehall.com/games/lost-cathedral/"
     },
     {
+      "id": "gm43fk702",
+      "slug": "ashen-bell",
+      "aliases": [],
+      "title": "Ashen Bell",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "creators": [
+        {
+          "handle": "TokenGremlin",
+          "name": "Token Gremlin",
+          "url": "https://x.com/TokenGremlin"
+        }
+      ],
+      "primaryHandle": "TokenGremlin",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt-sites",
+          "name": "ChatGPT Sites",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "rpg",
+          "name": "RPG"
+        },
+        {
+          "id": "open-world",
+          "name": "Open world"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD and turn the camera with the mouse or arrow keys. E interacts, H calls your horse and M opens the map.",
+      "brandIp": false,
+      "description": "Search a medieval valley for a missing bell. Your choice of where to leave it changes what you hear on the streets of Caerwyn.",
+      "notes": "Look for Captain Iven just beyond the market stalls. Press M to get your bearings before heading out of town. If you want to fly, find a jade shrine and hear an echo there before you try calling a dragon with G.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Token Gremlin gave GPT-6.3 Astra three prompts for a medieval adventure. The third asked for dragons. The creator says being able to ride one came as a surprise.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Token Gremlin reports “1 hour and 19 minutes” for the build.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2133287254613450866"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator says Astra wrote Python scripts that generated 11 Blender projects.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2133285790893633568"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "Token Gremlin counts 40 joints in the horse’s skeleton and 61 in each dragon’s.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2133285790893633568"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator reports 206 synthesized sounds and a score that changes as you play.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2133285790893633568"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Token Gremlin reports that Astra Pro used “9% of the weekly allowance on the $200 Pro plan.”",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2133288636799996201"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/TokenGremlin/status/2133285790893633568",
+          "https://x.com/TokenGremlin/status/2133287254613450866",
+          "https://x.com/TokenGremlin/status/2133288636799996201"
+        ]
+      },
+      "likes": 140,
+      "likesRead": "2026-12-16",
+      "posted": "2026-12-16",
+      "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+      "evidence": {
+        "url": "https://x.com/TokenGremlin/status/2133285790893633568",
+        "quote": "I gave GPT-6.3 Astra THREE PROMPTS to build an open-world medieval RPG inspired by The Witcher 3. In the third one, I asked for dragons."
+      },
+      "playUrl": "https://ashen-bell-iii.tokengremlin.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ashen-bell/still.webp?v=1aea509ea9",
+        "preview": "https://media.amusehall.com/ashen-bell/preview.webp?v=9bc6c72941",
+        "clip": "https://media.amusehall.com/ashen-bell/clip.mp4?v=10f894cbbe",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ashen-bell/"
+    },
+    {
       "id": "g04zlqq5p",
       "slug": "boring-forest",
       "aliases": [],
@@ -17261,88 +17732,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/no-moat/"
-    },
-    {
-      "id": "gs9c9or6i",
-      "slug": "redline-gp",
-      "aliases": [],
-      "title": "Redline GP",
-      "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "creators": [
-        {
-          "handle": "ameeetgaikwad",
-          "url": "https://x.com/ameeetgaikwad"
-        }
-      ],
-      "primaryHandle": "ameeetgaikwad",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "racing",
-          "name": "Racing"
-        },
-        {
-          "id": "sports",
-          "name": "Sports"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Choose Single Player and Free Practice. Use W to accelerate, A and D to steer and S to brake. In a race, hold Shift and W, then release Shift when the red lights go out.",
-      "brandIp": true,
-      "description": "Learn Sepang from the cockpit of a Formula car, then line up against seven computer drivers.",
-      "notes": "Try Free Practice to learn the turns without traffic. The line on the track shows where to aim as you build speed. In a race, releasing the clutch too early costs five seconds. You can choose a single lap or a longer race.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Amit says GPT-6.3 Astra made the game in one attempt. Amit shared the playable version and asked players to compare lap times.",
-        "sources": [
-          "https://x.com/ameeetgaikwad/status/2132552883430146392"
-        ]
-      },
-      "likes": 128,
-      "likesRead": "2026-12-15",
-      "posted": "2026-12-14",
-      "sourceUrl": "https://x.com/ameeetgaikwad/status/2132552883430146392",
-      "evidence": {
-        "url": "https://x.com/ameeetgaikwad/status/2132552883430146392",
-        "quote": "GPT-6.3 Astra one-shotted this unreal f1 game that feels like i'm on my ps5 again."
-      },
-      "playUrl": "https://f1.ameeet.dev/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/redline-gp/still.webp?v=a0076ad651",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/redline-gp/"
     },
     {
       "id": "gdjlcx9uv",
@@ -23198,12 +23587,214 @@
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
     },
     {
+      "id": "glp8r37wk",
+      "slug": "hokkaido-smash",
+      "aliases": [],
+      "title": "Hokkaido Smash (Classic Demo)",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "creators": [
+        {
+          "handle": "ggsc8888",
+          "url": "https://github.com/ggsc8888"
+        }
+      ],
+      "primaryHandle": "ggsc8888",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Move with WASD or the arrow keys and throw with Space or a click. On a phone, drag on the left and tap on the right.",
+      "brandIp": false,
+      "description": "Dodge snowballs in a pixel-art village and catch your computer rival in the open. The solo practice match starts without an account.",
+      "notes": "Watch the edges of the screen when your rival ducks out of sight. Move past the fences and throw when you have a clear line across the snow. Play opens the free Classic Demo. The separate full game requires sign-in and is for adults aged 18 and over.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "After visiting Hokkaido, the creator wanted to share the experience with people who would like to go there. They used Claude Code to help build the full game, where the snowball fight leads to cooperative challenges and a date in Sapporo.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/21"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-14",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/21",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/21",
+        "quote": "I used Claude Code to help develop Hokkaido Smash, a pixel-art browser game that starts with a snowball fight and leads into co-op challenges and a date in Sapporo."
+      },
+      "playUrl": "https://play.chengkangxu.studio/classic/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/hokkaido-smash/still.webp?v=95263e9b39",
+        "preview": "https://media.amusehall.com/hokkaido-smash/preview.webp?v=8494db8a2d",
+        "clip": "https://media.amusehall.com/hokkaido-smash/clip.mp4?v=20982aa312",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/hokkaido-smash/"
+    },
+    {
+      "id": "g4226stbq",
+      "slug": "infinite-roll",
+      "aliases": [],
+      "title": "Infinite Roll",
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "creators": [
+        {
+          "handle": "iRockTJ",
+          "url": "https://github.com/iRockTJ"
+        }
+      ],
+      "primaryHandle": "iRockTJ",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Drag down with a mouse or finger. Flick to keep the roll spinning, or pause before letting go to slow it down.",
+      "brandIp": false,
+      "description": "Unwind an endless roll of toilet paper. Quick pulls earn combos in Sprint, but in Skill the same move can tear the paper.",
+      "notes": "Try a quick flick in Relax and watch the metres climb after you let go. Sprint gives you 30 seconds to chain pulls together. Skill rewards a gentler touch. You can decline the ad cookies and keep playing.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "iRockTJ wanted the roll to feel different depending on how you let go. A flick keeps it spinning, while a pause before release brings it almost to a stop.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator used Three.js and got help from Codex with the way the roll spins, the swipe controls and the score.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/23"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The game generates its sounds in code, with help from Codex.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/23"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/23",
+          "https://infinitroll.top/about"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-16",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/23",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/23",
+        "quote": "I built a 3D toilet paper game with Three.js and OpenAI Codex. Codex helped with the roll physics, swipe controls, sound synthesis and scoring."
+      },
+      "playUrl": "https://infinitroll.top/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/infinite-roll/still.webp?v=9327ffc47c",
+        "preview": "https://media.amusehall.com/infinite-roll/preview.webp?v=5e5f3238fb",
+        "clip": "https://media.amusehall.com/infinite-roll/clip.mp4?v=b59d2489a5",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/infinite-roll/"
+    },
+    {
       "id": "g0qomdoyv",
       "slug": "bagrik-construction-simulator",
       "aliases": [],
       "title": "Bagřík – Construction Simulator",
       "added": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "creators": [
         {
           "handle": "libor-prokes",
@@ -23233,9 +23824,10 @@
         }
       ],
       "devices": [
-        "desktop"
+        "desktop",
+        "phone"
       ],
-      "controls": "Use the arrow keys and Space together to move and dig in the excavation job.",
+      "controls": "In Excavation, hold Left or Right together with Dig on the touchscreen. On a computer, hold an arrow key and Space together.",
       "brandIp": false,
       "description": "Plan a utility trench, decide where the excavated soil goes, then take the controls and watch the job’s budget change.",
       "notes": "Czech excavation operator Libor Prokeš based the game on his day job and built it with help from ChatGPT. Choose Excavation and Play manually to try the trench job.",
@@ -34929,6 +35521,87 @@
     },
     "families": [
       {
+        "familyId": "gpt",
+        "gameIds": [
+          "ggcscfen4",
+          "gvuh0gnk0",
+          "g7dekgcfp",
+          "gw9eq5z23",
+          "g1bjx9y59",
+          "gy5f1r22v",
+          "gt8eangzf",
+          "ggfzbxt7z",
+          "gm33ocm18",
+          "gbb6qnox9",
+          "gkv8u8wr6",
+          "gfn5t9qc7",
+          "gw6g09v6h",
+          "ghjfqajoj",
+          "gjaguhz9t",
+          "grriag8c6",
+          "g827sphzm",
+          "ghr9cl8oz",
+          "g5womn6ni",
+          "gnx6j31ov",
+          "g4slt3fal",
+          "goqwwtnrf",
+          "gzaxm1ahr",
+          "goy7a4hif",
+          "g6w4n1ki2",
+          "g0c8xoc72",
+          "gjwkd0z0o",
+          "gfncva4fj",
+          "g0650c218",
+          "gnqa68iap",
+          "g3jzz81ho",
+          "goor334d3",
+          "grt16d21c",
+          "g9lmjnrjj",
+          "gvhk21o9b",
+          "go44jd756",
+          "gs9c9or6i",
+          "g0dhgliuj",
+          "g72kio2xh",
+          "go74usldh",
+          "g0licbu6a",
+          "gm43fk702",
+          "g6av67v0c",
+          "gmxiswqhb",
+          "g3v8d1w6z",
+          "gbqupfras",
+          "gupsk4h7x",
+          "g1yiy3hsg",
+          "glmkik999",
+          "gzxcj7c46",
+          "gicshdup0",
+          "gf8t89ggq",
+          "g55tfp6uh",
+          "g2xpcv10q",
+          "galxnak4n",
+          "g4226stbq",
+          "g0qomdoyv",
+          "gjt6j1gez",
+          "g6jpod628",
+          "g1w1j1i1o",
+          "g1jukhbs7",
+          "gpwm0r0jp",
+          "gqlllcp1l",
+          "g3mu5eugf",
+          "g9hoy2png",
+          "gdtloorwb",
+          "gly1fsrsd",
+          "gxq8j3d43",
+          "gjnmzmmd9",
+          "gsht02b37",
+          "g4en32oxa",
+          "gyb95lxs0",
+          "gjwayut53",
+          "gdk176s3l",
+          "g1oxzxukr",
+          "g2r51p2c2"
+        ]
+      },
+      {
         "familyId": "claude",
         "gameIds": [
           "gqsly543o",
@@ -34982,6 +35655,7 @@
           "gqen458xd",
           "ggvjnfet2",
           "g7k2m9q4x",
+          "gngb89yyb",
           "gd0whgrdo",
           "gm1296gah",
           "g361pfe4r",
@@ -34990,7 +35664,6 @@
           "glxawhstw",
           "gcvm55qzn",
           "giswxhrh4",
-          "gngb89yyb",
           "gy7oawf0w",
           "gserfbtbt",
           "g19fvejgd",
@@ -35051,6 +35724,7 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "glp8r37wk",
           "geu4jz0j0",
           "grmobi0ar",
           "gw33e3my0",
@@ -35138,84 +35812,6 @@
         ]
       },
       {
-        "familyId": "gpt",
-        "gameIds": [
-          "ggcscfen4",
-          "gvuh0gnk0",
-          "g7dekgcfp",
-          "gw9eq5z23",
-          "g1bjx9y59",
-          "gy5f1r22v",
-          "gt8eangzf",
-          "ggfzbxt7z",
-          "gbb6qnox9",
-          "gm33ocm18",
-          "gkv8u8wr6",
-          "gfn5t9qc7",
-          "gw6g09v6h",
-          "ghjfqajoj",
-          "gjaguhz9t",
-          "grriag8c6",
-          "g827sphzm",
-          "ghr9cl8oz",
-          "g5womn6ni",
-          "g4slt3fal",
-          "gnx6j31ov",
-          "goqwwtnrf",
-          "goy7a4hif",
-          "g6w4n1ki2",
-          "g0c8xoc72",
-          "gjwkd0z0o",
-          "g0650c218",
-          "gnqa68iap",
-          "g3jzz81ho",
-          "goor334d3",
-          "grt16d21c",
-          "g9lmjnrjj",
-          "gvhk21o9b",
-          "gfncva4fj",
-          "go44jd756",
-          "g0dhgliuj",
-          "g72kio2xh",
-          "go74usldh",
-          "g0licbu6a",
-          "g6av67v0c",
-          "gs9c9or6i",
-          "gmxiswqhb",
-          "g3v8d1w6z",
-          "gbqupfras",
-          "gupsk4h7x",
-          "g1yiy3hsg",
-          "glmkik999",
-          "gzxcj7c46",
-          "gicshdup0",
-          "gf8t89ggq",
-          "g55tfp6uh",
-          "g2xpcv10q",
-          "galxnak4n",
-          "g0qomdoyv",
-          "gjt6j1gez",
-          "g6jpod628",
-          "g1w1j1i1o",
-          "g1jukhbs7",
-          "gpwm0r0jp",
-          "gqlllcp1l",
-          "g3mu5eugf",
-          "g9hoy2png",
-          "gdtloorwb",
-          "gly1fsrsd",
-          "gxq8j3d43",
-          "gjnmzmmd9",
-          "gsht02b37",
-          "g4en32oxa",
-          "gyb95lxs0",
-          "gjwayut53",
-          "gdk176s3l",
-          "g1oxzxukr",
-          "g2r51p2c2"
-        ]
-      },
-      {
         "familyId": "gemini",
         "gameIds": [
           "g9q2ghtjb",
@@ -35267,17 +35863,22 @@
       "topIds": [
         "gm33ocm18",
         "gnx6j31ov",
+        "gzaxm1ahr",
         "gngb89yyb",
-        "g3jzz81ho",
         "gfncva4fj"
       ],
       "newIds": [
         "gm33ocm18",
         "gnx6j31ov",
+        "gzaxm1ahr",
         "gngb89yyb",
-        "g3jzz81ho",
         "gfncva4fj",
+        "g3jzz81ho",
         "gs9c9or6i",
+        "gm43fk702",
+        "glp8r37wk",
+        "g4226stbq",
+        "g0qomdoyv",
         "gjt6j1gez"
       ]
     }

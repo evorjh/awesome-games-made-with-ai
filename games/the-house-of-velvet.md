@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free demo; the full game is paid
 - **Controls:** Walk with A and D or the arrow keys. Hold Shift to run and press E to inspect an object or advance the dialogue. Escape pauses.
-- **Likes on the original post:** 417, counted 2026-12-15
+- **Likes on the original post:** 637, counted 2026-12-16
 
 Footsteps are coming up the stairs. Decide what to do about the light in Elise’s room in this pixel art mystery.
 
