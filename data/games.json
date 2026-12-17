@@ -6385,8 +6385,8 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-17",
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/soccar/"
@@ -20685,7 +20685,7 @@
         "clip": "https://media.amusehall.com/warship-workshop/clip.mp4?v=6a07633fb0",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
