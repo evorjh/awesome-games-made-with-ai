@@ -4,7 +4,7 @@
 
 <a href="https://amusehall.com/games/goku-four-star-road/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/goku-four-star-road/still.webp?v=f70091f7fd" alt="Goku: Four-Star Road by @aniketjart" width="100%"></a>
 
-- **Made with:** Claude Fable 5.2, Crayon
+- **Made with:** Claude Fable 5.2, GPT-6.3 Astra, Crayon
 - **Where they name the AI:** [“Created with Fable 5.2, Threejs and @usecrayon.”](https://x.com/aniketjart/status/2121793239175119279)
 - **Creator:** [@aniketjart](https://x.com/aniketjart)
 - **Genre:** Action, Adventure

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD to move and drag to look around. Space toggles flight. Use E to climb, Q to descend and Shift to speed up.
-- **Likes on the original post:** 357, counted 2026-12-16
+- **Likes on the original post:** 357, counted 2026-12-17
 
 Take off on a flying sword from a lantern-lit market and follow the waterfall up to a bell above the clouds.
 

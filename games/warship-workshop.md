@@ -1,8 +1,8 @@
-# Warship Workshop
+# Starship Rivals
 
-**[▶ Play Warship Workshop](https://amusehall.com/games/warship-workshop/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e)
+**[▶ Play Starship Rivals](https://amusehall.com/games/warship-workshop/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e)
 
-<a href="https://amusehall.com/games/warship-workshop/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/warship-workshop/preview.webp?v=7cb89946cc" alt="Warship Workshop by @Ant Games" width="100%"></a>
+<a href="https://amusehall.com/games/warship-workshop/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/warship-workshop/preview.webp?v=7cb89946cc" alt="Starship Rivals by @Ant Games" width="100%"></a>
 
 - **Made with:** Claude, GPT and Codex, Gemini
 - **Where they name the AI:** [“code and game text by AI coding agents (Claude, GPT and Gemini model families)”](https://antgames-ai.itch.io/warship-workshop)

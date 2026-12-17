@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Pedal with Up, steer with Left and Right, and brake with Down or Space. R restarts the run. C toggles Steady Cam. On a phone, steer on the left and hold Pedal or Brake on the right.
-- **Likes on the original post:** 662, counted 2026-12-16
+- **Likes on the original post:** 4,063, counted 2026-12-17
 
 Race a mountain bike down 427 metres of steps, alleys and jumps in a fictional Genoa. The first bend comes almost as soon as you leave the gate.
 
