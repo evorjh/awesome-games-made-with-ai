@@ -6598,7 +6598,7 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-17",
-      "dropped": false,
+      "dropped": true,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/soccar/"
     },
@@ -20932,7 +20932,7 @@
         "clip": "https://media.amusehall.com/warship-workshop/clip.mp4?v=6a07633fb0",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25194,7 +25194,7 @@
         "clip": "https://media.amusehall.com/vesper-atlas/clip.mp4?v=cc27370327",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25278,7 +25278,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
@@ -27159,7 +27159,7 @@
         "clip": "https://media.amusehall.com/light-x-dungeon/clip.mp4?v=1f444967fb",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -35991,7 +35991,6 @@
           "gw96j1zcp",
           "gls4dgy15",
           "gpy3pa5mk",
-          "g5n1e788h",
           "gwzrs8xmg",
           "gpmj9q9ol",
           "gk98c3y8t",
