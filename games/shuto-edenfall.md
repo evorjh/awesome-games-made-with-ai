@@ -1,8 +1,8 @@
 # SHUTO / EDENFALL
 
-**[▶ Play SHUTO / EDENFALL](https://amusehall.com/games/shuto-edenfall/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/TokenGremlin/status/2132062028676112460)
+**[▶ Play SHUTO / EDENFALL](https://amusehall.com/games/shuto-edenfall/)** · [Original post](https://x.com/TokenGremlin/status/2132062028676112460)
 
-<a href="https://amusehall.com/games/shuto-edenfall/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/shuto-edenfall/preview.webp?v=0fd3b50c5e" alt="SHUTO / EDENFALL by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/shuto-edenfall/"><img src="https://media.amusehall.com/shuto-edenfall/preview.webp?v=0fd3b50c5e" alt="SHUTO / EDENFALL by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I gave GPT-6.3 Astra two prompts.”](https://x.com/TokenGremlin/status/2132062028676112460)
@@ -15,9 +15,9 @@
 
 Drive through rain and neon beneath a mechanical dragon, or take on the city’s races in a sports car.
 
-[Play notes →](https://amusehall.com/games/shuto-edenfall/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/shuto-edenfall/)
 
-[How the creator made it →](https://amusehall.com/games/shuto-edenfall/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/shuto-edenfall/#making-of)
 
 ## Prompt
 

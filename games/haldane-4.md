@@ -1,8 +1,8 @@
 # HALDANE-4
 
-**[▶ Play HALDANE-4](https://amusehall.com/games/haldane-4/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/denisbondare/status/2045947329442718089)
+**[▶ Play HALDANE-4](https://amusehall.com/games/haldane-4/)** · [Original post](https://x.com/denisbondare/status/2045947329442718089)
 
-<a href="https://amusehall.com/games/haldane-4/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/haldane-4/preview.webp?v=383e7963cd" alt="HALDANE-4 by @denisbondare" width="100%"></a>
+<a href="https://amusehall.com/games/haldane-4/"><img src="https://media.amusehall.com/haldane-4/preview.webp?v=383e7963cd" alt="HALDANE-4 by @denisbondare" width="100%"></a>
 
 - **Made with:** Claude, Cursor, Claude Code
 - **Where they name the AI:** [“Code written by @claudeai , with @cursor\_ai as IDE and for quick fixes.”](https://x.com/denisbondare/status/2045947329442718089)
@@ -15,8 +15,8 @@
 
 A short ASCII horror game where you pilot a submersible into an uncharted cave beneath the Antarctic ice in 1972.
 
-[Play notes →](https://amusehall.com/games/haldane-4/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/haldane-4/)
 
-[How the creator made it →](https://amusehall.com/games/haldane-4/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/haldane-4/#making-of)
 
 <sub>The game belongs to @denisbondare. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

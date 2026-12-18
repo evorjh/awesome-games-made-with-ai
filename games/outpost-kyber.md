@@ -1,8 +1,8 @@
 # Outpost Kyber
 
-**[▶ Play Outpost Kyber](https://amusehall.com/games/outpost-kyber/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/DeryaTR_/status/2123276863481254210)
+**[▶ Play Outpost Kyber](https://amusehall.com/games/outpost-kyber/)** · [Original post](https://x.com/DeryaTR_/status/2123276863481254210)
 
-<a href="https://amusehall.com/games/outpost-kyber/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/outpost-kyber/still.webp?v=86b3f36c6f" alt="Outpost Kyber by @DeryaTR_" width="100%"></a>
+<a href="https://amusehall.com/games/outpost-kyber/"><img src="https://media.amusehall.com/outpost-kyber/still.webp?v=86b3f36c6f" alt="Outpost Kyber by @DeryaTR_" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon
 - **Where they name the AI:** [“Google’s new AI model, Gemini 4 Neon”](https://x.com/DeryaTR_/status/2123276863481254210)
@@ -15,8 +15,8 @@
 
 Mine crystals, place shields and turrets, and defend a canyon outpost while deflecting enemy fire with a saber.
 
-[Play notes →](https://amusehall.com/games/outpost-kyber/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/outpost-kyber/)
 
-[How the creator made it →](https://amusehall.com/games/outpost-kyber/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/outpost-kyber/#making-of)
 
 <sub>The game belongs to @DeryaTR_. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

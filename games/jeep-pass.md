@@ -1,8 +1,8 @@
 # Jeep Pass
 
-**[▶ Play Jeep Pass](https://amusehall.com/games/jeep-pass/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/prasenx/status/2131745326801498354)
+**[▶ Play Jeep Pass](https://amusehall.com/games/jeep-pass/)** · [Original post](https://x.com/prasenx/status/2131745326801498354)
 
-<a href="https://amusehall.com/games/jeep-pass/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/jeep-pass/preview.webp?v=85350f405e" alt="Jeep Pass by @prasenx" width="100%"></a>
+<a href="https://amusehall.com/games/jeep-pass/"><img src="https://media.amusehall.com/jeep-pass/preview.webp?v=85350f405e" alt="Jeep Pass by @prasenx" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, ChatGPT
 - **Where they name the AI:** [“gpt 6.3 astra built a drivable snowy mountain pass in three.js.”](https://x.com/prasenx/status/2131745326801498354)
@@ -15,9 +15,9 @@
 
 Tow a camper up a snowy Alpine road with five hairpin bends and a choice of two driving views.
 
-[Play notes →](https://amusehall.com/games/jeep-pass/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/jeep-pass/)
 
-[How the creator made it →](https://amusehall.com/games/jeep-pass/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/jeep-pass/#making-of)
 
 ## Prompt
 

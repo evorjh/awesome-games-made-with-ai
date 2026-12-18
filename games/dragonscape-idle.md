@@ -1,8 +1,8 @@
 # DragonScape Idle
 
-**[▶ Play DragonScape Idle](https://amusehall.com/games/dragonscape-idle/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://www.reddit.com/r/vibecoding/comments/1xhz8dg/)
+**[▶ Play DragonScape Idle](https://amusehall.com/games/dragonscape-idle/)** · [Original post](https://www.reddit.com/r/vibecoding/comments/1xhz8dg/)
 
-<a href="https://amusehall.com/games/dragonscape-idle/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/dragonscape-idle/preview.webp?v=e0f9107328" alt="DragonScape Idle by @SushiMasterPro" width="100%"></a>
+<a href="https://amusehall.com/games/dragonscape-idle/"><img src="https://media.amusehall.com/dragonscape-idle/preview.webp?v=e0f9107328" alt="DragonScape Idle by @SushiMasterPro" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“The stack (React, TypeScript, Vite, Tailwind, Firebase, Claude Code).”](https://www.reddit.com/r/vibecoding/comments/1xhz8dg/)
@@ -15,8 +15,8 @@
 
 An idle fantasy RPG in the old-school MMO mould: train 19 skills, follow quests and fight monsters while your hero keeps working after you close the tab.
 
-[Play notes →](https://amusehall.com/games/dragonscape-idle/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/dragonscape-idle/)
 
-[How the creator made it →](https://amusehall.com/games/dragonscape-idle/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/dragonscape-idle/#making-of)
 
 <sub>The game belongs to @SushiMasterPro. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

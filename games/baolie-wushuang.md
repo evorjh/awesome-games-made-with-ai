@@ -1,8 +1,8 @@
 # 爆裂无双
 
-**[▶ Play 爆裂无双](https://amusehall.com/games/baolie-wushuang/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/swordMcCain/status/2133207882628038725)
+**[▶ Play 爆裂无双](https://amusehall.com/games/baolie-wushuang/)** · [Original post](https://x.com/swordMcCain/status/2133207882628038725)
 
-<a href="https://amusehall.com/games/baolie-wushuang/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/baolie-wushuang/preview.webp?v=a853defaa1" alt="爆裂无双 by @swordMcCain" width="100%"></a>
+<a href="https://amusehall.com/games/baolie-wushuang/"><img src="https://media.amusehall.com/baolie-wushuang/preview.webp?v=a853defaa1" alt="爆裂无双 by @swordMcCain" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“Claude居然还能生成这类游戏”](https://x.com/swordMcCain/status/2133207882628038725)
@@ -15,6 +15,6 @@
 
 Weave through a swarm of neon dots while your weapons fire automatically. Pick upgrades that send lightning through the crowd or spin blades around you.
 
-[Play notes →](https://amusehall.com/games/baolie-wushuang/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/baolie-wushuang/)
 
 <sub>The game belongs to @swordMcCain. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

@@ -1,8 +1,8 @@
 # Turbo Tails
 
-**[▶ Play Turbo Tails](https://amusehall.com/games/turbo-tails/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/petergyang/status/2119901658394358005)
+**[▶ Play Turbo Tails](https://amusehall.com/games/turbo-tails/)** · [Original post](https://x.com/petergyang/status/2119901658394358005)
 
-<a href="https://amusehall.com/games/turbo-tails/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/turbo-tails/preview.webp?v=d9dbba3159" alt="Turbo Tails by @petergyang" width="100%"></a>
+<a href="https://amusehall.com/games/turbo-tails/"><img src="https://media.amusehall.com/turbo-tails/preview.webp?v=d9dbba3159" alt="Turbo Tails by @petergyang" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Here&#39;s my new 3D kart racer game I built with @claudeai Fable 5.2”](https://x.com/petergyang/status/2119901658394358005)
@@ -15,9 +15,9 @@
 
 Drift, collect coins and spend your turbo in a 3D kart racer with six racers and four tracks.
 
-[Play notes →](https://amusehall.com/games/turbo-tails/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/turbo-tails/)
 
-[How the creator made it →](https://amusehall.com/games/turbo-tails/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/turbo-tails/#making-of)
 
 ## Prompt
 

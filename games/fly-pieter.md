@@ -1,8 +1,8 @@
 # fly.pieter.com
 
-**[▶ Play fly.pieter.com](https://amusehall.com/games/fly-pieter/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/levelsio/status/1893385114496766155)
+**[▶ Play fly.pieter.com](https://amusehall.com/games/fly-pieter/)** · [Original post](https://x.com/levelsio/status/1893385114496766155)
 
-<a href="https://amusehall.com/games/fly-pieter/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/fly-pieter/still.webp?v=3a4e3c0267" alt="fly.pieter.com by @levelsio" width="100%"></a>
+<a href="https://amusehall.com/games/fly-pieter/"><img src="https://media.amusehall.com/fly-pieter/still.webp?v=3a4e3c0267" alt="fly.pieter.com by @levelsio" width="100%"></a>
 
 - **Made with:** Cursor (model not named)
 - **Where they name the AI tool:** [“just made my own flight simulator 100% with Cursor in I&#39;d say 3 hours by just telling it what I wanted”](https://x.com/levelsio/status/1893385114496766155)
@@ -15,9 +15,9 @@
 
 A free browser flight sim with a shared sky, where you pick a plane and fly and dogfight alongside other players.
 
-[Play notes →](https://amusehall.com/games/fly-pieter/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/fly-pieter/)
 
-[How the creator made it →](https://amusehall.com/games/fly-pieter/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/fly-pieter/#making-of)
 
 ## Prompt
 

@@ -1,8 +1,8 @@
 # Long Wind (长风)
 
-**[▶ Play Long Wind (长风)](https://amusehall.com/games/long-wind/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/jbang2004/long-wind)
+**[▶ Play Long Wind (长风)](https://amusehall.com/games/long-wind/)** · [Original post](https://github.com/jbang2004/long-wind)
 
-<a href="https://amusehall.com/games/long-wind/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/long-wind/preview.webp?v=115956df31" alt="Long Wind (长风) by @jbang2004" width="100%"></a>
+<a href="https://amusehall.com/games/long-wind/"><img src="https://media.amusehall.com/long-wind/preview.webp?v=115956df31" alt="Long Wind (长风) by @jbang2004" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“我只用中文向 Claude Code（Opus 5.5）描述想要什么”](https://github.com/jbang2004/long-wind)
@@ -15,9 +15,9 @@
 
 A third-person wuxia sword-fighting game in three chapters: a golden steppe, a bamboo forest in a night storm and a lantern-lit canal town.
 
-[Play notes →](https://amusehall.com/games/long-wind/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/long-wind/)
 
-[How the creator made it →](https://amusehall.com/games/long-wind/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/long-wind/#making-of)
 
 ## Prompt
 

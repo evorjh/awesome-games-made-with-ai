@@ -1,8 +1,8 @@
 # Asteroid Duel
 
-**[▶ Play Asteroid Duel](https://amusehall.com/games/asteroid-duel/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/lucataco/status/2104393224508882954)
+**[▶ Play Asteroid Duel](https://amusehall.com/games/asteroid-duel/)** · [Original post](https://x.com/lucataco/status/2104393224508882954)
 
-<a href="https://amusehall.com/games/asteroid-duel/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/asteroid-duel/still.webp?v=4aadd17cb1" alt="Asteroid Duel by @lucataco" width="100%"></a>
+<a href="https://amusehall.com/games/asteroid-duel/"><img src="https://media.amusehall.com/asteroid-duel/still.webp?v=4aadd17cb1" alt="Asteroid Duel by @lucataco" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Asked Claude Opus 5.5 to build me a game in three.js”](https://x.com/lucataco/status/2104393224508882954)
@@ -15,8 +15,8 @@
 
 A one-on-one zero-gravity duel among asteroids against a bot, with blaster bolts and a sling that hurls rocks.
 
-[Play notes →](https://amusehall.com/games/asteroid-duel/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/asteroid-duel/)
 
-[How the creator made it →](https://amusehall.com/games/asteroid-duel/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/asteroid-duel/#making-of)
 
 <sub>The game belongs to @lucataco. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

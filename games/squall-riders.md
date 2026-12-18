@@ -1,8 +1,8 @@
 # Squall Riders
 
-**[▶ Play Squall Riders](https://amusehall.com/games/squall-riders/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/jani_penttinen/status/2104696554020114600)
+**[▶ Play Squall Riders](https://amusehall.com/games/squall-riders/)** · [Original post](https://x.com/jani_penttinen/status/2104696554020114600)
 
-<a href="https://amusehall.com/games/squall-riders/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/squall-riders/preview.webp?v=eb011f9770" alt="Squall Riders by @jani_penttinen" width="100%"></a>
+<a href="https://amusehall.com/games/squall-riders/"><img src="https://media.amusehall.com/squall-riders/preview.webp?v=eb011f9770" alt="Squall Riders by @jani_penttinen" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Bitmagic + Opus 5.5.”](https://x.com/jani_penttinen/status/2104696554020114600)
@@ -15,8 +15,8 @@
 
 Race jet skis against four rivals on a rough, rolling sea, jumping off swells for tricks that charge a speed boost.
 
-[Play notes →](https://amusehall.com/games/squall-riders/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/squall-riders/)
 
-[How the creator made it →](https://amusehall.com/games/squall-riders/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/squall-riders/#making-of)
 
 <sub>The game belongs to @jani_penttinen. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

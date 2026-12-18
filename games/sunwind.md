@@ -1,8 +1,8 @@
 # Sunwind
 
-**[▶ Play Sunwind](https://amusehall.com/games/sunwind/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/TokenGremlin/status/2131553197080576035)
+**[▶ Play Sunwind](https://amusehall.com/games/sunwind/)** · [Original post](https://x.com/TokenGremlin/status/2131553197080576035)
 
-<a href="https://amusehall.com/games/sunwind/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/sunwind/preview.webp?v=2b058a9c63" alt="Sunwind by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/sunwind/"><img src="https://media.amusehall.com/sunwind/preview.webp?v=2b058a9c63" alt="Sunwind by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML file under 15 MB. No external assets.”](https://x.com/TokenGremlin/status/2131553197080576035)
@@ -15,9 +15,9 @@
 
 Ride a bicycle through fields of sunflowers and past windmills beneath a castle floating above the valley.
 
-[Play notes →](https://amusehall.com/games/sunwind/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/sunwind/)
 
-[How the creator made it →](https://amusehall.com/games/sunwind/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/sunwind/#making-of)
 
 ## Prompt
 

@@ -1,8 +1,8 @@
 # Pocket Salvage
 
-**[▶ Play Pocket Salvage](https://amusehall.com/games/pocket-salvage/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/49)
+**[▶ Play Pocket Salvage](https://amusehall.com/games/pocket-salvage/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/49)
 
-<a href="https://amusehall.com/games/pocket-salvage/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/pocket-salvage/preview.webp?v=e62d69c2b8" alt="Pocket Salvage by @RaresKeY and @dalejmooney" width="100%"></a>
+<a href="https://amusehall.com/games/pocket-salvage/"><img src="https://media.amusehall.com/pocket-salvage/preview.webp?v=e62d69c2b8" alt="Pocket Salvage by @RaresKeY and @dalejmooney" width="100%"></a>
 
 - **Made with:** Claude, Codex
 - **Where they name the AI:** [“Claude, Codex, Dale&#39;s custom https://bitwright.app/ for art”](https://github.com/lappemic/awesome-ai-built-games/issues/49)
@@ -15,9 +15,9 @@
 
 Drive a swinging scrapyard crane, swap between a magnet and a claw, and sort steel, copper and rubber into bins before the clock runs out.
 
-[Play notes →](https://amusehall.com/games/pocket-salvage/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/pocket-salvage/)
 
-[How the creators made it →](https://amusehall.com/games/pocket-salvage/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creators made it →](https://amusehall.com/games/pocket-salvage/#making-of)
 
 ## Prompt
 

@@ -1,8 +1,8 @@
 # Tree Appreciator
 
-**[▶ Play Tree Appreciator](https://amusehall.com/games/tree-appreciator/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://simonwillison.net/2026/Oct/28/vibe-game-development/#tree-appreciator)
+**[▶ Play Tree Appreciator](https://amusehall.com/games/tree-appreciator/)** · [Original post](https://simonwillison.net/2026/Oct/28/vibe-game-development/#tree-appreciator)
 
-<a href="https://amusehall.com/games/tree-appreciator/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/tree-appreciator/preview.webp?v=23586b092b" alt="Tree Appreciator by @simonw" width="100%"></a>
+<a href="https://amusehall.com/games/tree-appreciator/"><img src="https://media.amusehall.com/tree-appreciator/preview.webp?v=23586b092b" alt="Tree Appreciator by @simonw" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“I used the regular Claude chat interface for this—it didn’t even need Claude Code.”](https://simonwillison.net/2026/Oct/28/vibe-game-development/#tree-appreciator)
@@ -15,9 +15,9 @@
 
 Two trees grow from the same seed but differ in three small ways; turn them, look closer and find every difference to press the pair in your herbarium.
 
-[Play notes →](https://amusehall.com/games/tree-appreciator/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/tree-appreciator/)
 
-[How the creator made it →](https://amusehall.com/games/tree-appreciator/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/tree-appreciator/#making-of)
 
 ## Prompt
 

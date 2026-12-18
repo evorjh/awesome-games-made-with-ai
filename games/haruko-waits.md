@@ -1,8 +1,8 @@
 # Haruko Waits
 
-**[▶ Play Haruko Waits](https://amusehall.com/games/haruko-waits/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/Waguri_Kaoruko8/status/2128031691650498838)
+**[▶ Play Haruko Waits](https://amusehall.com/games/haruko-waits/)** · [Original post](https://x.com/Waguri_Kaoruko8/status/2128031691650498838)
 
-<a href="https://amusehall.com/games/haruko-waits/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/haruko-waits/still.webp?v=7074390de8" alt="Haruko Waits by @Waguri_Kaoruko8, @uiduqwer, @doldol22312 and @Kleymir_Art" width="100%"></a>
+<a href="https://amusehall.com/games/haruko-waits/"><img src="https://media.amusehall.com/haruko-waits/still.webp?v=7074390de8" alt="Haruko Waits by @Waguri_Kaoruko8, @uiduqwer, @doldol22312 and @Kleymir_Art" width="100%"></a>
 
 - **Made with:** Sonnet Next (creator-reported), Gemini 4 Neon
 - **Where they name the AI:** [“One-shot with Sonnet Next:”](https://github.com/deqwreew-oss/haruko-waits#how-it-was-made)
@@ -15,9 +15,9 @@
 
 A file on your computer pleads for its life. Open it and Haruko welcomes you into her pastel apartment, where she has tea and bunny slippers waiting.
 
-[Play notes →](https://amusehall.com/games/haruko-waits/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/haruko-waits/)
 
-[How the creators made it →](https://amusehall.com/games/haruko-waits/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creators made it →](https://amusehall.com/games/haruko-waits/#making-of)
 
 ## Prompt
 

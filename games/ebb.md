@@ -1,8 +1,8 @@
 # EBB
 
-**[▶ Play EBB](https://amusehall.com/games/ebb/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/Rubzem/status/2124142554371502140)
+**[▶ Play EBB](https://amusehall.com/games/ebb/)** · [Original post](https://x.com/Rubzem/status/2124142554371502140)
 
-<a href="https://amusehall.com/games/ebb/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/ebb/preview.webp?v=9a48953ebc" alt="EBB by @Rubzem" width="100%"></a>
+<a href="https://amusehall.com/games/ebb/"><img src="https://media.amusehall.com/ebb/preview.webp?v=9a48953ebc" alt="EBB by @Rubzem" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Tesana
 - **Where they name the AI:** [“Entirely procedural. Only 190 KB. Made with Fable 5.2”](https://x.com/Rubzem/status/2124142554371502140)
@@ -15,8 +15,8 @@
 
 Play as a little water creature and change form to solve 3D platforming puzzles in a conservatory, caves and beyond.
 
-[Play notes →](https://amusehall.com/games/ebb/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/ebb/)
 
-[How the creator made it →](https://amusehall.com/games/ebb/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/ebb/#making-of)
 
 <sub>The game belongs to @Rubzem. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

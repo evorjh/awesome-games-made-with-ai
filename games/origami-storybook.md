@@ -1,8 +1,8 @@
 # 折纸漫游记：立体书之旅
 
-**[▶ Play 折纸漫游记：立体书之旅](https://amusehall.com/games/origami-storybook/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/huang18825/status/2125076324536762753)
+**[▶ Play 折纸漫游记：立体书之旅](https://amusehall.com/games/origami-storybook/)** · [Original post](https://x.com/huang18825/status/2125076324536762753)
 
-<a href="https://amusehall.com/games/origami-storybook/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/origami-storybook/still.webp?v=edab70c8da" alt="折纸漫游记：立体书之旅 by @huang18825" width="100%"></a>
+<a href="https://amusehall.com/games/origami-storybook/"><img src="https://media.amusehall.com/origami-storybook/still.webp?v=edab70c8da" alt="折纸漫游记：立体书之旅 by @huang18825" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon, Google Antigravity
 - **Where they name the AI:** [“全程是在 Antigravity 里用 Gemini 4 Neon 完成的，包括操作游戏录屏和剪辑。”](https://x.com/huang18825/status/2125099388431434147)
@@ -15,9 +15,9 @@
 
 Open a pop-up storybook and guide folded-paper characters through platforming levels, collecting stars and unlocking companions.
 
-[Play notes →](https://amusehall.com/games/origami-storybook/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/origami-storybook/)
 
-[How the creator made it →](https://amusehall.com/games/origami-storybook/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/origami-storybook/#making-of)
 
 ## Prompt
 

@@ -1,8 +1,8 @@
 # SUMI GAI: CASE FILE 02:30
 
-**[▶ Play SUMI GAI: CASE FILE 02:30](https://amusehall.com/games/sumi-gai/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/venturetwins/status/2124568183902449764)
+**[▶ Play SUMI GAI: CASE FILE 02:30](https://amusehall.com/games/sumi-gai/)** · [Original post](https://x.com/venturetwins/status/2124568183902449764)
 
-<a href="https://amusehall.com/games/sumi-gai/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/sumi-gai/still.webp?v=48f27603a6" alt="SUMI GAI: CASE FILE 02:30 by @venturetwins" width="100%"></a>
+<a href="https://amusehall.com/games/sumi-gai/"><img src="https://media.amusehall.com/sumi-gai/still.webp?v=48f27603a6" alt="SUMI GAI: CASE FILE 02:30 by @venturetwins" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon, Google Antigravity
 - **Where they name the AI:** [“I used the /teamwork feature in Antigravity, which spun up 44 subagents to build this game.”](https://x.com/venturetwins/status/2124571338983801319)
@@ -15,9 +15,9 @@
 
 Work a murder case on foot in Tokyo’s Golden Gai. Search the alleys and 16 tiny bars for clues, question the locals and file an arrest warrant.
 
-[Play notes →](https://amusehall.com/games/sumi-gai/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/sumi-gai/)
 
-[How the creator made it →](https://amusehall.com/games/sumi-gai/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/sumi-gai/#making-of)
 
 ## Prompt
 

@@ -1,8 +1,8 @@
 # Emberwick
 
-**[▶ Play Emberwick](https://amusehall.com/games/emberwick/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://simonwillison.net/2026/Oct/28/vibe-game-development/#emberwick)
+**[▶ Play Emberwick](https://amusehall.com/games/emberwick/)** · [Original post](https://simonwillison.net/2026/Oct/28/vibe-game-development/#emberwick)
 
-<a href="https://amusehall.com/games/emberwick/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/emberwick/preview.webp?v=7d5261de15" alt="Emberwick by @simonw" width="100%"></a>
+<a href="https://amusehall.com/games/emberwick/"><img src="https://media.amusehall.com/emberwick/preview.webp?v=7d5261de15" alt="Emberwick by @simonw" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“This was a more ambitious project that I again built using regular Claude chat.”](https://simonwillison.net/2026/Oct/28/vibe-game-development/#emberwick)
@@ -15,9 +15,9 @@
 
 A top-down fantasy RPG in a village on the eve of its harvest festival, with two companions, a magic system and a story about 15 minutes long.
 
-[Play notes →](https://amusehall.com/games/emberwick/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/emberwick/)
 
-[How the creator made it →](https://amusehall.com/games/emberwick/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/emberwick/#making-of)
 
 ## Prompt
 

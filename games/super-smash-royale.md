@@ -1,8 +1,8 @@
 # Super Smash Royale
 
-**[▶ Play Super Smash Royale](https://amusehall.com/games/super-smash-royale/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/0xRishi/status/2098439358537990194)
+**[▶ Play Super Smash Royale](https://amusehall.com/games/super-smash-royale/)** · [Original post](https://x.com/0xRishi/status/2098439358537990194)
 
-<a href="https://amusehall.com/games/super-smash-royale/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/super-smash-royale/still.webp?v=2d9b545e90" alt="Super Smash Royale by @0xRishi" width="100%"></a>
+<a href="https://amusehall.com/games/super-smash-royale/"><img src="https://media.amusehall.com/super-smash-royale/still.webp?v=2d9b545e90" alt="Super Smash Royale by @0xRishi" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“Built in a few days with GPT-6 Astra, @ElevenLabs, @MeshyAI, @Blender and @threejs”](https://x.com/0xRishi/status/2098439358537990194)
@@ -15,8 +15,8 @@
 
 A fan-made battle royale where you pick one of 90 Nintendo and Pokémon fighters, grab guns and outlast the rest as the storm closes in.
 
-[Play notes →](https://amusehall.com/games/super-smash-royale/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/super-smash-royale/)
 
-[How the creator made it →](https://amusehall.com/games/super-smash-royale/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/super-smash-royale/#making-of)
 
 <sub>The game belongs to @0xRishi. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

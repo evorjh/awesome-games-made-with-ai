@@ -1,8 +1,8 @@
 # Lantern Street
 
-**[▶ Play Lantern Street](https://amusehall.com/games/lantern-street/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://www.reddit.com/r/ClaudeAI/comments/1xn6w4z/asked_claude_for_a_little_boba_shop_game_for_my/)
+**[▶ Play Lantern Street](https://amusehall.com/games/lantern-street/)** · [Original post](https://www.reddit.com/r/ClaudeAI/comments/1xn6w4z/asked_claude_for_a_little_boba_shop_game_for_my/)
 
-<a href="https://amusehall.com/games/lantern-street/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/lantern-street/preview.webp?v=e07c09b0f9" alt="Lantern Street by @earofgeorge" width="100%"></a>
+<a href="https://amusehall.com/games/lantern-street/"><img src="https://media.amusehall.com/lantern-street/preview.webp?v=e07c09b0f9" alt="Lantern Street by @earofgeorge" width="100%"></a>
 
 - **Made with:** Claude, OpenRouter
 - **Where they name the AI:** [“Claude asked me lots of design questions, produced a written game bible (~12k words of script so far), a design system, all the code.”](https://www.reddit.com/r/ClaudeAI/comments/1xn6w4z/asked_claude_for_a_little_boba_shop_game_for_my/)
@@ -15,8 +15,8 @@
 
 Mix boba orders through the evening rush, then learn your regulars’ stories and recover the missing pages of your great-aunt’s recipe book.
 
-[Play notes →](https://amusehall.com/games/lantern-street/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/lantern-street/)
 
-[How the creator made it →](https://amusehall.com/games/lantern-street/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/lantern-street/#making-of)
 
 <sub>The game belongs to @earofgeorge. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

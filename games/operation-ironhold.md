@@ -1,8 +1,8 @@
 # Operation Ironhold
 
-**[▶ Play Operation Ironhold](https://amusehall.com/games/operation-ironhold/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/prasenx/status/2081022068561469715)
+**[▶ Play Operation Ironhold](https://amusehall.com/games/operation-ironhold/)** · [Original post](https://x.com/prasenx/status/2081022068561469715)
 
-<a href="https://amusehall.com/games/operation-ironhold/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/operation-ironhold/preview.webp?v=12798e1187" alt="Operation Ironhold by @prasenx" width="100%"></a>
+<a href="https://amusehall.com/games/operation-ironhold/"><img src="https://media.amusehall.com/operation-ironhold/preview.webp?v=12798e1187" alt="Operation Ironhold by @prasenx" width="100%"></a>
 
 - **Made with:** Claude Opus 5
 - **Where they name the AI:** [“built a full FPS game with claude opus 5”](https://x.com/prasenx/status/2081022068561469715)
@@ -15,9 +15,9 @@
 
 A one-map shooter where you clear 10 hostiles from a container yard in three minutes with a rifle, shotgun, pistol and sniper.
 
-[Play notes →](https://amusehall.com/games/operation-ironhold/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/operation-ironhold/)
 
-[How the creator made it →](https://amusehall.com/games/operation-ironhold/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/operation-ironhold/#making-of)
 
 ## Prompt
 

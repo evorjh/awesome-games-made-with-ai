@@ -1,8 +1,8 @@
 # Métro Paris
 
-**[▶ Play Métro Paris](https://amusehall.com/games/metro-paris/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/Dimillian/status/2131480908460957867)
+**[▶ Play Métro Paris](https://amusehall.com/games/metro-paris/)** · [Original post](https://x.com/Dimillian/status/2131480908460957867)
 
-<a href="https://amusehall.com/games/metro-paris/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/metro-paris/preview.webp?v=851a027ef7" alt="Métro Paris by @Dimillian" width="100%"></a>
+<a href="https://amusehall.com/games/metro-paris/"><img src="https://media.amusehall.com/metro-paris/preview.webp?v=851a027ef7" alt="Métro Paris by @Dimillian" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“My favorite demo of the new GPT-6.3 Astra persistent mode is probably Paris Métro, an 1:1 simulation of the Paris Métro, with live data!”](https://x.com/Dimillian/status/2131480908460957867)
@@ -15,9 +15,9 @@
 
 Ride the Paris Métro from inside a carriage or take the driver’s seat and follow the line from station to station.
 
-[Play notes →](https://amusehall.com/games/metro-paris/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/metro-paris/)
 
-[How the creator made it →](https://amusehall.com/games/metro-paris/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/metro-paris/#making-of)
 
 ## Prompt
 

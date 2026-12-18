@@ -1,8 +1,8 @@
 # Pyramid Wars
 
-**[▶ Play Pyramid Wars](https://amusehall.com/games/pyramid-wars/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://durian-arcade.itch.io/pyramid-wars)
+**[▶ Play Pyramid Wars](https://amusehall.com/games/pyramid-wars/)** · [Original post](https://durian-arcade.itch.io/pyramid-wars)
 
-<a href="https://amusehall.com/games/pyramid-wars/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/pyramid-wars/preview.webp?v=18ea8c74f3" alt="Pyramid Wars by @durian-arcade" width="100%"></a>
+<a href="https://amusehall.com/games/pyramid-wars/"><img src="https://media.amusehall.com/pyramid-wars/preview.webp?v=18ea8c74f3" alt="Pyramid Wars by @durian-arcade" width="100%"></a>
 
 - **Made with:** Claude Opus 4.8
 - **Where they name the AI:** [“This was vibe coded using Claude Opus 4.8 with a 20x Pro plan in 3 weeks.”](https://durian-arcade.itch.io/pyramid-wars)
@@ -15,8 +15,8 @@
 
 A pixel-art tank war where you build factories and towers around your pyramid, click enemy tanks to hurt them and push to destroy the red pyramid.
 
-[Play notes →](https://amusehall.com/games/pyramid-wars/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/pyramid-wars/)
 
-[How the creator made it →](https://amusehall.com/games/pyramid-wars/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/pyramid-wars/#making-of)
 
 <sub>The game belongs to @durian-arcade. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

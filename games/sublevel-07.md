@@ -1,8 +1,8 @@
 # SUBLEVEL 07
 
-**[▶ Play SUBLEVEL 07](https://amusehall.com/games/sublevel-07/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/wquguru/status/2120382704030261437)
+**[▶ Play SUBLEVEL 07](https://amusehall.com/games/sublevel-07/)** · [Original post](https://x.com/wquguru/status/2120382704030261437)
 
-<a href="https://amusehall.com/games/sublevel-07/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/sublevel-07/preview.webp?v=0ef733b8f6" alt="SUBLEVEL 07 by @wquguru" width="100%"></a>
+<a href="https://amusehall.com/games/sublevel-07/"><img src="https://media.amusehall.com/sublevel-07/preview.webp?v=0ef733b8f6" alt="SUBLEVEL 07 by @wquguru" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Claude Code
 - **Where they name the AI:** [“Build a 3D FPS from a single prompt: 4 standalone code-generation experiments with Fable 5.2 (Anthropic&#39;s large model)”](https://github.com/wquguru/fable52-fps-repro/blob/main/README.en.md)
@@ -15,9 +15,9 @@
 
 Survive three waves of hovering sentries in a flooded underground substation, with a red-dot carbine, wet-floor reflections and synthesized sound.
 
-[Play notes →](https://amusehall.com/games/sublevel-07/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/sublevel-07/)
 
-[How the creator made it →](https://amusehall.com/games/sublevel-07/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/sublevel-07/#making-of)
 
 ## Prompt
 

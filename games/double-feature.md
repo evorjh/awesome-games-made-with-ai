@@ -1,8 +1,8 @@
 # Double Feature
 
-**[▶ Play Double Feature](https://amusehall.com/games/double-feature/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/SestinaTW/status/2104045641706189192)
+**[▶ Play Double Feature](https://amusehall.com/games/double-feature/)** · [Original post](https://x.com/SestinaTW/status/2104045641706189192)
 
-<a href="https://amusehall.com/games/double-feature/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/double-feature/still.webp?v=c60fa60347" alt="Double Feature by @SestinaTW" width="100%"></a>
+<a href="https://amusehall.com/games/double-feature/"><img src="https://media.amusehall.com/double-feature/still.webp?v=c60fa60347" alt="Double Feature by @SestinaTW" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“a Cuphead Inspired Mini-Game built with Claude Opus 5.5.”](https://x.com/SestinaTW/status/2104045641706189192)
@@ -15,9 +15,9 @@
 
 A 1930s cartoon run-and-gun starring Kernel, a popcorn hero, with boss fights presented as films at an old movie palace.
 
-[Play notes →](https://amusehall.com/games/double-feature/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/double-feature/)
 
-[How the creator made it →](https://amusehall.com/games/double-feature/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/double-feature/#making-of)
 
 ## Prompt
 

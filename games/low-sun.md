@@ -1,8 +1,8 @@
 # Low Sun
 
-**[▶ Play Low Sun](https://amusehall.com/games/low-sun/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/OdinLovis/status/2132738320530919862)
+**[▶ Play Low Sun](https://amusehall.com/games/low-sun/)** · [Original post](https://x.com/OdinLovis/status/2132738320530919862)
 
-<a href="https://amusehall.com/games/low-sun/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/low-sun/preview.webp?v=00269f99d1" alt="Low Sun by @OdinLovis" width="100%"></a>
+<a href="https://amusehall.com/games/low-sun/"><img src="https://media.amusehall.com/low-sun/preview.webp?v=00269f99d1" alt="Low Sun by @OdinLovis" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Claude
 - **Where they name the AI:** [“Made with fal + Astra 6.3”](https://x.com/OdinLovis/status/2132738320530919862)
@@ -15,8 +15,8 @@
 
 Weave through sunset traffic in a green coupe or aim for the biggest chain reaction at eight busy intersections.
 
-[Play notes →](https://amusehall.com/games/low-sun/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/low-sun/)
 
-[How the creator made it →](https://amusehall.com/games/low-sun/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/low-sun/#making-of)
 
 <sub>The game belongs to @OdinLovis. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

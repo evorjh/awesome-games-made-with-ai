@@ -1,8 +1,8 @@
 # VybeCiv
 
-**[▶ Play VybeCiv](https://amusehall.com/games/vybeciv/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/AlbertSimonDev/status/2107699723574595794)
+**[▶ Play VybeCiv](https://amusehall.com/games/vybeciv/)** · [Original post](https://x.com/AlbertSimonDev/status/2107699723574595794)
 
-<a href="https://amusehall.com/games/vybeciv/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/vybeciv/preview.webp?v=5aa60106ec" alt="VybeCiv by @AlbertSimonDev" width="100%"></a>
+<a href="https://amusehall.com/games/vybeciv/"><img src="https://media.amusehall.com/vybeciv/preview.webp?v=5aa60106ec" alt="VybeCiv by @AlbertSimonDev" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“I write the design spec, Claude Code turns it into PixiJS, and I playtest every change and send it back.”](https://x.com/AlbertSimonDev/status/2107699723574595794)
@@ -15,8 +15,8 @@
 
 A turn-based 4X that starts on Earth, where reaching space turns your planet into one tile of the Solar System and later of the Galaxy.
 
-[Play notes →](https://amusehall.com/games/vybeciv/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/vybeciv/)
 
-[How the creator made it →](https://amusehall.com/games/vybeciv/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/vybeciv/#making-of)
 
 <sub>The game belongs to @AlbertSimonDev. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

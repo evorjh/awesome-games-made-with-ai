@@ -1,8 +1,8 @@
 # The Way of the Samurai
 
-**[▶ Play The Way of the Samurai](https://amusehall.com/games/the-way-of-the-samurai/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/knightama/status/2104880496253817021)
+**[▶ Play The Way of the Samurai](https://amusehall.com/games/the-way-of-the-samurai/)** · [Original post](https://x.com/knightama/status/2104880496253817021)
 
-<a href="https://amusehall.com/games/the-way-of-the-samurai/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/the-way-of-the-samurai/preview.webp?v=801f8a40ca" alt="The Way of the Samurai by @knightama" width="100%"></a>
+<a href="https://amusehall.com/games/the-way-of-the-samurai/"><img src="https://media.amusehall.com/the-way-of-the-samurai/preview.webp?v=801f8a40ca" alt="The Way of the Samurai by @knightama" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Codex
 - **Where they name the AI:** [“Now, thanks to Opus 5.5, it’s actually playable.”](https://x.com/knightama/status/2104880496253817021)
@@ -15,8 +15,8 @@
 
 A rain-soaked samurai action game where a lone ronin fights waves of bandits with combos, parries, rolls and finishing moves.
 
-[Play notes →](https://amusehall.com/games/the-way-of-the-samurai/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/the-way-of-the-samurai/)
 
-[How the creator made it →](https://amusehall.com/games/the-way-of-the-samurai/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/the-way-of-the-samurai/#making-of)
 
 <sub>The game belongs to @knightama. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

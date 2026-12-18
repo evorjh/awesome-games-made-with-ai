@@ -1,8 +1,8 @@
 # Fall Line
 
-**[▶ Play Fall Line](https://amusehall.com/games/fall-line/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+**[▶ Play Fall Line](https://amusehall.com/games/fall-line/)** · [Original post](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
 
-<a href="https://amusehall.com/games/fall-line/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/fall-line/preview.webp?v=5219952f5b" alt="Fall Line by @Nipale-ai" width="100%"></a>
+<a href="https://amusehall.com/games/fall-line/"><img src="https://media.amusehall.com/fall-line/preview.webp?v=5219952f5b" alt="Fall Line by @Nipale-ai" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Claude Opus 5.5 then worked alone in Claude Code”](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
@@ -15,9 +15,9 @@
 
 A freeride snowboard and ski game on one big mountain: drop in anywhere, throw tricks and chase medals in trick, race and freeride events.
 
-[Play notes →](https://amusehall.com/games/fall-line/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/fall-line/)
 
-[How the creator made it →](https://amusehall.com/games/fall-line/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/fall-line/#making-of)
 
 ## Prompt
 

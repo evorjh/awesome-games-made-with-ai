@@ -1,8 +1,8 @@
 # Saltline
 
-**[▶ Play Saltline](https://amusehall.com/games/saltline/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/felixrieseberg/status/2119925633564463609)
+**[▶ Play Saltline](https://amusehall.com/games/saltline/)** · [Original post](https://x.com/felixrieseberg/status/2119925633564463609)
 
-<a href="https://amusehall.com/games/saltline/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/saltline/preview.webp?v=f7088e6578" alt="Saltline by @felixrieseberg" width="100%"></a>
+<a href="https://amusehall.com/games/saltline/"><img src="https://media.amusehall.com/saltline/preview.webp?v=f7088e6578" alt="Saltline by @felixrieseberg" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I wanted to test Fable 5.2&#39;s quality with one-shot prompts without human feedback. Everything in this game is from scratch: models, sounds, textures.”](https://x.com/felixrieseberg/status/2119925633564463609)
@@ -15,9 +15,9 @@
 
 Cut three uplink relays in a rain-soaked container port in a first-person shooter whose models, textures and sounds are all made in code.
 
-[Play notes →](https://amusehall.com/games/saltline/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/saltline/)
 
-[How the creator made it →](https://amusehall.com/games/saltline/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/saltline/#making-of)
 
 ## Prompt
 

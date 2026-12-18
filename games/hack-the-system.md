@@ -1,8 +1,8 @@
 # Hack://TheSystem
 
-**[▶ Play Hack://TheSystem](https://amusehall.com/games/hack-the-system/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://wietske.itch.io/hackthesystem)
+**[▶ Play Hack://TheSystem](https://amusehall.com/games/hack-the-system/)** · [Original post](https://wietske.itch.io/hackthesystem)
 
-<a href="https://amusehall.com/games/hack-the-system/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/hack-the-system/preview.webp?v=085dcd2955" alt="Hack://TheSystem by @wietske" width="100%"></a>
+<a href="https://amusehall.com/games/hack-the-system/"><img src="https://media.amusehall.com/hack-the-system/preview.webp?v=085dcd2955" alt="Hack://TheSystem by @wietske" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“This game was entirely made by Claude Opus 5.5.”](https://wietske.itch.io/hackthesystem)
@@ -15,9 +15,9 @@
 
 A terminal horror game where you scan, connect and type your way through four security layers of a rogue AI that starts talking back.
 
-[Play notes →](https://amusehall.com/games/hack-the-system/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/hack-the-system/)
 
-[How the creator made it →](https://amusehall.com/games/hack-the-system/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/hack-the-system/#making-of)
 
 ## Prompt
 

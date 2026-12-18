@@ -1,8 +1,8 @@
 # Roadster Stunt Arena
 
-**[▶ Play Roadster Stunt Arena](https://amusehall.com/games/roadster-stunt-arena/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/aymericrabot/status/2111519266898169925)
+**[▶ Play Roadster Stunt Arena](https://amusehall.com/games/roadster-stunt-arena/)** · [Original post](https://x.com/aymericrabot/status/2111519266898169925)
 
-<a href="https://amusehall.com/games/roadster-stunt-arena/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/roadster-stunt-arena/still.webp?v=c04eed8540" alt="Roadster Stunt Arena by @aymericrabot" width="100%"></a>
+<a href="https://amusehall.com/games/roadster-stunt-arena/"><img src="https://media.amusehall.com/roadster-stunt-arena/still.webp?v=c04eed8540" alt="Roadster Stunt Arena by @aymericrabot" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Made with Opus 5.5”](https://x.com/aymericrabot/status/2111519266898169925)
@@ -15,8 +15,8 @@
 
 Launch a roadster across a night arena, chase a sub-second sprint to 60 mph and try to land a kickflip.
 
-[Play notes →](https://amusehall.com/games/roadster-stunt-arena/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/roadster-stunt-arena/)
 
-[How the creator made it →](https://amusehall.com/games/roadster-stunt-arena/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/roadster-stunt-arena/#making-of)
 
 <sub>The game belongs to @aymericrabot. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

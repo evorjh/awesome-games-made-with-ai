@@ -1,8 +1,8 @@
 # Emberwick — Light the Lamps
 
-**[▶ Play Emberwick — Light the Lamps](https://amusehall.com/games/emberwick-light-the-lamps/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/xikhar/status/2127443467651747840)
+**[▶ Play Emberwick — Light the Lamps](https://amusehall.com/games/emberwick-light-the-lamps/)** · [Original post](https://x.com/xikhar/status/2127443467651747840)
 
-<a href="https://amusehall.com/games/emberwick-light-the-lamps/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/emberwick-light-the-lamps/preview.webp?v=9f47b7d049" alt="Emberwick — Light the Lamps by @xikhar" width="100%"></a>
+<a href="https://amusehall.com/games/emberwick-light-the-lamps/"><img src="https://media.amusehall.com/emberwick-light-the-lamps/preview.webp?v=9f47b7d049" alt="Emberwick — Light the Lamps by @xikhar" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I made a pixel metroidvania using Fable 5.2 and fal MCP in a day.”](https://x.com/xikhar/status/2127443467651747840)
@@ -15,9 +15,9 @@
 
 Explore a shadowy pixel city, leaping between broken walkways and lighting lamps along the way.
 
-[Play notes →](https://amusehall.com/games/emberwick-light-the-lamps/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/emberwick-light-the-lamps/)
 
-[How the creator made it →](https://amusehall.com/games/emberwick-light-the-lamps/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/emberwick-light-the-lamps/#making-of)
 
 ## Prompt
 

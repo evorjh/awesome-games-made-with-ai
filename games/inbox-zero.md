@@ -1,8 +1,8 @@
 # 收件箱清零
 
-**[▶ Play 收件箱清零](https://amusehall.com/games/inbox-zero/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://www.youtube.com/watch?v=q3CpuRXA-sw)
+**[▶ Play 收件箱清零](https://amusehall.com/games/inbox-zero/)** · [Original post](https://www.youtube.com/watch?v=q3CpuRXA-sw)
 
-<a href="https://amusehall.com/games/inbox-zero/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/inbox-zero/preview.webp?v=97c785aa14" alt="收件箱清零 by @MiaAINews" width="100%"></a>
+<a href="https://amusehall.com/games/inbox-zero/"><img src="https://media.amusehall.com/inbox-zero/preview.webp?v=97c785aa14" alt="收件箱清零 by @MiaAINews" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Claude Opus 5.5 在 Claude Code 里做的（第一轮开着 Ultracode）”](https://miaainow.com/zh/games/inbox-zero/)
@@ -15,9 +15,9 @@
 
 Clear unread messages with a breakout paddle across five office workdays, then face the boss on Friday.
 
-[Play notes →](https://amusehall.com/games/inbox-zero/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/inbox-zero/)
 
-[How the creator made it →](https://amusehall.com/games/inbox-zero/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/inbox-zero/#making-of)
 
 ## Prompt
 

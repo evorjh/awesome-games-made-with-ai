@@ -1,8 +1,8 @@
 # Cookiesaner
 
-**[▶ Play Cookiesaner](https://amusehall.com/games/cookiesaner/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/128)
+**[▶ Play Cookiesaner](https://amusehall.com/games/cookiesaner/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/128)
 
-<a href="https://amusehall.com/games/cookiesaner/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/cookiesaner/preview.webp?v=cac646ea2a" alt="Cookiesaner by @Cookiesaner" width="100%"></a>
+<a href="https://amusehall.com/games/cookiesaner/"><img src="https://media.amusehall.com/cookiesaner/preview.webp?v=cac646ea2a" alt="Cookiesaner by @Cookiesaner" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code wrote all of the code: about 100 GDScript files, around 34,000 lines”](https://github.com/lappemic/awesome-ai-built-games/issues/128)
@@ -15,8 +15,8 @@
 
 Steer Cookie, a real maltipoo, through hordes of street cats in Balkan old towns, eating what they drop until she is big enough for God Mode.
 
-[Play notes →](https://amusehall.com/games/cookiesaner/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/cookiesaner/)
 
-[How the creator made it →](https://amusehall.com/games/cookiesaner/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/cookiesaner/#making-of)
 
 <sub>The game belongs to @Cookiesaner. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

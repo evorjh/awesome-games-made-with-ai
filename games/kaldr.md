@@ -1,8 +1,8 @@
 # KALDR
 
-**[▶ Play KALDR](https://amusehall.com/games/kaldr/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/pradeepXkapoor/status/2104840409851822098)
+**[▶ Play KALDR](https://amusehall.com/games/kaldr/)** · [Original post](https://x.com/pradeepXkapoor/status/2104840409851822098)
 
-<a href="https://amusehall.com/games/kaldr/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/kaldr/preview.webp?v=ab87dd51f2" alt="KALDR by @pradeepXkapoor" width="100%"></a>
+<a href="https://amusehall.com/games/kaldr/"><img src="https://media.amusehall.com/kaldr/preview.webp?v=ab87dd51f2" alt="KALDR by @pradeepXkapoor" width="100%"></a>
 
 - **Made with:** Claude Sonnet 5.5
 - **Where they name the AI:** [“Sonnet 5.5 built this mechanical beast game in one shot”](https://x.com/pradeepXkapoor/status/2104840409851822098)
@@ -15,9 +15,9 @@
 
 Pilot a procedural mechanical beast across snowy mountains, then unfold its wings and fly.
 
-[Play notes →](https://amusehall.com/games/kaldr/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/kaldr/)
 
-[How the creator made it →](https://amusehall.com/games/kaldr/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/kaldr/#making-of)
 
 ## Prompt
 

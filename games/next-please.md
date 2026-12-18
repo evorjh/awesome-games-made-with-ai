@@ -1,8 +1,8 @@
 # Next, Please!
 
-**[▶ Play Next, Please!](https://amusehall.com/games/next-please/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/146)
+**[▶ Play Next, Please!](https://amusehall.com/games/next-please/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/146)
 
-<a href="https://amusehall.com/games/next-please/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/next-please/preview.webp?v=6c91c3294c" alt="Next, Please! by @Robert Chaba" width="100%"></a>
+<a href="https://amusehall.com/games/next-please/"><img src="https://media.amusehall.com/next-please/preview.webp?v=6c91c3294c" alt="Next, Please! by @Robert Chaba" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“All original project code was generated using OpenAI Codex under Robert Chaba&#39;s direction.”](https://github.com/robertchaba/next-please/blob/master/docs/devlog.md#ai-use)
@@ -15,8 +15,8 @@
 
 Run a clinic in 1983. Inspect referrals, examine workers and decide which fitness certificates to stamp.
 
-[Play notes →](https://amusehall.com/games/next-please/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/next-please/)
 
-[How the creator made it →](https://amusehall.com/games/next-please/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/next-please/#making-of)
 
 <sub>The game belongs to @Robert Chaba. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

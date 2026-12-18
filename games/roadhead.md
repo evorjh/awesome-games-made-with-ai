@@ -1,8 +1,8 @@
 # RoadHead
 
-**[▶ Play RoadHead](https://amusehall.com/games/roadhead/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/180)
+**[▶ Play RoadHead](https://amusehall.com/games/roadhead/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/180)
 
-<a href="https://amusehall.com/games/roadhead/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/roadhead/still.webp?v=800c957d7e" alt="RoadHead by @TombStoneDash" width="100%"></a>
+<a href="https://amusehall.com/games/roadhead/"><img src="https://media.amusehall.com/roadhead/still.webp?v=800c957d7e" alt="RoadHead by @TombStoneDash" width="100%"></a>
 
 - **Made with:** Claude, Codex, Grok
 - **Where they name the AI:** [“Built by one founder directing AI coding agents (Claude, Codex, Grok).”](https://github.com/lappemic/awesome-ai-built-games/issues/180)
@@ -15,8 +15,8 @@
 
 Get a rocket-assisted car across a pond, onto a moving ferry or over the Grand Canyon in short driving challenges.
 
-[Play notes →](https://amusehall.com/games/roadhead/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/roadhead/)
 
-[How the creator made it →](https://amusehall.com/games/roadhead/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/roadhead/#making-of)
 
 <sub>The game belongs to @TombStoneDash. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

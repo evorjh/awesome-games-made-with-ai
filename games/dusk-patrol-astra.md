@@ -1,8 +1,8 @@
 # Dusk Patrol — Autumn Lake District
 
-**[▶ Play Dusk Patrol — Autumn Lake District](https://amusehall.com/games/dusk-patrol-astra/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/Densitylucky/status/2122834417647513702)
+**[▶ Play Dusk Patrol — Autumn Lake District](https://amusehall.com/games/dusk-patrol-astra/)** · [Original post](https://x.com/Densitylucky/status/2122834417647513702)
 
-<a href="https://amusehall.com/games/dusk-patrol-astra/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/dusk-patrol-astra/preview.webp?v=d85f8e7cdd" alt="Dusk Patrol — Autumn Lake District by @Densitylucky" width="100%"></a>
+<a href="https://amusehall.com/games/dusk-patrol-astra/"><img src="https://media.amusehall.com/dusk-patrol-astra/preview.webp?v=d85f8e7cdd" alt="Dusk Patrol — Autumn Lake District by @Densitylucky" width="100%"></a>
 
 - **Made with:** GPT-6.2 Astra
 - **Where they name the AI:** [“同一套提示词，Claude Fable 5.2 vs GPT-6.2 Astra 实测：各做一款像素风飞行游戏。”](https://x.com/Densitylucky/status/2122834417647513702)
@@ -15,9 +15,9 @@
 
 Pilot a pixel-art jet above autumn lakes, switch into its instrument-filled cockpit and fire missiles into the landscape.
 
-[Play notes →](https://amusehall.com/games/dusk-patrol-astra/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/dusk-patrol-astra/)
 
-[How the creator made it →](https://amusehall.com/games/dusk-patrol-astra/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/dusk-patrol-astra/#making-of)
 
 ## Prompt
 

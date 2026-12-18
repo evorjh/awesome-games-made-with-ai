@@ -1,8 +1,8 @@
 # Iron Rotor
 
-**[▶ Play Iron Rotor](https://amusehall.com/games/iron-rotor/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/ai_for_success/status/2123239282626478306)
+**[▶ Play Iron Rotor](https://amusehall.com/games/iron-rotor/)** · [Original post](https://x.com/ai_for_success/status/2123239282626478306)
 
-<a href="https://amusehall.com/games/iron-rotor/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/iron-rotor/still.webp?v=b721db43bd" alt="Iron Rotor by @ai_for_success" width="100%"></a>
+<a href="https://amusehall.com/games/iron-rotor/"><img src="https://media.amusehall.com/iron-rotor/still.webp?v=b721db43bd" alt="Iron Rotor by @ai_for_success" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon, Google Antigravity
 - **Where they name the AI:** [“Built this small 3D game using Gemini 4 Neon and the Swarm feature in Antigravity.”](https://x.com/ai_for_success/status/2123239282626478306)
@@ -15,8 +15,8 @@
 
 Fly a jet or gunship through a pixel-art archipelago, with five combat missions and a free-flight mode.
 
-[Play notes →](https://amusehall.com/games/iron-rotor/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/iron-rotor/)
 
-[How the creator made it →](https://amusehall.com/games/iron-rotor/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/iron-rotor/#making-of)
 
 <sub>The game belongs to @ai_for_success. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

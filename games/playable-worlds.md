@@ -1,8 +1,8 @@
 # Playable Worlds
 
-**[▶ Play Playable Worlds](https://amusehall.com/games/playable-worlds/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/OdinLovis/status/2115526967802110284)
+**[▶ Play Playable Worlds](https://amusehall.com/games/playable-worlds/)** · [Original post](https://x.com/OdinLovis/status/2115526967802110284)
 
-<a href="https://amusehall.com/games/playable-worlds/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/playable-worlds/preview.webp?v=d85bd6ddbc" alt="Playable Worlds by @OdinLovis" width="100%"></a>
+<a href="https://amusehall.com/games/playable-worlds/"><img src="https://media.amusehall.com/playable-worlds/preview.webp?v=d85bd6ddbc" alt="Playable Worlds by @OdinLovis" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“So I let H3 Max on @fal generate the gameplay video first, and Claude turns it into a real game you can play in the browser: every image, 3D model and sound generated on fal, written in @threejs only.”](https://x.com/OdinLovis/status/2115526967802110284)
@@ -15,8 +15,8 @@
 
 Thirty-one short WebGL games that Claude rebuilt from AI-generated gameplay videos, each with its own art, music and one simple idea.
 
-[Play notes →](https://amusehall.com/games/playable-worlds/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/playable-worlds/)
 
-[How the creator made it →](https://amusehall.com/games/playable-worlds/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/playable-worlds/#making-of)
 
 <sub>The game belongs to @OdinLovis. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

@@ -1,8 +1,8 @@
 # Castle Valley
 
-**[▶ Play Castle Valley](https://amusehall.com/games/castle-valley/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/__morse/status/2122013410309153042)
+**[▶ Play Castle Valley](https://amusehall.com/games/castle-valley/)** · [Original post](https://x.com/__morse/status/2122013410309153042)
 
-<a href="https://amusehall.com/games/castle-valley/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/castle-valley/preview.webp?v=499c137c0e" alt="Castle Valley by @__morse" width="100%"></a>
+<a href="https://amusehall.com/games/castle-valley/"><img src="https://media.amusehall.com/castle-valley/preview.webp?v=499c137c0e" alt="Castle Valley by @__morse" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“fable 5.2 created it for real. playable in your browser”](https://x.com/__morse/status/2122013410309153042)
@@ -15,8 +15,8 @@
 
 Carry a torch and sword through a brushstroke-painted valley, past goblins and trolls on the road to a castle.
 
-[Play notes →](https://amusehall.com/games/castle-valley/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/castle-valley/)
 
-[How the creator made it →](https://amusehall.com/games/castle-valley/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/castle-valley/#making-of)
 
 <sub>The game belongs to @__morse. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

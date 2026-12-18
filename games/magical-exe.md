@@ -1,8 +1,8 @@
 # MAGICAL.EXE
 
-**[▶ Play MAGICAL.EXE](https://amusehall.com/games/magical-exe/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/shirleyleng/magical-exe)
+**[▶ Play MAGICAL.EXE](https://amusehall.com/games/magical-exe/)** · [Original post](https://github.com/shirleyleng/magical-exe)
 
-<a href="https://amusehall.com/games/magical-exe/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/magical-exe/still.webp?v=fecad669e2" alt="MAGICAL.EXE by @shirleyleng" width="100%"></a>
+<a href="https://amusehall.com/games/magical-exe/"><img src="https://media.amusehall.com/magical-exe/still.webp?v=fecad669e2" alt="MAGICAL.EXE by @shirleyleng" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Made with: Claude Code · Suno · JetBrains Mono · Cloudflare Pages.”](https://github.com/shirleyleng/magical-exe/blob/main/src/update.js#L499)
@@ -15,8 +15,8 @@
 
 A text RPG in a cozy fake terminal where you turn magical, train in your home city and clear corrupted dungeons one room at a time.
 
-[Play notes →](https://amusehall.com/games/magical-exe/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/magical-exe/)
 
-[How the creator made it →](https://amusehall.com/games/magical-exe/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/magical-exe/#making-of)
 
 <sub>The game belongs to @shirleyleng. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

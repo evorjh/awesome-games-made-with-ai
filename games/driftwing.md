@@ -1,8 +1,8 @@
 # DRIFTWING
 
-**[▶ Play DRIFTWING](https://amusehall.com/games/driftwing/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://github.com/KyleBuildsAI/driftwing)
+**[▶ Play DRIFTWING](https://amusehall.com/games/driftwing/)** · [Original post](https://github.com/KyleBuildsAI/driftwing)
 
-<a href="https://amusehall.com/games/driftwing/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/driftwing/preview.webp?v=3102edce40" alt="DRIFTWING by @KyleBuildsAI" width="100%"></a>
+<a href="https://amusehall.com/games/driftwing/"><img src="https://media.amusehall.com/driftwing/preview.webp?v=3102edce40" alt="DRIFTWING by @KyleBuildsAI" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“v1 and its tooling came from one prompt, reproduced below. Working in Claude Code, Opus 5.5”](https://github.com/KyleBuildsAI/driftwing)
@@ -15,9 +15,9 @@
 
 A calm, endless flight over procedural snow peaks, deserts and island chains, with six aircraft and a talking copilot called WREN.
 
-[Play notes →](https://amusehall.com/games/driftwing/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/driftwing/)
 
-[How the creator made it →](https://amusehall.com/games/driftwing/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/driftwing/#making-of)
 
 ## Prompt
 

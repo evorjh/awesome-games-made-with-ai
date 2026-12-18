@@ -1,8 +1,8 @@
 # FOGLINE
 
-**[▶ Play FOGLINE](https://amusehall.com/games/fogline/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/superalesha/status/2104920915112829231)
+**[▶ Play FOGLINE](https://amusehall.com/games/fogline/)** · [Original post](https://x.com/superalesha/status/2104920915112829231)
 
-<a href="https://amusehall.com/games/fogline/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/fogline/preview.webp?v=f6f148a486" alt="FOGLINE by @superalesha" width="100%"></a>
+<a href="https://amusehall.com/games/fogline/"><img src="https://media.amusehall.com/fogline/preview.webp?v=f6f148a486" alt="FOGLINE by @superalesha" width="100%"></a>
 
 - **Made with:** Claude Sonnet 5.5
 - **Where they name the AI:** [“Sonnet 5.5 built this FPS from 1 prompt.”](https://x.com/superalesha/status/2104920915112829231)
@@ -15,9 +15,9 @@
 
 A bodycam-style horde shooter where you hold a rain-soaked trench line against waves of attackers coming out of the fog.
 
-[Play notes →](https://amusehall.com/games/fogline/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/fogline/)
 
-[How the creator made it →](https://amusehall.com/games/fogline/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/fogline/#making-of)
 
 ## Prompt
 

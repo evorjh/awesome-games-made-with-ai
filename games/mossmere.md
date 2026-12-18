@@ -1,8 +1,8 @@
 # Mossmere
 
-**[▶ Play Mossmere](https://amusehall.com/games/mossmere/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/emollick/status/2131471744556802165)
+**[▶ Play Mossmere](https://amusehall.com/games/mossmere/)** · [Original post](https://x.com/emollick/status/2131471744556802165)
 
-<a href="https://amusehall.com/games/mossmere/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/mossmere/preview.webp?v=c20ae5501f" alt="Mossmere by @emollick" width="100%"></a>
+<a href="https://amusehall.com/games/mossmere/"><img src="https://media.amusehall.com/mossmere/preview.webp?v=c20ae5501f" alt="Mossmere by @emollick" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 &amp; is far more pleasant.”](https://x.com/emollick/status/2131471744556802165)
@@ -15,9 +15,9 @@
 
 Follow a miniature fantasy town through its seasons, from a ship arriving in the harbor to supper in the local inn.
 
-[Play notes →](https://amusehall.com/games/mossmere/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/mossmere/)
 
-[How the creator made it →](https://amusehall.com/games/mossmere/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/mossmere/#making-of)
 
 ## Prompt
 

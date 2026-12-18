@@ -1,8 +1,8 @@
 # Koharu Village
 
-**[▶ Play Koharu Village](https://amusehall.com/games/koharu-village/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/paarangatrai/status/2131505196941680846)
+**[▶ Play Koharu Village](https://amusehall.com/games/koharu-village/)** · [Original post](https://x.com/paarangatrai/status/2131505196941680846)
 
-<a href="https://amusehall.com/games/koharu-village/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/koharu-village/preview.webp?v=5355bba111" alt="Koharu Village by @paarangatrai" width="100%"></a>
+<a href="https://amusehall.com/games/koharu-village/"><img src="https://media.amusehall.com/koharu-village/preview.webp?v=5355bba111" alt="Koharu Village by @paarangatrai" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“gpt-6.3 astra one shotted this”](https://x.com/paarangatrai/status/2131505196941680846)
@@ -15,9 +15,9 @@
 
 Wander a Japanese village under pink blossoms, stop to chat and cross a red bridge toward the mountain.
 
-[Play notes →](https://amusehall.com/games/koharu-village/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/koharu-village/)
 
-[How the creator made it →](https://amusehall.com/games/koharu-village/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/koharu-village/#making-of)
 
 ## Prompt
 

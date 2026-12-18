@@ -1,8 +1,8 @@
 # Vesper • Pátio dos Afogados
 
-**[▶ Play Vesper • Pátio dos Afogados](https://amusehall.com/games/vesper-patio-dos-afogados/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/paulo_caelum/status/2131744373805125762)
+**[▶ Play Vesper • Pátio dos Afogados](https://amusehall.com/games/vesper-patio-dos-afogados/)** · [Original post](https://x.com/paulo_caelum/status/2131744373805125762)
 
-<a href="https://amusehall.com/games/vesper-patio-dos-afogados/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/vesper-patio-dos-afogados/preview.webp?v=0920aaef2e" alt="Vesper • Pátio dos Afogados by @paulo_caelum" width="100%"></a>
+<a href="https://amusehall.com/games/vesper-patio-dos-afogados/"><img src="https://media.amusehall.com/vesper-patio-dos-afogados/preview.webp?v=0920aaef2e" alt="Vesper • Pátio dos Afogados by @paulo_caelum" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Mandei um único prompt pro astra 6.3 high (prompt abaixo) tentando criar algo similar a o que esse colega fez.”](https://x.com/paulo_caelum/status/2131744373805125762)
@@ -15,9 +15,9 @@
 
 Cross a flooded courtyard, find the sentinels marked on your compass and light three seals in this Portuguese fantasy game.
 
-[Play notes →](https://amusehall.com/games/vesper-patio-dos-afogados/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/vesper-patio-dos-afogados/)
 
-[How the creator made it →](https://amusehall.com/games/vesper-patio-dos-afogados/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/vesper-patio-dos-afogados/#making-of)
 
 ## Prompt
 

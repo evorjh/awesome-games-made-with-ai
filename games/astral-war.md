@@ -1,8 +1,8 @@
 # Astral War
 
-**[▶ Play Astral War](https://amusehall.com/games/astral-war/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)** · [Original post](https://x.com/0xRishi/status/2096079660605997264)
+**[▶ Play Astral War](https://amusehall.com/games/astral-war/)** · [Original post](https://x.com/0xRishi/status/2096079660605997264)
 
-<a href="https://amusehall.com/games/astral-war/?utm_source=github&amp;utm_medium=game-file&amp;utm_campaign=awesome-games-made-with-ai"><img src="https://media.amusehall.com/astral-war/still.webp?v=51b43b38f7" alt="Astral War by @0xRishi" width="100%"></a>
+<a href="https://amusehall.com/games/astral-war/"><img src="https://media.amusehall.com/astral-war/still.webp?v=51b43b38f7" alt="Astral War by @0xRishi" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“Introducing Astral War, built in a day with GPT-6 Astra Ultra (fast mode)”](https://x.com/0xRishi/status/2096079660605997264)
@@ -15,8 +15,8 @@
 
 A fan-made World War II shooter modeled on Call of Duty, with free-for-all and team deathmatch against bots or in online lobbies.
 
-[Play notes →](https://amusehall.com/games/astral-war/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai)
+[Play notes →](https://amusehall.com/games/astral-war/)
 
-[How the creator made it →](https://amusehall.com/games/astral-war/?utm_source=github&utm_medium=game-file&utm_campaign=awesome-games-made-with-ai#making-of)
+[How the creator made it →](https://amusehall.com/games/astral-war/#making-of)
 
 <sub>The game belongs to @0xRishi. Image captured by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>
