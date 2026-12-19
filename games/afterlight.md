@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Press Enter or choose Explore. Walk with WASD, look with the mouse and toggle the flashlight with F. Escape opens the room selector.
-- **Likes on the original post:** 874, counted 2026-12-17
+- **Likes on the original post:** 882, counted 2026-12-19
 
 Walk through an abandoned swimming pool after dark. A diner sign casts pink streaks across wet tiles all the way to the deep end.
 

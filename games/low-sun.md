@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Steer with the arrow keys. Accelerate with Up and brake or drift with Space. Press J for junctions or Tab to switch worlds. On a phone, hold one finger down and swipe to steer.
-- **Likes on the original post:** 458, counted 2026-12-17
+- **Likes on the original post:** 459, counted 2026-12-19
 
 Weave through sunset traffic in a green coupe or aim for the biggest chain reaction at eight busy intersections.
 
