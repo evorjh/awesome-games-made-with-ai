@@ -14579,7 +14579,7 @@
         "clip": "https://media.amusehall.com/kurohana/clip.mp4?v=e7aeb371a3",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25960,7 +25960,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
@@ -27841,7 +27841,7 @@
         "clip": "https://media.amusehall.com/light-x-dungeon/clip.mp4?v=1f444967fb",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -30405,7 +30405,7 @@
         "clip": "https://media.amusehall.com/torch-duck-parade/clip.mp4?v=ca148b7503",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -32306,7 +32306,7 @@
         "clip": "https://media.amusehall.com/cookiesaner/clip.mp4?v=b9b8c3728d",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
