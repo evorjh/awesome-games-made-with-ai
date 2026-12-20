@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Press Enter to advance through setup and hold W to accelerate. Open Controls on the title screen for driving and shooting keys.
-- **Likes on the original post:** 478, counted 2026-12-19
+- **Likes on the original post:** 561, counted 2026-12-20
 
 Race through Los Angeles or New York with a gunner on the roof. Hit a rival’s rear tyre mid-drift to earn a boost.
 

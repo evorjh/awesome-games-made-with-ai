@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, sprint with Shift, slide with C, scan with Q, fire with the left mouse button and reload with R.
-- **Likes on the original post:** 109, counted 2026-12-19
+- **Likes on the original post:** 139, counted 2026-12-20
 
 Fight through a desert solar observatory, scanning for patrol bots as you cross the yard on your way to the extraction pad.
 

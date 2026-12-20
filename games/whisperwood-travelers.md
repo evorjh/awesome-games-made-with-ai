@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free demo; the full game is paid
 - **Controls:** Move with WASD or the arrow keys. Press E or Enter to talk, Shift to run and 3 to jump to the forest boss.
-- **Likes on the original post:** 746, counted 2026-12-19
+- **Likes on the original post:** 1,004, counted 2026-12-20
 
 Lead four pixel adventurers through a forest town, stop at the tavern or take turns fighting a giant stag in a stone clearing.
 

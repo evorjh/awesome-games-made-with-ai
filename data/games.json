@@ -5,14 +5,14 @@
     "media_base_url": "https://media.amusehall.com",
     "repo_url": "https://github.com/evorjh/awesome-games-made-with-ai",
     "contact_email": "hello@amusehall.com",
-    "mosaic": "mosaic.webp?v=2335e01747",
+    "mosaic": "mosaic.webp?v=47de3a494e",
     "mosaic_games": [
       "gqsly543o",
       "gq9bdgg2i",
       "gohxe896s",
       "gxtq68mg8",
       "ggcscfen4",
-      "gvuh0gnk0"
+      "gzaxm1ahr"
     ],
     "utm": {
       "source": "github",
@@ -22,6 +22,11 @@
   },
   "families": [
     {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic"
+    },
+    {
       "id": "gpt",
       "name": "GPT and Codex",
       "maker": "OpenAI"
@@ -30,11 +35,6 @@
       "id": "gemini",
       "name": "Gemini",
       "maker": "Google"
-    },
-    {
-      "id": "claude",
-      "name": "Claude",
-      "maker": "Anthropic"
     },
     {
       "id": "muse",
@@ -1330,6 +1330,20 @@
       "kind": "app",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "cobble",
+      "name": "Cobble",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1829,25 +1843,32 @@
       "top": [
         "gzaxm1ahr",
         "gm33ocm18",
+        "g0xno8kio",
         "gm43fk702",
-        "gnx6j31ov",
-        "gwusxygrv"
+        "gnx6j31ov"
       ],
       "new": [
         "gzaxm1ahr",
         "gm33ocm18",
+        "g0xno8kio",
         "gm43fk702",
-        "gnx6j31ov",
         "gr5ueorji",
+        "gnx6j31ov",
         "gwusxygrv",
         "gngb89yyb",
         "ggbfaw16g",
         "go02vh83b",
         "gfncva4fj",
         "g3jzz81ho",
-        "gs9c9or6i",
+        "gfbirlce7",
         "gsb6xqe14",
+        "gqwpkce6t",
+        "gs9c9or6i",
         "g55prszcc",
+        "gt29sr8ev",
+        "gmckb4had",
+        "g0oizm74m",
+        "gkspdexd9",
         "gyfudnz1m",
         "g0ym6hq9n",
         "gnab39ucf",
@@ -2637,91 +2658,6 @@
       "pageUrl": "https://amusehall.com/games/sunwind/"
     },
     {
-      "id": "gvuh0gnk0",
-      "slug": "slopwater",
-      "aliases": [],
-      "title": "Slopwater",
-      "added": "2026-12-12",
-      "updated": "2026-12-12",
-      "creators": [
-        {
-          "handle": "theo",
-          "name": "Theo - t3.gg",
-          "url": "https://x.com/theo"
-        }
-      ],
-      "primaryHandle": "theo",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "exploration",
-          "name": "Exploration"
-        },
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Use W to move forward and steer with the mouse. Follow the glow of the next ring.",
-      "brandIp": false,
-      "description": "Pilot a tiny submarine through schools of glowing fish and bright rings on the ocean floor.",
-      "notes": "A huge creature passes overhead as your submarine approaches the reef. Follow the first ring down between the corals and watch for the next patch of light. Give the opening sequence a few seconds to bring the camera behind the sub.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Theo introduced Slopwater after testing GPT-6.3 Astra on an earlier game, Fishslop. The creator wanted something between Subnautica, Outer Wilds and Journey.",
-        "sources": [
-          "https://x.com/theo/status/2131472985521607127",
-          "https://x.com/theo/status/2131473050340393137",
-          "https://x.com/theo/status/2131473257660654022"
-        ]
-      },
-      "likes": 9170,
-      "likesRead": "2026-12-14",
-      "posted": "2026-12-11",
-      "sourceUrl": "https://x.com/theo/status/2131472985521607127",
-      "evidence": {
-        "url": "https://x.com/theo/status/2131472985521607127",
-        "quote": "Fishslop was too easy for GPT-6.3 Astra. So I went further."
-      },
-      "playUrl": "https://games.tslop.org/slopwater/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/slopwater/still.webp?v=86df1b2310",
-        "preview": "https://media.amusehall.com/slopwater/preview.webp?v=b1d2799106",
-        "clip": "https://media.amusehall.com/slopwater/clip.mp4?v=1a41938a5e",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/slopwater/"
-    },
-    {
       "id": "gzaxm1ahr",
       "slug": "no-flat-ground",
       "aliases": [],
@@ -2906,8 +2842,8 @@
           "https://split82.itch.io/no-flat-ground"
         ]
       },
-      "likes": 8711,
-      "likesRead": "2026-12-19",
+      "likes": 10130,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-16",
       "sourceUrl": "https://x.com/Split82/status/2133258388536701074",
       "evidence": {
@@ -2928,6 +2864,91 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/no-flat-ground/"
+    },
+    {
+      "id": "gvuh0gnk0",
+      "slug": "slopwater",
+      "aliases": [],
+      "title": "Slopwater",
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "creators": [
+        {
+          "handle": "theo",
+          "name": "Theo - t3.gg",
+          "url": "https://x.com/theo"
+        }
+      ],
+      "primaryHandle": "theo",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use W to move forward and steer with the mouse. Follow the glow of the next ring.",
+      "brandIp": false,
+      "description": "Pilot a tiny submarine through schools of glowing fish and bright rings on the ocean floor.",
+      "notes": "A huge creature passes overhead as your submarine approaches the reef. Follow the first ring down between the corals and watch for the next patch of light. Give the opening sequence a few seconds to bring the camera behind the sub.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Theo introduced Slopwater after testing GPT-6.3 Astra on an earlier game, Fishslop. The creator wanted something between Subnautica, Outer Wilds and Journey.",
+        "sources": [
+          "https://x.com/theo/status/2131472985521607127",
+          "https://x.com/theo/status/2131473050340393137",
+          "https://x.com/theo/status/2131473257660654022"
+        ]
+      },
+      "likes": 9170,
+      "likesRead": "2026-12-14",
+      "posted": "2026-12-11",
+      "sourceUrl": "https://x.com/theo/status/2131472985521607127",
+      "evidence": {
+        "url": "https://x.com/theo/status/2131472985521607127",
+        "quote": "Fishslop was too easy for GPT-6.3 Astra. So I went further."
+      },
+      "playUrl": "https://games.tslop.org/slopwater/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/slopwater/still.webp?v=86df1b2310",
+        "preview": "https://media.amusehall.com/slopwater/preview.webp?v=b1d2799106",
+        "clip": "https://media.amusehall.com/slopwater/clip.mp4?v=1a41938a5e",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/slopwater/"
     },
     {
       "id": "g7dekgcfp",
@@ -3746,7 +3767,7 @@
       "aliases": [],
       "title": "swingverse",
       "added": "2026-12-13",
-      "updated": "2026-12-14",
+      "updated": "2026-12-20",
       "creators": [
         {
           "handle": "earthtojake",
@@ -3878,8 +3899,8 @@
       ],
       "controls": "Move with WASD, hold E to swing and press Space to jump. Q dives, F faces the next checkpoint and Escape pauses the race.",
       "brandIp": false,
-      "description": "Leap off a Brooklyn tower and swing down the avenues at dusk in this checkpoint race, originally called 2.5D.",
-      "notes": "Hold W and E together to leave the rooftop. Let go on the upswing to gain height, or dive before catching the next swing. The Drop has 17 checkpoints. Press F if you lose sight of the marker between the towers.",
+      "description": "Leap off a New York tower and swing down the avenues at dusk in this checkpoint race, originally called 2.5D.",
+      "notes": "Hold W and E together to leave the rooftop. Let go on the upswing to gain height, or dive before catching the next swing. The next checkpoint shows through buildings, so you can plan where to turn. Press F if you lose sight of the marker between the towers.",
       "prompt": {
         "shared": false,
         "partial": false,
@@ -3900,21 +3921,21 @@
             "about": "art",
             "text": "Three.js builds the city as the game loads. Layers of brush marks, ink and lighting give the buildings their painted surfaces.",
             "sources": [
-              "https://github.com/earthtojake/2.5d#how-it-works"
+              "https://github.com/earthtojake/swingverse#how-it-works"
             ]
           },
           {
             "about": "characters",
             "text": "Fitzgerald adapted a walking animation to a different Renderpeople model and changed the character’s clothes in code.",
             "sources": [
-              "https://github.com/earthtojake/2.5d#how-it-works"
+              "https://github.com/earthtojake/swingverse#how-it-works"
             ]
           },
           {
             "about": "sound",
             "text": "JavaScript generated the music and street sounds before play. FFmpeg converted them to MP3.",
             "sources": [
-              "https://github.com/earthtojake/2.5d#how-it-works"
+              "https://github.com/earthtojake/swingverse#how-it-works"
             ]
           },
           {
@@ -3929,7 +3950,7 @@
           "https://x.com/earthtojake/status/2131870709098107222",
           "https://x.com/earthtojake/status/2131870711123722654",
           "https://x.com/earthtojake/status/2132153521906852340",
-          "https://github.com/earthtojake/2.5d#how-it-works",
+          "https://github.com/earthtojake/swingverse#how-it-works",
           "https://x.com/earthtojake/status/2131877011995918571"
         ]
       },
@@ -3941,9 +3962,9 @@
         "url": "https://x.com/earthtojake/status/2131870709098107222",
         "quote": "So I asked Astra 6.3 to cook up a spiderman game in the style of those movies"
       },
-      "playUrl": "https://swing.earthtojake.com/",
+      "playUrl": "https://swingverse.app/",
       "price": "free",
-      "codeUrl": "https://github.com/earthtojake/2.5d",
+      "codeUrl": "https://github.com/earthtojake/swingverse",
       "media": {
         "still": "https://media.amusehall.com/2-5d/still.webp?v=1635d860b3",
         "preview": "https://media.amusehall.com/2-5d/preview.webp?v=c79991dd3f",
@@ -5118,8 +5139,8 @@
           "https://github.com/kevintngo/starglade-astra"
         ]
       },
-      "likes": 3279,
-      "likesRead": "2026-12-19",
+      "likes": 3286,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-14",
       "sourceUrl": "https://x.com/kevin_t_ngo/status/2132577679430037902",
       "evidence": {
@@ -6288,6 +6309,154 @@
       "pageUrl": "https://amusehall.com/games/cinderwatch/"
     },
     {
+      "id": "g0xno8kio",
+      "slug": "scrapjaw",
+      "aliases": [],
+      "title": "Scrapjaw",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "vib3coded",
+          "name": "Vib3Coded",
+          "url": "https://x.com/vib3coded"
+        }
+      ],
+      "primaryHandle": "vib3coded",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "glsl",
+          "name": "GLSL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Steer with the mouse. Hold the left button to boost and the right to fire. Press R to roll, Space to switch views and M for sound.",
+      "brandIp": false,
+      "description": "Fly a twin-engine fighter through an orbital scrapyard. Skim the foundry floor, roll past smokestacks and fire both guns.",
+      "notes": "Move the pointer a little at a time to thread the gaps between towers. Hold F to fire while steering. Try a different camera to see how close the wing tips come to the machinery. Sound starts off.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/vib3coded/status/2133669484053348587",
+        "text": "Build “Scrapjaw”, a fast, playable 3D arcade flight game set above an endless orbital scrapyard. The player is a green orc pilot flying a homemade twin-engine interceptor through a giant industrial foundry. Give the game an original, gritty, hand-crafted pixel-art style with a sense of speed, weight and mechanical chaos.\n\nTECHNICAL REQUIREMENTS\nDeliver one self-contained Scrapjaw.html file that runs offline in a modern browser. Use vanilla JavaScript, raw WebGL 2, GLSL ES 3.0, Canvas 2D and the Web Audio API. Do not use Three.js, external libraries, fonts, images, models or audio samples. Generate everything in code. Keep all UI text in English.\n\nART DIRECTION\nRender the world at about 340 pixels tall and upscale with nearest-neighbour sampling. Use flat-shaded low-poly geometry, four-tone colour ramps, selective 4×4 Bayer dithering and a final colour posterisation pass. Add a one-pixel dark outline and warm rim lighting to the fighter. Keep broad surfaces clean and reserve fine detail for focal points.\n\nUse rusty red armour, chipped yellow paint, black-and-ivory checkerboards, hazard stripes, oversized rivets and jagged teeth. Contrast orange furnace light with cold blue shadows and acid-green instruments. Place a low sun on one side, a cracked volcanic planet with a broken mechanical ring on the other, and a green nebula behind drifting asteroids and distant freighters.\n\nWORLD\nGenerate a seamlessly repeating 6,144 × 6,144 metre station in Web Workers. Ray-march a height field in the fragment shader and use a grid traversal for thousands of box-shaped structures. Bake long directional shadows. Build deep flight trenches, glowing molten-metal channels, armoured towers, cannon batteries, hangars, domes, smoking furnaces and lattice cranes carrying suspended cargo. Add flowing slag, rising embers and reflected heat on nearby metal.\n\nFIGHTER AND COMBAT\nDesign an asymmetrical red interceptor with curved ivory wingtip tusks, exposed exhaust pipes, a grinning metal jaw, twin guns and a visible orc pilot wearing goggles. Animate the pilot’s expressions. Give both engines white-hot exhaust cores with orange plumes that stretch and turn acid green under boost.\n\nFire paired tracer bolts with muzzle flashes, shell ejection, sparks and scorch marks. Let shots pass through gaps between crane beams. Break asteroids and floating mines into debris with a fireball, an expanding shock ring and lingering smoke. Award scrap for destroyed targets. Show eight heat cells and lock the guns at maximum heat until they cool.\n\nFLIGHT AND CAMERAS\nMake flight responsive, with smooth banking, acceleration, barrel rolls and gentle trench-centering assistance. Prevent the fighter from clipping through the deck, towers or cranes. Before the first input, let it weave through the station on autopilot.\n\nBlend smoothly between a north-up overhead view, a chase camera and a first-person cockpit. Draw a hand-plotted pixel cockpit with riveted steel panels, exposed wiring, glass reflections and a hanging ivory fang that swings in turns. Drive the speed, altitude, heading, artificial horizon, target range, heat gauge and radar from actual game state.\n\nCONTROLS\nMouse to steer. Click to roll. Hold left mouse to boost. Hold right mouse to fire, including while boosting. Space cycles cameras. Keys 1, 2 and 3 select views. R rolls, F fires and M toggles sound. Support touch steering, double-tap rolls and on-screen View, Boost and Guns buttons.\n\nPRESENTATION AND AUDIO\nShow a custom pixel-art SCRAPJAW logo, an orc portrait and the subtitle “ORC PILOT // THE BREAKER YARD” over the live scene. Fade the title on first input. Keep the controls unobtrusive. Synthesise a rough engine rumble, turbine whine, boost ignition, heavy autocannon bursts, metallic impacts and deep explosions. Start muted.\n\nQUALITY\nAdapt internal resolution to frame rate. Respect reduced-motion preferences. Test all three views, trench flight, simultaneous boost and firing, overheating, collisions and mobile layouts in a browser. Run at least eight minutes of simulated random input, inspect screenshots and fix any issues before delivery."
+      },
+      "makingOf": {
+        "summary": "Vib3Coded says Scrapjaw fits in 164 KB. The shared prompt calls for a complete orbital scrapyard in one file, down to the pilot’s goggles and the slag flowing out of the foundry.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Vib3Coded reports 22 minutes.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133669351354147004"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator used JavaScript and WebGL 2 without external libraries.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133669351354147004"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The prompt asks for generated art, including curved tusks on the wings and a metal jaw on the fighter.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133669351354147004",
+              "https://x.com/vib3coded/status/2133669484053348587"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "The creator reports spending $8.58.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133669351354147004"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/vib3coded/status/2133669351354147004",
+          "https://x.com/vib3coded/status/2133669484053348587"
+        ]
+      },
+      "likes": 2413,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-17",
+      "sourceUrl": "https://x.com/vib3coded/status/2133669351354147004",
+      "evidence": {
+        "url": "https://x.com/vib3coded/status/2133669351354147004",
+        "quote": "GPT-6.3 Astra - 22 minutes and $8.58"
+      },
+      "playUrl": "https://scrapjaw.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/scrapjaw/still.webp?v=a26566308e",
+        "preview": "https://media.amusehall.com/scrapjaw/preview.webp?v=81a3d66a8f",
+        "clip": "https://media.amusehall.com/scrapjaw/clip.mp4?v=a95ef3b439",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/scrapjaw/"
+    },
+    {
       "id": "gw96j1zcp",
       "slug": "mirror-earth",
       "aliases": [],
@@ -7388,8 +7557,8 @@
           "https://x.com/TokenGremlin/status/2133288636799996201"
         ]
       },
-      "likes": 1606,
-      "likesRead": "2026-12-19",
+      "likes": 1653,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-16",
       "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
       "evidence": {
@@ -9395,6 +9564,132 @@
       "pageUrl": "https://amusehall.com/games/gta-shenzhen/"
     },
     {
+      "id": "gr5ueorji",
+      "slug": "whisperwood-travelers",
+      "aliases": [],
+      "title": "森语旅人 · Whisperwood Travelers",
+      "added": "2026-12-19",
+      "updated": "2026-12-19",
+      "creators": [
+        {
+          "handle": "Re7_AI",
+          "name": "睿奇Re7",
+          "url": "https://x.com/Re7_AI"
+        }
+      ],
+      "primaryHandle": "Re7_AI",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "godot",
+          "name": "Godot",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "rpg",
+          "name": "RPG"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD or the arrow keys. Press E or Enter to talk, Shift to run and 3 to jump to the forest boss.",
+      "brandIp": true,
+      "description": "Lead four pixel adventurers through a forest town, stop at the tavern or take turns fighting a giant stag in a stone clearing.",
+      "notes": "Choose 开始试玩 to start this Chinese-language demo. Give the first load time to prepare the town and the battles. Follow the forest path to the stag or take the northern ridge to a snowbound church. Progress lasts for the current session.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Re7 found that adding more flat props only made the town look convincing from one angle. The creator had Astra build houses, bridges and trees in Blender and kept the moving characters as flat sprites.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Re7 describes building the demo in “两天” (two days).",
+            "sources": [
+              "https://x.com/Re7_AI/status/2133761292511137960"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "Re7 paired character art with a sheet of poses in Nano Banana 3 to keep each outfit consistent from different angles. The project credits ZipZipPipe and lmy414 for the designs behind three party members.",
+            "sources": [
+              "https://x.com/Re7_AI/status/2133761292511137960",
+              "https://github.com/Return7-T/whisperwood-travelers"
+            ]
+          }
+        ],
+        "tips": [
+          "Keep the project rules, asset paths, task list and progress notes in files. Ask Astra to read them before continuing in a new chat."
+        ],
+        "sources": [
+          "https://x.com/Re7_AI/status/2133761292511137960",
+          "https://github.com/Return7-T/whisperwood-travelers"
+        ]
+      },
+      "likes": 1004,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-18",
+      "sourceUrl": "https://x.com/Re7_AI/status/2133761292511137960",
+      "evidence": {
+        "url": "https://x.com/Re7_AI/status/2133761292511137960",
+        "quote": "最近我花两天时间，用 GPT-6.3 Astra 配合 Nano Banana 3 和 Blender，从零搭了一个《八方旅人》风格的 HD2D 游戏"
+      },
+      "playUrl": "https://whisperwood-travelers.nano-live2d-studio.workers.dev/",
+      "price": "free-demo",
+      "codeUrl": "https://github.com/Return7-T/whisperwood-travelers",
+      "media": {
+        "still": "https://media.amusehall.com/whisperwood-travelers/still.webp?v=48c40d4c5b",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/whisperwood-travelers/"
+    },
+    {
       "id": "ghr9cl8oz",
       "slug": "astral-war",
       "aliases": [],
@@ -9799,105 +10094,6 @@
       "pageUrl": "https://amusehall.com/games/tidewater/"
     },
     {
-      "id": "godr2qz4e",
-      "slug": "echo-noein-battlefront",
-      "aliases": [],
-      "title": "ECHO NOEIN: 残響戦線",
-      "added": "2026-11-13",
-      "updated": "2026-11-13",
-      "creators": [
-        {
-          "handle": "elocat",
-          "name": "noa (Lafrontier)",
-          "url": "https://x.com/elocat"
-        }
-      ],
-      "primaryHandle": "elocat",
-      "credits": [
-        {
-          "label": "Claude Code",
-          "modelId": null,
-          "familyId": "claude",
-          "toolId": "claude-code"
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [],
-      "tools": [
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "kind": "ai",
-          "family": "claude",
-          "referral_url": null
-        },
-        {
-          "id": "chatgpt",
-          "name": "ChatGPT",
-          "kind": "ai",
-          "family": "gpt",
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "action",
-          "name": "Action"
-        },
-        {
-          "id": "shooter",
-          "name": "Shooter"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "WASD or arrow keys to move, Space to boost, number keys or mouse to choose upgrades; attacks are automatic",
-      "brandIp": false,
-      "description": "Pilot a mech through waves of rogue machines, collect echo shards and build an arsenal of weapons and modules to survive a 15-minute sortie.",
-      "notes": "Noa's mech survival game puts movement first: your weapons fire automatically while you dodge machines, gather experience shards and boost through danger. Each level offers three refits, with weapon families and matching modules giving you a build to work toward. A computer-controlled wingman can cover you, and credits earned in sorties buy permanent upgrades and more machines. The first mission asks you to survive for 15 minutes; the interface includes English, Japanese and Simplified Chinese.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Noa says the game took about three hours, using assets from another hobby project. They gave ChatGPT a brief idea and had it write instructions for Claude Code. They worked through conversation, requesting UI and balance changes, and say they had neither read nor edited the code themselves at the time of their reply.",
-        "sources": [
-          "https://x.com/elocat/status/2120872705478308285",
-          "https://noanoa.itch.io/echo-noein-battlefront",
-          "https://x.com/elocat/status/2120919303436611948",
-          "https://x.com/elocat/status/2121056206404174033"
-        ]
-      },
-      "likes": 884,
-      "likesRead": "2026-12-14",
-      "posted": "2026-11-12",
-      "sourceUrl": "https://x.com/elocat/status/2120872705478308285",
-      "evidence": {
-        "url": "https://x.com/elocat/status/2120872705478308285",
-        "quote": "くっぴー(Claude)が３時間で作ってしまったローグライトゲーム"
-      },
-      "playUrl": "https://noanoa.itch.io/echo-noein-battlefront",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/echo-noein-battlefront/still.webp?v=de30a8fdf4",
-        "preview": "https://media.amusehall.com/echo-noein-battlefront/preview.webp?v=20dcd42b09",
-        "clip": "https://media.amusehall.com/echo-noein-battlefront/clip.mp4?v=57fd24649c",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/echo-noein-battlefront/"
-    },
-    {
       "id": "gnx6j31ov",
       "slug": "afterlight",
       "aliases": [],
@@ -10019,8 +10215,8 @@
           "https://developers.openai.com/blog/building-afterlight-with-astra"
         ]
       },
-      "likes": 882,
-      "likesRead": "2026-12-19",
+      "likes": 884,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-14",
       "sourceUrl": "https://x.com/Dimillian/status/2132519915836088373",
       "evidence": {
@@ -10041,6 +10237,105 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/afterlight/"
+    },
+    {
+      "id": "godr2qz4e",
+      "slug": "echo-noein-battlefront",
+      "aliases": [],
+      "title": "ECHO NOEIN: 残響戦線",
+      "added": "2026-11-13",
+      "updated": "2026-11-13",
+      "creators": [
+        {
+          "handle": "elocat",
+          "name": "noa (Lafrontier)",
+          "url": "https://x.com/elocat"
+        }
+      ],
+      "primaryHandle": "elocat",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "WASD or arrow keys to move, Space to boost, number keys or mouse to choose upgrades; attacks are automatic",
+      "brandIp": false,
+      "description": "Pilot a mech through waves of rogue machines, collect echo shards and build an arsenal of weapons and modules to survive a 15-minute sortie.",
+      "notes": "Noa's mech survival game puts movement first: your weapons fire automatically while you dodge machines, gather experience shards and boost through danger. Each level offers three refits, with weapon families and matching modules giving you a build to work toward. A computer-controlled wingman can cover you, and credits earned in sorties buy permanent upgrades and more machines. The first mission asks you to survive for 15 minutes; the interface includes English, Japanese and Simplified Chinese.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Noa says the game took about three hours, using assets from another hobby project. They gave ChatGPT a brief idea and had it write instructions for Claude Code. They worked through conversation, requesting UI and balance changes, and say they had neither read nor edited the code themselves at the time of their reply.",
+        "sources": [
+          "https://x.com/elocat/status/2120872705478308285",
+          "https://noanoa.itch.io/echo-noein-battlefront",
+          "https://x.com/elocat/status/2120919303436611948",
+          "https://x.com/elocat/status/2121056206404174033"
+        ]
+      },
+      "likes": 884,
+      "likesRead": "2026-12-14",
+      "posted": "2026-11-12",
+      "sourceUrl": "https://x.com/elocat/status/2120872705478308285",
+      "evidence": {
+        "url": "https://x.com/elocat/status/2120872705478308285",
+        "quote": "くっぴー(Claude)が３時間で作ってしまったローグライトゲーム"
+      },
+      "playUrl": "https://noanoa.itch.io/echo-noein-battlefront",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/echo-noein-battlefront/still.webp?v=de30a8fdf4",
+        "preview": "https://media.amusehall.com/echo-noein-battlefront/preview.webp?v=20dcd42b09",
+        "clip": "https://media.amusehall.com/echo-noein-battlefront/clip.mp4?v=57fd24649c",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/echo-noein-battlefront/"
     },
     {
       "id": "g5womn6ni",
@@ -10649,132 +10944,6 @@
       "pageUrl": "https://amusehall.com/games/above-the-desk/"
     },
     {
-      "id": "gr5ueorji",
-      "slug": "whisperwood-travelers",
-      "aliases": [],
-      "title": "森语旅人 · Whisperwood Travelers",
-      "added": "2026-12-19",
-      "updated": "2026-12-19",
-      "creators": [
-        {
-          "handle": "Re7_AI",
-          "name": "睿奇Re7",
-          "url": "https://x.com/Re7_AI"
-        }
-      ],
-      "primaryHandle": "Re7_AI",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [
-        {
-          "id": "godot",
-          "name": "Godot",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "nano-banana-3",
-          "name": "Nano Banana 3",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "blender",
-          "name": "Blender",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "rpg",
-          "name": "RPG"
-        },
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Move with WASD or the arrow keys. Press E or Enter to talk, Shift to run and 3 to jump to the forest boss.",
-      "brandIp": true,
-      "description": "Lead four pixel adventurers through a forest town, stop at the tavern or take turns fighting a giant stag in a stone clearing.",
-      "notes": "Choose 开始试玩 to start this Chinese-language demo. Give the first load time to prepare the town and the battles. Follow the forest path to the stag or take the northern ridge to a snowbound church. Progress lasts for the current session.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Re7 found that adding more flat props only made the town look convincing from one angle. The creator had Astra build houses, bridges and trees in Blender and kept the moving characters as flat sprites.",
-        "facts": [
-          {
-            "about": "time",
-            "text": "Re7 describes building the demo in “两天” (two days).",
-            "sources": [
-              "https://x.com/Re7_AI/status/2133761292511137960"
-            ]
-          },
-          {
-            "about": "characters",
-            "text": "Re7 paired character art with a sheet of poses in Nano Banana 3 to keep each outfit consistent from different angles. The project credits ZipZipPipe and lmy414 for the designs behind three party members.",
-            "sources": [
-              "https://x.com/Re7_AI/status/2133761292511137960",
-              "https://github.com/Return7-T/whisperwood-travelers"
-            ]
-          }
-        ],
-        "tips": [
-          "Keep the project rules, asset paths, task list and progress notes in files. Ask Astra to read them before continuing in a new chat."
-        ],
-        "sources": [
-          "https://x.com/Re7_AI/status/2133761292511137960",
-          "https://github.com/Return7-T/whisperwood-travelers"
-        ]
-      },
-      "likes": 746,
-      "likesRead": "2026-12-19",
-      "posted": "2026-12-18",
-      "sourceUrl": "https://x.com/Re7_AI/status/2133761292511137960",
-      "evidence": {
-        "url": "https://x.com/Re7_AI/status/2133761292511137960",
-        "quote": "最近我花两天时间，用 GPT-6.3 Astra 配合 Nano Banana 3 和 Blender，从零搭了一个《八方旅人》风格的 HD2D 游戏"
-      },
-      "playUrl": "https://whisperwood-travelers.nano-live2d-studio.workers.dev/",
-      "price": "free-demo",
-      "codeUrl": "https://github.com/Return7-T/whisperwood-travelers",
-      "media": {
-        "still": "https://media.amusehall.com/whisperwood-travelers/still.webp?v=48c40d4c5b",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/whisperwood-travelers/"
-    },
-    {
       "id": "gqen458xd",
       "slug": "roadster-stunt-arena",
       "aliases": [],
@@ -11351,98 +11520,6 @@
       "pageUrl": "https://amusehall.com/games/arkenfall/"
     },
     {
-      "id": "goy7a4hif",
-      "slug": "emberfall-the-hollow-below",
-      "aliases": [],
-      "title": "Emberfall • The Hollow Below",
-      "added": "2026-12-13",
-      "updated": "2026-12-13",
-      "creators": [
-        {
-          "handle": "Dimillian",
-          "name": "Thomas Ricouard",
-          "url": "https://x.com/Dimillian"
-        }
-      ],
-      "primaryHandle": "Dimillian",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "rpg",
-          "name": "RPG"
-        },
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Move with WASD and interact with E. As a Warrior, use F for Cleave. Choose a name or click the die to start.",
-      "brandIp": false,
-      "description": "Choose a Warrior, Wizard or Ranger and explore a torchlit town with a glowing blue gate to the Hollow.",
-      "notes": "Check the skills before choosing a class. The Warrior starts with Cleave, while the other two moves in the preview unlock at higher levels. Look for the blue gate to the Hollow or follow the signs to the blacksmith and the fishing pier.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Thomas Ricouard shared this role-playing game as an example of pixel art made with GPT-6.3 Astra. The game runs on a custom engine.",
-        "facts": [
-          {
-            "about": "art",
-            "text": "Ricouard says the images are drawn in code, including 3D scenes rendered directly as pixel art.",
-            "sources": [
-              "https://x.com/Dimillian/status/2131495034520297508"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/Dimillian/status/2131495034520297508"
-        ]
-      },
-      "likes": 650,
-      "likesRead": "2026-12-14",
-      "posted": "2026-12-11",
-      "sourceUrl": "https://x.com/Dimillian/status/2131495034520297508",
-      "evidence": {
-        "url": "https://x.com/Dimillian/status/2131495034520297508",
-        "quote": "Here is a new 2D pixel art action RPG built with GPT-6.3 Astra."
-      },
-      "playUrl": "https://emberfall-hollow-playtest.openai.chatgpt.site/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/emberfall-the-hollow-below/still.webp?v=b7c8a2139f",
-        "preview": "https://media.amusehall.com/emberfall-the-hollow-below/preview.webp?v=ab80db5e05",
-        "clip": "https://media.amusehall.com/emberfall-the-hollow-below/clip.mp4?v=e2b5e5cc5a",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/emberfall-the-hollow-below/"
-    },
-    {
       "id": "gwusxygrv",
       "slug": "vesper-sunfall",
       "aliases": [],
@@ -11578,8 +11655,8 @@
           "https://github.com/pradeepxkapoor/vesper-sunfall-source#credits"
         ]
       },
-      "likes": 644,
-      "likesRead": "2026-12-19",
+      "likes": 650,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-17",
       "sourceUrl": "https://x.com/pradeepXkapoor/status/2133526140291821755",
       "evidence": {
@@ -11600,6 +11677,98 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/vesper-sunfall/"
+    },
+    {
+      "id": "goy7a4hif",
+      "slug": "emberfall-the-hollow-below",
+      "aliases": [],
+      "title": "Emberfall • The Hollow Below",
+      "added": "2026-12-13",
+      "updated": "2026-12-13",
+      "creators": [
+        {
+          "handle": "Dimillian",
+          "name": "Thomas Ricouard",
+          "url": "https://x.com/Dimillian"
+        }
+      ],
+      "primaryHandle": "Dimillian",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "rpg",
+          "name": "RPG"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD and interact with E. As a Warrior, use F for Cleave. Choose a name or click the die to start.",
+      "brandIp": false,
+      "description": "Choose a Warrior, Wizard or Ranger and explore a torchlit town with a glowing blue gate to the Hollow.",
+      "notes": "Check the skills before choosing a class. The Warrior starts with Cleave, while the other two moves in the preview unlock at higher levels. Look for the blue gate to the Hollow or follow the signs to the blacksmith and the fishing pier.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Thomas Ricouard shared this role-playing game as an example of pixel art made with GPT-6.3 Astra. The game runs on a custom engine.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Ricouard says the images are drawn in code, including 3D scenes rendered directly as pixel art.",
+            "sources": [
+              "https://x.com/Dimillian/status/2131495034520297508"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Dimillian/status/2131495034520297508"
+        ]
+      },
+      "likes": 650,
+      "likesRead": "2026-12-14",
+      "posted": "2026-12-11",
+      "sourceUrl": "https://x.com/Dimillian/status/2131495034520297508",
+      "evidence": {
+        "url": "https://x.com/Dimillian/status/2131495034520297508",
+        "quote": "Here is a new 2D pixel art action RPG built with GPT-6.3 Astra."
+      },
+      "playUrl": "https://emberfall-hollow-playtest.openai.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/emberfall-the-hollow-below/still.webp?v=b7c8a2139f",
+        "preview": "https://media.amusehall.com/emberfall-the-hollow-below/preview.webp?v=ab80db5e05",
+        "clip": "https://media.amusehall.com/emberfall-the-hollow-below/clip.mp4?v=e2b5e5cc5a",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/emberfall-the-hollow-below/"
     },
     {
       "id": "gngb89yyb",
@@ -11707,7 +11876,7 @@
         ]
       },
       "likes": 635,
-      "likesRead": "2026-12-19",
+      "likesRead": "2026-12-20",
       "posted": "2026-12-15",
       "sourceUrl": "https://x.com/thieerrr/status/2132708890643165298",
       "evidence": {
@@ -12283,6 +12452,113 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/siege-wing/"
+    },
+    {
+      "id": "ggbfaw16g",
+      "slug": "marines-drift",
+      "aliases": [],
+      "title": "Hell Yeah! Marines Drift",
+      "added": "2026-12-19",
+      "updated": "2026-12-19",
+      "creators": [
+        {
+          "handle": "TheDudee",
+          "name": "The Dude",
+          "url": "https://x.com/TheDudee"
+        }
+      ],
+      "primaryHandle": "TheDudee",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "tripo",
+          "name": "Tripo",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press Enter to advance through setup and hold W to accelerate. Open Controls on the title screen for driving and shooting keys.",
+      "brandIp": false,
+      "description": "Race through Los Angeles or New York with a gunner on the roof. Hit a rival’s rear tyre mid-drift to earn a boost.",
+      "notes": "Choose Play free and wait for the opening scene to load. Solo puts you in charge of both the car and its gunner. Ride Along lets you take one job and give the other to a computer partner. The guest session shows a ten-minute timer.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The Dude built the game in Three.js with GPT-6.3 Astra and Tripo. The creator says the footage in the announcement came from the game.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator says it took “a whole day”.",
+            "sources": [
+              "https://x.com/TheDudee/status/2133964125839687759"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/TheDudee/status/2133964125839687759"
+        ]
+      },
+      "likes": 561,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-18",
+      "sourceUrl": "https://x.com/TheDudee/status/2133964125839687759",
+      "evidence": {
+        "url": "https://x.com/TheDudee/status/2133964125839687759",
+        "quote": "The entire game was made with @OpenAI Astra 6.3 and @TripoAI"
+      },
+      "playUrl": "https://playertwo.plus/game/hell-yeah-marines-drift",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/marines-drift/still.webp?v=4683760095",
+        "preview": "https://media.amusehall.com/marines-drift/preview.webp?v=45490f3875",
+        "clip": "https://media.amusehall.com/marines-drift/clip.mp4?v=a4bc61721d",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/marines-drift/"
     },
     {
       "id": "gxdqxzgb2",
@@ -13335,55 +13611,38 @@
       "pageUrl": "https://amusehall.com/games/dawnlings/"
     },
     {
-      "id": "ggbfaw16g",
-      "slug": "marines-drift",
+      "id": "go02vh83b",
+      "slug": "baolie-wushuang",
       "aliases": [],
-      "title": "Hell Yeah! Marines Drift",
-      "added": "2026-12-19",
-      "updated": "2026-12-19",
+      "title": "爆裂无双",
+      "added": "2026-12-17",
+      "updated": "2026-12-17",
       "creators": [
         {
-          "handle": "TheDudee",
-          "name": "The Dude",
-          "url": "https://x.com/TheDudee"
+          "handle": "swordMcCain",
+          "name": "阿灰",
+          "url": "https://x.com/swordMcCain"
         }
       ],
-      "primaryHandle": "TheDudee",
+      "primaryHandle": "swordMcCain",
       "credits": [
         {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
           "toolId": null
         }
       ],
-      "primaryFamily": "gpt",
+      "primaryFamily": "claude",
       "familyIds": [
-        "gpt"
+        "claude"
       ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "tripo",
-          "name": "Tripo",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        }
-      ],
+      "modelIds": [],
+      "tools": [],
       "genres": [
         {
-          "id": "racing",
-          "name": "Racing"
+          "id": "arcade",
+          "name": "Arcade"
         },
         {
           "id": "shooter",
@@ -13393,53 +13652,39 @@
       "devices": [
         "desktop"
       ],
-      "controls": "Press Enter to advance through setup and hold W to accelerate. Open Controls on the title screen for driving and shooting keys.",
+      "controls": "Move with WASD, the arrow keys or a held mouse button. Press Space for a burst and 1, 2 or 3 to pick an upgrade. P pauses.",
       "brandIp": false,
-      "description": "Race through Los Angeles or New York with a gunner on the roof. Hit a rival’s rear tyre mid-drift to earn a boost.",
-      "notes": "Choose Play free and wait for the opening scene to load. Solo puts you in charge of both the car and its gunner. Ride Along lets you take one job and give the other to a computer partner. The guest session shows a ten-minute timer.",
+      "description": "Weave through a swarm of neon dots while your weapons fire automatically. Pick upgrades that send lightning through the crowd or spin blades around you.",
+      "notes": "Click 开始割草 to start. Circle back for the little blue gems as gaps open in the swarm. Each level gives you three upgrades to choose from, with Chinese descriptions. Watch the orange bar at the bottom so you know when you can unleash 无双.",
       "prompt": {
         "shared": false,
         "partial": false,
         "source_url": null,
         "text": null
       },
-      "makingOf": {
-        "summary": "The Dude built the game in Three.js with GPT-6.3 Astra and Tripo. The creator says the footage in the announcement came from the game.",
-        "facts": [
-          {
-            "about": "time",
-            "text": "The creator says it took “a whole day”.",
-            "sources": [
-              "https://x.com/TheDudee/status/2133964125839687759"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/TheDudee/status/2133964125839687759"
-        ]
-      },
-      "likes": 478,
-      "likesRead": "2026-12-19",
-      "posted": "2026-12-18",
-      "sourceUrl": "https://x.com/TheDudee/status/2133964125839687759",
+      "makingOf": null,
+      "likes": 474,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-16",
+      "sourceUrl": "https://x.com/swordMcCain/status/2133207882628038725",
       "evidence": {
-        "url": "https://x.com/TheDudee/status/2133964125839687759",
-        "quote": "The entire game was made with @OpenAI Astra 6.3 and @TripoAI"
+        "url": "https://x.com/swordMcCain/status/2133207882628038725",
+        "quote": "Claude居然还能生成这类游戏"
       },
-      "playUrl": "https://playertwo.plus/game/hell-yeah-marines-drift",
+      "playUrl": "https://ahuiai.pages.dev/wushuang/",
       "price": "free",
       "codeUrl": null,
       "media": {
-        "still": "https://media.amusehall.com/marines-drift/still.webp?v=4683760095",
-        "preview": "https://media.amusehall.com/marines-drift/preview.webp?v=45490f3875",
-        "clip": "https://media.amusehall.com/marines-drift/clip.mp4?v=a4bc61721d",
+        "still": "https://media.amusehall.com/baolie-wushuang/still.webp?v=3d2611f0d4",
+        "preview": "https://media.amusehall.com/baolie-wushuang/preview.webp?v=a853defaa1",
+        "clip": "https://media.amusehall.com/baolie-wushuang/clip.mp4?v=b8941361e6",
         "unrecordable": null
       },
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
-      "pageUrl": "https://amusehall.com/games/marines-drift/"
+      "pageUrl": "https://amusehall.com/games/baolie-wushuang/"
     },
     {
       "id": "g440sxnsq",
@@ -13549,82 +13794,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/citadel-breeze/"
-    },
-    {
-      "id": "go02vh83b",
-      "slug": "baolie-wushuang",
-      "aliases": [],
-      "title": "爆裂无双",
-      "added": "2026-12-17",
-      "updated": "2026-12-17",
-      "creators": [
-        {
-          "handle": "swordMcCain",
-          "name": "阿灰",
-          "url": "https://x.com/swordMcCain"
-        }
-      ],
-      "primaryHandle": "swordMcCain",
-      "credits": [
-        {
-          "label": "Claude",
-          "modelId": null,
-          "familyId": "claude",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "claude",
-      "familyIds": [
-        "claude"
-      ],
-      "modelIds": [],
-      "tools": [],
-      "genres": [
-        {
-          "id": "arcade",
-          "name": "Arcade"
-        },
-        {
-          "id": "shooter",
-          "name": "Shooter"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Move with WASD, the arrow keys or a held mouse button. Press Space for a burst and 1, 2 or 3 to pick an upgrade. P pauses.",
-      "brandIp": false,
-      "description": "Weave through a swarm of neon dots while your weapons fire automatically. Pick upgrades that send lightning through the crowd or spin blades around you.",
-      "notes": "Click 开始割草 to start. Circle back for the little blue gems as gaps open in the swarm. Each level gives you three upgrades to choose from, with Chinese descriptions. Watch the orange bar at the bottom so you know when you can unleash 无双.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": null,
-      "likes": 464,
-      "likesRead": "2026-12-19",
-      "posted": "2026-12-16",
-      "sourceUrl": "https://x.com/swordMcCain/status/2133207882628038725",
-      "evidence": {
-        "url": "https://x.com/swordMcCain/status/2133207882628038725",
-        "quote": "Claude居然还能生成这类游戏"
-      },
-      "playUrl": "https://ahuiai.pages.dev/wushuang/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/baolie-wushuang/still.webp?v=3d2611f0d4",
-        "preview": "https://media.amusehall.com/baolie-wushuang/preview.webp?v=a853defaa1",
-        "clip": "https://media.amusehall.com/baolie-wushuang/clip.mp4?v=b8941361e6",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/baolie-wushuang/"
     },
     {
       "id": "gah31vsol",
@@ -13891,8 +14060,8 @@
           "https://github.com/lovisdotio/low-sun"
         ]
       },
-      "likes": 459,
-      "likesRead": "2026-12-19",
+      "likes": 460,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-15",
       "sourceUrl": "https://x.com/OdinLovis/status/2132738320530919862",
       "evidence": {
@@ -15041,8 +15210,8 @@
           "https://x.com/elidlicom/status/2132514254477763033"
         ]
       },
-      "likes": 358,
-      "likesRead": "2026-12-19",
+      "likes": 356,
+      "likesRead": "2026-12-20",
       "posted": "2026-12-14",
       "sourceUrl": "https://x.com/elidlicom/status/2132486090645000647",
       "evidence": {
@@ -15146,6 +15315,143 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/light-a-star/"
+    },
+    {
+      "id": "gfbirlce7",
+      "slug": "kitewake-iron-skies",
+      "aliases": [],
+      "title": "Kitewake GP · Iron Skies",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "vib3coded",
+          "name": "Vib3Coded",
+          "url": "https://x.com/vib3coded"
+        }
+      ],
+      "primaryHandle": "vib3coded",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Steer with A and D, airbrake with Q and E, boost with Shift and fire with Space. Press Esc to pause.",
+      "brandIp": false,
+      "description": "Race five rivals over a canyon at 450 km/h. Shoot the crusher before it hits your ship, or spend your boost to sneak through.",
+      "notes": "Try each ship’s gun in the garage before you start. Red Fang fires alternating shots, while Wasp fires in bursts. The throttle is automatic, so you can concentrate on lining up the next corner. Watch the sign above the track for the next hazard.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/vib3coded/status/2133907263995642108",
+        "text": "Build a complete, playable 3D anti-gravity combat racing game called “Kitewake GP — Iron Skies” in Three.js. Deliver a single self-contained index.html with English UI, embedded dependencies, fonts and licenses. It must open directly in a desktop browser, work offline and be ready for static hosting on Vercel.\n\nTHE RACE\n\nPut the player on a six-vehicle starting grid with five aggressive AI rivals. Run three laps of a 5.4 km circuit suspended over an industrial desert canyon. First across the finish line wins. Combat should create opportunities to overtake. Give the bots different racing lines, boost timing, risk tolerance and firing habits. Keep the pack competitive with subtle pace adjustments. Make rivals pass the player, battle each other, dodge hazards and recover from crashes without teleporting.\n\nBuild a continuous track with banked corners, a ramp over an open gap, a cylindrical tunnel with full 360-degree driving and a vertical loop. Follow the local orientation of the road with a stable chase camera. Convey speed through motion parallax, exhaust trails, controlled camera shake and a wider field of view during boost. Make steering responsive at 450–600 km/h. Add automatic throttle, airbrakes, boost heat, overheating, rechargeable shields, collisions, brief wipeouts and recovery. Cyan track pads grant speed and restore part of the shield.\n\nART DIRECTION\n\nUse the ramshackle engineering and rowdy humor of Warhammer 40,000 Orks as loose visual inspiration. Create original pilots, vehicles, insignia and sounds. Combine bold dark outlines, cel shading, angular silhouettes, comic halftones and distressed lettering. Use rust red, hazard yellow, warm ivory and black against a turquoise sky. Build riveted armor, tusks, crooked exhaust pipes, spinning rotors, checkerboard panels, industrial gates and smoke stacks. Keep the track and hazards easy to read at speed.\n\nGARAGE AND WEAPONS\n\nOpen on an animated 3D garage scene with a large angled title on the left, a close-up of the selected racer on the right and a prominent Start Race button. Show a green pilot, moving engine parts and glowing jets. Let the player cycle through all six racers and test-fire their weapons before starting.\n\nGive each racer a unique hull, paint scheme, engine layout and weapon.\n\n- Red Fang fires alternating Twin Rattlers with an uneven rhythm.\n- Razorfin fires a five-pellet Scrapshot spread.\n- Wasp fires rapid three-round bursts.\n- Ripper has a rotary gun that accelerates as it spins up.\n- Skewer fires high-speed spikes that pierce multiple targets.\n- Iron Ox fires both heavy cannons together.\n\nSimulate projectiles along the curved track. Include aim assistance, muzzle flashes, recoil, brass casings, smoke, glowing tracers, hit sparks and explosions. Support single taps, sustained fire and automatic magazine reloads.\n\nTRAPS AND SOUND\n\nPlace three moving buzzsaws, three spiked hydraulic crushers and three side-mounted flame jets around the circuit. Warn players in advance with striped danger zones, sounds, distance markers and steering cues. Let players shoot the red cores on saws and crushers to disable them temporarily. Leave a safe lane beside each flame jet. Add explosive mines, swinging hammers, crosswinds and fire vortices.\n\nSynthesize original sound effects with Web Audio. Give each weapon a distinct rhythm, mechanical clatter and bass impact. Add shell impacts, reload clicks, engine growl, a starting horn, guttural crowd roars, screeching saws, piston slams, rushing flames and tunnel echoes. Use stereo positioning, distance falloff and volume limiting.\n\nCONTROLS AND FINISH\n\nUse A/D or Left/Right to steer, Q/E for airbrakes, S or Down to brake, Shift to boost and Space to fire. Enter starts the race. Esc or P pauses, R restarts, G returns to the garage from pause or results, M toggles audio and F toggles fullscreen.\n\nShow position, lap, race time, live standings, a minimap, speed, shields, ammunition, reload progress, heat and targeting cues. Finish with ranked results, lap times, hits and knockouts.\n\nUse a fixed or subdivided physics timestep, batched geometry and reusable effects. Aim for 60 FPS on desktop. Test all six vehicles through complete races, verify every hazard and weapon, and check that pause, restart, mute, garage selection and the results screen work without external requests or console errors. Deliver the playable game and a short summary of what you tested."
+      },
+      "makingOf": {
+        "summary": "Vib3Coded asked Astra to put six ships on a three-lap circuit. The prompt gives each rival a different appetite for risk and a different moment to use its boost.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Vib3Coded reports 24 minutes.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133907149994467475"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator describes custom physics and five adaptive opponents in JavaScript and Three.js.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133907149994467475"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Vib3Coded says the game uses no premade 3D models.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133907149994467475"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "The prompt calls for a loop, a tunnel and a jump over a gap. It asks the camera to follow the changing angle of the track.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133907149994467475",
+              "https://x.com/vib3coded/status/2133907263995642108"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "The creator reports spending $10.55.",
+            "sources": [
+              "https://x.com/vib3coded/status/2133907149994467475"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/vib3coded/status/2133907149994467475",
+          "https://x.com/vib3coded/status/2133907263995642108"
+        ]
+      },
+      "likes": 343,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-18",
+      "sourceUrl": "https://x.com/vib3coded/status/2133907149994467475",
+      "evidence": {
+        "url": "https://x.com/vib3coded/status/2133907149994467475",
+        "quote": "I asked Astra 6.3 to build a 3D anti-gravity racing game with weapons"
+      },
+      "playUrl": "https://kitewake-iron-skies.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kitewake-iron-skies/still.webp?v=83ca607c40",
+        "preview": "https://media.amusehall.com/kitewake-iron-skies/preview.webp?v=4f63b7df18",
+        "clip": "https://media.amusehall.com/kitewake-iron-skies/clip.mp4?v=b417a051de",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kitewake-iron-skies/"
     },
     {
       "id": "gvwa4zwg2",
@@ -15439,6 +15745,111 @@
       "pageUrl": "https://amusehall.com/games/gilt-and-gutter/"
     },
     {
+      "id": "gsb6xqe14",
+      "slug": "1on1-jam",
+      "aliases": [],
+      "title": "1on1 JAM",
+      "added": "2026-12-19",
+      "updated": "2026-12-19",
+      "creators": [
+        {
+          "handle": "cemnahit",
+          "name": "Cem Kone",
+          "url": "https://x.com/cemnahit"
+        }
+      ],
+      "primaryHandle": "cemnahit",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "fal",
+          "name": "fal",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to move, F to shoot or block, G to handle the ball or steal, Space to burst and H for your special move.",
+      "brandIp": false,
+      "description": "Play one-on-one street basketball with a 12-second shot clock. Cut past a defender as Kit or drive straight at the rim as Bo.",
+      "notes": "Start with Versus AI and choose a park or an indoor court. Each player has a different special move, so pick your opponent as carefully as your own player. The same keys switch from shooting and dribbling to blocking and stealing when possession changes. Practice is available from the main menu.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Cem Kone and his basketball-loving son made a game they could play together. Kone credits ChatGPT Astra 6.3, fal and Three.js.",
+        "sources": [
+          "https://x.com/cemnahit/status/2134012526132179212"
+        ]
+      },
+      "likes": 332,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-18",
+      "sourceUrl": "https://x.com/cemnahit/status/2134012526132179212",
+      "evidence": {
+        "url": "https://x.com/cemnahit/status/2134012526132179212",
+        "quote": "we made an arcade basketball game using @ChatGPT Astra 6.3 with @fal and @threejs to play together."
+      },
+      "playUrl": "https://1on1jam.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/1on1-jam/still.webp?v=554ab73840",
+        "preview": "https://media.amusehall.com/1on1-jam/preview.webp?v=d935845cfb",
+        "clip": "https://media.amusehall.com/1on1-jam/clip.mp4?v=0221853a40",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/1on1-jam/"
+    },
+    {
       "id": "g9n2oq4z1",
       "slug": "chongqing",
       "aliases": [],
@@ -15576,6 +15987,178 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/chongqing/"
+    },
+    {
+      "id": "gqwpkce6t",
+      "slug": "iron-maw",
+      "aliases": [],
+      "title": "Iron Maw",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "vib3coded",
+          "name": "Vib3Coded",
+          "url": "https://x.com/vib3coded"
+        }
+      ],
+      "primaryHandle": "vib3coded",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Tripo (model not named)",
+          "modelId": null,
+          "familyId": "",
+          "toolId": "tripo"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "tripo",
+          "name": "Tripo",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "rapier",
+          "name": "Rapier",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drive with WASD. Use Shift for nitro, E for weapons, T to repair and C to switch cameras.",
+      "brandIp": false,
+      "description": "Pick a vehicle and fight seven rivals through a copper quarry. The first crusher is just past the starting grid.",
+      "notes": "Start in the Shakal buggy with twin guns, or browse the other seven vehicles in the garage. One lap gives you little time to recover from a bad start. Follow the warning signs to dodge the crushers. Track Tour lets you scout the course without a fight.",
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "source_url": "https://x.com/vib3coded/status/2134602124625387756",
+        "text": "Create Iron Maw, an original single-player 3D vehicular combat racing game that runs in a browser. Use JavaScript, Three.js, WebGL 2, Rapier 3D and the Web Audio API. Make a complete playable game with an English interface, a vehicle garage, a one-lap race, a non-combat track tour, pause and restart controls, a finishing order and a saved personal best.\n\nArt direction\nSet the race in a flooded copper quarry at golden hour. Wind a 1.56 km circuit past layered cliffs, a working foundry, rusty gantries, a narrow bridge and a rock tunnel. Give the road worn gravel, tire tracks, wet patches and reflective puddles. Add deep shadows, shafts of sunlight and airborne dust. Build an original industrial style with riveted armor, improvised machinery, chipped paint and bold racing stripes. Keep each vehicle recognizable by silhouette. Use original assets or the vehicle models and textures I provide. Use 4K color textures where supported and a lower-memory mobile preset.\n\nGarage and combat\nOffer eight playable vehicles and fill the remaining seven grid slots with AI drivers. Give each vehicle distinctive mass, acceleration, steering, suspension and working weapons.\n\n- Shakal uses twin machine guns with alternating barrels.\n- Kostolom carries a heavy gun and a reinforced front ram.\n- Grom launches explosive rockets.\n- Pilorez extends two powered saws on side arms. The discs must clear its own wheels and body through the entire rotation. Only actual blade contact can cut an opponent.\n- Bastion is a heavy truck with a rotary cannon.\n- Klyk is a light three-wheeler with two pulse cannons.\n- Zhar uses short-range flame jets.\n- Skorpion has a telescoping harpoon. Raise and rotate the arm for forward fire, fire directly backward in its lowered position, and apply cable tension to both vehicles.\n\nDriving and damage\nRun physics at a fixed 120 Hz. Model weight transfer, independent wheel contact, tire grip, suspension travel, braking, drifting and limited nitro. Calculate collision damage from relative speed at the contact point, impact angle, mass and the impulse measured by the solver. Make a glancing scrape distinct from a direct hit. Dent armor locally, bend wheel mounts, puncture tires, let panels swing loose, and allow wheels and weapons to break off. Damage must affect handling and performance. Add a rolling repair that takes two seconds and has a 25-second cooldown. Keep the car vulnerable during the repair. Provide a separate recovery and rebuild action with a safe placement check.\n\nOpponents and track hazards\nMake rivals race for position, read traffic, overtake, avoid debris and exploit their weapon's effective range. Give them a preference for attacking the player when they have a clear shot. Let them counterattack after an overtake, move around a blocking vehicle, and hold a firing angle briefly. Limit simultaneous ranged targeting of the player to two rivals. Respect recovery protection and weapon damage. Place two moving crushers and a rockfall along the course. Telegraph each hazard with lights, sounds and a clear escape route.\n\nPresentation and delivery\nUse a smooth collision-aware chase camera, a road camera, a high chase camera and a rear view. Keep explosions and smoke clear of the driving line. Add spatial engine and weapon audio, short muzzle flashes, tracers, sparks, dust and distinct impact sounds. Show position, lap time, hull condition, weapon heat, repair cooldown, speed, nitro and a minimap. Support keyboard, mouse, touch and standard gamepads.\n\nUse WASD or arrows to drive, Space to drift, Shift for nitro, E for assisted fire, mouse click to aim and fire, Q for the rear harpoon, T to repair, X to recover or rebuild, C for cameras, V for rear view and Escape to pause.\n\nDeliver a static web build for Vercel with a progress indicator, compressed assets, an offline version, readable source code and asset credits. Test a full race with all eight vehicles, including collisions, weapon clearance, recovery, repair timing, AI aggression, camera visibility and mobile controls."
+      },
+      "makingOf": {
+        "summary": "Vib3Coded made all eight vehicles in Tripo and used Astra for the game. The creator reports 21 rounds of revisions.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator reports more than two hours of work.",
+            "sources": [
+              "https://x.com/vib3coded/status/2134601915220533466"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Vib3Coded lists JavaScript, Three.js and Rapier 3D. The shared prompt asks for collision damage to depend on speed, angle and mass.",
+            "sources": [
+              "https://x.com/vib3coded/status/2134601915220533466",
+              "https://x.com/vib3coded/status/2134602124625387756"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Tripo supplied the eight vehicle designs.",
+            "sources": [
+              "https://x.com/vib3coded/status/2134601915220533466"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "The prompt specifies a single 1.56 km lap through a flooded copper quarry, with a bridge, a tunnel and a foundry.",
+            "sources": [
+              "https://x.com/vib3coded/status/2134601915220533466",
+              "https://x.com/vib3coded/status/2134602124625387756"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Vib3Coded reports a total of $39.35.",
+            "sources": [
+              "https://x.com/vib3coded/status/2134601915220533466"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/vib3coded/status/2134601915220533466",
+          "https://x.com/vib3coded/status/2134602124625387756"
+        ]
+      },
+      "likes": 318,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-20",
+      "sourceUrl": "https://x.com/vib3coded/status/2134601915220533466",
+      "evidence": {
+        "url": "https://x.com/vib3coded/status/2134601915220533466",
+        "quote": "GPT-6.3 Astra + Tripo - 2+ hours and $39.35"
+      },
+      "playUrl": "https://iron-maw.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/iron-maw/still.webp?v=0ae7d9cefa",
+        "preview": "https://media.amusehall.com/iron-maw/preview.webp?v=57484ad49a",
+        "clip": "https://media.amusehall.com/iron-maw/clip.mp4?v=02d10aec7c",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/iron-maw/"
     },
     {
       "id": "g17kxz4cm",
@@ -16739,88 +17322,6 @@
       "pageUrl": "https://amusehall.com/games/mario-kart-ruby-tour/"
     },
     {
-      "id": "gs9c9or6i",
-      "slug": "redline-gp",
-      "aliases": [],
-      "title": "Redline GP",
-      "added": "2026-12-15",
-      "updated": "2026-12-15",
-      "creators": [
-        {
-          "handle": "ameeetgaikwad",
-          "url": "https://x.com/ameeetgaikwad"
-        }
-      ],
-      "primaryHandle": "ameeetgaikwad",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": null
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [],
-      "genres": [
-        {
-          "id": "racing",
-          "name": "Racing"
-        },
-        {
-          "id": "sports",
-          "name": "Sports"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Choose Single Player and Free Practice. Use W to accelerate, A and D to steer and S to brake. In a race, hold Shift and W, then release Shift when the red lights go out.",
-      "brandIp": true,
-      "description": "Learn Sepang from the cockpit of a Formula car, then line up against seven computer drivers.",
-      "notes": "Try Free Practice to learn the turns without traffic. The line on the track shows where to aim as you build speed. In a race, releasing the clutch too early costs five seconds. You can choose a single lap or a longer race.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Amit says GPT-6.3 Astra made the game in one attempt. Amit shared the playable version and asked players to compare lap times.",
-        "sources": [
-          "https://x.com/ameeetgaikwad/status/2132552883430146392"
-        ]
-      },
-      "likes": 181,
-      "likesRead": "2026-12-19",
-      "posted": "2026-12-14",
-      "sourceUrl": "https://x.com/ameeetgaikwad/status/2132552883430146392",
-      "evidence": {
-        "url": "https://x.com/ameeetgaikwad/status/2132552883430146392",
-        "quote": "GPT-6.3 Astra one-shotted this unreal f1 game that feels like i'm on my ps5 again."
-      },
-      "playUrl": "https://f1.ameeet.dev/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/redline-gp/still.webp?v=a0076ad651",
-        "preview": null,
-        "clip": null,
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": false,
-      "pageUrl": "https://amusehall.com/games/redline-gp/"
-    },
-    {
       "id": "gb5kg9kry",
       "slug": "last-train-to-the-sea",
       "aliases": [],
@@ -16918,6 +17419,88 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/last-train-to-the-sea/"
+    },
+    {
+      "id": "gs9c9or6i",
+      "slug": "redline-gp",
+      "aliases": [],
+      "title": "Redline GP",
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "creators": [
+        {
+          "handle": "ameeetgaikwad",
+          "url": "https://x.com/ameeetgaikwad"
+        }
+      ],
+      "primaryHandle": "ameeetgaikwad",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Single Player and Free Practice. Use W to accelerate, A and D to steer and S to brake. In a race, hold Shift and W, then release Shift when the red lights go out.",
+      "brandIp": true,
+      "description": "Learn Sepang from the cockpit of a Formula car, then line up against seven computer drivers.",
+      "notes": "Try Free Practice to learn the turns without traffic. The line on the track shows where to aim as you build speed. In a race, releasing the clutch too early costs five seconds. You can choose a single lap or a longer race.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Amit says GPT-6.3 Astra made the game in one attempt. Amit shared the playable version and asked players to compare lap times.",
+        "sources": [
+          "https://x.com/ameeetgaikwad/status/2132552883430146392"
+        ]
+      },
+      "likes": 180,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-14",
+      "sourceUrl": "https://x.com/ameeetgaikwad/status/2132552883430146392",
+      "evidence": {
+        "url": "https://x.com/ameeetgaikwad/status/2132552883430146392",
+        "quote": "GPT-6.3 Astra one-shotted this unreal f1 game that feels like i'm on my ps5 again."
+      },
+      "playUrl": "https://f1.ameeet.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/redline-gp/still.webp?v=a0076ad651",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/redline-gp/"
     },
     {
       "id": "gy0933kol",
@@ -17207,111 +17790,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/sangoku-rabbit-generals/"
-    },
-    {
-      "id": "gsb6xqe14",
-      "slug": "1on1-jam",
-      "aliases": [],
-      "title": "1on1 JAM",
-      "added": "2026-12-19",
-      "updated": "2026-12-19",
-      "creators": [
-        {
-          "handle": "cemnahit",
-          "name": "Cem Kone",
-          "url": "https://x.com/cemnahit"
-        }
-      ],
-      "primaryHandle": "cemnahit",
-      "credits": [
-        {
-          "label": "GPT-6.3 Astra",
-          "modelId": "gpt-astra-6-3",
-          "familyId": "gpt",
-          "toolId": "chatgpt"
-        }
-      ],
-      "primaryFamily": "gpt",
-      "familyIds": [
-        "gpt"
-      ],
-      "modelIds": [
-        "gpt-astra-6-3"
-      ],
-      "tools": [
-        {
-          "id": "chatgpt",
-          "name": "ChatGPT",
-          "kind": "ai",
-          "family": "gpt",
-          "referral_url": null
-        },
-        {
-          "id": "fal",
-          "name": "fal",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "sports",
-          "name": "Sports"
-        },
-        {
-          "id": "arcade",
-          "name": "Arcade"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Use WASD to move, F to shoot or block, G to handle the ball or steal, Space to burst and H for your special move.",
-      "brandIp": false,
-      "description": "Play one-on-one street basketball with a 12-second shot clock. Cut past a defender as Kit or drive straight at the rim as Bo.",
-      "notes": "Start with Versus AI and choose a park or an indoor court. Each player has a different special move, so pick your opponent as carefully as your own player. The same keys switch from shooting and dribbling to blocking and stealing when possession changes. Practice is available from the main menu.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Cem Kone and his basketball-loving son made a game they could play together. Kone credits ChatGPT Astra 6.3, fal and Three.js.",
-        "sources": [
-          "https://x.com/cemnahit/status/2134012526132179212"
-        ]
-      },
-      "likes": 165,
-      "likesRead": "2026-12-19",
-      "posted": "2026-12-18",
-      "sourceUrl": "https://x.com/cemnahit/status/2134012526132179212",
-      "evidence": {
-        "url": "https://x.com/cemnahit/status/2134012526132179212",
-        "quote": "we made an arcade basketball game using @ChatGPT Astra 6.3 with @fal and @threejs to play together."
-      },
-      "playUrl": "https://1on1jam.com/",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/1on1-jam/still.webp?v=554ab73840",
-        "preview": "https://media.amusehall.com/1on1-jam/preview.webp?v=d935845cfb",
-        "clip": "https://media.amusehall.com/1on1-jam/clip.mp4?v=0221853a40",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/1on1-jam/"
     },
     {
       "id": "g0dhgliuj",
@@ -18148,6 +18626,157 @@
       "pageUrl": "https://amusehall.com/games/lost-cathedral/"
     },
     {
+      "id": "g55prszcc",
+      "slug": "helios-station",
+      "aliases": [],
+      "title": "HELIOS STATION",
+      "added": "2026-12-19",
+      "updated": "2026-12-19",
+      "creators": [
+        {
+          "handle": "ai_for_success",
+          "name": "Ashutosh Shrivastava",
+          "url": "https://x.com/ai_for_success"
+        }
+      ],
+      "primaryHandle": "ai_for_success",
+      "credits": [
+        {
+          "label": "Gemini Helium",
+          "modelId": "gemini-helium",
+          "familyId": "gemini",
+          "toolId": "antigravity"
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini"
+      ],
+      "modelIds": [
+        "gemini-helium"
+      ],
+      "tools": [
+        {
+          "id": "antigravity",
+          "name": "Google Antigravity",
+          "kind": "ai",
+          "family": "gemini",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD, sprint with Shift, slide with C, scan with Q, fire with the left mouse button and reload with R.",
+      "brandIp": false,
+      "description": "Fight through a desert solar observatory, scanning for patrol bots as you cross the yard on your way to the extraction pad.",
+      "notes": "Choose Play Game above the trailer, then Play inside the game. Three hostiles guard the first bay, and the low barriers give you somewhere to duck out of sight while you reload. The route takes you through four zones, ending at the helipad. Press B to see how the scene was built.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ashutosh Shrivastava used Gemini Helium in Antigravity to build the shooter. He set a common scale for the observatory, with one unit equal to one metre.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Shrivastava says the build took “around 3 hours”.",
+            "sources": [
+              "https://x.com/ai_for_success/status/2133966732952043903"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Nano Banana 3 helped set the light for each stage, from the golden opening bay to a red sunset. Shrivastava describes using ten Blender scripts to model the hard surfaces.",
+            "sources": [
+              "https://ashutoshai.com/showcase/d/helios-station"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The game generates its sounds in the browser with Web Audio.",
+            "sources": [
+              "https://ashutoshai.com/showcase/d/helios-station"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/ai_for_success/status/2133966732952043903",
+          "https://ashutoshai.com/showcase/d/helios-station",
+          "https://ashutoshai.com/showcase/guides/helios-station"
+        ]
+      },
+      "likes": 139,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-18",
+      "sourceUrl": "https://x.com/ai_for_success/status/2133966732952043903",
+      "evidence": {
+        "url": "https://x.com/ai_for_success/status/2133966732952043903",
+        "quote": "I built this HELIOS STATION game in around 3 hours inside Antigravity using Gemini Helium."
+      },
+      "playUrl": "https://ashutoshai.com/showcase/d/helios-station",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/helios-station/still.webp?v=6ee45c41b2",
+        "preview": "https://media.amusehall.com/helios-station/preview.webp?v=58f1b1c8b0",
+        "clip": "https://media.amusehall.com/helios-station/clip.mp4?v=7f97b15a05",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/helios-station/"
+    },
+    {
       "id": "g04zlqq5p",
       "slug": "boring-forest",
       "aliases": [],
@@ -18426,157 +19055,6 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/harbourline/"
-    },
-    {
-      "id": "g55prszcc",
-      "slug": "helios-station",
-      "aliases": [],
-      "title": "HELIOS STATION",
-      "added": "2026-12-19",
-      "updated": "2026-12-19",
-      "creators": [
-        {
-          "handle": "ai_for_success",
-          "name": "Ashutosh Shrivastava",
-          "url": "https://x.com/ai_for_success"
-        }
-      ],
-      "primaryHandle": "ai_for_success",
-      "credits": [
-        {
-          "label": "Gemini Helium",
-          "modelId": "gemini-helium",
-          "familyId": "gemini",
-          "toolId": "antigravity"
-        }
-      ],
-      "primaryFamily": "gemini",
-      "familyIds": [
-        "gemini"
-      ],
-      "modelIds": [
-        "gemini-helium"
-      ],
-      "tools": [
-        {
-          "id": "antigravity",
-          "name": "Google Antigravity",
-          "kind": "ai",
-          "family": "gemini",
-          "referral_url": null
-        },
-        {
-          "id": "threejs",
-          "name": "Three.js",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "blender",
-          "name": "Blender",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "nano-banana-3",
-          "name": "Nano Banana 3",
-          "kind": "app",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "webgl2",
-          "name": "WebGL2",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        },
-        {
-          "id": "web-audio-api",
-          "name": "Web Audio API",
-          "kind": "library",
-          "family": null,
-          "referral_url": null
-        }
-      ],
-      "genres": [
-        {
-          "id": "shooter",
-          "name": "Shooter"
-        },
-        {
-          "id": "action",
-          "name": "Action"
-        }
-      ],
-      "devices": [
-        "desktop"
-      ],
-      "controls": "Move with WASD, sprint with Shift, slide with C, scan with Q, fire with the left mouse button and reload with R.",
-      "brandIp": false,
-      "description": "Fight through a desert solar observatory, scanning for patrol bots as you cross the yard on your way to the extraction pad.",
-      "notes": "Choose Play Game above the trailer, then Play inside the game. Three hostiles guard the first bay, and the low barriers give you somewhere to duck out of sight while you reload. The route takes you through four zones, ending at the helipad. Press B to see how the scene was built.",
-      "prompt": {
-        "shared": false,
-        "partial": false,
-        "source_url": null,
-        "text": null
-      },
-      "makingOf": {
-        "summary": "Ashutosh Shrivastava used Gemini Helium in Antigravity to build the shooter. He set a common scale for the observatory, with one unit equal to one metre.",
-        "facts": [
-          {
-            "about": "time",
-            "text": "Shrivastava says the build took “around 3 hours”.",
-            "sources": [
-              "https://x.com/ai_for_success/status/2133966732952043903"
-            ]
-          },
-          {
-            "about": "art",
-            "text": "Nano Banana 3 helped set the light for each stage, from the golden opening bay to a red sunset. Shrivastava describes using ten Blender scripts to model the hard surfaces.",
-            "sources": [
-              "https://ashutoshai.com/showcase/d/helios-station"
-            ]
-          },
-          {
-            "about": "sound",
-            "text": "The game generates its sounds in the browser with Web Audio.",
-            "sources": [
-              "https://ashutoshai.com/showcase/d/helios-station"
-            ]
-          }
-        ],
-        "sources": [
-          "https://x.com/ai_for_success/status/2133966732952043903",
-          "https://ashutoshai.com/showcase/d/helios-station",
-          "https://ashutoshai.com/showcase/guides/helios-station"
-        ]
-      },
-      "likes": 109,
-      "likesRead": "2026-12-19",
-      "posted": "2026-12-18",
-      "sourceUrl": "https://x.com/ai_for_success/status/2133966732952043903",
-      "evidence": {
-        "url": "https://x.com/ai_for_success/status/2133966732952043903",
-        "quote": "I built this HELIOS STATION game in around 3 hours inside Antigravity using Gemini Helium."
-      },
-      "playUrl": "https://ashutoshai.com/showcase/d/helios-station",
-      "price": "free",
-      "codeUrl": null,
-      "media": {
-        "still": "https://media.amusehall.com/helios-station/still.webp?v=6ee45c41b2",
-        "preview": "https://media.amusehall.com/helios-station/preview.webp?v=58f1b1c8b0",
-        "clip": "https://media.amusehall.com/helios-station/clip.mp4?v=7f97b15a05",
-        "unrecordable": null
-      },
-      "availability": "available",
-      "unavailableSince": null,
-      "dropped": false,
-      "featurable": true,
-      "pageUrl": "https://amusehall.com/games/helios-station/"
     },
     {
       "id": "gxqo9j6y7",
@@ -19117,6 +19595,144 @@
       "dropped": true,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/kettu-vellam/"
+    },
+    {
+      "id": "gt29sr8ev",
+      "slug": "eclipse-legend-edition",
+      "aliases": [],
+      "title": "Star Wars Eclipse · Legend Edition",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "Capuman",
+          "name": "Alex Capurro",
+          "url": "https://www.reddit.com/user/Capuman/"
+        }
+      ],
+      "primaryHandle": "Capuman",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "html",
+          "name": "HTML",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to steer, Space to fire, Q and E to roll and C to switch cameras. Press X to launch torpedoes when locked on.",
+      "brandIp": true,
+      "description": "Fly a fighter through waves of ships or dive straight into the Death Star trench in Alex Capurro’s unofficial arcade tribute.",
+      "notes": "Choose Trench assault to start close to the surface. Hold Space to skip the opening crawl, then follow the arrows through the gates as the ship flies forward. Switch to the cockpit for a tighter view or try Free orbit to explore without the timed run.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Alex Capurro was trying to get an old arcade game running on a handheld when he decided to build his own. He directed the camera work, controls and combat, then playtested changes to enemy movement and the trench run.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Capurro used Codex to implement the game in HTML, JavaScript and Three.js.",
+            "sources": [
+              "https://www.reddit.com/r/codex/comments/1ynrnkn/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Capurro used existing 3D models. He describes Blender models and views from the cockpit and behind the fighter.",
+            "sources": [
+              "https://alexcapurro.com/star-wars.html"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/codex/comments/1ynrnkn/",
+          "https://alexcapurro.com/star-wars.html"
+        ]
+      },
+      "likes": 65,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-18",
+      "sourceUrl": "https://www.reddit.com/r/codex/comments/1ynrnkn/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/codex/comments/1ynrnkn/",
+        "quote": "Working with Codex as my AI coding assistant, I created my own unofficial Star Wars arcade tribute using HTML, JavaScript, Three.js and existing 3D models."
+      },
+      "playUrl": "https://alexcapurro.com/starwars/Eclipse.html",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/eclipse-legend-edition/still.webp?v=106a7ed6d4",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/eclipse-legend-edition/"
     },
     {
       "id": "gfivzz7nn",
@@ -20415,6 +21031,111 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/the-way-of-the-samurai/"
+    },
+    {
+      "id": "gmckb4had",
+      "slug": "dreamcore",
+      "aliases": [],
+      "title": "dreamcore",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "Ordinary_Flatworm674",
+          "url": "https://www.reddit.com/user/Ordinary_Flatworm674/"
+        }
+      ],
+      "primaryHandle": "Ordinary_Flatworm674",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-js",
+          "name": "Node.js",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click to enter. Walk with WASD, look with the mouse, hold Shift to run and press E for doors and lifts. P pauses.",
+      "brandIp": false,
+      "description": "Find 29 places in a maze of empty rooms where a hotel lift can take you to a desert oasis.",
+      "notes": "Wait for the lighting to finish loading before you click into the first room. Check behind you as well as ahead. The counter remembers each place you discover, so you can come back and look for doors you missed.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used Claude to build a quiet walk through familiar places that feel slightly wrong. The project runs in a browser and can also be bundled into a single file for offline play.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "The creator used Three.js and generated every object and texture in code.",
+            "sources": [
+              "https://github.com/dan-k391/dreamcore"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/vibecoding/comments/1yof4qr/",
+          "https://github.com/dan-k391/dreamcore"
+        ]
+      },
+      "likes": 40,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-19",
+      "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yof4qr/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/vibecoding/comments/1yof4qr/",
+        "quote": "Check out this browser-based game I made with claude."
+      },
+      "playUrl": "https://dan-k391.github.io/dreamcore/",
+      "price": "free",
+      "codeUrl": "https://github.com/dan-k391/dreamcore",
+      "media": {
+        "still": "https://media.amusehall.com/dreamcore/still.webp?v=2300586f7d",
+        "preview": "https://media.amusehall.com/dreamcore/preview.webp?v=37f6c5a8f6",
+        "clip": "https://media.amusehall.com/dreamcore/clip.mp4?v=70ed50479b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/dreamcore/"
     },
     {
       "id": "gvs8zscp4",
@@ -23235,6 +23956,166 @@
       "pageUrl": "https://amusehall.com/games/splashline/"
     },
     {
+      "id": "g0oizm74m",
+      "slug": "oathband",
+      "aliases": [],
+      "title": "Oathband",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "rsjabberv",
+          "url": "https://www.reddit.com/user/rsjabberv/"
+        }
+      ],
+      "primaryHandle": "rsjabberv",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "cobble",
+          "name": "Cobble",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click a company or its card, choose a formation or order and press Enter to start the battle. Use the speed buttons at the top right to slow down or pause.",
+      "brandIp": false,
+      "description": "Line up archers, spearmen and mounted knights, then give each company its orders as a medieval battle unfolds.",
+      "notes": "Start with Training Battle to try the formations. Watch the right flank when the first horsemen arrive. A charge can carry your fastest troops well ahead of their support. In the campaign, rain cuts the range of archers and rules out fire arrows.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator chose how Oathband should look, sound and play. They built a terminal called Cobble to manage the work, using Claude Code for most of it and Codex for some tasks.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator says AI wrote all the code. The game uses TypeScript, Vite and WebGL2.",
+            "sources": [
+              "https://www.reddit.com/r/aigamedev/comments/1ylpav0/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Code draws the soldiers and the campaign map. The creator built a separate tool to inspect each unit’s animation.",
+            "sources": [
+              "https://www.reddit.com/r/aigamedev/comments/1ylpav0/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator compared sound effects generated in code and made the background audio change with the weather.",
+            "sources": [
+              "https://www.reddit.com/r/aigamedev/comments/1ylpav0/"
+            ]
+          }
+        ],
+        "steps": [
+          "Describe a feature and have the coding assistant implement it.",
+          "Play the result and give feedback."
+        ],
+        "tips": [
+          "Save recurring mistakes in a file the assistant can read before its next session."
+        ],
+        "sources": [
+          "https://www.reddit.com/r/aigamedev/comments/1ylpav0/"
+        ]
+      },
+      "likes": 2,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-15",
+      "sourceUrl": "https://www.reddit.com/r/aigamedev/comments/1ylpav0/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/aigamedev/comments/1ylpav0/",
+        "quote": "I built Oathband primarily with Claude Code, with Codex helping along the way."
+      },
+      "playUrl": "https://play.gjgj.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/oathband/still.webp?v=f3671fcd5c",
+        "preview": "https://media.amusehall.com/oathband/preview.webp?v=c0d5c07376",
+        "clip": "https://media.amusehall.com/oathband/clip.mp4?v=e889a96680",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/oathband/"
+    },
+    {
       "id": "gn5esgohi",
       "slug": "gaga-pit-showdown",
       "aliases": [],
@@ -23719,6 +24600,141 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/lumina/"
+    },
+    {
+      "id": "gkspdexd9",
+      "slug": "lune",
+      "aliases": [],
+      "title": "LUNE",
+      "added": "2026-12-20",
+      "updated": "2026-12-20",
+      "creators": [
+        {
+          "handle": "ThePeopleofCX",
+          "name": "William",
+          "url": "https://www.reddit.com/user/ThePeopleofCX/"
+        }
+      ],
+      "primaryHandle": "ThePeopleofCX",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "midjourney",
+          "name": "Midjourney",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Fly with WASD, look and climb with the arrow keys or drag, press V to switch timelines and E to inspect.",
+      "brandIp": false,
+      "description": "Fly a paper butterfly along one SoHo street and switch between three versions of the block to uncover six secrets.",
+      "notes": "Pick Solve the Puzzle and then Take flight. Watch the clock and the shop windows as you press V. Your butterfly stays in place while the street changes around it. Explore the World lets you fly without following the puzzle.",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "William, an art director, used one block of SoHo as the setting for three overlapping worlds. He built the game with Astra 6.3 in Codex and used Three.js for the scene.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "William describes the build as “one week”.",
+            "sources": [
+              "https://www.reddit.com/r/playmygame/comments/1yn6qgz/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "He used Midjourney for the original illustrations.",
+            "sources": [
+              "https://www.reddit.com/r/playmygame/comments/1yn6qgz/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "He used ElevenLabs for the narration.",
+            "sources": [
+              "https://www.reddit.com/r/playmygame/comments/1yn6qgz/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/playmygame/comments/1yn6qgz/"
+        ]
+      },
+      "likes": 1,
+      "likesRead": "2026-12-20",
+      "posted": "2026-12-17",
+      "sourceUrl": "https://www.reddit.com/r/playmygame/comments/1yn6qgz/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/playmygame/comments/1yn6qgz/",
+        "quote": "I made it with Astra 6.3 in Codex and Three.js, with Midjourney for the original illustrations and ElevenLabs for the narration."
+      },
+      "playUrl": "https://dream.hello.cx/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/lune/still.webp?v=9e171eb4f0",
+        "preview": "https://media.amusehall.com/lune/preview.webp?v=d9e8d07001",
+        "clip": "https://media.amusehall.com/lune/clip.mp4?v=9347af37e4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/lune/"
     },
     {
       "id": "gffbkh3ro",
@@ -36553,8 +37569,8 @@
       "modelId": "gpt-astra-6-3",
       "gameIds": [
         "ggcscfen4",
-        "gvuh0gnk0",
         "gzaxm1ahr",
+        "gvuh0gnk0",
         "g7dekgcfp",
         "gw9eq5z23",
         "gy5f1r22v",
@@ -36564,115 +37580,6 @@
       ]
     },
     "families": [
-      {
-        "familyId": "gpt",
-        "gameIds": [
-          "ggcscfen4",
-          "gvuh0gnk0",
-          "gzaxm1ahr",
-          "g7dekgcfp",
-          "gw9eq5z23",
-          "g1bjx9y59",
-          "gy5f1r22v",
-          "gt8eangzf",
-          "ggfzbxt7z",
-          "gm33ocm18",
-          "gbb6qnox9",
-          "gkv8u8wr6",
-          "gm43fk702",
-          "gfn5t9qc7",
-          "gw6g09v6h",
-          "ghjfqajoj",
-          "gjaguhz9t",
-          "grriag8c6",
-          "g827sphzm",
-          "ghr9cl8oz",
-          "gnx6j31ov",
-          "g5womn6ni",
-          "g4slt3fal",
-          "gr5ueorji",
-          "goqwwtnrf",
-          "goy7a4hif",
-          "gwusxygrv",
-          "g6w4n1ki2",
-          "g0c8xoc72",
-          "gjwkd0z0o",
-          "ggbfaw16g",
-          "gfncva4fj",
-          "g0650c218",
-          "gnqa68iap",
-          "g3jzz81ho",
-          "goor334d3",
-          "grt16d21c",
-          "g9lmjnrjj",
-          "gvhk21o9b",
-          "go44jd756",
-          "gs9c9or6i",
-          "gsb6xqe14",
-          "g0dhgliuj",
-          "g72kio2xh",
-          "go74usldh",
-          "g0licbu6a",
-          "g6av67v0c",
-          "gmxiswqhb",
-          "g3v8d1w6z",
-          "gbqupfras",
-          "gupsk4h7x",
-          "g1yiy3hsg",
-          "glmkik999",
-          "gzxcj7c46",
-          "gicshdup0",
-          "gf8t89ggq",
-          "g55tfp6uh",
-          "g2xpcv10q",
-          "galxnak4n",
-          "g0ym6hq9n",
-          "gnab39ucf",
-          "g4226stbq",
-          "g0qomdoyv",
-          "gjt6j1gez",
-          "g6jpod628",
-          "g1w1j1i1o",
-          "g1jukhbs7",
-          "gpwm0r0jp",
-          "gqlllcp1l",
-          "g3mu5eugf",
-          "g9hoy2png",
-          "gdtloorwb",
-          "gly1fsrsd",
-          "gxq8j3d43",
-          "gjnmzmmd9",
-          "gsht02b37",
-          "g4en32oxa",
-          "gyb95lxs0",
-          "gjwayut53",
-          "gdk176s3l",
-          "g1oxzxukr",
-          "g2r51p2c2"
-        ]
-      },
-      {
-        "familyId": "gemini",
-        "gameIds": [
-          "g9q2ghtjb",
-          "gfq2hy38b",
-          "gjy8bcasd",
-          "gvvjmsrcs",
-          "gxdqxzgb2",
-          "gtwxlwdgm",
-          "g440sxnsq",
-          "gah31vsol",
-          "gv4gl4zeb",
-          "gwv5ahow8",
-          "gld22k702",
-          "g7lsoeejk",
-          "gv4zk9va6",
-          "g55prszcc",
-          "gyf6is48g",
-          "g5sk362p6",
-          "g4yrw77l6"
-        ]
-      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -36765,6 +37672,7 @@
           "g9rjpdfa0",
           "gdkef6co7",
           "g71um5h99",
+          "gmckb4had",
           "gvs8zscp4",
           "g90ty75sw",
           "g8yrk1kwa",
@@ -36788,6 +37696,7 @@
           "gfnwamipv",
           "gv6dlddyg",
           "gfk87cz0z",
+          "g0oizm74m",
           "gn5esgohi",
           "g8tp4okfr",
           "guks7mvrv",
@@ -36884,6 +37793,120 @@
         ]
       },
       {
+        "familyId": "gpt",
+        "gameIds": [
+          "ggcscfen4",
+          "gzaxm1ahr",
+          "gvuh0gnk0",
+          "g7dekgcfp",
+          "gw9eq5z23",
+          "g1bjx9y59",
+          "gy5f1r22v",
+          "gt8eangzf",
+          "ggfzbxt7z",
+          "gm33ocm18",
+          "gbb6qnox9",
+          "gkv8u8wr6",
+          "g0xno8kio",
+          "gm43fk702",
+          "gfn5t9qc7",
+          "gw6g09v6h",
+          "ghjfqajoj",
+          "gjaguhz9t",
+          "grriag8c6",
+          "g827sphzm",
+          "gr5ueorji",
+          "ghr9cl8oz",
+          "gnx6j31ov",
+          "g5womn6ni",
+          "g4slt3fal",
+          "goqwwtnrf",
+          "gwusxygrv",
+          "goy7a4hif",
+          "ggbfaw16g",
+          "g6w4n1ki2",
+          "g0c8xoc72",
+          "gjwkd0z0o",
+          "gfncva4fj",
+          "g0650c218",
+          "gnqa68iap",
+          "g3jzz81ho",
+          "gfbirlce7",
+          "goor334d3",
+          "gsb6xqe14",
+          "gqwpkce6t",
+          "grt16d21c",
+          "g9lmjnrjj",
+          "gvhk21o9b",
+          "go44jd756",
+          "gs9c9or6i",
+          "g0dhgliuj",
+          "g72kio2xh",
+          "go74usldh",
+          "g0licbu6a",
+          "g6av67v0c",
+          "gmxiswqhb",
+          "gt29sr8ev",
+          "g3v8d1w6z",
+          "gbqupfras",
+          "gupsk4h7x",
+          "g1yiy3hsg",
+          "glmkik999",
+          "gzxcj7c46",
+          "gicshdup0",
+          "gf8t89ggq",
+          "g55tfp6uh",
+          "gkspdexd9",
+          "g2xpcv10q",
+          "galxnak4n",
+          "g0ym6hq9n",
+          "gnab39ucf",
+          "g4226stbq",
+          "g0qomdoyv",
+          "gjt6j1gez",
+          "g6jpod628",
+          "g1w1j1i1o",
+          "g1jukhbs7",
+          "gpwm0r0jp",
+          "gqlllcp1l",
+          "g3mu5eugf",
+          "g9hoy2png",
+          "gdtloorwb",
+          "gly1fsrsd",
+          "gxq8j3d43",
+          "gjnmzmmd9",
+          "gsht02b37",
+          "g4en32oxa",
+          "gyb95lxs0",
+          "gjwayut53",
+          "gdk176s3l",
+          "g1oxzxukr",
+          "g2r51p2c2"
+        ]
+      },
+      {
+        "familyId": "gemini",
+        "gameIds": [
+          "g9q2ghtjb",
+          "gfq2hy38b",
+          "gjy8bcasd",
+          "gvvjmsrcs",
+          "gxdqxzgb2",
+          "gtwxlwdgm",
+          "g440sxnsq",
+          "gah31vsol",
+          "gv4gl4zeb",
+          "gwv5ahow8",
+          "gld22k702",
+          "g7lsoeejk",
+          "gv4zk9va6",
+          "g55prszcc",
+          "gyf6is48g",
+          "g5sk362p6",
+          "g4yrw77l6"
+        ]
+      },
+      {
         "familyId": "minimax",
         "gameIds": [
           "g40ido65r",
@@ -36915,25 +37938,32 @@
       "topIds": [
         "gzaxm1ahr",
         "gm33ocm18",
+        "g0xno8kio",
         "gm43fk702",
-        "gnx6j31ov",
-        "gwusxygrv"
+        "gnx6j31ov"
       ],
       "newIds": [
         "gzaxm1ahr",
         "gm33ocm18",
+        "g0xno8kio",
         "gm43fk702",
-        "gnx6j31ov",
         "gr5ueorji",
+        "gnx6j31ov",
         "gwusxygrv",
         "gngb89yyb",
         "ggbfaw16g",
         "go02vh83b",
         "gfncva4fj",
         "g3jzz81ho",
-        "gs9c9or6i",
+        "gfbirlce7",
         "gsb6xqe14",
+        "gqwpkce6t",
+        "gs9c9or6i",
         "g55prszcc",
+        "gt29sr8ev",
+        "gmckb4had",
+        "g0oizm74m",
+        "gkspdexd9",
         "gyfudnz1m",
         "g0ym6hq9n",
         "gnab39ucf",

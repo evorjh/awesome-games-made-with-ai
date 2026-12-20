@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD to move, F to shoot or block, G to handle the ball or steal, Space to burst and H for your special move.
-- **Likes on the original post:** 165, counted 2026-12-19
+- **Likes on the original post:** 332, counted 2026-12-20
 
 Play one-on-one street basketball with a 12-second shot clock. Cut past a defender as Kit or drive straight at the rim as Bo.
 

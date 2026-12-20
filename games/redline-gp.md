@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Single Player and Free Practice. Use W to accelerate, A and D to steer and S to brake. In a race, hold Shift and W, then release Shift when the red lights go out.
-- **Likes on the original post:** 181, counted 2026-12-19
+- **Likes on the original post:** 180, counted 2026-12-20
 
 Learn Sepang from the cockpit of a Formula car, then line up against seven computer drivers.
 
