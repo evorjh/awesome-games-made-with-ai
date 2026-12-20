@@ -2923,7 +2923,7 @@
         "clip": "https://media.amusehall.com/no-flat-ground/clip.mp4?v=3d15321cc4",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25876,7 +25876,7 @@
         "clip": "https://media.amusehall.com/vesper-atlas/clip.mp4?v=cc27370327",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -27672,7 +27672,7 @@
         "clip": "https://media.amusehall.com/firestarter-let-it-burn/clip.mp4?v=3a43f3b826",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -30405,7 +30405,7 @@
         "clip": "https://media.amusehall.com/torch-duck-parade/clip.mp4?v=ca148b7503",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -32306,7 +32306,7 @@
         "clip": "https://media.amusehall.com/cookiesaner/clip.mp4?v=b9b8c3728d",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
