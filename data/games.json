@@ -2859,7 +2859,7 @@
         "clip": "https://media.amusehall.com/no-flat-ground/clip.mp4?v=3d15321cc4",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -23498,7 +23498,7 @@
         "clip": "https://media.amusehall.com/trylight/clip.mp4?v=7580f57c70",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -23855,8 +23855,8 @@
         "clip": "https://media.amusehall.com/flintwhistles-folly/clip.mp4?v=55096df334",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-21",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/flintwhistles-folly/"
@@ -28688,7 +28688,7 @@
         "clip": "https://media.amusehall.com/firestarter-let-it-burn/clip.mp4?v=3a43f3b826",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -30277,7 +30277,7 @@
         "clip": null,
         "unrecordable": "multiplayer-join"
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
