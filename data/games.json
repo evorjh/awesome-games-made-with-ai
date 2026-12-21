@@ -7483,7 +7483,7 @@
       "aliases": [],
       "title": "Tiny Skies",
       "added": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "DannyLimanseta",
@@ -7563,12 +7563,36 @@
       "notes": "You fly a little biplane around a small round world of islands and sea, and pressing Go puts you in a world shared with other players online. The creator lists package deliveries, mini races, fishing, paintball fights and casual capture the flag, plus a magic carpet and a fishing boat that unlock over repeat playthroughs. The longer goal is to light five eternal braziers and save the world from the moon. It won Most Polished at Vibe Jam 2026. The creator recommends playing on a computer with the sound on.",
       "prompt": {
         "shared": true,
-        "partial": true,
-        "source_url": "https://x.com/DannyLimanseta/status/2052040017007251946",
+        "partial": false,
+        "kind": "multiple",
+        "label": "Game review",
+        "followups": [
+          {
+            "label": "Companions for the flying carpet",
+            "text": "I want to add a feature for the carpet get to be able to find and collect other creatures that will follow the carpet around, what ideas do you have for the creatures? lets brainstorm",
+            "source_url": "https://github.com/dannylimanseta/tinyskies/blob/2659a5cc987d7e4a4c5aa7e79c86a1626ad75df6/docs/cursor-exports/cursor_game_review_and_improvement_idea.md?plain=1#L1862"
+          },
+          {
+            "label": "Jellyfish movement and glow",
+            "text": "nice!!! can you make the jellyfish tentacles glow and make the jellyfish bell tilt angle slightly (randomly) when following the carpet so its not so stiff)",
+            "source_url": "https://github.com/dannylimanseta/tinyskies/blob/2659a5cc987d7e4a4c5aa7e79c86a1626ad75df6/docs/cursor-exports/cursor_game_review_and_improvement_idea.md?plain=1#L2491"
+          },
+          {
+            "label": "Paintballs and biplane markings",
+            "text": "good start!\n- is there a way to map the decals onto the 3d models of the biplane\n- can you make the paint blob fly with a slight arch since this isa. globe\n- amk the paint blob fade off after a distance",
+            "source_url": "https://github.com/dannylimanseta/tinyskies/blob/2659a5cc987d7e4a4c5aa7e79c86a1626ad75df6/docs/cursor-exports/cursor_game_avatar_design_and_animation.md?plain=1#L112-L115"
+          },
+          {
+            "label": "Ocean foam",
+            "text": "can you add white water waves on the ocean? whats a cheap performant way to add it",
+            "source_url": "https://github.com/dannylimanseta/tinyskies/blob/2659a5cc987d7e4a4c5aa7e79c86a1626ad75df6/docs/cursor-exports/cursor_multiplayer_threejs_globe_flying.md?plain=1#L8"
+          }
+        ],
+        "source_url": "https://github.com/dannylimanseta/tinyskies/blob/2659a5cc987d7e4a4c5aa7e79c86a1626ad75df6/docs/cursor-exports/cursor_game_review_and_improvement_idea.md?plain=1#L8",
         "text": "can you review this game and see what ideas to improve the game"
       },
       "makingOf": {
-        "summary": "The creator says Tiny Skies took almost four weeks to reach its jam submission, with Cursor making every commit. They shifted to describing what they wanted to see and letting the model decide how to implement it. They also asked the model for improvements and picked which ideas to try. The chat exports show how they used short bullets for requests and kept sending small adjustments to refine the result.",
+        "summary": "The creator says Tiny Skies took almost four weeks to reach its jam submission, with Cursor making every commit. They described what they wanted to see and let the model decide how to build it. For the flying carpet, they asked for ideas for companions, then asked for glowing tentacles and a slight tilt to make a jellyfish look less stiff. The five prompts here come from 197 creator messages in three public Cursor chats.",
         "sources": [
           "https://x.com/DannyLimanseta/status/2051306060020072632",
           "https://x.com/DannyLimanseta/status/2049130261204644208",
@@ -35209,7 +35233,7 @@
       "aliases": [],
       "title": "Felt World",
       "added": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "az9713",
@@ -35272,12 +35296,31 @@
       "notes": "A small open world that looks knitted and felted: you start in a car in the meadows and can drive into Buttonbury, a town of felt houses with traffic and people walking, get out and walk, or turn into a felt bird and fly. Driving into deep water turns the car into a submarine, and in the sea you can switch to a sea turtle and swim among fish, crabs and kelp. Strings of felt buttons along the roads and pearls on the reefs are the collectibles, and finishing a string plays a short tune. There is no story or ending, so it plays as a toy to wander around in, with a radio, a time-of-day picker and several camera views. Works on phones and computers: on a phone, hold it sideways.",
       "prompt": {
         "shared": true,
-        "partial": true,
-        "source_url": "https://github.com/az9713/opus-5.5-open-world-game",
-        "text": "What can be beyond paper and ink but still visually comforting?\nThe underwater world needs more living organisms\nHow do I know how deep I am?\nPhysics is violated"
+        "partial": false,
+        "kind": "multiple",
+        "label": "Visual style",
+        "followups": [
+          {
+            "label": "Underwater life",
+            "text": "The underwater world needs more living organisms",
+            "source_url": "https://github.com/az9713/opus-5.5-open-world-game/blob/53adf4f7be44d0ccc653f7e43b162dfdfcf079bf/README.md?plain=1#L93"
+          },
+          {
+            "label": "Depth display",
+            "text": "How do I know how deep I am?",
+            "source_url": "https://github.com/az9713/opus-5.5-open-world-game/blob/53adf4f7be44d0ccc653f7e43b162dfdfcf079bf/README.md?plain=1#L94"
+          },
+          {
+            "label": "Vehicle collisions",
+            "text": "Physics is violated",
+            "source_url": "https://github.com/az9713/opus-5.5-open-world-game/blob/53adf4f7be44d0ccc653f7e43b162dfdfcf079bf/README.md?plain=1#L95"
+          }
+        ],
+        "source_url": "https://github.com/az9713/opus-5.5-open-world-game/blob/53adf4f7be44d0ccc653f7e43b162dfdfcf079bf/README.md?plain=1#L88",
+        "text": "What can be beyond paper and ink but still visually comforting?"
       },
       "makingOf": {
-        "summary": "The creator asked for a visual style that felt as comforting as Paper World’s ink and paper, and took the game in a felt-and-yarn direction. They had Claude Code with Opus 5.5 write the game, draw its textures on Canvas and generate sound with Web Audio. They refined it through a series of requests for features and fixes. When vehicles could pass under floating roads or through each other, the creator had Claude run a physics pass and add tests that check against the visible geometry.",
+        "summary": "The creator asked for a visual style as comforting as Paper World’s ink and paper and chose felt and yarn. They used Claude Code with Opus 5.5 to write the game, draw textures on Canvas and generate sound with Web Audio. Their notes list eight requests and quote four of them directly. The other four led to underwater travel by submarine or sea turtle, phone controls, a fix for dives that left players above water, and working pause and music controls. When vans passed under floating roads or through each other, the creator had Claude add tests that check collisions against the shapes players see.",
         "sources": [
           "https://github.com/az9713/opus-5.5-open-world-game",
           "https://az9713.github.io/opus-5.5-open-world-game/tech-stack.html"
