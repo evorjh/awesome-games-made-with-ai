@@ -33,6 +33,6 @@ Only need random mode, not mission, create multiple ship types, great UI, HUD, a
 For ship models, and effects, AAA, max detail needed, use shaders, generative textures, and instancing to ensure best performance.
 ```
 
-[Where the creator shared it](https://github.com/e01-ai/starfall/blob/main/prompt.md)
+[Where the creator shared it](https://github.com/e01-ai/starfall/blob/master/prompt.md)
 
 <sub>The game and its prompt belong to @mikeluan123. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

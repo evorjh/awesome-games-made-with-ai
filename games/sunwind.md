@@ -10,7 +10,7 @@
 - **Genre:** Exploration, Simulation
 - **Plays on:** Computer
 - **Price:** Free
-- **Controls:** Hold W to pedal, steer with A and D and brake with S. Space switches on cruise mode. V changes the view.
+- **Controls:** Hold W to pedal, steer with A and D and brake with S. Space switches on cruise mode. C changes the view.
 - **Likes on the original post:** 11,092, counted 2026-12-21
 
 Ride a bicycle through fields of sunflowers and past windmills beneath a castle floating above the valley.

@@ -10,7 +10,7 @@
 - **Genre:** Platformer, Adventure
 - **Plays on:** Computer
 - **Price:** Free
-- **Controls:** WASD or arrows to move, Shift to sprint, Space to jump, leap and climb, E to rest or read, F to drink from the gourd
+- **Controls:** WASD or arrows to move, C to walk, Space to jump, leap and climb, E to rest or read, R to drink from the gourd
 - **Likes on the original post:** 15,812, counted 2026-12-21
 
 Climb a misty mountain road as a wandering traveler in a 3D world painted like ink on paper, leaping gaps and scaling ledges.

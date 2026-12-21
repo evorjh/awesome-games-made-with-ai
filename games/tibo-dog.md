@@ -13,7 +13,7 @@
 - **Controls:** WASD or arrow keys to move, Space to dash, P to pause, 1 to 3 or the mouse to pick an upgrade; drag to move and flick to dash on phones
 - **Likes on the original post:** 14,014, counted 2026-12-21
 
-Keep Tibo alive for 20 minutes as a horde closes in, choosing a new kitchen weapon or perk from three cards at every level-up.
+Keep Tibo alive for 15 minutes as a horde closes in, choosing a new kitchen weapon or perk from three cards at every level-up.
 
 [Play notes →](https://amusehall.com/games/tibo-dog/)
 
