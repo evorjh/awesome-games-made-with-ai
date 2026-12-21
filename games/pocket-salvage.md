@@ -27,7 +27,7 @@ from white approach and plug and prosper first take the code and then copy it, t
 also make official name Pocket Salvage, do not change repository name though so upstream remains like before, do it in README, design, specs and whatnot
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/RaresKeY/pocket-salvage/blob/main/prompts/source/pocket-salvage.md)
 

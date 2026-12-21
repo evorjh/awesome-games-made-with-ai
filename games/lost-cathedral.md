@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** WASD, J to attack, L to guard, Space to roll, Q to lock on, R to heal; a touch stick and buttons on phones
-- **Likes on the original post:** 143, counted 2026-12-14
+- **Likes on the original post:** 143, counted 2026-12-21
 
 A third-person boss fight in a candlelit gothic cathedral against a scythe-wielding knight called Armored Death.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** A and D to move, Space to jump or hold to glide, and E to switch to an unlocked companion.
-- **Likes on the original post:** 409, counted 2026-12-14
+- **Likes on the original post:** 409, counted 2026-12-21
 
 Open a pop-up storybook and guide folded-paper characters through platforming levels, collecting stars and unlocking companions.
 
@@ -25,7 +25,7 @@ Open a pop-up storybook and guide folded-paper characters through platforming le
 /grill-me 我想做一个折纸涂鸦风格的第三人称收集游戏，包含独立关卡 能力获取并使用能力解密。来点意见！
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/huang18825/status/2125881671278793168)
 

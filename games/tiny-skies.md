@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** W for throttle, S to slow down, A and D to turn, the up arrow to climb, Space to shoot
-- **Likes on the original post:** 1,659, counted 2026-12-14
+- **Likes on the original post:** 1,662, counted 2026-12-21
 
 A cozy online flying game on a tiny globe, where you explore by biplane, magic carpet or boat and try to save the world from the moon.
 
@@ -25,7 +25,7 @@ A cozy online flying game on a tiny globe, where you explore by biplane, magic c
 can you review this game and see what ideas to improve the game
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/DannyLimanseta/status/2052040017007251946)
 

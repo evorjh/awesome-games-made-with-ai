@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD or the arrows to ride, Shift to drift, Space to hop, and Enter or Escape for the menu
-- **Likes on the original post:** 595, counted 2026-12-14
+- **Likes on the original post:** 595, counted 2026-12-21
 
 Ride through Pokémon routes in a fan kart racer with drifts, hops, items and special moves.
 

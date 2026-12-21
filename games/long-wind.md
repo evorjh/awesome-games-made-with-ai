@@ -25,7 +25,7 @@ A third-person wuxia sword-fighting game in three chapters: a golden steppe, a b
 用 three.js 参考这个网站的视觉效果，实现一个剑客在草原上战斗的游戏，要求极致的逼真，极致的美学设计
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/jbang2004/long-wind)
 

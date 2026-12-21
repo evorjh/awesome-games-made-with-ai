@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drive with WASD. Use Shift for nitro, E for weapons, T to repair and C to switch cameras.
-- **Likes on the original post:** 318, counted 2026-12-20
+- **Likes on the original post:** 513, counted 2026-12-21
 
 Pick a vehicle and fight seven rivals through a copper quarry. The first crusher is just past the starting grid.
 

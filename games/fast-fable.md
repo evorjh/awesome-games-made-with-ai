@@ -25,7 +25,7 @@ Drift through a 15-event arcade racing career with unlockable cars and upgrades.
 Take the after rain demo we did already and flesh it out to a full racing game with all the features
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://compo.tv/w/fast-fable?theater)
 

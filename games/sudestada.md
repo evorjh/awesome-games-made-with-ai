@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Select Start Campaign. Move with WASD and use the mouse to look around.
-- **Likes on the original post:** 670, counted 2026-12-14
+- **Likes on the original post:** 675, counted 2026-12-21
 
 Climb onto the rooftops of Buenos Aires to restore an emergency network as a swarm of drones closes in.
 

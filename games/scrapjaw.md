@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Steer with the mouse. Hold the left button to boost and the right to fire. Press R to roll, Space to switch views and M for sound.
-- **Likes on the original post:** 2,413, counted 2026-12-20
+- **Likes on the original post:** 2,415, counted 2026-12-21
 
 Fly a twin-engine fighter through an orbital scrapyard. Skim the foundry floor, roll past smokestacks and fire both guns.
 

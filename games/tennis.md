@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move the mouse to place your bat, or use W and S (or the arrow keys)
-- **Likes on the original post:** 3,126, counted 2026-12-14
+- **Likes on the original post:** 3,127, counted 2026-12-21
 
 A plain game of bat-and-ball tennis on an old black-and-white screen, until a few hits in it stops being plain at all.
 

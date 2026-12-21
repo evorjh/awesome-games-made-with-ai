@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** A and D to change lanes, Space to jump or vault, S to slide
-- **Likes on the original post:** 4,514, counted 2026-12-14
+- **Likes on the original post:** 4,513, counted 2026-12-21
 
 Run through Shibuya as Google Maps’ Pegman, switching lanes and vaulting over traffic on the way to Google Tokyo.
 

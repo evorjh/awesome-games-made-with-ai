@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrows to walk, Shift to run, Space to jump, click to look around, click or F or E to swing, M to mute
-- **Likes on the original post:** 4,448, counted 2026-12-14
+- **Likes on the original post:** 4,445, counted 2026-12-21
 
 Carry a torch and sword through a brushstroke-painted valley, past goblins and trolls on the road to a castle.
 

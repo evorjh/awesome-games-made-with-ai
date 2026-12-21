@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Arrow keys or WASD to steer and accelerate, Shift for turbo
-- **Likes on the original post:** 145, counted 2026-12-14
+- **Likes on the original post:** 144, counted 2026-12-21
 
 Drift, collect coins and spend your turbo in a 3D kart racer with six racers and four tracks.
 
@@ -27,7 +27,7 @@ Let's make mobile work please
 Ok let's add multiplayer the simplest way
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/petergyang/status/2119992966320415042)
 

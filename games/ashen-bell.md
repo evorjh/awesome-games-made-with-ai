@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD and turn the camera with the mouse or arrow keys. E interacts, H calls your horse and M opens the map.
-- **Likes on the original post:** 1,653, counted 2026-12-20
+- **Likes on the original post:** 1,673, counted 2026-12-21
 
 Search a medieval valley for a missing bell. Your choice of where to leave it changes what you hear on the streets of Caerwyn.
 

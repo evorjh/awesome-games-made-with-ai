@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, turn with the mouse or arrow keys, fire with F or the left mouse button, and reload with R.
-- **Likes on the original post:** 509, counted 2026-12-14
+- **Likes on the original post:** 508, counted 2026-12-21
 
 Fight through a torchlit cathedral in a first-person survival shooter with sprite enemies.
 

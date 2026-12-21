@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, mouse to aim, left click to fire, right click for sights, R to reload, Shift to sprint, Space to jump, G for graphics, M to mute, Esc to pause
-- **Likes on the original post:** 396, counted 2026-12-14
+- **Likes on the original post:** 397, counted 2026-12-21
 
 Survive three waves of hovering sentries in a flooded underground substation, with a red-dot carbine, wet-floor reflections and synthesized sound.
 
@@ -25,7 +25,7 @@ Survive three waves of hovering sentries in a flooded underground substation, wi
 Build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA.
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/04-fps.md)
 

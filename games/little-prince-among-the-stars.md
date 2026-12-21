@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, mouse to look
-- **Likes on the original post:** 17,235, counted 2026-12-14
+- **Likes on the original post:** 17,238, counted 2026-12-21
 
 A 3D story game that follows the little prince from planet to planet, starting on his tiny home asteroid with its volcanoes and rose.
 

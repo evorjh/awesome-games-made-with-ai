@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, left click to slash, hold right click to block, Space to dodge
-- **Likes on the original post:** 1,190, counted 2026-12-14
+- **Likes on the original post:** 1,197, counted 2026-12-21
 
 Mist-Locked Gate is a short Chinese-language sword-fighting game with a snowy temple path, a skirmish and a two-phase boss.
 

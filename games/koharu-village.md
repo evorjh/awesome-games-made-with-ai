@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, drag to turn the camera and press E when a nearby person or sign has a prompt.
-- **Likes on the original post:** 2,747, counted 2026-12-14
+- **Likes on the original post:** 2,752, counted 2026-12-21
 
 Wander a Japanese village under pink blossoms, stop to chat and cross a red bridge toward the mountain.
 

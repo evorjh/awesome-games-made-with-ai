@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, the arrow keys or a held mouse button. Press Space for a burst and 1, 2 or 3 to pick an upgrade. P pauses.
-- **Likes on the original post:** 474, counted 2026-12-20
+- **Likes on the original post:** 472, counted 2026-12-21
 
 Weave through a swarm of neon dots while your weapons fire automatically. Pick upgrades that send lightning through the crowd or spin blades around you.
 

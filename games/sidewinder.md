@@ -25,7 +25,7 @@ A vertical-scrolling shooter from 1987, brought to the browser by one of its ori
 I want to create a modern version, webgl, playable in the browser. Faithful to the original but with AI-remastered art and sound.
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://www.reddit.com/r/gamedev/comments/1xeontp/)
 

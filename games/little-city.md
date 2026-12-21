@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose a piece and click to place it. Use F to fly, Escape for the whole-island view, or the Undo button.
-- **Likes on the original post:** 1,038, counted 2026-12-14
+- **Likes on the original post:** 1,048, counted 2026-12-21
 
 Place blocks that turn into buildings, then watch people and boats go about their day on a little island.
 

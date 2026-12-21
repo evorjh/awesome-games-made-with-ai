@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Click Deploy to start. Use WASD to move and drag to look around.
-- **Likes on the original post:** 8,607, counted 2026-12-14
+- **Likes on the original post:** 8,840, counted 2026-12-21
 
 Survive waves of infected in a city where the burning cars are easier to spot than the figures moving through the rain.
 

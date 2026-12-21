@@ -28,7 +28,7 @@ How do I know how deep I am?
 Physics is violated
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/az9713/opus-5.5-open-world-game)
 

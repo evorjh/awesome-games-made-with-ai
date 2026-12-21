@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drive with WASD and use Space to drift. C changes the camera, R starts a race and Q selects the next event.
-- **Likes on the original post:** 7,544, counted 2026-12-14
+- **Likes on the original post:** 8,276, counted 2026-12-21
 
 Drive through rain and neon beneath a mechanical dragon, or take on the city’s races in a sports car.
 

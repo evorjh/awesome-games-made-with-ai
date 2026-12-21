@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrow keys, Space to drift, E or Shift for items, or a gamepad
-- **Likes on the original post:** 3,603, counted 2026-12-14
+- **Likes on the original post:** 3,606, counted 2026-12-21
 
 A kart racer with drifting, mini-turbos and item boxes, where you race seven AI drivers around a seaside circuit.
 

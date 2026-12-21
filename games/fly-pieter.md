@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free, with in-game purchases
 - **Controls:** W and S for throttle, arrow keys to pitch and roll, A and D for the rudder, Space to fire, Shift for turbo
-- **Likes on the original post:** 4,308, counted 2026-12-14
+- **Likes on the original post:** 4,305, counted 2026-12-21
 
 A free browser flight sim with a shared sky, where you pick a plane and fly and dogfight alongside other players.
 
@@ -25,7 +25,7 @@ A free browser flight sim with a shared sky, where you pick a plane and fly and 
 make a 3d flying game in browser with skyscrapers
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/levelsio/status/1893350391158292550)
 

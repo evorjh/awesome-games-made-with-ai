@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD to move, mouse to look, left click to fire, right click to aim, R to reload, E to cut a relay, Space to jump, Shift to sprint, C to crouch, Esc to pause
-- **Likes on the original post:** 15,095, counted 2026-12-14
+- **Likes on the original post:** 15,090, counted 2026-12-21
 
 Cut three uplink relays in a rain-soaked container port in a first-person shooter whose models, textures and sounds are all made in code.
 
@@ -25,7 +25,7 @@ Cut three uplink relays in a rain-soaked container port in a first-person shoote
 You know, you should also build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA. Make it small in scope (like a tiny level) but otherwise impressive photorealistic graphics
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/felixrieseberg/status/2119927483994907024)
 

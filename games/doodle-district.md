@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD, mouse, Space to jump, Shift to sprint, C to slide, Q and E to grapple, F to slash, G for grenades, 1-4 for weapons, or a gamepad
-- **Likes on the original post:** 7,903, counted 2026-12-14
+- **Likes on the original post:** 7,907, counted 2026-12-21
 
 A first-person wave survival shooter drawn in blue pen on lined notebook paper, with guns, a katana and a grappling hook.
 
@@ -25,7 +25,7 @@ A first-person wave survival shooter drawn in blue pen on lined notebook paper, 
 You know, this doodle art style, I’m, like, thinking, like, imagine, like, a doodle world come to life, basically. And, uh, when appropriate, maybe some other colors are allowed, but I don’t know. You’d be the judge of that one. Um, and maybe even, like, add, like, a katana you can wield or something like that to deflect bullets or something or, like, to to slash enemies.
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/EvanMilenko/status/2099984882864697754)
 

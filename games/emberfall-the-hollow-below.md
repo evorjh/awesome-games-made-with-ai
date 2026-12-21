@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD and interact with E. As a Warrior, use F for Cleave. Choose a name or click the die to start.
-- **Likes on the original post:** 650, counted 2026-12-14
+- **Likes on the original post:** 654, counted 2026-12-21
 
 Choose a Warrior, Wizard or Ranger and explore a torchlit town with a glowing blue gate to the Hollow.
 

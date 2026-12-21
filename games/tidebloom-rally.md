@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** WASD or arrow keys to drive, Shift to drift, Space or E for an item, R to reset, P or Esc to pause
-- **Likes on the original post:** 1,152, counted 2026-12-14
+- **Likes on the original post:** 1,153, counted 2026-12-21
 
 A kart racer on a skyway high above a pastel sea, with four reef riders to pick from, drifting, items and three laps against five rivals.
 

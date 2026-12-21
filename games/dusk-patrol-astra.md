@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Mouse to steer, click to roll, hold to boost, right mouse button or F to fire, Space to cycle views
-- **Likes on the original post:** 876, counted 2026-12-14
+- **Likes on the original post:** 875, counted 2026-12-21
 
 Pilot a pixel-art jet above autumn lakes, switch into its instrument-filled cockpit and fire missiles into the landscape.
 

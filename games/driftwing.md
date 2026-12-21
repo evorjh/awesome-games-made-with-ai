@@ -67,7 +67,7 @@ POLISH RULES:
 - Opens already airborne at golden hour with a 1-second fade, no menu wall, no console errors
 ```
 
-This is part of the prompt; the creator didn't share all of it.
+This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/KyleBuildsAI/driftwing#about-this-project)
 

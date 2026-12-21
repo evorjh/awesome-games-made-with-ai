@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Right-click the ground to move or a target to attack. Hold Q, W, E or R, aim and release to use a skill. Press P to shop. On touchscreens, drag the stick and skill buttons.
-- **Likes on the original post:** 3,286, counted 2026-12-20
+- **Likes on the original post:** 3,285, counted 2026-12-21
 
 Pick one of 200 pilots and lead four computer teammates down three lanes to destroy the other team’s base.
 

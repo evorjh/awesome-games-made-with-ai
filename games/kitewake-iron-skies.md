@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Steer with A and D, airbrake with Q and E, boost with Shift and fire with Space. Press Esc to pause.
-- **Likes on the original post:** 343, counted 2026-12-20
+- **Likes on the original post:** 343, counted 2026-12-21
 
 Race five rivals over a canyon at 450 km/h. Shoot the crusher before it hits your ship, or spend your boost to sneak through.
 

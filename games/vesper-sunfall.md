@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Steer with WASD. Keys 1 to 4 switch between running, climbing, flying and combat. Shift boosts speed, Space jumps or rises, and Tab opens the guide.
-- **Likes on the original post:** 650, counted 2026-12-20
+- **Likes on the original post:** 651, counted 2026-12-21
 
 Ride a mechanical beast through Sunfall Vale. Leap over a broken road, scale a tower or unfold your wings above the waterfalls.
 
