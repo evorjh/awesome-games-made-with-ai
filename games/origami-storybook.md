@@ -19,13 +19,11 @@ Open a pop-up storybook and guide folded-paper characters through platforming le
 
 [How the creator made it →](https://amusehall.com/games/origami-storybook/#making-of)
 
-## Prompt
+## Initial prompt
 
 ```text
 /grill-me 我想做一个折纸涂鸦风格的第三人称收集游戏，包含独立关卡 能力获取并使用能力解密。来点意见！
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/huang18825/status/2125881671278793168)
 

@@ -19,13 +19,11 @@ Race 12 other swimmers down a long tropical waterslide on an inflatable ring, st
 
 [How the creator made it →](https://amusehall.com/games/splashline/#making-of)
 
-## Prompt
+## Prompt excerpt
 
 ```text
 Build a mobile-first, original 3D waterslide racing PWA with Three.js and Vite for GitHub Pages. Player plus 12 humanoid NPCs, banked turns, two ramps and a jumpable shortcut, stable track-constrained physics, race elimination and practice checkpoints, personality-driven AI, responsive touch/keyboard controls, adaptive graphics, local-only persistence, path-scoped offline caching, menu/countdown/results/settings.
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/KJLKurt/waterslide-game-astra/blob/main/progress.md)
 

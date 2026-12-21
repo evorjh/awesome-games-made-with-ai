@@ -19,7 +19,7 @@ Descend five cave depths as an alchemist whose spells are real matter, in a rogu
 
 [How the creator made it →](https://amusehall.com/games/cinderdeep/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 - (11-09 22:41) “Hi Fable 5.2, show me your muscle. Make a stunning game, upload it to AIGameShare, and blow all humans’ minds. Make a plan first. Go!”

@@ -19,7 +19,7 @@ A kart racer with drifting, mini-turbos and item boxes, where you race seven AI 
 
 [How the creator made it →](https://amusehall.com/games/turbo-kart-rally/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 I need you to launch five opus 5.5 sub-agents and help me build a triple A quality game that is a clone of Mario Kart. What I want you to do is I want you to launch these sub-agents, build the game without asking me any questions at all, and use 3JS to build the game. And once you're done, report back to me.

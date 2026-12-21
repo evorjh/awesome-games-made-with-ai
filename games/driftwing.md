@@ -19,7 +19,7 @@ A calm, endless flight over procedural snow peaks, deserts and island chains, wi
 
 [How the creator made it →](https://amusehall.com/games/driftwing/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a complete, self-contained browser game in a SINGLE index.html file. No build step, no external assets, libraries only via CDN importmap. Use three.js (latest) with WebGPURenderer and automatic WebGL fallback.
@@ -66,8 +66,6 @@ POLISH RULES:
 - Every listed system must actually function, zero placeholders
 - Opens already airborne at golden hour with a 1-second fade, no menu wall, no console errors
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/KyleBuildsAI/driftwing#about-this-project)
 

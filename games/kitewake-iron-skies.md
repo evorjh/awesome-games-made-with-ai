@@ -19,7 +19,7 @@ Race five rivals over a canyon at 450 km/h. Shoot the crusher before it hits you
 
 [How the creator made it →](https://amusehall.com/games/kitewake-iron-skies/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a complete, playable 3D anti-gravity combat racing game called “Kitewake GP — Iron Skies” in Three.js. Deliver a single self-contained index.html with English UI, embedded dependencies, fonts and licenses. It must open directly in a desktop browser, work offline and be ready for static hosting on Vercel.

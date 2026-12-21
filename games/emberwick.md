@@ -19,7 +19,7 @@ A top-down fantasy RPG in a village on the eve of its harvest festival, with two
 
 [How the creator made it →](https://amusehall.com/games/emberwick/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a demo game engine three.js which is a top down (but at an angle) RPG - the player gets to move through the world with one or two companions. Create a fantasy village setting that demonstrates walking around outside and then shows how when the player enters a building the wall between the player and the camera goes transparent so the user can see what is happening

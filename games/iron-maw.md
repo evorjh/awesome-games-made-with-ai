@@ -19,7 +19,7 @@ Pick a vehicle and fight seven rivals through a copper quarry. The first crusher
 
 [How the creator made it →](https://amusehall.com/games/iron-maw/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Create Iron Maw, an original single-player 3D vehicular combat racing game that runs in a browser. Use JavaScript, Three.js, WebGL 2, Rapier 3D and the Web Audio API. Make a complete playable game with an English interface, a vehicle garage, a one-lap race, a non-combat track tour, pause and restart controls, a finishing order and a saved personal best.

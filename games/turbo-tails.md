@@ -19,15 +19,29 @@ Drift, collect coins and spend your turbo in a 3D kart racer with six racers and
 
 [How the creator made it →](https://amusehall.com/games/turbo-tails/#making-of)
 
-## Prompt
+## Multiple prompts
+
+### Opening brief
+
+```text
+Build the most visually stunning single-track kart racer you can, like Mario Kart on a next-generation console, as a browser game with music, using three.js and models you create in Blender. One track, three laps; choose your own track, characters, and items. The first 15 seconds must be the most impressive part, so spend most of your effort on the karts, characters, and scenery, and check your renders visually.
+```
+
+[Where the creator shared it](https://www.youtube.com/watch?v=SsSKJA0EHD4&t=184s)
+
+### Mobile support
 
 ```text
 Let's make mobile work please
-
-Ok let's add multiplayer the simplest way
 ```
 
-This is an excerpt from the prompt.
+[Where the creator shared it](https://x.com/petergyang/status/2119992966320415042)
+
+### Multiplayer
+
+```text
+Ok let's add multiplayer the simplest way
+```
 
 [Where the creator shared it](https://x.com/petergyang/status/2119992966320415042)
 

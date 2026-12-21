@@ -19,7 +19,7 @@ Clear unread messages with a breakout paddle across five office workdays, then f
 
 [How the creator made it →](https://amusehall.com/games/inbox-zero/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 This game isn't fun enough yet. Make it a LOT more fun.

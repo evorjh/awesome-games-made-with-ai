@@ -19,7 +19,7 @@ A space strategy game where you command a fleet around a two-kilometer mothershi
 
 [How the creator made it →](https://amusehall.com/games/starfall/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 I want you to build a homeworld style universe scale RTS at the level of most recent space RTS games. It should be utterly perfect, visually beautiful, stunning in detail, with every single thing done at AAA quality—from textures to physics to anything you could think of, with the sense of massivenss and scale.

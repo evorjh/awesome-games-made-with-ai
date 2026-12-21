@@ -19,13 +19,11 @@ Cut three uplink relays in a rain-soaked container port in a first-person shoote
 
 [How the creator made it →](https://amusehall.com/games/saltline/#making-of)
 
-## Prompt
+## Initial prompt
 
 ```text
 You know, you should also build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA. Make it small in scope (like a tiny level) but otherwise impressive photorealistic graphics
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/felixrieseberg/status/2119927483994907024)
 

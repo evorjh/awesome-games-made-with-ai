@@ -19,7 +19,7 @@ Ride the Paris Métro from inside a carriage or take the driver’s seat and fol
 
 [How the creator made it →](https://amusehall.com/games/metro-paris/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 I want a 1:1 simulation of the Paris Métro, playable in the browser. All 16 lines, the real tracks and stations, and the right trains for each line. Connect it to live traffic data. Give me a nice map and a HUD so I can follow traffic in real time, pick any train and hop on as a passenger or drive it myself.

@@ -19,7 +19,7 @@ Chase a patrol between towers over the sea. Line up your guns, fire rockets and 
 
 [How the creator made it →](https://amusehall.com/games/sky-raiders/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a complete, playable third-person 3D arcade flight combat game called “Sky Raiders — Metal Storm HD” in Three.js. Deliver a single self-contained index.html with an English interface. Embed the engine, CSS, JavaScript, shaders, artwork, fonts and required license notices. It must run directly from disk with the network disabled and also work as a static site on Vercel.

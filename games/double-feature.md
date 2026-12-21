@@ -19,7 +19,7 @@ A 1930s cartoon run-and-gun starring Kernel, a popcorn hero, with boss fights pr
 
 [How the creator made it →](https://amusehall.com/games/double-feature/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Make a Cuphead inspired game that uses film styles from various eras or ages and Uh, when I say Cuphead, I mean like that visual style. Your focus is very much on the visuals for this here. As well as the fun gameplay. Make one or two actually, make two full complete levels. Actually, let's start with one. Just make one full complete level here. That transitions, but ah, no, we need two. So yeah, make two full complete levels here. And consider this an homage to particular films. of those eras that you choose as well. This is not meant to be informational. It is meant to be fun and extremely polished visually. You have full creative freedom on this, but keep in mind that this is going to go on Twitter. So I want you to consider the angles first and make sure that you have all the tools that you need for this. Uh, you're going to make this into an artifact as well. And I want you to Live up to the challenge.

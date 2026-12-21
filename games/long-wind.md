@@ -19,13 +19,11 @@ A third-person wuxia sword-fighting game in three chapters: a golden steppe, a b
 
 [How the creator made it →](https://amusehall.com/games/long-wind/#making-of)
 
-## Prompt
+## Initial prompt
 
 ```text
 用 three.js 参考这个网站的视觉效果，实现一个剑客在草原上战斗的游戏，要求极致的逼真，极致的美学设计
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/jbang2004/long-wind)
 

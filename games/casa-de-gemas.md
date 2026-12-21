@@ -19,7 +19,7 @@ A watercolor-style courtyard of a Spanish house where you water, shake and tap t
 
 [How the creator made it →](https://amusehall.com/games/casa-de-gemas/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a single self-contained index.html (pure JavaScript + Canvas 2D, no libraries, no

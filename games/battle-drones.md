@@ -19,7 +19,7 @@ A real-time strategy game where robot armies mine scrap, build bases and fight f
 
 [How the creator made it →](https://amusehall.com/games/battle-drones/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 We are going to build a mobile friendly RTS game - command and conquer style - called Battle Drones, in which two armies of drones (both flying and ground-based) battle for territory and resources

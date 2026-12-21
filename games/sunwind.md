@@ -19,7 +19,7 @@ Ride a bicycle through fields of sunflowers and past windmills beneath a castle 
 
 [How the creator made it →](https://amusehall.com/games/sunwind/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a beautiful third-person 3D cycling game in Three.js, featuring endless sunflower fields, lush rolling green hills, winding dirt paths, towering power lines, and a majestic floating castle island in the sky. Use a vibrant Studio Ghibli-inspired aesthetic, volumetric clouds, dynamic vegetation, cinematic lighting, smooth bicycle physics, and a flowing red cape. Make the world immersive, explorable, and visually stunning.

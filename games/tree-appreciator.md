@@ -19,7 +19,7 @@ Two trees grow from the same seed but differ in three small ways; turn them, loo
 
 [How the creator made it →](https://amusehall.com/games/tree-appreciator/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a three js game called "Tree appreciator" - it shows you two algorithmically generated trees and the game mechanics is about appreciating the differences between them. Think hard about how to make sure it is both fun and beautiful.

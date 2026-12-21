@@ -19,7 +19,7 @@ A one-map shooter where you clear 10 hostiles from a container yard in three min
 
 [How the creator made it →](https://amusehall.com/games/operation-ironhold/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 build a complete realistic FPS shooter game in a single HTML file. everything inline — JS and CSS in the same file. no external dependencies except three.js from CDN (https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js). no build tools, no npm.

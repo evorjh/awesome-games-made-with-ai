@@ -19,7 +19,7 @@ Explore a shadowy pixel city, leaping between broken walkways and lighting lamps
 
 [How the creator made it →](https://amusehall.com/games/emberwick-light-the-lamps/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a high quality complete pixel style metroidvania game in the browser.

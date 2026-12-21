@@ -19,7 +19,7 @@ Guide a knight through a flooded courtyard and light three blue flames to open t
 
 [How the creator made it →](https://amusehall.com/games/vespers-of-the-drowned/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build a photorealistic, AAA-quality third-person dark fantasy RPG in Three.js, inspired by Elden Ring. Feature a colossal ruined Gothic cathedral, monumental weathered statues, flooded courtyards with realistic water reflections, intricate stone architecture, overgrown vegetation, volumetric fog, cinematic lighting, and a fully animated armored knight with a flowing cape. Prioritize environmental detail, immersive exploration, atmospheric depth, and exceptional visual fidelity. Make everything fully procedural, without external assets.

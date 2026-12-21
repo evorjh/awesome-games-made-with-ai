@@ -19,7 +19,7 @@ A freeride snowboard and ski game on one big mountain: drop in anywhere, throw t
 
 [How the creator made it →](https://amusehall.com/games/fall-line/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 BRIEF: FREERIDE MOUNTAIN - LONG AUTONOMOUS BUILD

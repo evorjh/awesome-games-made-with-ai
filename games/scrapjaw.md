@@ -19,7 +19,7 @@ Fly a twin-engine fighter through an orbital scrapyard. Skim the foundry floor, 
 
 [How the creator made it →](https://amusehall.com/games/scrapjaw/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build “Scrapjaw”, a fast, playable 3D arcade flight game set above an endless orbital scrapyard. The player is a green orc pilot flying a homemade twin-engine interceptor through a giant industrial foundry. Give the game an original, gritty, hand-crafted pixel-art style with a sense of speed, weight and mechanical chaos.

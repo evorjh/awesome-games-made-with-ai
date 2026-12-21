@@ -19,7 +19,7 @@ An eight-kart racer on a seaside circuit with drift boosts and items, where bots
 
 [How the creator made it →](https://amusehall.com/games/kart-royale/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 I want you to build a kat racing game at the level of the most recent Mario Kart games. It should be utterly perfect, visually beautiful, with every single thing done at AAA quality—from textures to physics to anything you could think of.

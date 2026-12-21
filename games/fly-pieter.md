@@ -19,13 +19,11 @@ A free browser flight sim with a shared sky, where you pick a plane and fly and 
 
 [How the creator made it →](https://amusehall.com/games/fly-pieter/#making-of)
 
-## Prompt
+## Initial prompt
 
 ```text
 make a 3d flying game in browser with skyscrapers
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/levelsio/status/1893350391158292550)
 

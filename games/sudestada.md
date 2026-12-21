@@ -19,7 +19,7 @@ Climb onto the rooftops of Buenos Aires to restore an emergency network as a swa
 
 [How the creator made it →](https://amusehall.com/games/sudestada/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Make an FPS game based in Buenos Aires, everything should be ultra realistic. Then make a trailer in MP4

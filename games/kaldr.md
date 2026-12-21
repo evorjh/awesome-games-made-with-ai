@@ -19,7 +19,7 @@ Pilot a procedural mechanical beast across snowy mountains, then unfold its wing
 
 [How the creator made it →](https://amusehall.com/games/kaldr/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Create a visually stunning small game centered around an original mechanical creature.

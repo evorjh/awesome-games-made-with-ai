@@ -19,7 +19,7 @@ Cross a flooded courtyard, find the sentinels marked on your compass and light t
 
 [How the creator made it →](https://amusehall.com/games/vesper-patio-dos-afogados/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 build a  realistc dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with articulated armor and a dynamic cape.

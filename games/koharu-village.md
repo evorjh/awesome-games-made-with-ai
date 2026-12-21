@@ -19,7 +19,7 @@ Wander a Japanese village under pink blossoms, stop to chat and cross a red brid
 
 [How the creator made it →](https://amusehall.com/games/koharu-village/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Create a 3D mini Japan countryside village game. Make it playable from a character.

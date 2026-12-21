@@ -19,14 +19,12 @@ Drift through a 15-event arcade racing career with unlockable cars and upgrades.
 
 [How the creator made it →](https://amusehall.com/games/fast-fable/#making-of)
 
-## Prompt
+## Initial prompt
 
 ```text
-Take the after rain demo we did already and flesh it out to a full racing game with all the features
+Take the after rain demo we did already and flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv
 ```
 
-This is an excerpt from the prompt.
-
-[Where the creator shared it](https://compo.tv/w/fast-fable?theater)
+[Where the creator shared it](https://compo.tv/w/fast-fable)
 
 <sub>The game and its prompt belong to @Benjaminsen. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>

@@ -19,7 +19,7 @@ Tow a camper up a snowy Alpine road with five hairpin bends and a choice of two 
 
 [How the creator made it →](https://amusehall.com/games/jeep-pass/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 # Jeep Pass — goal

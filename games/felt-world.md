@@ -19,7 +19,7 @@ A felt-and-yarn open world where you drive, walk, fly as a felt bird or dive as 
 
 [How the creator made it →](https://amusehall.com/games/felt-world/#making-of)
 
-## Prompt
+## Prompt excerpt
 
 ```text
 What can be beyond paper and ink but still visually comforting?
@@ -27,8 +27,6 @@ The underwater world needs more living organisms
 How do I know how deep I am?
 Physics is violated
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://github.com/az9713/opus-5.5-open-world-game)
 

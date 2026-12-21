@@ -2310,7 +2310,7 @@
       "aliases": [],
       "title": "Saltline",
       "added": "2026-11-10",
-      "updated": "2026-11-14",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "felixrieseberg",
@@ -2354,7 +2354,8 @@
       "notes": "You drop into Saltline Terminal, a wet container port at dusk, with a rifle and three relays to cut while the port's security net fights back, and then you have to reach the boat. The lighting, rain and gun model are the draw, and the launch post drew debate over how close it gets to a commercial shooter. A run is short.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "initial",
         "source_url": "https://x.com/felixrieseberg/status/2119927483994907024",
         "text": "You know, you should also build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA. Make it small in scope (like a tiny level) but otherwise impressive photorealistic graphics"
       },
@@ -4500,7 +4501,7 @@
       "aliases": [],
       "title": "fly.pieter.com",
       "added": "2026-10-30",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "levelsio",
@@ -4547,7 +4548,8 @@
       "notes": "You type a name and join one sky shared with other players online, flying a free Cessna 172, a free Cyberpink jet or a paid F-16. Its help text lists throttle, roll, pitch and rudder keys, missiles on Space, a turbo on Shift, landing gear and a chat. Joining goes through a human-verification check. Best on a computer: it needs a keyboard.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "initial",
         "source_url": "https://x.com/levelsio/status/1893350391158292550",
         "text": "make a 3d flying game in browser with skyscrapers"
       },
@@ -15022,7 +15024,7 @@
       "aliases": [],
       "title": "折纸漫游记：立体书之旅",
       "added": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "huang18825",
@@ -15078,7 +15080,8 @@
       "notes": "Begin as Thumbelina on a page of the book and jump across folded platforms to collect stars. When you reach the paper stream, the tutorial shows how to summon the butterfly and fly to the bridge switch. The menus and instructions are in Chinese.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "initial",
         "source_url": "https://x.com/huang18825/status/2125881671278793168",
         "text": "/grill-me 我想做一个折纸涂鸦风格的第三人称收集游戏，包含独立关卡 能力获取并使用能力解密。来点意见！"
       },
@@ -15355,7 +15358,7 @@
       "aliases": [],
       "title": "SUBLEVEL 07",
       "added": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "wquguru",
@@ -15421,9 +15424,10 @@
       "notes": "You defend a compact underground substation against three waves of hovering sentries. The carbine has recoil, a red-dot sight and a limited magazine, so aim carefully and reload between bursts. Pipes, pillars and equipment break up the room while moving lights reflect across its wet floor. The escalating waves make a short, focused encounter; a desktop mouse and keyboard are required.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "full",
         "source_url": "https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/04-fps.md",
-        "text": "Build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA."
+        "text": "Build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA. Make it small in scope (like a tiny level) but otherwise impressive photorealistic graphics\n\n（环境说明：做成浏览器里能玩的单文件 HTML，只能从 CDN 引入库，不能加载外部模型、图片、音频文件。输出到 ./demos/04-fps/index.html）"
       },
       "makingOf": {
         "summary": "WquGuru used Claude Fable 5.2 in Claude Code for four independent experiments inspired by Saltline, ending with this FPS. They constrained it to one HTML file with no external models, images or audio. The creator reports 40.8 minutes and 73 unattended turns, using subscription allowance equivalent to $15.96 at API rates. They published the prompts, scripts and token accounting, and describe browser screenshots and an automated three-wave check during development.",
@@ -18982,7 +18986,7 @@
       "aliases": [],
       "title": "Turbo Tails",
       "added": "2026-11-12",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "petergyang",
@@ -19034,9 +19038,23 @@
       "notes": "Single-player races put you up against five computer-controlled karts. Coins raise your speed, while drifting and tricks fill the turbo meter. You can also race friends in a multiplayer room.",
       "prompt": {
         "shared": true,
-        "partial": true,
-        "source_url": "https://x.com/petergyang/status/2119992966320415042",
-        "text": "Let's make mobile work please\n\nOk let's add multiplayer the simplest way"
+        "partial": false,
+        "kind": "multiple",
+        "label": "Opening brief",
+        "followups": [
+          {
+            "label": "Mobile support",
+            "text": "Let's make mobile work please",
+            "source_url": "https://x.com/petergyang/status/2119992966320415042"
+          },
+          {
+            "label": "Multiplayer",
+            "text": "Ok let's add multiplayer the simplest way",
+            "source_url": "https://x.com/petergyang/status/2119992966320415042"
+          }
+        ],
+        "source_url": "https://www.youtube.com/watch?v=SsSKJA0EHD4&t=184s",
+        "text": "Build the most visually stunning single-track kart racer you can, like Mario Kart on a next-generation console, as a browser game with music, using three.js and models you create in Blender. One track, three laps; choose your own track, characters, and items. The first 15 seconds must be the most impressive part, so spend most of your effort on the karts, characters, and scenery, and check your renders visually."
       },
       "makingOf": {
         "summary": "The creator says three prompts went into the first version, including requests to make it work on mobile and to add simple multiplayer. They generated the music with Suno and asked Claude to put it in the game. Their comparison video shows how they built the racer with Fable 5.2.",
@@ -22002,7 +22020,7 @@
       "aliases": [],
       "title": "Fast & Fable",
       "added": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "Benjaminsen",
@@ -22057,9 +22075,10 @@
       "notes": "Start with a one-lap race on the Hill Road. Steer into a turn and press Space to make the car slide. Later events change the route and weather, and the garage keeps track of the cars you unlock.",
       "prompt": {
         "shared": true,
-        "partial": true,
-        "source_url": "https://compo.tv/w/fast-fable?theater",
-        "text": "Take the after rain demo we did already and flesh it out to a full racing game with all the features"
+        "partial": false,
+        "kind": "initial",
+        "source_url": "https://compo.tv/w/fast-fable",
+        "text": "Take the after rain demo we did already and flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv"
       },
       "makingOf": {
         "summary": "Chris Benjaminsen says he gave Claude Fable 5.2 feedback over several weeks as it expanded After Rain, the demo it had made for him, into a full racing game. He picked among versions the model generated.",
@@ -32885,7 +32904,7 @@
       "aliases": [],
       "title": "Sidewinder",
       "added": "2026-11-05",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "dmassena",
@@ -32936,7 +32955,8 @@
       "notes": "This is a browser version of the 1987 Amiga and arcade shooter. You fly a fighter up a scrolling map of fortresses and water, shooting ground targets and planes. Tab switches between the remastered art and the original pixels. There are five difficulty levels, two-player play, a CRT look and level warps.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "initial",
         "source_url": "https://www.reddit.com/r/gamedev/comments/1xeontp/",
         "text": "I want to create a modern version, webgl, playable in the browser. Faithful to the original but with AI-remastered art and sound."
       },
@@ -35292,7 +35312,7 @@
       "aliases": [],
       "title": "Hack://TheSystem",
       "added": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "wietske",
@@ -35344,7 +35364,8 @@
       "notes": "You sit at a green hacker terminal, pick an operator handle and use commands like scan and connect to reach THE SYSTEM, a rogue AI behind four security layers. The firewall makes you retype rotating bypass codes before they expire while a trace meter fills, the cipher hides a passphrase inside a scrambled transmission, and the memory layer has files to open and read. All the while, the AI uses your handle, fakes a reboot and leaves unsettling messages. The creator says a run takes about 5 to 10 minutes. Best on a computer: it needs a keyboard.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "initial",
         "source_url": "https://wietske.itch.io/hackthesystem",
         "text": "I want to make a scary hacking game that gives AI vibes. And it would be even more fun if you can hide some of the features for me so you can surprise me when I playtest it. I didn't add any art assets, so you will have to get creative with those. I imagine a text heavy game that has scary effects and animations to give that hacker vibe sort of like the matrix. I don't want the game to be complicated but add scary elements and unexpected game behavior. The main goal of the game will be to hack \"The System\" So completing that will be the end of the game. Any ideas if you can make this work?"
       },
@@ -36411,7 +36432,7 @@
       "aliases": [],
       "title": "Pocket Salvage",
       "added": "2026-10-31",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "RaresKeY",
@@ -36472,9 +36493,18 @@
       "notes": "You steer a crane along an overhead rail, lower its head onto the scrap pile and carry each piece to the matching bin: the magnet lifts steel and the claw grabs copper and rubber, so you park one head at a tool stand to pick up the other. A wrong bin throws the piece back and costs points, and clearing the yard early adds a time bonus. Six levels pile weather on top, from wind and rain to a Blood Moon that reverses the heads and an Electric Storm whose blackouts cut the magnet. Best on a computer: it needs a keyboard or a controller.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "multiple",
+        "label": "Original request",
+        "followups": [
+          {
+            "label": "Physics clarification",
+            "text": "we can delay that as just subsystem that does it, we want colision box, mask to hide parts behind for now, as for other boxes for physics keep separate, we want to make the submodule that would let use use these not the boxes themselves for now btw",
+            "source_url": "https://github.com/RaresKeY/pocket-salvage/blob/main/prompts/source/pocket-salvage.md"
+          }
+        ],
         "source_url": "https://github.com/RaresKeY/pocket-salvage/blob/main/prompts/source/pocket-salvage.md",
-        "text": "prepare a rope submodule for Pocket Salvage: control a magnetic crane, collect scrap, and sort it before the timer expires.\nfrom white approach and plug and prosper first take the code and then copy it, then from the more refined one make a submodule we can use in the game in the repo for rope physics and a lab to showcase it\nalso make official name Pocket Salvage, do not change repository name though so upstream remains like before, do it in README, design, specs and whatnot"
+        "text": "prepare a rope submodule for Pocket Salvage: control a magnetic crane, collect scrap, and sort it before the timer expires.\nfrom white approach and plug and prosper first take the code and then copy it, then from the more refined one make a submodule we can use in the game in the repo for rope physics and a lab to showcase it\nalso make official name Pocket Salvage, do not change repository name though so upstream remains like before, do it in README, design, specs and whatnot\n\nalso after you are done with those and they are pushed and commited\n\nmake the physics subsystem itself for objects, let's make a simple masked physics to objects, the magnet, etc...\n\nthen after that let's make these rules explicit in README and my local AGENTS.md: always rebase when origin is forward before push, always keep all work if conflict resolution is simple, else if conflicting such that an AI cannot keep all work or the direction is bifurcating stop and ask user direction"
       },
       "makingOf": {
         "summary": "The creators used Claude and Codex for the Godot game and Dale Mooney's Bitwright for the art. Their saved brief asks the coding agent to compare the rope code from White Approach and Plug & Prosper, then use the more developed version as a reusable crane component and build a lab to show it working. They clarified that the physics work should keep collision boxes separate from the masks that hide parts of sprites.",
@@ -37291,7 +37321,7 @@
       "aliases": [],
       "title": "DRIFTWING",
       "added": "2026-10-30",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "KyleBuildsAI",
@@ -37350,7 +37380,8 @@
       "notes": "You fly over a world that is generated as you go, from snowy peaks and pine valleys to deserts and flower meadows, with no fuel, no enemies and no way to lose. Keys 1 to 6 swap between a glider, a bush plane, a jet, a helicopter, a wingsuit and an FPV drone, and C cycles chase, wing and cockpit views, with working gauges in the cockpit. A copilot named WREN points out sights such as floating islands and, when you type or speak to it, sets waypoints, flies for you or changes the time of day. A world map and a journal track what you find. The launcher opens the newer version, with the original available from the version toggle on phones and computers.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "full",
         "source_url": "https://github.com/KyleBuildsAI/driftwing#about-this-project",
         "text": "Build a complete, self-contained browser game in a SINGLE index.html file. No build step, no external assets, libraries only via CDN importmap. Use three.js (latest) with WebGPURenderer and automatic WebGL fallback.\nTHE GAME: \"DRIFTWING\", an ambient infinite-flight exploration game. You pilot a low-poly glider over an endless procedural world. No fail state, no fuel, no enemies. The fantasy: a golden-hour flight that never has to end, with an AI copilot riding shotgun.\nFLIGHT MODEL (arcade with soul):\n- Mouse steers pitch and roll (WASD/arrows also work), scroll or W/S for throttle, space for a gentle boost on cooldown\n- Banking turns: rolling into a turn induces natural yaw; speed bleeds in climbs and builds in dives\n- Soft stall: below minimum speed the nose eases down, never a tumble\n- Chase cam with smooth lag that banks with the plane, FOV stretches with speed, subtle shake at max velocity\n- Touch support: virtual joystick plus throttle slider\n- Double-tap A or D triggers a smooth canned barrel roll\nINFINITE TERRAIN (the engineering core):\n- Chunked heightmap terrain from seeded simplex noise, multiple octaves, fully deterministic from a seed shown in the UI so worlds are shareable\n- Biomes blended by temperature/moisture noise: snow peaks, pine valleys, dunes, archipelago ocean, flower meadows; vertex-colored, flat-shaded low-poly\n- Chunk generation in a Web Worker with transferable buffers, ring LOD (high detail near, low far), pooled and recycled chunk meshes, zero frame hitches while streaming\n- Stitched LOD edges or skirts so there are never visible cracks\n- Procedural landmarks every few km: stone arches, monolith circles, a lighthouse on a lone island, drifting hot air balloons; discoveries log to a journal\nLIVING ATMOSPHERE:\n- Day/night cycle (6 min loop, settable): sun, moon, star field, dawn/dusk gradients, aurora over snow biomes at night\n- Sky: gradient dome with a sun disc and cheap radial god rays near the horizon; fog color always matches the sky\n- Clouds: instanced soft puffs in a slow-drifting layer casting faint shadow blobs\n- Water: animated vertex waves, sun glint streak, foam band at shorelines\n- Boid bird flocks that scatter when you dive through them\n- Wingtip contrails when banking hard, wind streak lines at speed\nTHE COPILOT (critical architecture):\n- class Copilot { async respond(flightState, transcript) -> { speech, action } }\n- Default brain = local keyword grammar via the Web Speech API: \"where am I\", \"find mountains / ocean / desert\", \"set waypoint\", \"autopilot on/off\", \"make it night / dawn\", \"barrel roll\", \"ring course\"\n- Executable actions: place a glowing waypoint beacon, autopilot to a heading, change time of day, spawn a ring course, describe current biome and altitude\n- RemoteCopilot: POSTs { flightState, transcript } to a configurable endpoint (default http://localhost:3000/copilot), expects { speech, action } back, falls back to the local grammar after an 800ms timeout\n- Copilot answers via speechSynthesis plus a subtitle line in the glass UI; mic toggle with a pulsing listening indicator; every command also reachable by keyboard/UI so voice is never required\nGENTLE OBJECTIVES (optional, never nagging):\n- Ring courses on request: fly-through rings with chime feedback, time and best streak\n- Discovery journal: biomes visited, landmarks found, distance flown, max altitude\n- Photo mode: P pauses, frees the camera, hides UI, adds letterbox and a screenshot button\nVISUAL QUALITY BAR (this is the entire point):\n- Cohesive 6-color palette per biome, flat shading, soft sun shadows\n- Post stack: subtle bloom, vignette, warm color grade, light film grain\n- Golden-hour default start: long shadows, warm fog, the screenshot moment inside the first 5 seconds\n- Minimal glass UI: altitude, speed, compass strip, waypoint arrow, world seed, mic toggle; auto-hides after 3 seconds of stillness\nPERFORMANCE:\n- 60fps target on desktop: frustum culling, instancing for trees/rocks/clouds, worker-side terrain, auto-degrade view distance before frame drops\n- Guard against: LOD cracks, falling through unloaded chunks (clamp altitude to terrain height plus epsilon), NaN attitude, worker backlog, tab-blur dt spikes\nPOLISH RULES:\n- Every listed system must actually function, zero placeholders\n- Opens already airborne at golden hour with a 1-second fade, no menu wall, no console errors"
       },
@@ -37612,7 +37643,7 @@
       "aliases": [],
       "title": "Long Wind (长风)",
       "added": "2026-10-30",
-      "updated": "2026-11-12",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "jbang2004",
@@ -37679,7 +37710,8 @@
       "notes": "You play a lone swordsman who fights his way through three chapters, from a steppe of tall golden grass at dusk to a bamboo forest in a rainstorm and a canal town lit by lanterns, each with a boss at the end. Groups of straw-hatted bandits close in, and you answer with light and heavy combos, dodges, a lock-on, a ranged sword-qi strike and blocks that turn into parries if timed on impact. The screens are in Chinese with English captions. It works on phones and computers, with touch controls meant for a phone held sideways.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "initial",
         "source_url": "https://github.com/jbang2004/long-wind",
         "text": "用 three.js 参考这个网站的视觉效果，实现一个剑客在草原上战斗的游戏，要求极致的逼真，极致的美学设计"
       },
@@ -37899,7 +37931,7 @@
       "aliases": [],
       "title": "Pop-Up Racers",
       "added": "2026-10-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-21",
       "creators": [
         {
           "handle": "BurakErdemci",
@@ -37959,7 +37991,8 @@
       "notes": "You race paper karts across the pages of a pop-up book, and the scenery folds up out of the page as you drive toward it. There are Grand Prix, single race and time trial modes, three speed classes named after paper weights, and eight animal drivers, from Cinnamon the fox to Inky the octopus. The four chapters run from Daisy Meadow to Bosphorus Night, Glacier Pass and a ruled-notebook road across The Writing Desk. Holding Space while steering drifts for a boost. Works on phones and computers, with menus in English or Turkish.",
       "prompt": {
         "shared": true,
-        "partial": true,
+        "partial": false,
+        "kind": "full",
         "source_url": "https://github.com/BurakErdemci/kagit-kart#how-it-was-made",
         "text": "make a Mario Kart-like racing game in the browser, at the best level you can; tell me when you think it's worth showing\neverything must be generated by code, with no outside assets"
       },

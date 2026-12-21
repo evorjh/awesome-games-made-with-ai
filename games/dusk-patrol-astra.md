@@ -19,7 +19,7 @@ Pilot a pixel-art jet above autumn lakes, switch into its instrument-filled cock
 
 [How the creator made it →](https://amusehall.com/games/dusk-patrol-astra/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Build "Patrol": a pixel-art fighter-jet flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.

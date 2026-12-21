@@ -19,13 +19,11 @@ A cozy online flying game on a tiny globe, where you explore by biplane, magic c
 
 [How the creator made it →](https://amusehall.com/games/tiny-skies/#making-of)
 
-## Prompt
+## Prompt excerpt
 
 ```text
 can you review this game and see what ideas to improve the game
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/DannyLimanseta/status/2052040017007251946)
 

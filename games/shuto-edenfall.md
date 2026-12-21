@@ -19,7 +19,7 @@ Drive through rain and neon beneath a mechanical dragon, or take on the city’s
 
 [How the creator made it →](https://amusehall.com/games/shuto-edenfall/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Prompt 1:

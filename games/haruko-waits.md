@@ -19,7 +19,7 @@ A file on your computer pleads for its life. Open it and Haruko welcomes you int
 
 [How the creators made it →](https://amusehall.com/games/haruko-waits/#making-of)
 
-## Prompt
+## Full prompt
 
 ````text
 # CREATE A COMPLETE 3D FIRST-PERSON PSYCHOLOGICAL ANIME ADVENTURE INSPIRED BY MISIDE

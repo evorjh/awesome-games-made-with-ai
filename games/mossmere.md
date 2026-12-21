@@ -19,7 +19,7 @@ Follow a miniature fantasy town through its seasons, from a ship arriving in the
 
 [How the creator made it →](https://amusehall.com/games/mossmere/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 build a fantasy town simulator, it should look like a stunning precious diorama (use blender if you want), and be procedurally generated, with events occurring, town growing, people having relationships, hero parties showing up, wars, monsters, dramatic magic, unique people, nearby ruins, an economy, etc. the graphics should be stunning, you should put it all on netlify when done. i should have limited controls over the town (maybe just a couple things to influence). make it amazing. every character, every monster, every building, every moment should all be amazing

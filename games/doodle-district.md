@@ -19,13 +19,11 @@ A first-person wave survival shooter drawn in blue pen on lined notebook paper, 
 
 [How the creator made it →](https://amusehall.com/games/doodle-district/#making-of)
 
-## Prompt
+## Prompt excerpt
 
 ```text
 You know, this doodle art style, I’m, like, thinking, like, imagine, like, a doodle world come to life, basically. And, uh, when appropriate, maybe some other colors are allowed, but I don’t know. You’d be the judge of that one. Um, and maybe even, like, add, like, a katana you can wield or something like that to deflect bullets or something or, like, to to slash enemies.
 ```
-
-This is an excerpt from the prompt.
 
 [Where the creator shared it](https://x.com/EvanMilenko/status/2099984882864697754)
 

@@ -19,7 +19,7 @@ Work a murder case on foot in Tokyo’s Golden Gai. Search the alleys and 16 tin
 
 [How the creator made it →](https://amusehall.com/games/sumi-gai/#making-of)
 
-## Prompt
+## Full prompt
 
 ```text
 Hi! I'd like to make a cool game where the user is a character wandering around the golden gai in tokyo in the dark trying to find various things
