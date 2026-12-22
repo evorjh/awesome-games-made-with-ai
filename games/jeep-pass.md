@@ -43,6 +43,6 @@ Method:
 Write progress to PROGRESS.md after each round so the work can resume if the PC shuts down.
 ```
 
-[Where the creator shared it](https://github.com/StarKnightt/jeep-pass/blob/main/PROMPT.md)
+[Where the creator shared it](https://github.com/StarKnightt/jeep-pass/blob/master/PROMPT.md)
 
 <sub>The game and its prompt belong to @prasenx. Preview recorded by us. [Ask for a change or removal](https://github.com/evorjh/awesome-games-made-with-ai/issues/new?template=change-or-removal.yml).</sub>
