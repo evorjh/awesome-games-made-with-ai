@@ -143,6 +143,18 @@
       "firstSeen": "2026-11-09"
     },
     {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "family": "claude",
+      "released": null,
+      "major": false,
+      "aliases": [
+        "opus 5.6",
+        "claude opus 5.6"
+      ],
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
       "family": "claude",
@@ -1344,6 +1356,97 @@
       "kind": "library",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "html5-canvas",
+      "name": "HTML5 Canvas",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "openai-image-generation",
+      "name": "OpenAI Image Generation",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "lootlocker",
+      "name": "LootLocker",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "openvdb",
+      "name": "OpenVDB",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "optix",
+      "name": "OptiX",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "wgsl",
+      "name": "WGSL",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "tsl",
+      "name": "Three.js Shading Language (TSL)",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "esbuild",
+      "name": "esbuild",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "meshoptimizer",
+      "name": "meshoptimizer",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "puppeteer-core",
+      "name": "puppeteer-core",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "windows-powershell",
+      "name": "Windows PowerShell",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -1887,13 +1990,17 @@
         "gkn8b37lw",
         "gzv67yl7p",
         "gdrdbge22",
+        "ghcl9472o",
         "gj4qedj7b"
       ],
       "new": [
         "gkn8b37lw",
         "gzv67yl7p",
         "gdrdbge22",
-        "gj4qedj7b"
+        "ghcl9472o",
+        "gj4qedj7b",
+        "ghecftj5v",
+        "gooi9r4uy"
       ]
     }
   ],
@@ -15291,6 +15398,134 @@
       "pageUrl": "https://amusehall.com/games/citadel-breeze/"
     },
     {
+      "id": "ghcl9472o",
+      "slug": "agi-racer",
+      "aliases": [],
+      "title": "AGI Racer",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "creators": [
+        {
+          "handle": "Ainthropos",
+          "url": "https://x.com/Ainthropos"
+        }
+      ],
+      "primaryHandle": "Ainthropos",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "magnific",
+          "name": "Magnific",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD or the arrow keys to drive. Space pulls the handbrake, Shift boosts and R restarts. Press Enter to let the car drive itself.",
+      "brandIp": false,
+      "description": "Take the wheel of a rally car on a wet forest road. Watch for the next bend between sweeps of the wipers.",
+      "notes": "The car is already racing when you arrive. Watch the driver take a bend, then press a steering key to take over. Ease off the throttle before a turn and make small corrections on the wet road. Hold the brake after you stop to reverse.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ainthropos started with a video of a rally car driving in the rain. They asked GPT-6.3 Astra to turn the scene into a game you could drive.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Ainthropos puts the time for the code and textures at “Within 3 Hours”.",
+            "sources": [
+              "https://x.com/Ainthropos/status/2135139375780430038"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Ainthropos credits GPT-6.3 with all the code and describes a custom WebGL2 engine.",
+            "sources": [
+              "https://x.com/Ainthropos/status/2135139375780430038"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Ainthropos says the model made six textures with its built-in image generator.",
+            "sources": [
+              "https://x.com/Ainthropos/status/2135139375780430038"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Ainthropos reports making 15 sound files through Magnific MCP.",
+            "sources": [
+              "https://x.com/Ainthropos/status/2135139375780430038"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Ainthropos/status/2135139375780430038"
+        ]
+      },
+      "likes": 461,
+      "likesRead": "2026-12-22",
+      "posted": "2026-12-21",
+      "sourceUrl": "https://x.com/Ainthropos/status/2135139375780430038",
+      "evidence": {
+        "url": "https://x.com/Ainthropos/status/2135139375780430038",
+        "quote": "I asked GPT 6.3 Astra to turn the video from the upcoming GPT-Ada model into a playable game!"
+      },
+      "playUrl": "https://ainthropos.itch.io/agi-racer",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/agi-racer/still.webp?v=cd797d207c",
+        "preview": "https://media.amusehall.com/agi-racer/preview.webp?v=651c1764ac",
+        "clip": "https://media.amusehall.com/agi-racer/clip.mp4?v=078eb29d84",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/agi-racer/"
+    },
+    {
       "id": "gfncva4fj",
       "slug": "low-sun",
       "aliases": [],
@@ -16588,6 +16823,267 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/whitefall/"
+    },
+    {
+      "id": "ghecftj5v",
+      "slug": "harrow",
+      "aliases": [],
+      "title": "HARROW",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "creators": [
+        {
+          "handle": "TokenGremlin",
+          "name": "Token Gremlin",
+          "url": "https://x.com/TokenGremlin"
+        }
+      ],
+      "primaryHandle": "TokenGremlin",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "devin"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "devin",
+          "name": "Devin",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "numpy",
+          "name": "NumPy",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "openvdb",
+          "name": "OpenVDB",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "cycles",
+          "name": "Cycles",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "optix",
+          "name": "OptiX",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "wgsl",
+          "name": "WGSL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "tsl",
+          "name": "Three.js Shading Language (TSL)",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-js",
+          "name": "Node.js",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "esbuild",
+          "name": "esbuild",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "meshoptimizer",
+          "name": "meshoptimizer",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "puppeteer-core",
+          "name": "puppeteer-core",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "chrome",
+          "name": "Chrome",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "windows-powershell",
+          "name": "Windows PowerShell",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD and look with the mouse. Hold Shift to run and E to open doors. Press F for your light and B to check the route.",
+      "brandIp": false,
+      "description": "The CSV Harrow went silent 19 days ago. Step aboard as an engineer and follow the beam of your lamp through the ship’s dark corridors.",
+      "notes": "The Harrow carried 41 people. At the first pressure door, walk close enough for the E prompt to appear. Hold it until the door slides open, then follow the corridor toward Tool Bay 3. Use a desktop browser with WebGPU support.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Token Gremlin gave Claude Opus 5.6 one prompt in Devin. Nine specialist agents worked in parallel while the main agent put the ship, its crew and the game together.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Token Gremlin reports “~5.5 hours end-to-end” with Opus 5.6 set to Max effort.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2135208866631631240"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Python scripts generated 173 models in Blender. The creator also used NumPy and OpenVDB, with Cycles and OptiX for rendering.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2135208866631631240"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The game draws the ship with a custom WebGPU renderer using WGSL and TSL. Three.js handles the camera, scene math and holograms. Token Gremlin used Node.js, esbuild and meshoptimizer to package the game into a single 118.8 MB HTML file.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2135208866631631240"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "JavaScript generates 121 sounds as the game loads, including music and radio voices. The creator counts 357 variations made with the Web Audio API.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2135208866631631240"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Token Gremlin said the run used up their “entire $200 plan”. That figure refers to the plan allowance.",
+            "sources": [
+              "https://x.com/TokenGremlin/status/2135446622737981730"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/TokenGremlin/status/2135207447035854885",
+          "https://x.com/TokenGremlin/status/2135208866631631240",
+          "https://x.com/TokenGremlin/status/2135446622737981730"
+        ]
+      },
+      "likes": 388,
+      "likesRead": "2026-12-22",
+      "posted": "2026-12-22",
+      "sourceUrl": "https://x.com/TokenGremlin/status/2135207447035854885",
+      "evidence": {
+        "url": "https://x.com/TokenGremlin/status/2135207447035854885",
+        "quote": "I gave Opus 5.6 one ambitious prompt to build a third-person sci-fi survival horror game in Max effort mode with full autonomy on Devin."
+      },
+      "playUrl": "https://opengame.io/g/z7fcke5zr5",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/harrow/still.webp?v=4cb10307d1",
+        "preview": "https://media.amusehall.com/harrow/preview.webp?v=6cf2742fa6",
+        "clip": "https://media.amusehall.com/harrow/clip.mp4?v=755e73dfe9",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/harrow/"
     },
     {
       "id": "g19fvejgd",
@@ -26924,6 +27420,171 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "gooi9r4uy",
+      "slug": "frosted",
+      "aliases": [],
+      "title": "Frosted!",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "creators": [
+        {
+          "handle": "Erathul",
+          "url": "https://erathul.itch.io"
+        }
+      ],
+      "primaryHandle": "Erathul",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "html5-canvas",
+          "name": "HTML5 Canvas",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "openai-image-generation",
+          "name": "OpenAI Image Generation",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "lootlocker",
+          "name": "LootLocker",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag to spread, smooth or pipe icing. Switch tools with 1, 2 and 3. Rotate the cake with A and D or the mouse wheel.",
+      "brandIp": false,
+      "description": "Decorate a cake and try to keep three cherries in place. A tiny slope in the buttercream can send one rolling to the edge.",
+      "notes": "Madame Pichon wants a level cake. Spread strawberry icing across the top and smooth out the ridges before you turn the plate to pipe the sides. Start the cherry test and watch the arrows show how far each cherry rolls. A thick swirl might look lovely and still cost you points.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Erathul designed, directed and playtested Frosted! for AI Browser Game Jam 6. They used OpenAI Codex with GPT-6.3 Astra and brought back Gaston, the newspaper critic from Torched!",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Erathul used Codex for JavaScript, dialogue and automated playtests. The game uses HTML5 Canvas for drawing, Playwright for tests and LootLocker for scores.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/27",
+              "https://erathul.itch.io/frosted"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Erathul used OpenAI Image Generation for the illustrations.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/27",
+              "https://erathul.itch.io/frosted"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Erathul used ElevenLabs for the voices and kitchen sounds.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/27",
+              "https://erathul.itch.io/frosted"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/27",
+          "https://erathul.itch.io/frosted",
+          "https://itch.io/jam/ai-jam-6/rate/5685679"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-22",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/27",
+      "evidence": {
+        "url": "https://itch.io/jam/ai-jam-6/rate/5685679",
+        "quote": "OpenAI Codex with Astra 6.3"
+      },
+      "playUrl": "https://erathul.itch.io/frosted",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/frosted/still.webp?v=fc837b82b3",
+        "preview": "https://media.amusehall.com/frosted/preview.webp?v=5cc0d6077e",
+        "clip": "https://media.amusehall.com/frosted/clip.mp4?v=bc2232c513",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/frosted/"
     },
     {
       "id": "gyfudnz1m",
@@ -39365,6 +40026,7 @@
           "giswxhrh4",
           "gy7oawf0w",
           "gj4qedj7b",
+          "ghecftj5v",
           "g19fvejgd",
           "gserfbtbt",
           "gvwa4zwg2",
@@ -39551,6 +40213,7 @@
           "gdrdbge22",
           "gqwpkce6t",
           "gjwkd0z0o",
+          "ghcl9472o",
           "gfncva4fj",
           "g0650c218",
           "gnqa68iap",
@@ -39582,6 +40245,7 @@
           "gkspdexd9",
           "g2xpcv10q",
           "galxnak4n",
+          "gooi9r4uy",
           "g0ym6hq9n",
           "gnab39ucf",
           "g4226stbq",
@@ -39662,13 +40326,17 @@
         "gkn8b37lw",
         "gzv67yl7p",
         "gdrdbge22",
+        "ghcl9472o",
         "gj4qedj7b"
       ],
       "newIds": [
         "gkn8b37lw",
         "gzv67yl7p",
         "gdrdbge22",
-        "gj4qedj7b"
+        "ghcl9472o",
+        "gj4qedj7b",
+        "ghecftj5v",
+        "gooi9r4uy"
       ]
     }
   }
