@@ -22438,7 +22438,7 @@
         "clip": "https://media.amusehall.com/tougelike/clip.mp4?v=1c4508e946",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25050,7 +25050,7 @@
         "clip": "https://media.amusehall.com/trylight/clip.mp4?v=7580f57c70",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -25413,8 +25413,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-21",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/flintwhistles-folly/"
     },
     {
@@ -39416,7 +39416,6 @@
           "gu56dvo0a",
           "gfnwamipv",
           "gv6dlddyg",
-          "gfk87cz0z",
           "g0oizm74m",
           "gn5esgohi",
           "g8tp4okfr",
