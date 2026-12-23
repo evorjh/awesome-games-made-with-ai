@@ -1197,6 +1197,20 @@
       "referral_url": null
     },
     {
+      "id": "veo-3-1-lite",
+      "name": "Veo 3.1 Lite",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "gpt-audio",
+      "name": "gpt-audio",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
       "id": "ace-step-1-5",
       "name": "ACE-Step 1.5",
       "kind": "app",
@@ -3065,7 +3079,7 @@
       "aliases": [],
       "title": "Slopwater",
       "added": "2026-12-12",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "creators": [
         {
           "handle": "theo",
@@ -3116,10 +3130,34 @@
       },
       "makingOf": {
         "summary": "Theo introduced Slopwater after testing GPT-6.3 Astra on an earlier game, Fishslop. The creator wanted something between Subnautica, Outer Wilds and Journey.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The published game runs in the browser on Three.js, an open-source 3D library.",
+            "sources": [
+              "https://games.tslop.org/slopwater/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The game loads three pictures and no 3D model files. Its script builds the submarine, the reef and the fish itself.",
+            "sources": [
+              "https://games.tslop.org/slopwater/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "It loads no sound files: the script makes the sounds in your browser.",
+            "sources": [
+              "https://games.tslop.org/slopwater/"
+            ]
+          }
+        ],
         "sources": [
           "https://x.com/theo/status/2131472985521607127",
           "https://x.com/theo/status/2131473050340393137",
-          "https://x.com/theo/status/2131473257660654022"
+          "https://x.com/theo/status/2131473257660654022",
+          "https://games.tslop.org/slopwater/"
         ]
       },
       "likes": 9196,
@@ -5596,7 +5634,7 @@
       "aliases": [],
       "title": "Tennis",
       "added": "2026-11-15",
-      "updated": "2026-11-15",
+      "updated": "2026-12-22",
       "creators": [
         {
           "handle": "photonstorm",
@@ -5647,8 +5685,34 @@
       },
       "makingOf": {
         "summary": "Richard Davey says they asked Claude Fable 5.2 to “go wild” making a game, and that all they got was what looked like a Pong clone. “And then I played it ...”, their post goes on, with the link.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Notes in the game’s code say it “starts at once, as plain as it looks, and loads everything else behind your back”.",
+            "sources": [
+              "https://tennis.sixfingerpunch.com/main.js"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "The code lays the game out in nine parts. Most last for a set number of your hits, and move on by themselves if you take too long.",
+            "sources": [
+              "https://tennis.sixfingerpunch.com/js/show.js"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The notes say the plain game beeps with “square waves, as the first machines did”. After that come recorded effects, an announcer and four tunes, all made with tools in the project.",
+            "sources": [
+              "https://tennis.sixfingerpunch.com/js/audio.js"
+            ]
+          }
+        ],
         "sources": [
-          "https://x.com/photonstorm/status/2120330010112434313"
+          "https://x.com/photonstorm/status/2120330010112434313",
+          "https://tennis.sixfingerpunch.com/main.js",
+          "https://tennis.sixfingerpunch.com/js/show.js",
+          "https://tennis.sixfingerpunch.com/js/audio.js"
         ]
       },
       "likes": 3127,
@@ -5994,7 +6058,7 @@
       "aliases": [],
       "title": "Number Five Over the Valley",
       "added": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-22",
       "creators": [
         {
           "handle": "Nyxera0x",
@@ -6034,8 +6098,8 @@
       ],
       "controls": "WASD or arrows to steer, Space to boost, C to change camera, R to restart",
       "brandIp": false,
-      "description": "Fly a cat's red biplane through a bright mountain valley and steer through hoops to collect golden lanterns.",
-      "notes": "Climb or dive to line up with lanterns above the valley. Tap boost for a burst of speed, or switch the camera for another view of the route. The public build shows 26 collectibles and tracks your time.",
+      "description": "Fly a cat's red biplane through a bright mountain valley and steer through hoops to collect golden bells.",
+      "notes": "Climb or dive to line up with the bells above the valley. Tap boost for a burst of speed, or switch the camera for another view of the route. The public build shows 26 collectibles and tracks your time.",
       "introZh": null,
       "prompt": {
         "shared": false,
@@ -6045,8 +6109,32 @@
       },
       "makingOf": {
         "summary": "Nyxera used early access to MiniMax M4 to request a 3D game about a cat flying a red biplane. The creator singled out the plane's banking, the light over the valley and the water beneath the wheels when describing the result.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The published game is a single script of about 700 KB, built on Three.js, an open-source 3D library.",
+            "sources": [
+              "https://cat-over-the-valley.vercel.app/game.js"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The page loads no picture or 3D model files for the world. The script draws the valley, the plane and the cat itself.",
+            "sources": [
+              "https://cat-over-the-valley.vercel.app/game.js"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "It loads no sound files either: the script makes the sounds in your browser.",
+            "sources": [
+              "https://cat-over-the-valley.vercel.app/game.js"
+            ]
+          }
+        ],
         "sources": [
-          "https://x.com/Nyxera0x/status/2128490792872292373"
+          "https://x.com/Nyxera0x/status/2128490792872292373",
+          "https://cat-over-the-valley.vercel.app/game.js"
         ]
       },
       "likes": 2801,
@@ -7081,7 +7169,7 @@
       "aliases": [],
       "title": "Fighting-Opus",
       "added": "2026-11-11",
-      "updated": "2026-11-12",
+      "updated": "2026-12-22",
       "creators": [
         {
           "handle": "Студия Игор",
@@ -7104,7 +7192,43 @@
       "modelIds": [
         "claude-opus-5-5"
       ],
-      "tools": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "openrouter",
+          "name": "OpenRouter",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "veo-3-1-lite",
+          "name": "Veo 3.1 Lite",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "lyria-3",
+          "name": "Lyria 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "gpt-audio",
+          "name": "gpt-audio",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
       "genres": [
         {
           "id": "action",
@@ -7120,7 +7244,7 @@
       ],
       "controls": "A and D to move, W to jump, J to strike, K to rush, S+J to sweep, J+K for the super; menus with W, S and Enter",
       "brandIp": false,
-      "description": "A 2D wuxia fighting game, called Lantern Gate in the game, that the creators say Claude Opus 5.5 built in one go.",
+      "description": "A 2D wuxia fighting game, called Lantern Gate in the game, that the creator says Claude Opus 5.5 built in one go.",
       "notes": "In the game it's called Lantern Gate: pick a fighter and fight the computer in arcade mode, or a friend on the same keyboard. Strikes, rushes, sweeps and a super move chain into combos, with round intros and hit effects. It needs a keyboard and has no touch controls.",
       "introZh": null,
       "prompt": {
@@ -7130,9 +7254,55 @@
         "text": null
       },
       "makingOf": {
-        "summary": "The creators say Claude Opus 5.5 put together a playable fighting game in essentially one pass, with a 3D arena, animated fighters, sound and menus.",
+        "summary": "The creator says Claude Opus 5.5 built a complete fighting game in one go. They had prepared the fighters, the animation clips, the music and the announcer’s voice with other AI tools. They later gave the same assets to DeepSeek V4.1 Flash, to see whether a cheap model could make the game in small steps.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator says each AI made the stage, the in-game animation, the fighting, the effects and the interface itself. Both versions use the same fighters, clips, music and announcer.",
+            "sources": [
+              "https://www.youtube.com/watch?v=Ei57tuaHbJc&t=1503s"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The textures and the far background came from Codex’s built-in image generation. Opus 5.5 built the 3D stage itself.",
+            "sources": [
+              "https://academy.studioigor.com/guides/fighting-with-deepseek/en/lessons/d12-own-game.html",
+              "https://www.youtube.com/watch?v=Ei57tuaHbJc&t=1503s"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "They made the two fighters in Codex, then turned those pictures into 21 short green-screen clips with Veo 3.1 Lite.",
+            "sources": [
+              "https://academy.studioigor.com/guides/fighting-with-deepseek/en/lessons/d12-own-game.html"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The music comes from Lyria 3 and the 16 announcer lines from gpt-audio, both used through OpenRouter.",
+            "sources": [
+              "https://academy.studioigor.com/guides/fighting-with-deepseek/en/lessons/d12-own-game.html"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "The creator puts the assets, test clips included, at “about $6.40”. The 21 fighter clips were “$4.50 in total”, a new walk “$1.20”, the music “about $0.20” and the announcer “about $0.10”. That covers the assets, not Opus 5.5’s own work.",
+            "sources": [
+              "https://academy.studioigor.com/guides/fighting-with-deepseek/en/lessons/d12-own-game.html"
+            ]
+          }
+        ],
+        "tips": [
+          "Start and end every animation clip in the same standing pose, so any move can follow any other. The creator gave the video generator the same picture as the first frame and, where it worked, as the last.",
+          "Keep the camera still and the background flat green, with no shadows on it, so the fighter can be cut out cleanly.",
+          "Watch every clip before you hand it to the AI. One of theirs grew a third leg at the end, and they had to make it again."
+        ],
         "sources": [
-          "https://www.youtube.com/watch?v=Ei57tuaHbJc&t=101s"
+          "https://www.youtube.com/watch?v=Ei57tuaHbJc&t=101s",
+          "https://www.youtube.com/watch?v=Ei57tuaHbJc&t=1503s",
+          "https://academy.studioigor.com/guides/fighting-with-deepseek/en/lessons/d01-prepare.html",
+          "https://academy.studioigor.com/guides/fighting-with-deepseek/en/lessons/d12-own-game.html"
         ]
       },
       "likes": 2381,
@@ -10167,7 +10337,7 @@
       "aliases": [],
       "title": "Little City",
       "added": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-22",
       "creators": [
         {
           "handle": "sprezzyyy",
@@ -10258,7 +10428,7 @@
           "https://x.com/sprezzyyy/status/2125322688243900597",
           "https://x.com/sprezzyyy/status/2125326244531318972",
           "https://littlecity.io/about/",
-          "https://github.com/yaoderek/littlecity/blob/main/package.json"
+          "https://github.com/yaoderek/littlecity/blob/HEAD/package.json"
         ]
       },
       "likes": 1048,
@@ -35435,7 +35605,7 @@
       "aliases": [],
       "title": "Burn Rate",
       "added": "2026-11-03",
-      "updated": "2026-11-12",
+      "updated": "2026-12-22",
       "creators": [
         {
           "handle": "dmoney081",
@@ -35492,10 +35662,9 @@
         "text": null
       },
       "makingOf": {
-        "summary": "Dustin Mansfield set the challenge and handed the design, code, card text and artwork to Secret, an autonomous agent running on Grok Bot. The project says Secret drew the cover in Python with Pillow and ran 10,000 simulated games to check whether honest play beat dark patterns. After a jam player thought the game had stalled, the project changed the web build to scroll straight to the cards when a run starts.",
+        "summary": "Dustin Mansfield’s project handed the work to Secret, an autonomous agent running on Grok Bot. Secret wrote the design, the code, the card text and the art.",
         "sources": [
-          "https://github.com/lappemic/awesome-ai-built-games/issues/126",
-          "https://itch.io/jam/ai-jam-5/rate/5261247"
+          "https://github.com/lappemic/awesome-ai-built-games/issues/126"
         ]
       },
       "likes": null,
@@ -35508,7 +35677,7 @@
       },
       "playUrl": "https://dmoney081.github.io/the-130-wall/burn/",
       "price": "free",
-      "codeUrl": "https://github.com/dmoney081/the-130-wall",
+      "codeUrl": null,
       "media": {
         "still": "https://media.amusehall.com/burn-rate/still.webp?v=30368456ea",
         "preview": "https://media.amusehall.com/burn-rate/preview.webp?v=03ba2094be",

@@ -13,7 +13,7 @@
 - **Controls:** WASD or arrows to steer, Space to boost, C to change camera, R to restart
 - **Likes on the original post:** 2,801, counted 2026-12-21
 
-Fly a cat&#39;s red biplane through a bright mountain valley and steer through hoops to collect golden lanterns.
+Fly a cat&#39;s red biplane through a bright mountain valley and steer through hoops to collect golden bells.
 
 [Play notes →](https://amusehall.com/games/number-five-over-the-valley/)
 
