@@ -8004,8 +8004,8 @@
         "clip": "https://media.amusehall.com/evensong/clip.mp4?v=6dbd57beb7",
         "unrecordable": null
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/evensong/"
@@ -15142,8 +15142,8 @@
         "clip": "https://media.amusehall.com/valsera/clip.mp4?v=a7591d6d14",
         "unrecordable": null
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/valsera/"
@@ -16568,8 +16568,8 @@
         "clip": "https://media.amusehall.com/kurohana/clip.mp4?v=e7aeb371a3",
         "unrecordable": null
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/kurohana/"
@@ -18147,8 +18147,8 @@
         "clip": "https://media.amusehall.com/gilt-and-gutter/clip.mp4?v=e3a2456679",
         "unrecordable": null
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/gilt-and-gutter/"
@@ -23104,7 +23104,7 @@
         "clip": "https://media.amusehall.com/tougelike/clip.mp4?v=1c4508e946",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -26738,8 +26738,8 @@
         "clip": "https://media.amusehall.com/emberglade/clip.mp4?v=35499f4102",
         "unrecordable": null
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/emberglade/"
@@ -32721,8 +32721,8 @@
         "clip": null,
         "unrecordable": "multiplayer-join"
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ashengrid/"
@@ -33758,8 +33758,8 @@
         "clip": null,
         "unrecordable": "human-verification"
       },
-      "availability": "unknown",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-23",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/dogfighter/"
