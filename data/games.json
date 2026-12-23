@@ -69,6 +69,30 @@
   ],
   "models": [
     {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "family": "claude",
+      "released": "2026-12-21",
+      "major": true,
+      "aliases": [
+        "opus 5.6",
+        "claude opus 5.6"
+      ],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "released": "2026-12-21",
+      "major": false,
+      "aliases": [
+        "sonnet 5.6",
+        "claude sonnet 5.6"
+      ],
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "gemini-helium",
       "name": "Gemini Helium",
       "family": "gemini",
@@ -141,18 +165,6 @@
         "fable5.2"
       ],
       "firstSeen": "2026-11-09"
-    },
-    {
-      "id": "claude-opus-5-6",
-      "name": "Claude Opus 5.6",
-      "family": "claude",
-      "released": null,
-      "major": false,
-      "aliases": [
-        "opus 5.6",
-        "claude opus 5.6"
-      ],
-      "firstSeen": "2026-12-22"
     },
     {
       "id": "claude-opus-5-5",
@@ -313,11 +325,21 @@
       "released": "2026-09-04",
       "major": true,
       "aliases": [
-        "astra",
         "astra 6",
         "gpt 6 astra"
       ],
       "firstSeen": "2026-09-04"
+    },
+    {
+      "id": "gpt-astra",
+      "name": "Astra",
+      "family": "gpt",
+      "released": null,
+      "major": false,
+      "aliases": [
+        "astra"
+      ],
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "gpt-6-sol",
@@ -569,6 +591,13 @@
     {
       "id": "cursor",
       "name": "Cursor",
+      "kind": "ai",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "ryft",
+      "name": "Ryft",
       "kind": "ai",
       "family": null,
       "referral_url": null
@@ -2002,18 +2031,21 @@
       "game_of_the_week": "gkn8b37lw",
       "top": [
         "gkn8b37lw",
+        "gb9l01b2b",
         "gzv67yl7p",
         "gdrdbge22",
-        "ghcl9472o",
-        "gj4qedj7b"
+        "ghcl9472o"
       ],
       "new": [
         "gkn8b37lw",
+        "gb9l01b2b",
         "gzv67yl7p",
         "gdrdbge22",
         "ghcl9472o",
         "gj4qedj7b",
         "ghecftj5v",
+        "g8gsuthg8",
+        "gou1dv1dg",
         "gooi9r4uy"
       ]
     }
@@ -12252,6 +12284,107 @@
       "pageUrl": "https://amusehall.com/games/above-the-desk/"
     },
     {
+      "id": "gb9l01b2b",
+      "slug": "maloy",
+      "aliases": [],
+      "title": "Måløy",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "creators": [
+        {
+          "handle": "wilhelmsenchris",
+          "name": "Nomad",
+          "url": "https://x.com/wilhelmsenchris"
+        }
+      ],
+      "primaryHandle": "wilhelmsenchris",
+      "credits": [
+        {
+          "label": "Astra",
+          "modelId": "gpt-astra",
+          "familyId": "gpt",
+          "toolId": "ryft"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra"
+      ],
+      "tools": [
+        {
+          "id": "ryft",
+          "name": "Ryft",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Solo, then Play. Walk to the wheel with W and press E to take the helm. Hold W to build speed and use A and D to turn. Press M to open the chart.",
+      "brandIp": false,
+      "description": "Steer a little fishing boat through a storm. Take orders from the smokehouse, find fishing spots and bring your catch back to the lighthouse.",
+      "notes": "The smokehouse wants two fish on one trip. Open the chart and set a course before you take the wheel. The bow can disappear under a wave, so use the compass at the top to hold your heading. You can sail alone or with a crew.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Nomad used voice prompts with Ryft and Astra to make the fishing game over airplane Wi-Fi.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Nomad puts the build time at “30min”.",
+            "sources": [
+              "https://x.com/wilhelmsenchris/status/2135365055130607946"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/wilhelmsenchris/status/2135365055130607946"
+        ]
+      },
+      "likes": 740,
+      "likesRead": "2026-12-23",
+      "posted": "2026-12-22",
+      "sourceUrl": "https://x.com/wilhelmsenchris/status/2135365055130607946",
+      "evidence": {
+        "url": "https://x.com/wilhelmsenchris/status/2135365055130607946",
+        "quote": "Multiplayer fishing game I cooked up in 30min on plane WiFi using voice prompts in RYFT x Astra"
+      },
+      "playUrl": "https://ryft.fun/games/yi564q-mal-y",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/maloy/still.webp?v=e036ca8cf2",
+        "preview": "https://media.amusehall.com/maloy/preview.webp?v=ed97bd7078",
+        "clip": "https://media.amusehall.com/maloy/clip.mp4?v=e3e0fc879e",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/maloy/"
+    },
+    {
       "id": "gqen458xd",
       "slug": "roadster-stunt-arena",
       "aliases": [],
@@ -18292,6 +18425,115 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/chongqing/"
+    },
+    {
+      "id": "g8gsuthg8",
+      "slug": "drive-to-2077",
+      "aliases": [],
+      "title": "Drive to 2077",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "creators": [
+        {
+          "handle": "mkeremturhan",
+          "name": "Kerem",
+          "url": "https://x.com/mkeremturhan"
+        }
+      ],
+      "primaryHandle": "mkeremturhan",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Sonnet 5.6",
+          "modelId": "claude-sonnet-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Choose Drive. Steer with the left and right arrow keys or slide the steering control on a touch screen. The car accelerates on its own.",
+      "brandIp": false,
+      "description": "Dodge traffic on a neon street. One crash shatters the scenery and sends you back to 1977, where even the headlights are blocks of pixels.",
+      "notes": "Watch the year in the corner. A clean stretch brings back colour and detail as you work your way toward 2077. Small steering adjustments help you slip between cars on a bend. Your third crash ends the run.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Kerem used Claude Opus 5.6 with help from Claude Sonnet 5.6. The game draws the same street and red car in twelve different styles.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Kerem says it took “about 3 hours”.",
+            "sources": [
+              "https://x.com/mkeremturhan/status/2135495623927283985"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The About screen explains that code creates the lights and musical notes as you drive.",
+            "sources": [
+              "https://kerem-turhan.github.io/drive-to-2077/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/mkeremturhan/status/2135495623927283985",
+          "https://kerem-turhan.github.io/drive-to-2077/"
+        ]
+      },
+      "likes": 318,
+      "likesRead": "2026-12-23",
+      "posted": "2026-12-22",
+      "sourceUrl": "https://x.com/mkeremturhan/status/2135495623927283985",
+      "evidence": {
+        "url": "https://x.com/mkeremturhan/status/2135495623927283985",
+        "quote": "Claude Opus 5.6 built it in about 3 hours, all in code."
+      },
+      "playUrl": "https://kerem-turhan.github.io/drive-to-2077/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/drive-to-2077/still.webp?v=3b86ac6ad0",
+        "preview": "https://media.amusehall.com/drive-to-2077/preview.webp?v=8001dcacd1",
+        "clip": "https://media.amusehall.com/drive-to-2077/clip.mp4?v=0bc62644e1",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/drive-to-2077/"
     },
     {
       "id": "grt16d21c",
@@ -27590,6 +27832,91 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "gou1dv1dg",
+      "slug": "rug-washing",
+      "aliases": [],
+      "title": "Rug Washing",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "creators": [
+        {
+          "handle": "zhangdashan",
+          "url": "https://github.com/zhangdashan"
+        }
+      ],
+      "primaryHandle": "zhangdashan",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Hold and drag the brush with a mouse or finger. Choose Play full screen for a larger rug.",
+      "brandIp": false,
+      "description": "Scrub a dusty rug and watch the pattern emerge as the bubbles clear. Each of the 50 rugs hides a different design.",
+      "notes": "Start at the border of a Turkish kilim and work across its three diamonds. Overlap your strokes to catch the narrow strips of dust between them. If the progress bar stalls, check the corners. When the rug is clean, the next design appears.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-23",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/28",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/28",
+        "quote": "used Claude Code to develop it."
+      },
+      "playUrl": "https://www.bopbop.toys/toys/rug-washing/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/rug-washing/still.webp?v=1024999cb9",
+        "preview": "https://media.amusehall.com/rug-washing/preview.webp?v=4d00a91651",
+        "clip": "https://media.amusehall.com/rug-washing/clip.mp4?v=40e7e42266",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/rug-washing/"
     },
     {
       "id": "gooi9r4uy",
@@ -40201,6 +40528,7 @@
           "gvwa4zwg2",
           "gxshani2z",
           "g9n2oq4z1",
+          "g8gsuthg8",
           "g17kxz4cm",
           "gj0w80p9f",
           "g1xjn72p6",
@@ -40256,6 +40584,7 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "gou1dv1dg",
           "glp8r37wk",
           "geu4jz0j0",
           "grmobi0ar",
@@ -40372,6 +40701,7 @@
           "gnx6j31ov",
           "g5womn6ni",
           "g4slt3fal",
+          "gb9l01b2b",
           "goqwwtnrf",
           "goy7a4hif",
           "gwusxygrv",
@@ -40493,18 +40823,21 @@
       "gameOfTheWeekId": "gkn8b37lw",
       "topIds": [
         "gkn8b37lw",
+        "gb9l01b2b",
         "gzv67yl7p",
         "gdrdbge22",
-        "ghcl9472o",
-        "gj4qedj7b"
+        "ghcl9472o"
       ],
       "newIds": [
         "gkn8b37lw",
+        "gb9l01b2b",
         "gzv67yl7p",
         "gdrdbge22",
         "ghcl9472o",
         "gj4qedj7b",
         "ghecftj5v",
+        "g8gsuthg8",
+        "gou1dv1dg",
         "gooi9r4uy"
       ]
     }
