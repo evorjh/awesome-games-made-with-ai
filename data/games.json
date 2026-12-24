@@ -8038,8 +8038,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/evensong/"
     },
     {
@@ -15277,8 +15277,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/valsera/"
     },
     {
@@ -16703,8 +16703,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/kurohana/"
     },
     {
@@ -18282,8 +18282,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/gilt-and-gutter/"
     },
     {
@@ -23346,7 +23346,7 @@
         "clip": "https://media.amusehall.com/tougelike/clip.mp4?v=1c4508e946",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -26982,8 +26982,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/emberglade/"
     },
     {
@@ -33050,8 +33050,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/ashengrid/"
     },
     {
@@ -34087,8 +34087,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-23",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/dogfighter/"
     },
     {
@@ -40486,7 +40486,6 @@
           "gwzrs8xmg",
           "gpmj9q9ol",
           "gk98c3y8t",
-          "geg91cy2q",
           "gz3kho1g4",
           "g9t4d43un",
           "go4slgb6w",
@@ -40516,7 +40515,6 @@
           "g361pfe4r",
           "gyhgrysj4",
           "g8svijhf1",
-          "glxawhstw",
           "gcvm55qzn",
           "go02vh83b",
           "giswxhrh4",
@@ -40526,7 +40524,6 @@
           "g19fvejgd",
           "gserfbtbt",
           "gvwa4zwg2",
-          "gxshani2z",
           "g9n2oq4z1",
           "g8gsuthg8",
           "g17kxz4cm",
@@ -40579,7 +40576,6 @@
           "gn5esgohi",
           "g8tp4okfr",
           "guks7mvrv",
-          "ghuag4909",
           "gffbkh3ro",
           "g5camq0si",
           "gbl2jj2mv",
@@ -40605,7 +40601,6 @@
           "gqxqhe8nj",
           "gre5glc9e",
           "gdqiq8uft",
-          "g3j9z13yz",
           "gpobr6gu9",
           "gm15xo3kf",
           "gqtpnp68f",
@@ -40614,7 +40609,6 @@
           "gg2s479rq",
           "grgx50cz7",
           "gewgvbipq",
-          "ggldrbxft",
           "g8ts281cp",
           "g8723hxsn",
           "g15lg3dbd",
@@ -40782,7 +40776,6 @@
           "g440sxnsq",
           "gah31vsol",
           "gv4gl4zeb",
-          "gwv5ahow8",
           "gld22k702",
           "g7lsoeejk",
           "gv4zk9va6",
