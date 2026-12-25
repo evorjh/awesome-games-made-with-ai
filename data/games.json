@@ -342,6 +342,15 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "gpt-unspecified",
+      "name": "GPT",
+      "family": "gpt",
+      "released": null,
+      "major": false,
+      "aliases": [],
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "gpt-6-sol",
       "name": "GPT-6 Sol",
       "family": "gpt",
@@ -626,6 +635,13 @@
     {
       "id": "tesana",
       "name": "Tesana",
+      "kind": "ai",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy",
       "kind": "ai",
       "family": null,
       "referral_url": null
@@ -2041,14 +2057,16 @@
         "gkn8b37lw",
         "gb9l01b2b",
         "gctwgrsdu",
-        "gzv67yl7p"
+        "gwbfjrnno"
       ],
       "new": [
         "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
         "gctwgrsdu",
+        "gwbfjrnno",
         "gzv67yl7p",
+        "guua0wz4d",
         "gdrdbge22",
         "ghcl9472o",
         "g9lvl6ybx",
@@ -2056,9 +2074,13 @@
         "gj4qedj7b",
         "ghecftj5v",
         "g8gsuthg8",
+        "gnil9vhk9",
         "g08c94wv4",
+        "g0g3nqg6k",
         "gi1mw3sw2",
         "gn35pq9lj",
+        "g5bsg2mme",
+        "gbf30vr4u",
         "gou1dv1dg",
         "gooi9r4uy"
       ]
@@ -13695,6 +13717,100 @@
       "pageUrl": "https://amusehall.com/games/modern-claudefare/"
     },
     {
+      "id": "gwbfjrnno",
+      "slug": "nienie-shop",
+      "aliases": [],
+      "title": "捏捏小铺",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "creators": [
+        {
+          "handle": "DittoJoBrr",
+          "name": "DittoJo",
+          "url": "https://x.com/DittoJoBrr"
+        }
+      ],
+      "primaryHandle": "DittoJoBrr",
+      "credits": [
+        {
+          "label": "GPT",
+          "modelId": "gpt-unspecified",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-unspecified"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Press and drag with a mouse or finger. Choose 重捏 to start over or 下一个 for the next toy.",
+      "brandIp": false,
+      "description": "Squeeze a salted duck egg until the shell cracks and the yolk spills out. Then try the strawberry cake and the chocolate shell.",
+      "notes": "The snacks sit inside clear bags. Press one spot, then drag along a crack to push the filling around. The Chinese menu has a picture book of 24 toys, so you can skip straight to a favourite. There is no score to chase.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "DittoJo recorded a short clip of another squeeze game for GPT to work from. The creator says they supplied no other assets.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "DittoJo estimates “大概十分钟” (about ten minutes) for the recreation.",
+            "sources": [
+              "https://x.com/DittoJoBrr/status/2135662269837332696"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/DittoJoBrr/status/2135662269837332696"
+        ]
+      },
+      "likes": 612,
+      "likesRead": "2026-12-24",
+      "posted": "2026-12-23",
+      "sourceUrl": "https://x.com/DittoJoBrr/status/2135662269837332696",
+      "evidence": {
+        "url": "https://x.com/DittoJoBrr/status/2135662269837332696",
+        "quote": "我给gpt大人录了一小段游戏视频，完全没有给任何外部的资源，大概十分钟就复刻了一个，效果好的离谱，视频是我的复刻版的效果"
+      },
+      "playUrl": "https://nienie-shop-bgf.pages.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/nienie-shop/still.webp?v=69090566d5",
+        "preview": "https://media.amusehall.com/nienie-shop/preview.webp?v=4f299034a0",
+        "clip": "https://media.amusehall.com/nienie-shop/clip.mp4?v=1e73d61972",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/nienie-shop/"
+    },
+    {
       "id": "gfq2hy38b",
       "slug": "torchlight-depths",
       "aliases": [],
@@ -14606,6 +14722,116 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/marines-drift/"
+    },
+    {
+      "id": "guua0wz4d",
+      "slug": "fall-up",
+      "aliases": [],
+      "title": "Fall Up",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "creators": [
+        {
+          "handle": "mkeremturhan",
+          "name": "Kerem",
+          "url": "https://x.com/mkeremturhan"
+        }
+      ],
+      "primaryHandle": "mkeremturhan",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Sonnet 5.6",
+          "modelId": "claude-sonnet-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Choose Drive. Steer with the arrow keys or drag on the screen. Press Space or flick up for a boost.",
+      "brandIp": false,
+      "description": "Race through a desert with a town hanging upside down above you. Hit the ramp and gravity drops you onto the other road.",
+      "notes": "Pass close to cars to build up charge. Aim for the bright ramp and watch the street above turn into the road beneath your wheels. Move away from marked stretches before the scenery strikes. A crash costs one life, and every third world gives one back.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Kerem built Fall Up with Claude Opus 5.6 and Claude Sonnet 5.6 helpers. Kerem credits player feedback for changes including a boost and new obstacles.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Kerem puts the original build at “about 5 hours”.",
+            "sources": [
+              "https://x.com/mkeremturhan/status/2135870933550207080"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The About screen credits code for the worlds, lights and individual musical notes.",
+            "sources": [
+              "https://kerem-turhan.github.io/fall-up/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/mkeremturhan/status/2135870933550207080",
+          "https://x.com/mkeremturhan/status/2136086955750502471",
+          "https://kerem-turhan.github.io/fall-up/"
+        ]
+      },
+      "likes": 563,
+      "likesRead": "2026-12-24",
+      "posted": "2026-12-23",
+      "sourceUrl": "https://x.com/mkeremturhan/status/2135870933550207080",
+      "evidence": {
+        "url": "https://x.com/mkeremturhan/status/2135870933550207080",
+        "quote": "Claude Opus 5.6 built it in about 5 hours."
+      },
+      "playUrl": "https://kerem-turhan.github.io/fall-up/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/fall-up/still.webp?v=450d96838b",
+        "preview": "https://media.amusehall.com/fall-up/preview.webp?v=da810a4623",
+        "clip": "https://media.amusehall.com/fall-up/clip.mp4?v=092f414298",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/fall-up/"
     },
     {
       "id": "gxdqxzgb2",
@@ -18939,6 +19165,107 @@
       "pageUrl": "https://amusehall.com/games/drive-to-2077/"
     },
     {
+      "id": "gnil9vhk9",
+      "slug": "qingmian",
+      "aliases": [],
+      "title": "青面",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "creators": [
+        {
+          "handle": "Saccc_c",
+          "name": "Sac",
+          "url": "https://x.com/Saccc_c"
+        }
+      ],
+      "primaryHandle": "Saccc_c",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "meshy",
+          "name": "Meshy",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press a key to skip the opening story. Move with A and D, hold Space to jump higher and use J to swing your sword.",
+      "brandIp": false,
+      "description": "A clay soldier wakes beneath the First Emperor’s tomb. Jump through burning ruins and cut through obstacles to find the other soldiers.",
+      "notes": "Start in Pit Two and follow the path to the right. Hold the jump key to clear the broken beams. A slash lights up the dark passage and shows where your sword can reach. The first visit takes a while to load.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Sac drew on accounts of Qin Shi Huang, the first emperor of China, for the story. The creator used Claude Opus 5.6 and Meshy MCP to build a side-scrolling game around the terracotta army.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Sac reports finishing within “48h”.",
+            "sources": [
+              "https://x.com/Saccc_c/status/2135989961950364110"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Saccc_c/status/2135989961950364110"
+        ]
+      },
+      "likes": 316,
+      "likesRead": "2026-12-24",
+      "posted": "2026-12-24",
+      "sourceUrl": "https://x.com/Saccc_c/status/2135989961950364110",
+      "evidence": {
+        "url": "https://x.com/Saccc_c/status/2135989961950364110",
+        "quote": "我用 Opus 5.6 + Meshy MCP 48h 内制作了一款兵马俑题材的恶魔城游戏"
+      },
+      "playUrl": "https://qingmian.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/qingmian/still.webp?v=8b977c0114",
+        "preview": "https://media.amusehall.com/qingmian/preview.webp?v=52d533cf7d",
+        "clip": "https://media.amusehall.com/qingmian/clip.mp4?v=696fa035ff",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/qingmian/"
+    },
+    {
       "id": "grt16d21c",
       "slug": "konbini",
       "aliases": [],
@@ -19871,6 +20198,124 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/summit-valley/"
+    },
+    {
+      "id": "g0g3nqg6k",
+      "slug": "ripped-apart",
+      "aliases": [],
+      "title": "Ripped Apart",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "creators": [
+        {
+          "handle": "Rubzem",
+          "url": "https://x.com/Rubzem"
+        }
+      ],
+      "primaryHandle": "Rubzem",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "tesana"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "tesana",
+          "name": "Tesana",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Pick a map and select Enter for solo play. Move with WASD, aim and fire with the mouse, switch weapons with 1 to 4 and press F for the machete.",
+      "brandIp": false,
+      "description": "Fend off waves of aliens in a jungle or among desert ruins. Switch from a rifle to a machete when one gets inside your sights.",
+      "notes": "In the jungle, watch the banks as well as the water. An alien can come straight through the grass and be on you before you finish a reload. Step back to make room for another shot. The game shows blood and dismemberment, and has a separate two-player mode.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator posted the game as @Rubzem on X and linked to a Tesana release credited to @jonesiller. The release notes say the second version uses less memory during long sessions.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The original post says “6 hours”. A follow-up gives “5-6h” from start to finish.",
+            "sources": [
+              "https://x.com/Rubzem/status/2136079494729408739",
+              "https://x.com/Rubzem/status/2136097219526660206"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator used Claude Opus 5.6 through Tesana and estimates “Around 15 prompts”.",
+            "sources": [
+              "https://x.com/Rubzem/status/2136079494729408739",
+              "https://x.com/Rubzem/status/2136097219526660206"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "The creator puts the Tesana cost at “Around 38$”.",
+            "sources": [
+              "https://x.com/Rubzem/status/2136097219526660206"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Rubzem/status/2136079494729408739",
+          "https://x.com/Rubzem/status/2136097219526660206",
+          "https://tesana.com/game/ripped-apart"
+        ]
+      },
+      "likes": 207,
+      "likesRead": "2026-12-24",
+      "posted": "2026-12-24",
+      "sourceUrl": "https://x.com/Rubzem/status/2136079494729408739",
+      "evidence": {
+        "url": "https://x.com/Rubzem/status/2136079494729408739",
+        "quote": "6 hours with Opus 5.6 on @TesanaAI, and this is the best game I've made yet."
+      },
+      "playUrl": "https://tesana.com/game/ripped-apart",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ripped-apart/still.webp?v=10aeecc01b",
+        "preview": "https://media.amusehall.com/ripped-apart/preview.webp?v=a942ab4792",
+        "clip": "https://media.amusehall.com/ripped-apart/clip.mp4?v=abf5d7457c",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ripped-apart/"
     },
     {
       "id": "g7lsoeejk",
@@ -28596,6 +29041,193 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/velours-noir/"
+    },
+    {
+      "id": "g5bsg2mme",
+      "slug": "celery-leaf-lab",
+      "aliases": [],
+      "title": "Celery Leaf Lab (18+)",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "creators": [
+        {
+          "handle": "celery-web",
+          "name": "Celery Card Club",
+          "url": "https://github.com/celery-web"
+        }
+      ],
+      "primaryHandle": "celery-web",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "card",
+          "name": "Card"
+        },
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Select one card, then choose Next pack. Compare the results after pack 14.",
+      "brandIp": false,
+      "description": "Adults 18+ only. Collect eight different Bronze pieces in 14 fixed packs. The free practice puzzle links to separate paid random draws.",
+      "notes": "Pick one card from each group of three. Only a new Bronze piece counts, so even a Gold card can cost you a point. The saved rival found seven of the eight pieces. Practice needs no wallet and offers no prizes. The separate draws cost cryptocurrency and are nonrefundable.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Celery Card Club designed the rules and supplied the card art. The team used OpenAI Codex for the browser puzzle and its replay feature.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Codex wrote the engine, interface, bilingual text and tests using JavaScript, HTML and CSS.",
+            "sources": [
+              "https://github.com/celery-web/leaf-lab#how-we-built-it"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/29",
+          "https://github.com/celery-web/leaf-lab#how-we-built-it"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-23",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/29",
+      "evidence": {
+        "url": "https://github.com/celery-web/leaf-lab#how-we-built-it",
+        "quote": "OpenAI Codex wrote the Leaf Lab puzzle engine, interface, bilingual copy, replay and tests in vanilla JavaScript, HTML and CSS."
+      },
+      "playUrl": "https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en#picks=AAAAAACBACAAAA",
+      "price": "free",
+      "codeUrl": "https://github.com/celery-web/leaf-lab",
+      "media": {
+        "still": "https://media.amusehall.com/celery-leaf-lab/still.webp?v=2ecafe6a96",
+        "preview": "https://media.amusehall.com/celery-leaf-lab/preview.webp?v=7b47135d49",
+        "clip": "https://media.amusehall.com/celery-leaf-lab/clip.mp4?v=464582feab",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/celery-leaf-lab/"
+    },
+    {
+      "id": "gbf30vr4u",
+      "slug": "wordjump",
+      "aliases": [],
+      "title": "WordJump",
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "creators": [
+        {
+          "handle": "mon_YST",
+          "name": "Ryan",
+          "url": "https://x.com/mon_YST"
+        }
+      ],
+      "primaryHandle": "mon_YST",
+      "credits": [
+        {
+          "label": "WorkBuddy (model not named)",
+          "modelId": null,
+          "familyId": "",
+          "toolId": "workbuddy"
+        }
+      ],
+      "primaryFamily": "",
+      "familyIds": [],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "workbuddy",
+          "name": "WorkBuddy",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Select a suggested word or type a new one. Change just one letter per move.",
+      "brandIp": false,
+      "description": "Turn WARM into CORD in three moves. Each step on the ladder has to be a real English word.",
+      "notes": "A guided first round shows how a single letter can change the path to the target. Try to match the move count shown beside the ladder. There are two daily puzzles and an unlimited practice mode. The solver can show a route if you get stuck.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Ryan set the rules, checked the puzzles and tested the game. Ryan says the word list and puzzle quality took most of the development time.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Ryan used WorkBuddy to help prepare both code and content.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/30"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/30",
+          "https://dev.to/wordjumpfun/i-built-wordjump-a-free-daily-word-ladder-game-4jc8"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-24",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/30",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/30",
+        "quote": "Its code and content were prepared with AI assistance (WorkBuddy, an AI coding agent / IDE assistant); I set the rules, reviewed and tested it."
+      },
+      "playUrl": "https://wordjump.fun/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/wordjump/still.webp?v=94965d80aa",
+        "preview": "https://media.amusehall.com/wordjump/preview.webp?v=57b5358423",
+        "clip": "https://media.amusehall.com/wordjump/clip.mp4?v=1c973f8676",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/wordjump/"
     },
     {
       "id": "gou1dv1dg",
@@ -41210,9 +41842,12 @@
       "modelId": "claude-opus-5-6",
       "gameIds": [
         "gjs7wh0ph",
+        "guua0wz4d",
         "ghecftj5v",
         "g8gsuthg8",
+        "gnil9vhk9",
         "g08c94wv4",
+        "g0g3nqg6k",
         "gi1mw3sw2"
       ]
     },
@@ -41251,6 +41886,7 @@
           "goy7a4hif",
           "gwusxygrv",
           "gctwgrsdu",
+          "gwbfjrnno",
           "g0c8xoc72",
           "gzv67yl7p",
           "g6w4n1ki2",
@@ -41294,6 +41930,7 @@
           "g2xpcv10q",
           "galxnak4n",
           "gn35pq9lj",
+          "g5bsg2mme",
           "gooi9r4uy",
           "g0ym6hq9n",
           "gnab39ucf",
@@ -41376,6 +42013,7 @@
           "gngb89yyb",
           "gd0whgrdo",
           "gm1296gah",
+          "guua0wz4d",
           "g361pfe4r",
           "gyhgrysj4",
           "g8svijhf1",
@@ -41390,10 +42028,12 @@
           "gvwa4zwg2",
           "g9n2oq4z1",
           "g8gsuthg8",
+          "gnil9vhk9",
           "g17kxz4cm",
           "gj0w80p9f",
           "g1xjn72p6",
           "gatg3soyn",
+          "g0g3nqg6k",
           "g66ibbf9z",
           "gy0933kol",
           "gb5kg9kry",
@@ -41571,6 +42211,7 @@
       "gvosn1v6w",
       "g10dwuh0n",
       "g0egemz92",
+      "gbf30vr4u",
       "gyfudnz1m",
       "gqyecl5ia",
       "g9pm0riru",
@@ -41586,14 +42227,16 @@
         "gkn8b37lw",
         "gb9l01b2b",
         "gctwgrsdu",
-        "gzv67yl7p"
+        "gwbfjrnno"
       ],
       "newIds": [
         "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
         "gctwgrsdu",
+        "gwbfjrnno",
         "gzv67yl7p",
+        "guua0wz4d",
         "gdrdbge22",
         "ghcl9472o",
         "g9lvl6ybx",
@@ -41601,9 +42244,13 @@
         "gj4qedj7b",
         "ghecftj5v",
         "g8gsuthg8",
+        "gnil9vhk9",
         "g08c94wv4",
+        "g0g3nqg6k",
         "gi1mw3sw2",
         "gn35pq9lj",
+        "g5bsg2mme",
+        "gbf30vr4u",
         "gou1dv1dg",
         "gooi9r4uy"
       ]
