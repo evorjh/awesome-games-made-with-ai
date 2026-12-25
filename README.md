@@ -4,6 +4,8 @@ The best games made with AI, playable in your browser, free or paid. Each one ha
 
 <a href="https://amusehall.com/"><img src="https://media.amusehall.com/mosaic.webp?v=47de3a494e" alt="Previews of games made with AI" width="100%"></a>
 
+⭐ **Enjoying this collection?** Star this repository to save it for later and support the creators we feature. We look for new games every day.
+
 - **336 games** made with **30 AI models** from **8 makers**
 - Latest edition: No. 9, week of December 21, 2026: 17 new games
 
