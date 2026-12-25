@@ -22,14 +22,14 @@
   },
   "families": [
     {
-      "id": "claude",
-      "name": "Claude",
-      "maker": "Anthropic"
-    },
-    {
       "id": "gpt",
       "name": "GPT and Codex",
       "maker": "OpenAI"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic"
     },
     {
       "id": "gemini",
@@ -1490,6 +1490,13 @@
       "kind": "app",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "cuda",
+      "name": "CUDA",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -2028,23 +2035,30 @@
       "number": 9,
       "week_start": "2026-12-21",
       "published": null,
-      "game_of_the_week": "gkn8b37lw",
+      "game_of_the_week": "gjs7wh0ph",
       "top": [
+        "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
-        "gzv67yl7p",
-        "gdrdbge22",
-        "ghcl9472o"
+        "gctwgrsdu",
+        "gzv67yl7p"
       ],
       "new": [
+        "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
+        "gctwgrsdu",
         "gzv67yl7p",
         "gdrdbge22",
         "ghcl9472o",
+        "g9lvl6ybx",
+        "gksqc9cqr",
         "gj4qedj7b",
         "ghecftj5v",
         "g8gsuthg8",
+        "g08c94wv4",
+        "gi1mw3sw2",
+        "gn35pq9lj",
         "gou1dv1dg",
         "gooi9r4uy"
       ]
@@ -9682,6 +9696,128 @@
       "pageUrl": "https://amusehall.com/games/longwind/"
     },
     {
+      "id": "gjs7wh0ph",
+      "slug": "downhill-sf",
+      "aliases": [],
+      "title": "Downhill SF",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "higgsfield_ai",
+          "url": "https://x.com/higgsfield_ai"
+        }
+      ],
+      "primaryHandle": "higgsfield_ai",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "higgsfield",
+          "name": "Higgsfield",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Ride with WASD. Press Space to jump, J to flip and K to grab or grind. Combine J and K for a spin.",
+      "brandIp": false,
+      "description": "Skate down San Francisco’s crooked streets. Jump off a roof, catch the landing and keep your score climbing all the way to the bay.",
+      "notes": "The first bends wind between banks of flowers. Look over the edge of the next roof before you jump. A clean drop scores points by itself, so try it once before adding a flip. The distance counter shows how much street is left.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Higgsfield split the work between the rules of the ride and the look of the street. The team shared a lighter version for browsers.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The team used Claude Opus 5.6 for movement, trick rules and game logic. They name Three.js and WebGPU for the browser version.",
+            "sources": [
+              "https://x.com/higgsfield_ai/status/2136478641848463818"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The team used Higgsfield MCP to generate the characters, textures and scenery.",
+            "sources": [
+              "https://x.com/higgsfield_ai/status/2136478641848463818"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/higgsfield_ai/status/2136478641848463818",
+          "https://x.com/higgsfield_ai/status/2136479456198037692"
+        ]
+      },
+      "likes": 1208,
+      "likesRead": "2026-12-25",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/higgsfield_ai/status/2136478641848463818",
+      "evidence": {
+        "url": "https://x.com/higgsfield_ai/status/2136478641848463818",
+        "quote": "We built a playable skateboarding game with Claude Opus 5.6 and Higgsfield MCP."
+      },
+      "playUrl": "https://downhill-sf.pages.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/downhill-sf/still.webp?v=b7cc1b8ab8",
+        "preview": "https://media.amusehall.com/downhill-sf/preview.webp?v=aaf44ed445",
+        "clip": "https://media.amusehall.com/downhill-sf/clip.mp4?v=0a75c7e3d4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/downhill-sf/"
+    },
+    {
       "id": "gb72dv8lx",
       "slug": "mist-locked-gate",
       "aliases": [],
@@ -13220,6 +13356,121 @@
       "pageUrl": "https://amusehall.com/games/vesper-sunfall/"
     },
     {
+      "id": "gctwgrsdu",
+      "slug": "ligne-morte-arcade",
+      "aliases": [],
+      "title": "Ligne Morte Arcade",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "Dimillian",
+          "name": "Thomas Ricouard",
+          "url": "https://x.com/Dimillian"
+        }
+      ],
+      "primaryHandle": "Dimillian",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "makehuman",
+          "name": "MakeHuman",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt-sites",
+          "name": "ChatGPT Sites",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click Play Arcade. Aim with the mouse and hold the left button to fire. Use WASD to move, R to reload and G for a flare.",
+      "brandIp": false,
+      "description": "Hold off zombies on a Paris Métro platform. Keep a streak alive as the next passengers pour out of the train.",
+      "notes": "Watch the carriage on your left. The first attackers can reach the platform while you are still looking down the tracks. Back up to keep them together in your sights and use short bursts to save ammunition. The game shows blood and keeps separate scores for headshots and accuracy.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Thomas Ricouard made a zombie arcade game with GPT-6.3 Astra. He describes the sound and the character work separately.",
+        "facts": [
+          {
+            "about": "characters",
+            "text": "Ricouard combined MakeHuman with custom work for the zombies.",
+            "sources": [
+              "https://x.com/Dimillian/status/2136350266886619543"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "He used the model’s audio features for the background sounds and effects.",
+            "sources": [
+              "https://x.com/Dimillian/status/2136350266886619543"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Dimillian/status/2136350266886619543"
+        ]
+      },
+      "likes": 637,
+      "likesRead": "2026-12-25",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/Dimillian/status/2136350266886619543",
+      "evidence": {
+        "url": "https://x.com/Dimillian/status/2136350266886619543",
+        "quote": "Merry xmas, here is a new zombie game, using GPT-6.3 Astra capabilities, photorealistic graphic, fun gameplay, good zombies (MakeHuman + custom) and using the new sound capabilities for an immersive soundscape and effects!"
+      },
+      "playUrl": "https://ligne-morte-arcade.openai.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ligne-morte-arcade/still.webp?v=fab55bcdeb",
+        "preview": "https://media.amusehall.com/ligne-morte-arcade/preview.webp?v=f6dff0599f",
+        "clip": "https://media.amusehall.com/ligne-morte-arcade/clip.mp4?v=1efdf0ec47",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ligne-morte-arcade/"
+    },
+    {
       "id": "gngb89yyb",
       "slug": "the-house-of-velvet",
       "aliases": [],
@@ -16328,6 +16579,84 @@
       "pageUrl": "https://amusehall.com/games/jeep-pass/"
     },
     {
+      "id": "g9lvl6ybx",
+      "slug": "penis-game",
+      "aliases": [],
+      "title": "PENIS!",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "0xDith",
+          "url": "https://x.com/0xDith"
+        }
+      ],
+      "primaryHandle": "0xDith",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Play solo, open Settings and select Button only. Use WASD to move, C to crouch and hold Space to charge. Release inside the yellow band.",
+      "brandIp": false,
+      "description": "A shouting game in a library. Get a little louder each turn without alerting the agent patrolling the shelves.",
+      "notes": "The title is also the word players are supposed to shout. For a quiet round, choose the button controls and skip the microphone. Let go of Space in the yellow band, then move between the shelves while suspicion falls. The next target is higher, so a good first score can make the next turn harder.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": 441,
+      "likesRead": "2026-12-25",
+      "posted": "2026-12-24",
+      "sourceUrl": "https://x.com/0xDith/status/2136196530549977575",
+      "evidence": {
+        "url": "https://x.com/0xDith/status/2136196530549977575",
+        "quote": "i rebuilt it using Astra 6.3"
+      },
+      "playUrl": "https://playpenisgame.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/penis-game/still.webp?v=98348b3b0d",
+        "preview": "https://media.amusehall.com/penis-game/preview.webp?v=1515814b46",
+        "clip": "https://media.amusehall.com/penis-game/clip.mp4?v=e72b75f6cf",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/penis-game/"
+    },
+    {
       "id": "giswxhrh4",
       "slug": "crashterra",
       "aliases": [],
@@ -16457,6 +16786,80 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/crashterra/"
+    },
+    {
+      "id": "gksqc9cqr",
+      "slug": "bethlehem",
+      "aliases": [],
+      "title": "Bethlehem: A Shepherd’s Story",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "NetworkChuck",
+          "url": "https://x.com/NetworkChuck"
+        }
+      ],
+      "primaryHandle": "NetworkChuck",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose a shepherd. Move with WASD, turn with the mouse and run with Shift. Use E when prompted and Enter to advance dialogue.",
+      "brandIp": false,
+      "description": "Start your day in the hills outside Bethlehem. Your first job as a young shepherd is to count the flock through a gap in a stone wall.",
+      "notes": "Choose a boy or a girl to follow the Christmas story from the fields. Once Eleazar gives you the morning count, look for the gap in the wall. Press E to lift the staff and watch the sheep file underneath it. The game saves your place in the browser at the start of each scene.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": 422,
+      "likesRead": "2026-12-25",
+      "posted": "2026-12-24",
+      "sourceUrl": "https://x.com/NetworkChuck/status/2136232865616515379",
+      "evidence": {
+        "url": "https://x.com/NetworkChuck/status/2136232865616515379",
+        "quote": "All Astra 6.3."
+      },
+      "playUrl": "https://bethlehem.networkchuck.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/bethlehem/still.webp?v=fc0ccb60ce",
+        "preview": "https://media.amusehall.com/bethlehem/preview.webp?v=ee44581543",
+        "clip": "https://media.amusehall.com/bethlehem/clip.mp4?v=cb6d660439",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/bethlehem/"
     },
     {
       "id": "gv4gl4zeb",
@@ -18626,6 +19029,154 @@
       "dropped": false,
       "featurable": false,
       "pageUrl": "https://amusehall.com/games/konbini/"
+    },
+    {
+      "id": "g08c94wv4",
+      "slug": "undertow",
+      "aliases": [],
+      "title": "Undertow",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "AravSrinivas",
+          "name": "Aravind Srinivas",
+          "url": "https://x.com/AravSrinivas"
+        }
+      ],
+      "primaryHandle": "AravSrinivas",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": "perplexity"
+        },
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "perplexity"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt",
+        "claude"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3",
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "perplexity",
+          "name": "Perplexity",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "cpp",
+          "name": "C++",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "cuda",
+          "name": "CUDA",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Enter. Move with WASD, look with the mouse and press E to interact. Left click fires, right click aims and R reloads.",
+      "brandIp": false,
+      "description": "Search a tiled pool hall for the red wheel that opens the door. Ten connected rooms turn a swim into a fight for survival.",
+      "notes": "You start beside the pool in the Intake Hall. Check the ground near the ladder for a pistol before crossing the water. Press I to inspect it. The red wheel you need for the door is easy to miss among the pool equipment.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Aravind Srinivas describes a collaboration between GPT-6.3 Astra and Claude Opus 5.6 agents in Perplexity Computer. The game runs in Three.js.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The agents wrote a C++ and CUDA program to calculate how light bounces through the rooms before play.",
+            "sources": [
+              "https://x.com/AravSrinivas/status/2136358465413234784"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "They saved that lighting in 4K images and used separate effects to show reflections and refraction as the water moves.",
+            "sources": [
+              "https://x.com/AravSrinivas/status/2136358465413234784"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The enemies use motion capture and can take damage to individual parts of their bodies.",
+            "sources": [
+              "https://x.com/AravSrinivas/status/2136358465413234784"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/AravSrinivas/status/2136358465413234784"
+        ]
+      },
+      "likes": 311,
+      "likesRead": "2026-12-25",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2136358465413234784",
+      "evidence": {
+        "url": "https://x.com/AravSrinivas/status/2136358465413234784",
+        "quote": "A browser-based first-person survival game built on Perplexity Computer set in ten interconnected liminal spaces using Three.js."
+      },
+      "playUrl": "https://undertow.pplx.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/undertow/still.webp?v=76e24d8612",
+        "preview": "https://media.amusehall.com/undertow/preview.webp?v=a8efcd2d2d",
+        "clip": "https://media.amusehall.com/undertow/clip.mp4?v=1077312da7",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/undertow/"
     },
     {
       "id": "g17kxz4cm",
@@ -21294,6 +21845,100 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/boring-forest/"
+    },
+    {
+      "id": "gi1mw3sw2",
+      "slug": "vespera",
+      "aliases": [],
+      "title": "Véspera",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "nick_shatilo",
+          "name": "Nick Shatilo",
+          "url": "https://x.com/nick_shatilo"
+        }
+      ],
+      "primaryHandle": "nick_shatilo",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Begin for the story or Explore Lisbon for free movement. Walk with WASD and use the mouse to look around.",
+      "brandIp": false,
+      "description": "Follow an apprentice mapmaker through Lisbon two days before the earthquake of 1755, or explore the waterfront at your own pace.",
+      "notes": "In story mode, Tomé meets Inês just before the earthquake. The game offers three endings and warns about scenes of fire, flooding and death. Explore Lisbon drops you in the waterfront square with no appointment to keep. The menus and story are available in English and Portuguese.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Nick Shatilo used Claude Opus 5.6 to recreate Lisbon before the earthquake. He built a story around that version of the city.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "Shatilo says his reconstruction drew on archives, books, manuscripts and paintings.",
+            "sources": [
+              "https://x.com/nick_shatilo/status/2136477834059059347"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/nick_shatilo/status/2136477834059059347",
+          "https://x.com/nick_shatilo/status/2136477943597838765"
+        ]
+      },
+      "likes": 130,
+      "likesRead": "2026-12-25",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/nick_shatilo/status/2136477834059059347",
+      "evidence": {
+        "url": "https://x.com/nick_shatilo/status/2136477834059059347",
+        "quote": "I used Opus 5.6 to recreate Lisbon before the earthquake of 1755 and turned it into a game."
+      },
+      "playUrl": "https://games.nicks.work/lisboa1755/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/vespera/still.webp?v=ceafdb15f0",
+        "preview": "https://media.amusehall.com/vespera/preview.webp?v=af0e24e932",
+        "clip": "https://media.amusehall.com/vespera/clip.mp4?v=98e2bed6bd",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/vespera/"
     },
     {
       "id": "g6av67v0c",
@@ -27832,6 +28477,125 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "gn35pq9lj",
+      "slug": "velours-noir",
+      "aliases": [],
+      "title": "Velours Noir",
+      "added": "2026-12-25",
+      "updated": "2026-12-25",
+      "creators": [
+        {
+          "handle": "ulookme",
+          "name": "Luqman (SAWM)",
+          "url": "https://github.com/ulookme"
+        }
+      ],
+      "primaryHandle": "ulookme",
+      "credits": [
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt-sites",
+          "name": "ChatGPT Sites",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "card",
+          "name": "Card"
+        },
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Rose, Moon or Key with the mouse or keys 1 to 3. Pick Next hand after each reveal.",
+      "brandIp": false,
+      "description": "Bluff your way through six hands at a bar. Tell Iris the truth or name a different card and watch who believes you.",
+      "notes": "Iris judges the claim you make about the card in your hand. A convincing lie earns a point, but so does a truth she refuses to believe. When Sol names a card, decide whether to call his bluff. Four points wins, and you can leave chat and optional memory off.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Luqman and the SAWM team built the six-hand card game with ChatGPT and Codex. They kept the card rules playable without turning on character chat.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "The team used AI-generated artwork.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/31"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/31"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-25",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/31",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/31",
+        "quote": "We made Velours Noir with ChatGPT and Codex and used AI-generated artwork."
+      },
+      "playUrl": "https://velours-noir.leveltangerine33.chatgpt.site/?lang=en&defi=11",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/velours-noir/still.webp?v=74eb207be0",
+        "preview": "https://media.amusehall.com/velours-noir/preview.webp?v=fd1b04394c",
+        "clip": "https://media.amusehall.com/velours-noir/clip.mp4?v=8d4e15cb7a",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/velours-noir/"
     },
     {
       "id": "gou1dv1dg",
@@ -40443,20 +41207,119 @@
   ],
   "sections": {
     "hot": {
-      "modelId": "gpt-astra-6-3",
+      "modelId": "claude-opus-5-6",
       "gameIds": [
-        "ggcscfen4",
-        "gzaxm1ahr",
-        "gvuh0gnk0",
-        "g7dekgcfp",
-        "gw9eq5z23",
-        "gt8eangzf",
-        "gy5f1r22v",
-        "gm33ocm18",
-        "gkv8u8wr6"
+        "gjs7wh0ph",
+        "ghecftj5v",
+        "g8gsuthg8",
+        "g08c94wv4",
+        "gi1mw3sw2"
       ]
     },
     "families": [
+      {
+        "familyId": "gpt",
+        "gameIds": [
+          "ggcscfen4",
+          "gzaxm1ahr",
+          "gvuh0gnk0",
+          "g7dekgcfp",
+          "gw9eq5z23",
+          "g1bjx9y59",
+          "gt8eangzf",
+          "gy5f1r22v",
+          "ggfzbxt7z",
+          "gm33ocm18",
+          "gbb6qnox9",
+          "gkv8u8wr6",
+          "g0xno8kio",
+          "gm43fk702",
+          "gfn5t9qc7",
+          "gw6g09v6h",
+          "ghjfqajoj",
+          "grriag8c6",
+          "gjaguhz9t",
+          "gr5ueorji",
+          "g827sphzm",
+          "ghr9cl8oz",
+          "gkn8b37lw",
+          "gnx6j31ov",
+          "g5womn6ni",
+          "g4slt3fal",
+          "gb9l01b2b",
+          "goqwwtnrf",
+          "goy7a4hif",
+          "gwusxygrv",
+          "gctwgrsdu",
+          "g0c8xoc72",
+          "gzv67yl7p",
+          "g6w4n1ki2",
+          "ggbfaw16g",
+          "gdrdbge22",
+          "gqwpkce6t",
+          "gjwkd0z0o",
+          "ghcl9472o",
+          "gfncva4fj",
+          "g0650c218",
+          "g9lvl6ybx",
+          "gksqc9cqr",
+          "gnqa68iap",
+          "g3jzz81ho",
+          "gfbirlce7",
+          "goor334d3",
+          "gsb6xqe14",
+          "grt16d21c",
+          "g08c94wv4",
+          "g9lmjnrjj",
+          "gvhk21o9b",
+          "go44jd756",
+          "gs9c9or6i",
+          "g0dhgliuj",
+          "g72kio2xh",
+          "go74usldh",
+          "g0licbu6a",
+          "g6av67v0c",
+          "gmxiswqhb",
+          "gt29sr8ev",
+          "g3v8d1w6z",
+          "gbqupfras",
+          "gupsk4h7x",
+          "g1yiy3hsg",
+          "glmkik999",
+          "gzxcj7c46",
+          "gicshdup0",
+          "gf8t89ggq",
+          "g55tfp6uh",
+          "gkspdexd9",
+          "g2xpcv10q",
+          "galxnak4n",
+          "gn35pq9lj",
+          "gooi9r4uy",
+          "g0ym6hq9n",
+          "gnab39ucf",
+          "g4226stbq",
+          "g0qomdoyv",
+          "gjt6j1gez",
+          "g6jpod628",
+          "g1w1j1i1o",
+          "g1jukhbs7",
+          "gpwm0r0jp",
+          "gqlllcp1l",
+          "g3mu5eugf",
+          "g9hoy2png",
+          "gdtloorwb",
+          "gly1fsrsd",
+          "gxq8j3d43",
+          "gjnmzmmd9",
+          "gsht02b37",
+          "g4en32oxa",
+          "gyb95lxs0",
+          "gjwayut53",
+          "gdk176s3l",
+          "g1oxzxukr",
+          "g2r51p2c2"
+        ]
+      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -40492,6 +41355,7 @@
           "gx3u923bt",
           "gmja9kp2v",
           "grwulo01q",
+          "gjs7wh0ph",
           "gb72dv8lx",
           "go98yri36",
           "g4y3l2qcs",
@@ -40539,6 +41403,7 @@
           "gnfted216",
           "gvz6r7sy1",
           "g04zlqq5p",
+          "gi1mw3sw2",
           "gdjlcx9uv",
           "gh79jcfs0",
           "g53li02ac",
@@ -40667,104 +41532,6 @@
         ]
       },
       {
-        "familyId": "gpt",
-        "gameIds": [
-          "ggcscfen4",
-          "gzaxm1ahr",
-          "gvuh0gnk0",
-          "g7dekgcfp",
-          "gw9eq5z23",
-          "g1bjx9y59",
-          "gt8eangzf",
-          "gy5f1r22v",
-          "ggfzbxt7z",
-          "gm33ocm18",
-          "gbb6qnox9",
-          "gkv8u8wr6",
-          "g0xno8kio",
-          "gm43fk702",
-          "gfn5t9qc7",
-          "gw6g09v6h",
-          "ghjfqajoj",
-          "grriag8c6",
-          "gjaguhz9t",
-          "gr5ueorji",
-          "g827sphzm",
-          "ghr9cl8oz",
-          "gkn8b37lw",
-          "gnx6j31ov",
-          "g5womn6ni",
-          "g4slt3fal",
-          "gb9l01b2b",
-          "goqwwtnrf",
-          "goy7a4hif",
-          "gwusxygrv",
-          "g0c8xoc72",
-          "gzv67yl7p",
-          "g6w4n1ki2",
-          "ggbfaw16g",
-          "gdrdbge22",
-          "gqwpkce6t",
-          "gjwkd0z0o",
-          "ghcl9472o",
-          "gfncva4fj",
-          "g0650c218",
-          "gnqa68iap",
-          "g3jzz81ho",
-          "gfbirlce7",
-          "goor334d3",
-          "gsb6xqe14",
-          "grt16d21c",
-          "g9lmjnrjj",
-          "gvhk21o9b",
-          "go44jd756",
-          "gs9c9or6i",
-          "g0dhgliuj",
-          "g72kio2xh",
-          "go74usldh",
-          "g0licbu6a",
-          "g6av67v0c",
-          "gmxiswqhb",
-          "gt29sr8ev",
-          "g3v8d1w6z",
-          "gbqupfras",
-          "gupsk4h7x",
-          "g1yiy3hsg",
-          "glmkik999",
-          "gzxcj7c46",
-          "gicshdup0",
-          "gf8t89ggq",
-          "g55tfp6uh",
-          "gkspdexd9",
-          "g2xpcv10q",
-          "galxnak4n",
-          "gooi9r4uy",
-          "g0ym6hq9n",
-          "gnab39ucf",
-          "g4226stbq",
-          "g0qomdoyv",
-          "gjt6j1gez",
-          "g6jpod628",
-          "g1w1j1i1o",
-          "g1jukhbs7",
-          "gpwm0r0jp",
-          "gqlllcp1l",
-          "g3mu5eugf",
-          "g9hoy2png",
-          "gdtloorwb",
-          "gly1fsrsd",
-          "gxq8j3d43",
-          "gjnmzmmd9",
-          "gsht02b37",
-          "g4en32oxa",
-          "gyb95lxs0",
-          "gjwayut53",
-          "gdk176s3l",
-          "g1oxzxukr",
-          "g2r51p2c2"
-        ]
-      },
-      {
         "familyId": "gemini",
         "gameIds": [
           "g9q2ghtjb",
@@ -40813,23 +41580,30 @@
       "number": 9,
       "weekStart": "2026-12-21",
       "published": null,
-      "gameOfTheWeekId": "gkn8b37lw",
+      "gameOfTheWeekId": "gjs7wh0ph",
       "topIds": [
+        "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
-        "gzv67yl7p",
-        "gdrdbge22",
-        "ghcl9472o"
+        "gctwgrsdu",
+        "gzv67yl7p"
       ],
       "newIds": [
+        "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
+        "gctwgrsdu",
         "gzv67yl7p",
         "gdrdbge22",
         "ghcl9472o",
+        "g9lvl6ybx",
+        "gksqc9cqr",
         "gj4qedj7b",
         "ghecftj5v",
         "g8gsuthg8",
+        "g08c94wv4",
+        "gi1mw3sw2",
+        "gn35pq9lj",
         "gou1dv1dg",
         "gooi9r4uy"
       ]
