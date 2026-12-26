@@ -22,14 +22,14 @@
   },
   "families": [
     {
-      "id": "gpt",
-      "name": "GPT and Codex",
-      "maker": "OpenAI"
-    },
-    {
       "id": "claude",
       "name": "Claude",
       "maker": "Anthropic"
+    },
+    {
+      "id": "gpt",
+      "name": "GPT and Codex",
+      "maker": "OpenAI"
     },
     {
       "id": "gemini",
@@ -2073,11 +2073,25 @@
         "gksqc9cqr",
         "gj4qedj7b",
         "ghecftj5v",
+        "glunj774g",
         "g8gsuthg8",
         "gnil9vhk9",
         "g08c94wv4",
+        "g9msjoszg",
+        "grwx34cjk",
         "g0g3nqg6k",
+        "ge511bg9a",
         "gi1mw3sw2",
+        "gbbgb8760",
+        "gvaofw8so",
+        "g21bxzuha",
+        "gpap7u02p",
+        "g05fwomj6",
+        "gk8wngo27",
+        "gampjvyad",
+        "gxd24m6v4",
+        "gkauynbj2",
+        "gzjxjhrw6",
         "gn35pq9lj",
         "g5bsg2mme",
         "gbf30vr4u",
@@ -18378,6 +18392,99 @@
       "pageUrl": "https://amusehall.com/games/light-a-star/"
     },
     {
+      "id": "glunj774g",
+      "slug": "changthang-drive",
+      "aliases": [],
+      "title": "Changthang Drive",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "BlockInsight214",
+          "name": "王小庄",
+          "url": "https://x.com/BlockInsight214"
+        }
+      ],
+      "primaryHandle": "BlockInsight214",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drive with WASD or the arrow keys. Space is the handbrake, C changes the camera and R returns you to the route.",
+      "brandIp": false,
+      "description": "Follow prayer flags down a gravel road high above a blue lake. Switch to the cab to watch them shrink in the mirror.",
+      "notes": "The pass is 2.4 km away, just beyond the bend in the lake. Ease off the throttle before turning or the gravel will carry you straight down the slope. Press C to see the track through the windshield. If the road disappears from view, R puts the jeep back on it.",
+      "introZh": "沿着经幡和湖岸开往山口。按 C 切换到车内视角，能从后视镜看到远去的经幡。",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used GPT-6.3 Astra to build a fictional drive across the Tibetan plateau. The rearview mirror shows the flags receding behind the jeep in real time. The creator also shared the browser project and an offline version.",
+        "sources": [
+          "https://x.com/BlockInsight214/status/2136658859448234196",
+          "https://github.com/www222fff/changthang-drive"
+        ]
+      },
+      "likes": 351,
+      "likesRead": "2026-12-26",
+      "posted": "2026-12-26",
+      "sourceUrl": "https://x.com/BlockInsight214/status/2136658859448234196",
+      "evidence": {
+        "url": "https://x.com/BlockInsight214/status/2136658859448234196",
+        "quote": "GPT 6.3 Astra 带我去了西藏无人区"
+      },
+      "playUrl": "https://tibet.hashneuron.space/",
+      "price": "free",
+      "codeUrl": "https://github.com/www222fff/changthang-drive",
+      "media": {
+        "still": "https://media.amusehall.com/changthang-drive/still.webp?v=9ba02e27c3",
+        "preview": "https://media.amusehall.com/changthang-drive/preview.webp?v=57b0f399b4",
+        "clip": "https://media.amusehall.com/changthang-drive/clip.mp4?v=f75dc4c896",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/changthang-drive/"
+    },
+    {
       "id": "gfbirlce7",
       "slug": "kitewake-iron-skies",
       "aliases": [],
@@ -19595,6 +19702,85 @@
       "pageUrl": "https://amusehall.com/games/dread-and-district/"
     },
     {
+      "id": "g9msjoszg",
+      "slug": "my-grandpa-was-satoshi",
+      "aliases": [],
+      "title": "My Grandpa Was Satoshi",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "wolfyxbt",
+          "name": "WolfyXBT",
+          "url": "https://x.com/wolfyxbt"
+        }
+      ],
+      "primaryHandle": "wolfyxbt",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD, hold the left mouse button to dig and press P to check the in-game phone.",
+      "brandIp": false,
+      "description": "Grandpa left a million fictional bitcoins somewhere in his house. Your first tool for finding the clues is a wooden spoon.",
+      "notes": "Walk right up to the pale wall before you start digging. Hold the mouse button to chip away at it, then move closer when the spoon stops reaching. The phone opens a fictional account. The game never needs a real wallet.",
+      "introZh": "在祖宅里拿着木勺挖墙，寻找爷爷留下的线索。游戏中的账户和比特币都是虚构的。",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": null,
+      "likes": 276,
+      "likesRead": "2026-12-26",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/wolfyxbt/status/2136462742928384141",
+      "evidence": {
+        "url": "https://x.com/wolfyxbt/status/2136462742928384141",
+        "quote": "感谢 Opus 5.6，让我可以做出质感这么好的游戏"
+      },
+      "playUrl": "https://wolfyxbt.github.io/my-granpa-was-satoshi/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/my-grandpa-was-satoshi/still.webp?v=01f1872ca6",
+        "preview": "https://media.amusehall.com/my-grandpa-was-satoshi/preview.webp?v=42763c5cf0",
+        "clip": "https://media.amusehall.com/my-grandpa-was-satoshi/clip.mp4?v=97b955e254",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/my-grandpa-was-satoshi/"
+    },
+    {
       "id": "gj0w80p9f",
       "slug": "silt-and-signal",
       "aliases": [],
@@ -19998,6 +20184,116 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/kowloon-afterimage/"
+    },
+    {
+      "id": "grwx34cjk",
+      "slug": "kereta-malam",
+      "aliases": [],
+      "title": "Kereta Malam",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "AlleyBo55",
+          "name": "AlleyBoss",
+          "url": "https://x.com/AlleyBo55"
+        }
+      ],
+      "primaryHandle": "AlleyBo55",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt",
+        "claude"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3",
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold W to walk, drag to look around, use F to interact and press Space to turn around.",
+      "brandIp": false,
+      "description": "A blink on the last train out of Jakarta leaves you alone in a carriage that was full a second ago. Can you reach your stop?",
+      "notes": "Walk down the aisle and keep an eye on the occupied seats. When the lights return, turn around to see what changed. The doors are still closed. You need to get through seven cars and leave the train at Sudimara.",
+      "introZh": null,
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "kind": "initial",
+        "source_url": "https://astra-games.ycombinator.com/g/kereta-malam-1xx",
+        "text": "Create a cinematic, first-person 3D psychological horror browser game called “Kereta Malam — 23:36 WIB”, set inside an Indonesian KRL Commuter Line train at night.\n\nSTORY\n\nYou play as Kai, a 26-year-old former startup employee catching the last Rangkasbitung Line train from Palmerah at 23:36 WIB. His destination is Sudimara.\n\nHis older sister calls him.\n\n“Kai… udah pulang, ya? Kok lampu kamarmu nyala?”\n\nBut Kai is still on the train.\n\nSomething is inside his bedroom. And something is inside the train.\n\nGAMEPLAY\n\nExplore seven interconnected train cars, each containing a different supernatural experience.\n\nCar 1 — The Disappearance\nFour passengers disappear when Kai blinks. Conversations and footsteps continue inside the empty carriage.\n\nCar 2 — The Flood\nThe windows crack and shatter. Water floods the carriage. Swim through rising water, bubbles, floating objects and underwater distortion. Collect a mysterious packet of Indomie Goreng. Wet shoes leave footprints afterward.\n\nCar 3 — The Woman in White\nAfter a sudden blackout, a terrifying Indonesian female ghost appears beside the seats. She asks for Indomie Goreng. Players can help her or walk past. Helping her reveals someone connected to Kai’s past and awards bonus points.\n\nCar 4 — The Frozen Carriage\nWindows freeze and fracture. Solve a railway station sequence puzzle using environmental clues.\n\nCar 5 — The Bloody Carriage\nBlood-covered floors, broken glass, destroyed seats and malfunctioning lights. A pocong whispers from behind the player, asking for a cigarette. Players can offer him a Gudang Garam Filter or leave. Helping him triggers a supernatural transformation and an unexpected conversation.\n\nCar 6 — The Smiling Passengers\nThe previously empty carriage suddenly fills with passengers staring directly at Kai, all wearing identical unsettling smiles. Blink and everyone disappears.\n\nCar 7 — The Office\nThe train transforms into Kai’s former startup office. Empty desks, illuminated monitors, mysterious code, moving chairs, familiar belongings and memories that should no longer exist. Solve the final puzzle and discover the connection between Kai, his workplace and his sister’s phone call.\n\nEnd with a cinematic first-person sequence of Kai stepping off the train at Sudimara, followed by a disturbing psychological twist.\n\nVISUAL DIRECTION\n\n- Photorealistic Indonesian KRL interiors\n- Authentic Indonesian stations and railway signage\n- Liminal spaces, dreamcore and Indonesian urban folklore\n- High-quality realistic 3D human characters with detailed skin, hair, clothing and facial expressions\n- Natural breathing, blinking, body movement and lip synchronization\n- First-person visible legs, denim trousers and Vans sneakers\n- Realistic reflections, dynamic lighting and environmental shadows\n- Subtle handheld camera movement and found-footage HUD\n- Wet and bloody footprints that persist across carriages\n- Cinematic darkness without excessive blur\n- Psychological horror that remains frightening even without sound\n\nAUDIO DIRECTION\n\n- Original melancholic dreamcore soundtrack\n- Authentic KRL braking, acceleration, doors and station announcements\n- Spatial footsteps, distant conversations and unexplained laughter\n- Natural Indonesian voice acting with emotionally appropriate delivery\n- Sleepy, increasingly frightened older sister speaking through a telephone\n- Reactive heartbeat, trembling, breathing and panic responses\n- Environmental silence used deliberately to build anticipation\n\nGAME DESIGN\n\n- No combat or weapons\n- Fear through uncertainty, anticipation and environmental storytelling\n- Optional supernatural encounters with meaningful choices\n- Three interconnected puzzles\n- Multiple ending variations\n- Time-based scoring and optional encounter bonuses\n- Public leaderboard with server-verified scores\n- Public player activity dashboard\n- Adaptive graphics quality for desktop, mobile and tablet\n- Full keyboard, mouse and touchscreen controls\n- Playable directly in the browser using Three.js and WebGL\n\nThe experience should feel deeply personal, strangely familiar and increasingly impossible. Make ordinary Indonesian commuter life feel terrifying.\n\nThe player should constantly question whether Kai is awake, dreaming, remembering something, or already dead."
+      },
+      "makingOf": {
+        "summary": "The creator divided the work between two models. The prompt shared on Astra Games describes the first-person journey and how the train should become increasingly unfamiliar.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "AlleyBoss credits GPT-6.3 Astra for gameplay.",
+            "sources": [
+              "https://x.com/AlleyBo55/status/2136683494806065374"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator credits Claude Opus 5.6 for some of the artwork.",
+            "sources": [
+              "https://x.com/AlleyBo55/status/2136683494806065374"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/AlleyBo55/status/2136683494806065374",
+          "https://astra-games.ycombinator.com/g/kereta-malam-1xx"
+        ]
+      },
+      "likes": 214,
+      "likesRead": "2026-12-26",
+      "posted": "2026-12-26",
+      "sourceUrl": "https://x.com/AlleyBo55/status/2136683494806065374",
+      "evidence": {
+        "url": "https://x.com/AlleyBo55/status/2136683494806065374",
+        "quote": "Gameplay · GPT-6.3 Astra @OpenAI\nSome art · Claude Opus 5.6 @ClaudeAI"
+      },
+      "playUrl": "https://kereta-malam-2336.airyoasis16384.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kereta-malam/still.webp?v=fd5a69676e",
+        "preview": "https://media.amusehall.com/kereta-malam/preview.webp?v=e479b80a15",
+        "clip": "https://media.amusehall.com/kereta-malam/clip.mp4?v=9f7d903cb0",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kereta-malam/"
     },
     {
       "id": "gatg3soyn",
@@ -20419,6 +20715,119 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/skywake/"
+    },
+    {
+      "id": "ge511bg9a",
+      "slug": "rain-stage-viii",
+      "aliases": [],
+      "title": "Rain Stage VIII",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "DhruvvSaroha",
+          "name": "Dhruv Saroha",
+          "url": "https://x.com/DhruvvSaroha"
+        }
+      ],
+      "primaryHandle": "DhruvvSaroha",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Accelerate with W, brake with S and steer with A and D. Space works the rear brake. R restarts the stage.",
+      "brandIp": false,
+      "description": "A fallen log blocks half the track. Read the warning, lean left and keep the bike upright on six kilometres of wet forest road.",
+      "notes": "The trail starts with a fast right turn. The warning at the top of the screen tells you which side of the log is clear. Back off the throttle before the arrows or you can slide past the gap. Practice lets you learn the corners before taking on the full stage.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Dhruv Saroha built the six-kilometre forest stage with Claude Opus 5.6, Blender and Three.js.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Saroha reports “22 hours of work” for the stage.",
+            "sources": [
+              "https://x.com/DhruvvSaroha/status/2136788697819574318"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Saroha says the trees and bushes alone took “6 hours” to build.",
+            "sources": [
+              "https://x.com/DhruvvSaroha/status/2136884121158955052"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/DhruvvSaroha/status/2136788697819574318",
+          "https://x.com/DhruvvSaroha/status/2136788768518721556",
+          "https://x.com/DhruvvSaroha/status/2136884121158955052"
+        ]
+      },
+      "likes": 202,
+      "likesRead": "2026-12-26",
+      "posted": "2026-12-26",
+      "sourceUrl": "https://x.com/DhruvvSaroha/status/2136788697819574318",
+      "evidence": {
+        "url": "https://x.com/DhruvvSaroha/status/2136788697819574318",
+        "quote": "22 hours of work, 6 km rainy forest with Opus 5.6 + Blender + Three.js"
+      },
+      "playUrl": "https://rain.dhruvsaroha.space",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/rain-stage-viii/still.webp?v=9ab334d0ae",
+        "preview": "https://media.amusehall.com/rain-stage-viii/preview.webp?v=0a54b79b59",
+        "clip": "https://media.amusehall.com/rain-stage-viii/clip.mp4?v=a0d58a9aa0",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/rain-stage-viii/"
     },
     {
       "id": "gjwgs22tu",
@@ -28922,6 +29331,1172 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "gbbgb8760",
+      "slug": "ev-loong",
+      "aliases": [],
+      "title": "EV LOONG",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "OakcoderX",
+          "name": "EV LOONG",
+          "url": "https://github.com/OakcoderX"
+        }
+      ],
+      "primaryHandle": "OakcoderX",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Pick a circuit and difficulty. Enter skips the flyover. Use WASD to drive and C to change the camera.",
+      "brandIp": true,
+      "description": "Race electric cars on seven circuits. Set the weather, watch the opening flyover and find a braking point before the first tight left.",
+      "notes": "The first circuit opens with a long straight. A corner warning gives you a target speed as you approach the bend. Brake early, especially if the damage meter is already rising. Choose Watch race from the menu to see the field from the broadcast cameras.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "OakcoderX used GPT-6.3 Astra and Codex to implement the circuit racer. The creators directed the changes and playtested successive versions.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/40"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/40",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/40",
+        "quote": "We made this original standalone 3D electric-car browser racing game through iterative human direction, AI-assisted implementation and repeated playtesting using GPT-6.3 Astra / Codex."
+      },
+      "playUrl": "https://evloong.crdc95k4nj.chatgpt.site/?lang=en",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ev-loong/still.webp?v=9cbd4a870f",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/ev-loong/"
+    },
+    {
+      "id": "gvaofw8so",
+      "slug": "ev-loong-akina-drift-king",
+      "aliases": [],
+      "title": "EV Loong: Akina Drift King",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "OakcoderX",
+          "name": "EV LOONG",
+          "url": "https://github.com/OakcoderX"
+        }
+      ],
+      "primaryHandle": "OakcoderX",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Start a delivery and use WASD to drive. Check the route map before a corner.",
+      "brandIp": true,
+      "description": "Slide through the mountain turns with a delivery of tofu in the back. A good score means little if you ruin the cargo.",
+      "notes": "The first delivery sets two targets, 500 points and at least 55% tofu integrity. Watch the bend markers as you pick up speed. The box in the lower corner tells you how much of the delivery has survived. You can also try the route on a delivery trike.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "OakcoderX used GPT-6.3 Astra and Codex while developing and testing this night race. The team built ten stages around the tradeoff between drifting for points and protecting a delivery.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/37"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/37",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/37",
+        "quote": "We made this standalone night mountain arcade racer through iterative human direction, AI-assisted implementation and playtesting with GPT-6.3 Astra / Codex."
+      },
+      "playUrl": "https://evloong-akina-drift-king.crdc95k4nj.chatgpt.site/?lang=en",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ev-loong-akina-drift-king/still.webp?v=a5698e1e56",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/ev-loong-akina-drift-king/"
+    },
+    {
+      "id": "g21bxzuha",
+      "slug": "ev-loong-christmas-downhill",
+      "aliases": [],
+      "title": "EV Loong: Christmas Downhill",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "OakcoderX",
+          "name": "EV LOONG",
+          "url": "https://github.com/OakcoderX"
+        }
+      ],
+      "primaryHandle": "OakcoderX",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Start the run, steer with A and D, and use S to slow down.",
+      "brandIp": false,
+      "description": "Steer a Santa-hatted car down a snowy mountain. Collect coins between the gates and line up a jump through a gold ring.",
+      "notes": "The car starts downhill on its own. Follow the line of coins to the first gate, then look over the crest for the ring. A small correction is enough at speed. Gates, rings and coins each have a separate counter.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "OakcoderX built the snowy descent on the code for Dongchuan Off-Road. The creators used GPT-6.3 Astra and Codex and tested the changes as they went.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/38"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/38",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/38",
+        "quote": "We made this standalone snowy downhill browser game through iterative human direction, AI-assisted implementation and playtesting with GPT-6.3 Astra / Codex, based on Dongchuan’s codebase."
+      },
+      "playUrl": "https://evloong-christmas-downhill.crdc95k4nj.chatgpt.site/?lang=en",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ev-loong-christmas-downhill/still.webp?v=99ec4b6e61",
+        "preview": "https://media.amusehall.com/ev-loong-christmas-downhill/preview.webp?v=a7809b29d7",
+        "clip": "https://media.amusehall.com/ev-loong-christmas-downhill/clip.mp4?v=ba6296a5d4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ev-loong-christmas-downhill/"
+    },
+    {
+      "id": "gpap7u02p",
+      "slug": "ev-loong-dongchuan-off-road",
+      "aliases": [],
+      "title": "EV Loong: Dongchuan Off-Road",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "OakcoderX",
+          "name": "EV LOONG",
+          "url": "https://github.com/OakcoderX"
+        }
+      ],
+      "primaryHandle": "OakcoderX",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to drive. Change the camera with C or open photo mode with O.",
+      "brandIp": true,
+      "description": "Take a red-earth route through the mountains of Yunnan. The first ford opens out just as the road starts to disappear into the water.",
+      "notes": "Choose a vehicle and weather before starting. The terrain drops away quickly after the opening bend. Keep left as the first crossing comes into view to stay in the shallows. The distance counter helps you spot the next hazard.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The EV LOONG team used GPT-6.3 Astra and Codex for its off-road game set in a landscape inspired by Yunnan. The creators directed the implementation and playtested it as they went.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/39"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/39",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/39",
+        "quote": "We made this standalone 3D off-road browser game through iterative human direction, AI-assisted implementation and playtesting with GPT-6.3 Astra / Codex."
+      },
+      "playUrl": "https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ev-loong-dongchuan-off-road/still.webp?v=e123ce5848",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/ev-loong-dongchuan-off-road/"
+    },
+    {
+      "id": "g05fwomj6",
+      "slug": "ev-loong-new-york-street-race",
+      "aliases": [],
+      "title": "EV Loong: New York Street Race",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "OakcoderX",
+          "name": "EV LOONG",
+          "url": "https://github.com/OakcoderX"
+        }
+      ],
+      "primaryHandle": "OakcoderX",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Select a vehicle and start the race. Use W to accelerate, A and D to steer and S to brake.",
+      "brandIp": true,
+      "description": "Thread a four-car field through the bright barriers of Manhattan. A narrow shortcut through Central Park rewards a smaller vehicle.",
+      "notes": "Pick a car before you roll onto the Fifth Avenue grid. The opening straight leaves room to pass if you get a good start. Watch the map for the next turn. Barriers line both sides of the road, so braking late leaves little room to recover.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "OakcoderX built this city race with GPT-6.3 Astra and Codex. The team directed the implementation and revised it through repeated driving tests.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/36"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/36",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/36",
+        "quote": "We made this standalone 3D browser racer through iterative human direction, AI-assisted implementation and playtesting using GPT-6.3 Astra / Codex."
+      },
+      "playUrl": "https://evloong-new-york-street-race.crdc95k4nj.chatgpt.site/?lang=en",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ev-loong-new-york-street-race/still.webp?v=7b8cebfb87",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/ev-loong-new-york-street-race/"
+    },
+    {
+      "id": "gk8wngo27",
+      "slug": "halcyon",
+      "aliases": [],
+      "title": "Halcyon",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "billpwchan",
+          "name": "Bill Chan",
+          "url": "https://github.com/billpwchan"
+        }
+      ],
+      "primaryHandle": "billpwchan",
+      "credits": [
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-5"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-js",
+          "name": "Node.js",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Enter the day. Press 1 to walk, 2 to swim, 3 to sail, 4 to fly or 5 for the tour. Move with WASD, drag to look around and use Space to rise or C to dive.",
+      "brandIp": false,
+      "description": "Explore a tropical island through a 36-minute day. Fly over the peak, dive among the coral or walk the beach after dark to see the waves glow.",
+      "notes": "Choose Enter the day and let the island finish loading. Fly low over the pier, then switch to swimming and hold C to dive below the surface. Press 3 to take the sailboat out from the dock. There are no missions or finish line, so you can linger or use the bracket keys to skip ahead to nightfall.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Bill Chan directed the work in Claude Code and reviewed each version using screenshots and measurements of how long each frame took to draw. Claude Opus 5.5 wrote the code, the shaders and the tools that prepare the scenery for the browser.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The opening film and the live island share a clock. Once the scenery loads, Three.js and WebGL2 take over at the same moment in the island’s day.",
+            "sources": [
+              "https://github.com/billpwchan/halcyon"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Chan used scanned plants and coral from Sketchfab artists, along with ground and wood textures from Poly Haven. Close plants use detailed models, while distant ones switch to simpler views.",
+            "sources": [
+              "https://github.com/billpwchan/halcyon#how-it-works",
+              "https://github.com/billpwchan/halcyon/blob/main/CREDITS.md"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Mount Halcyon takes its shape from a US Geological Survey scan of Ōlomana on Oʻahu. Chan scaled and turned the mountain so its pointed face overlooks the harbour.",
+            "sources": [
+              "https://github.com/billpwchan/halcyon#how-it-works"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Web Audio generates the sounds as you move. The surf changes with your distance from the breaking waves, and whale song carries underwater.",
+            "sources": [
+              "https://github.com/billpwchan/halcyon#how-it-works"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/33",
+          "https://github.com/billpwchan/halcyon#how-it-was-made",
+          "https://github.com/billpwchan/halcyon",
+          "https://github.com/billpwchan/halcyon#how-it-works",
+          "https://github.com/billpwchan/halcyon/blob/main/CREDITS.md",
+          "https://github.com/billpwchan/halcyon/blob/main/package.json"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-25",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/33",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/33",
+        "quote": "I made it, with Claude Code (Claude Opus 5.5). I set the direction and reviewed every pass; the model wrote the code, the shaders and the asset pipelines."
+      },
+      "playUrl": "https://halcyon.billpwchan.art/",
+      "price": "free",
+      "codeUrl": "https://github.com/billpwchan/halcyon",
+      "media": {
+        "still": "https://media.amusehall.com/halcyon/still.webp?v=dc7500e026",
+        "preview": "https://media.amusehall.com/halcyon/preview.webp?v=9689032660",
+        "clip": "https://media.amusehall.com/halcyon/clip.mp4?v=3b8ef501ab",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/halcyon/"
+    },
+    {
+      "id": "gampjvyad",
+      "slug": "otterhop",
+      "aliases": [],
+      "title": "Otterhop — The Daily Skip",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "Alexlovereading",
+          "url": "https://github.com/Alexlovereading"
+        }
+      ],
+      "primaryHandle": "Alexlovereading",
+      "credits": [
+        {
+          "label": "Google Antigravity",
+          "modelId": null,
+          "familyId": "gemini",
+          "toolId": "antigravity"
+        },
+        {
+          "label": "Gemini",
+          "modelId": null,
+          "familyId": "gemini",
+          "toolId": null
+        },
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini",
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Type an answer and press Enter. Choose Next Round to continue or Skip Round to see examples.",
+      "brandIp": false,
+      "description": "Each letter in a correct answer buys one more skip across the water. Find a long word before the 25-second clock runs out.",
+      "notes": "You get seven categories and a fresh clock on every round. Ocean acidification earned us 18 skips because the space didn’t count. After each throw you can see three of the longest answers in the dictionary. Its dictionary is selective, so try a different term if a familiar one fails.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The maintainer named Antigravity, Gemini and Claude as development tools. The team directed and tested the work, including the code that checks spelling and matches a guess in the browser.",
+        "facts": [
+          {
+            "about": "sound",
+            "text": "The browser makes each splash and button sound as you play, using the Web Audio API.",
+            "sources": [
+              "https://dev.to/dlecentral/building-a-length-based-daily-word-trivia-game-with-forgiving-fuzzy-matching-and-client-side-score-4g5b"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/35",
+          "https://dev.to/dlecentral/building-a-length-based-daily-word-trivia-game-with-forgiving-fuzzy-matching-and-client-side-score-4g5b"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/35",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/35",
+        "quote": "Its code and client-side matching engine were built with AI coding agent assistance under our direction, review, and manual testing."
+      },
+      "playUrl": "https://otterhopgame.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/otterhop/still.webp?v=bae6a1173d",
+        "preview": "https://media.amusehall.com/otterhop/preview.webp?v=4b8a6c5e3e",
+        "clip": "https://media.amusehall.com/otterhop/clip.mp4?v=b57b123297",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/otterhop/"
+    },
+    {
+      "id": "gxd24m6v4",
+      "slug": "sakura-fantasy",
+      "aliases": [],
+      "title": "Sakura Fantasy",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "billpwchan",
+          "name": "Bill Chan",
+          "url": "https://github.com/billpwchan"
+        }
+      ],
+      "primaryHandle": "billpwchan",
+      "credits": [
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-5"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "mpfb",
+          "name": "MPFB",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-js",
+          "name": "Node.js",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "vite",
+          "name": "Vite",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "On a phone, choose Sail It Live if offered, then Set Sail. Drag to look around. Tap water or trees to stir the petals. On desktop, use W and S for speed, A and D to steer, C for the camera and Space to pause or resume rowing.",
+      "brandIp": false,
+      "description": "Ride a covered boat through four seasons in Japan. Tap the river to scatter petals or brush a tree to shake snow from its branches.",
+      "notes": "The boatman rows for you, so you can watch pink blossoms reflected in the water while snow still covers the bank. Take the oar to steer within the channel, or stop and frame a photo under the red bridge. On your first trip, winter brings a poem slip to tie beneath an old tree. There’s no score or time limit.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Bill Chan directed the boat journey and checked screenshots and frame times after each change. He used Claude Opus 5.5 in Claude Code to write the game, its shaders and the scripts that built the scenery.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Chan says he built the core of Sakura Fantasy and three other scenes over one weekend. He continued improving performance into November.",
+            "sources": [
+              "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/STORY.md"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Chan sped up reflections by drawing simpler trees in the water and leaving out distant grass.",
+            "sources": [
+              "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/STORY.md"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Chan used Blender to turn scans of Japanese plants into sheets of images. The game draws finer detail on trees near the boat.",
+            "sources": [
+              "https://github.com/billpwchan/sakura-fantasy#whats-inside"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "Chan used MPFB to make the boatman and his passenger. The boatman’s arms follow the oar so his hands stay on it through each stroke.",
+            "sources": [
+              "https://github.com/billpwchan/sakura-fantasy#whats-inside",
+              "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/ARCHITECTURE.md"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Chan replaced the first soundtrack with instrument samples and field recordings from Kyoto. The music changes with the place, season and hour.",
+            "sources": [
+              "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/STORY.md",
+              "https://github.com/billpwchan/sakura-fantasy#whats-inside",
+              "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/SOUND.md"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/32",
+          "https://github.com/billpwchan/sakura-fantasy#made-with-claude-code",
+          "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/STORY.md",
+          "https://github.com/billpwchan/sakura-fantasy#whats-inside",
+          "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/ARCHITECTURE.md",
+          "https://github.com/billpwchan/sakura-fantasy/blob/main/docs/SOUND.md",
+          "https://github.com/lappemic/awesome-ai-built-games/issues/168",
+          "https://github.com/billpwchan/sakura-fantasy/blob/main/package.json",
+          "https://github.com/billpwchan/sakura-fantasy/blob/main/pipeline/README.md"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-25",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/32",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/32",
+        "quote": "I made it, with Claude Code (Claude Opus 5.5). I set the direction and reviewed every pass; the model wrote the code and the shaders."
+      },
+      "playUrl": "https://sakura.billpwchan.art/",
+      "price": "free",
+      "codeUrl": "https://github.com/billpwchan/sakura-fantasy",
+      "media": {
+        "still": "https://media.amusehall.com/sakura-fantasy/still.webp?v=c681324324",
+        "preview": "https://media.amusehall.com/sakura-fantasy/preview.webp?v=ce42ab9f10",
+        "clip": "https://media.amusehall.com/sakura-fantasy/clip.mp4?v=289829c2bf",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/sakura-fantasy/"
+    },
+    {
+      "id": "gkauynbj2",
+      "slug": "sleep-till-7",
+      "aliases": [],
+      "title": "Sleep Till 7",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "dldlstjq1212-spec",
+          "name": "islee studio",
+          "url": "https://github.com/dldlstjq1212-spec"
+        }
+      ],
+      "primaryHandle": "dldlstjq1212-spec",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "html5-canvas",
+          "name": "HTML5 Canvas",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD or the arrow keys. Press Space for Lucid.",
+      "brandIp": false,
+      "description": "Survive a night of nightmares without waking up. Each hour brings a new boss, and you have only two minutes until seven.",
+      "notes": "Move around the clearing to draw a cluster of nightmares away from the center. Your character aims and fires automatically. Slip through a gap before the red warning area fills. Use Lucid when the enemies begin to close in.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "islee studio made an eight-hour night fit into a short browser survival game. The studio used different tools for the game logic and the illustrations.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator used Claude Code with HTML canvas and no game engine.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/41"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator used Codex for the artwork.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/41"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/41"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/41",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/41",
+        "quote": "I made it (islee studio) and I used AI to develop it: the code was written with Claude Code (plain HTML canvas, no engine) and the art was made with Codex.\n\nIt's a two-minute survival action game."
+      },
+      "playUrl": "https://dldlstjq1212-spec.github.io/luciddreamhero/sleep-till-7/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/sleep-till-7/still.webp?v=6ca70be3e7",
+        "preview": "https://media.amusehall.com/sleep-till-7/preview.webp?v=65bd36ac35",
+        "clip": "https://media.amusehall.com/sleep-till-7/clip.mp4?v=7ffaa5594f",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/sleep-till-7/"
+    },
+    {
+      "id": "gzjxjhrw6",
+      "slug": "smartest-country-game",
+      "aliases": [],
+      "title": "Smartest Country Game",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "creators": [
+        {
+          "handle": "Alexlovereading",
+          "url": "https://github.com/Alexlovereading"
+        }
+      ],
+      "primaryHandle": "Alexlovereading",
+      "credits": [
+        {
+          "label": "Google Antigravity",
+          "modelId": null,
+          "familyId": "gemini",
+          "toolId": "antigravity"
+        },
+        {
+          "label": "Gemini",
+          "modelId": null,
+          "familyId": "gemini",
+          "toolId": null
+        },
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini",
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "react",
+          "name": "React",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "web-audio-api",
+          "name": "Web Audio API",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose Daily, start the five-question challenge and click one answer before the timer runs out.",
+      "brandIp": false,
+      "description": "Race a ten-second clock through five daily trivia questions, or choose a country and challenge another player.",
+      "notes": "Choose Daily for a solo round. The first question in our set asked for the largest hot desert, then a flag appeared on the next card. Faster correct choices earn more points. The separate duel option pairs you with another player.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The maintainer used Antigravity, Gemini and Claude for the game code and the tools behind its questions. The team reviewed the work and tested the game themselves.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "In a duel, the browser handles the countdown, locks in each answer and updates the score. It sends the results after all five questions.",
+            "sources": [
+              "https://dev.to/dlecentral/building-a-1v1-world-trivia-game-with-weighted-country-elo-so-big-countries-dont-win-3eb4"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/34",
+          "https://dev.to/dlecentral/building-a-1v1-world-trivia-game-with-weighted-country-elo-so-big-countries-dont-win-3eb4"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-26",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/34",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/34",
+        "quote": "Its code and question tooling were built with AI coding agent assistance under our direction, review, and manual testing."
+      },
+      "playUrl": "https://smartestcountrygames.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/smartest-country-game/still.webp?v=a288f2e8bb",
+        "preview": null,
+        "clip": null,
+        "unrecordable": "human-verification"
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/smartest-country-game/"
     },
     {
       "id": "gn35pq9lj",
@@ -41847,116 +43422,12 @@
         "g8gsuthg8",
         "gnil9vhk9",
         "g08c94wv4",
-        "g0g3nqg6k",
-        "gi1mw3sw2"
+        "g9msjoszg",
+        "grwx34cjk",
+        "g0g3nqg6k"
       ]
     },
     "families": [
-      {
-        "familyId": "gpt",
-        "gameIds": [
-          "ggcscfen4",
-          "gzaxm1ahr",
-          "gvuh0gnk0",
-          "g7dekgcfp",
-          "gw9eq5z23",
-          "g1bjx9y59",
-          "gt8eangzf",
-          "gy5f1r22v",
-          "ggfzbxt7z",
-          "gm33ocm18",
-          "gbb6qnox9",
-          "gkv8u8wr6",
-          "g0xno8kio",
-          "gm43fk702",
-          "gfn5t9qc7",
-          "gw6g09v6h",
-          "ghjfqajoj",
-          "grriag8c6",
-          "gjaguhz9t",
-          "gr5ueorji",
-          "g827sphzm",
-          "ghr9cl8oz",
-          "gkn8b37lw",
-          "gnx6j31ov",
-          "g5womn6ni",
-          "g4slt3fal",
-          "gb9l01b2b",
-          "goqwwtnrf",
-          "goy7a4hif",
-          "gwusxygrv",
-          "gctwgrsdu",
-          "gwbfjrnno",
-          "g0c8xoc72",
-          "gzv67yl7p",
-          "g6w4n1ki2",
-          "ggbfaw16g",
-          "gdrdbge22",
-          "gqwpkce6t",
-          "gjwkd0z0o",
-          "ghcl9472o",
-          "gfncva4fj",
-          "g0650c218",
-          "g9lvl6ybx",
-          "gksqc9cqr",
-          "gnqa68iap",
-          "g3jzz81ho",
-          "gfbirlce7",
-          "goor334d3",
-          "gsb6xqe14",
-          "grt16d21c",
-          "g08c94wv4",
-          "g9lmjnrjj",
-          "gvhk21o9b",
-          "go44jd756",
-          "gs9c9or6i",
-          "g0dhgliuj",
-          "g72kio2xh",
-          "go74usldh",
-          "g0licbu6a",
-          "g6av67v0c",
-          "gmxiswqhb",
-          "gt29sr8ev",
-          "g3v8d1w6z",
-          "gbqupfras",
-          "gupsk4h7x",
-          "g1yiy3hsg",
-          "glmkik999",
-          "gzxcj7c46",
-          "gicshdup0",
-          "gf8t89ggq",
-          "g55tfp6uh",
-          "gkspdexd9",
-          "g2xpcv10q",
-          "galxnak4n",
-          "gn35pq9lj",
-          "g5bsg2mme",
-          "gooi9r4uy",
-          "g0ym6hq9n",
-          "gnab39ucf",
-          "g4226stbq",
-          "g0qomdoyv",
-          "gjt6j1gez",
-          "g6jpod628",
-          "g1w1j1i1o",
-          "g1jukhbs7",
-          "gpwm0r0jp",
-          "gqlllcp1l",
-          "g3mu5eugf",
-          "g9hoy2png",
-          "gdtloorwb",
-          "gly1fsrsd",
-          "gxq8j3d43",
-          "gjnmzmmd9",
-          "gsht02b37",
-          "g4en32oxa",
-          "gyb95lxs0",
-          "gjwayut53",
-          "gdk176s3l",
-          "g1oxzxukr",
-          "g2r51p2c2"
-        ]
-      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -42030,10 +43501,12 @@
           "g8gsuthg8",
           "gnil9vhk9",
           "g17kxz4cm",
+          "g9msjoszg",
           "gj0w80p9f",
           "g1xjn72p6",
           "gatg3soyn",
           "g0g3nqg6k",
+          "ge511bg9a",
           "g66ibbf9z",
           "gy0933kol",
           "gb5kg9kry",
@@ -42085,6 +43558,9 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "gk8wngo27",
+          "gxd24m6v4",
+          "gkauynbj2",
           "gou1dv1dg",
           "glp8r37wk",
           "geu4jz0j0",
@@ -42172,6 +43648,118 @@
         ]
       },
       {
+        "familyId": "gpt",
+        "gameIds": [
+          "ggcscfen4",
+          "gzaxm1ahr",
+          "gvuh0gnk0",
+          "g7dekgcfp",
+          "gw9eq5z23",
+          "g1bjx9y59",
+          "gt8eangzf",
+          "gy5f1r22v",
+          "ggfzbxt7z",
+          "gm33ocm18",
+          "gbb6qnox9",
+          "gkv8u8wr6",
+          "g0xno8kio",
+          "gm43fk702",
+          "gfn5t9qc7",
+          "gw6g09v6h",
+          "ghjfqajoj",
+          "grriag8c6",
+          "gjaguhz9t",
+          "gr5ueorji",
+          "g827sphzm",
+          "ghr9cl8oz",
+          "gkn8b37lw",
+          "gnx6j31ov",
+          "g5womn6ni",
+          "g4slt3fal",
+          "gb9l01b2b",
+          "goqwwtnrf",
+          "goy7a4hif",
+          "gwusxygrv",
+          "gctwgrsdu",
+          "gwbfjrnno",
+          "g0c8xoc72",
+          "gzv67yl7p",
+          "g6w4n1ki2",
+          "ggbfaw16g",
+          "gdrdbge22",
+          "gqwpkce6t",
+          "gjwkd0z0o",
+          "ghcl9472o",
+          "gfncva4fj",
+          "g0650c218",
+          "g9lvl6ybx",
+          "gksqc9cqr",
+          "gnqa68iap",
+          "g3jzz81ho",
+          "glunj774g",
+          "gfbirlce7",
+          "goor334d3",
+          "gsb6xqe14",
+          "grt16d21c",
+          "g08c94wv4",
+          "g9lmjnrjj",
+          "grwx34cjk",
+          "gvhk21o9b",
+          "go44jd756",
+          "gs9c9or6i",
+          "g0dhgliuj",
+          "g72kio2xh",
+          "go74usldh",
+          "g0licbu6a",
+          "g6av67v0c",
+          "gmxiswqhb",
+          "gt29sr8ev",
+          "g3v8d1w6z",
+          "gbqupfras",
+          "gupsk4h7x",
+          "g1yiy3hsg",
+          "glmkik999",
+          "gzxcj7c46",
+          "gicshdup0",
+          "gf8t89ggq",
+          "g55tfp6uh",
+          "gkspdexd9",
+          "g2xpcv10q",
+          "galxnak4n",
+          "gbbgb8760",
+          "gvaofw8so",
+          "g21bxzuha",
+          "gpap7u02p",
+          "g05fwomj6",
+          "gn35pq9lj",
+          "g5bsg2mme",
+          "gooi9r4uy",
+          "g0ym6hq9n",
+          "gnab39ucf",
+          "g4226stbq",
+          "g0qomdoyv",
+          "gjt6j1gez",
+          "g6jpod628",
+          "g1w1j1i1o",
+          "g1jukhbs7",
+          "gpwm0r0jp",
+          "gqlllcp1l",
+          "g3mu5eugf",
+          "g9hoy2png",
+          "gdtloorwb",
+          "gly1fsrsd",
+          "gxq8j3d43",
+          "gjnmzmmd9",
+          "gsht02b37",
+          "g4en32oxa",
+          "gyb95lxs0",
+          "gjwayut53",
+          "gdk176s3l",
+          "g1oxzxukr",
+          "g2r51p2c2"
+        ]
+      },
+      {
         "familyId": "gemini",
         "gameIds": [
           "g9q2ghtjb",
@@ -42187,6 +43775,8 @@
           "g7lsoeejk",
           "gv4zk9va6",
           "g55prszcc",
+          "gampjvyad",
+          "gzjxjhrw6",
           "gyf6is48g",
           "g5sk362p6",
           "g4yrw77l6"
@@ -42243,11 +43833,25 @@
         "gksqc9cqr",
         "gj4qedj7b",
         "ghecftj5v",
+        "glunj774g",
         "g8gsuthg8",
         "gnil9vhk9",
         "g08c94wv4",
+        "g9msjoszg",
+        "grwx34cjk",
         "g0g3nqg6k",
+        "ge511bg9a",
         "gi1mw3sw2",
+        "gbbgb8760",
+        "gvaofw8so",
+        "g21bxzuha",
+        "gpap7u02p",
+        "g05fwomj6",
+        "gk8wngo27",
+        "gampjvyad",
+        "gxd24m6v4",
+        "gkauynbj2",
+        "gzjxjhrw6",
         "gn35pq9lj",
         "g5bsg2mme",
         "gbf30vr4u",
