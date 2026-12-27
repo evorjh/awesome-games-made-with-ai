@@ -2,7 +2,7 @@
 
 The best games made with AI, playable in your browser, free or paid. Each one has a page on [Amusehall](https://amusehall.com/) with a link to the game.
 
-<a href="https://amusehall.com/"><img src="https://media.amusehall.com/mosaic.webp?v=00bf280370" alt="Previews of games made with AI" width="100%"></a>
+<a href="https://amusehall.com/"><img src="https://media.amusehall.com/mosaic.webp?v=00bf280370&amp;release=20261227" alt="Previews of games made with AI" width="100%"></a>
 
 ⭐ **Enjoying this collection?** Star this repository to save it for later and support the creators we feature. We look for new games every day.
 
