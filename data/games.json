@@ -7136,8 +7136,8 @@
         "clip": "https://media.amusehall.com/scrapjaw/clip.mp4?v=a95ef3b439",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-27",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/scrapjaw/"
@@ -15496,8 +15496,8 @@
         "clip": "https://media.amusehall.com/sky-raiders/clip.mp4?v=3ac64367db",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-27",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/sky-raiders/"
@@ -15669,8 +15669,8 @@
         "clip": "https://media.amusehall.com/iron-maw/clip.mp4?v=02d10aec7c",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-27",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/iron-maw/"
@@ -18616,8 +18616,8 @@
         "clip": "https://media.amusehall.com/kitewake-iron-skies/clip.mp4?v=b417a051de",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-27",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/kitewake-iron-skies/"
