@@ -13,7 +13,7 @@ A game is listed when all of these are true:
 - **It's good:** its original post has at least 1,000 likes, or it's worth at least a couple of minutes of play.
 - **The creator is credited,** with a link to their post or website.
 
-Games that borrow a famous game’s style or refer to a brand by name can receive gameplay previews. Games that use another company’s characters, logos, artwork or other branded assets are listed with a still image and a link and are excluded from featured spots.
+Games that use another company’s characters, logos, artwork or brands are eligible for the same previews, videos, featured spots and rankings as other games. We respect any limits creators set on how we use their gameplay footage.
 
 ## Submitting a game
 

@@ -5,14 +5,14 @@
     "media_base_url": "https://media.amusehall.com",
     "repo_url": "https://github.com/evorjh/awesome-games-made-with-ai",
     "contact_email": "hello@amusehall.com",
-    "mosaic": "mosaic.webp?v=47de3a494e",
+    "mosaic": "mosaic.webp?v=00bf280370",
     "mosaic_games": [
       "gqsly543o",
+      "gk62onht3",
       "gq9bdgg2i",
       "gohxe896s",
       "gxtq68mg8",
-      "ggcscfen4",
-      "gzaxm1ahr"
+      "ggcscfen4"
     ],
     "utm": {
       "source": "github",
@@ -22,19 +22,24 @@
   },
   "families": [
     {
-      "id": "claude",
-      "name": "Claude",
-      "maker": "Anthropic"
-    },
-    {
       "id": "gpt",
       "name": "GPT and Codex",
       "maker": "OpenAI"
     },
     {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic"
+    },
+    {
       "id": "gemini",
       "name": "Gemini",
       "maker": "Google"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "maker": "xAI"
     },
     {
       "id": "muse",
@@ -45,11 +50,6 @@
       "id": "minimax",
       "name": "MiniMax",
       "maker": "MiniMax"
-    },
-    {
-      "id": "grok",
-      "name": "Grok",
-      "maker": "xAI"
     },
     {
       "id": "deepseek",
@@ -2051,15 +2051,16 @@
       "number": 9,
       "week_start": "2026-12-21",
       "published": null,
-      "game_of_the_week": "gjs7wh0ph",
+      "game_of_the_week": "ggxy7358v",
       "top": [
+        "ggxy7358v",
         "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
-        "gctwgrsdu",
-        "gwbfjrnno"
+        "gctwgrsdu"
       ],
       "new": [
+        "ggxy7358v",
         "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
@@ -2074,6 +2075,7 @@
         "gj4qedj7b",
         "ghecftj5v",
         "glunj774g",
+        "gikxpt5d4",
         "g8gsuthg8",
         "gnil9vhk9",
         "g08c94wv4",
@@ -2082,6 +2084,12 @@
         "g0g3nqg6k",
         "ge511bg9a",
         "gi1mw3sw2",
+        "ggztxr7od",
+        "gc6wknuvo",
+        "gi5fxu6cw",
+        "gsi6ep463",
+        "gfa36019e",
+        "gkocegya4",
         "gbbgb8760",
         "gvaofw8so",
         "g21bxzuha",
@@ -2342,7 +2350,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/little-prince-among-the-stars/"
     },
     {
@@ -3998,6 +4006,134 @@
       "pageUrl": "https://amusehall.com/games/emberwick-light-the-lamps/"
     },
     {
+      "id": "ggxy7358v",
+      "slug": "arrakeen",
+      "aliases": [],
+      "title": "ARRAKEEN",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "deni_ersht",
+          "url": "https://x.com/deni_ersht"
+        }
+      ],
+      "primaryHandle": "deni_ersht",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Grok Bot",
+          "modelId": null,
+          "familyId": "grok",
+          "toolId": "grok-bot"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "grok"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "grok-bot",
+          "name": "Grok Bot",
+          "kind": "ai",
+          "family": "grok",
+          "referral_url": null
+        },
+        {
+          "id": "higgsfield",
+          "name": "Higgsfield",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "A and D to steer, Space to surge, Q, E or Shift to drift, S to dive",
+      "brandIp": true,
+      "description": "Ride a sandworm through the dunes, grow by eating spice and dive under bigger rivals in this unofficial multiplayer Dune fan game.",
+      "notes": "In a private room, we grew our sandworm to 67 metres before we ran into a rival. You can dive under a rival, but you need to steer clear of its body before you come up for air. Another way across is to hit the crest of a dune with a burst of speed and jump right over it. The bigger worm wins a head-on collision, so keep an eye on the lengths in the top right.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator wanted to recreate four seconds of a sandworm drifting. They used Claude Opus 5.6 with Grok Bot and ended up building a multiplayer game for friends.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator spent “the last two days casually talking to my grok bot over voice” and worked from both a phone and a laptop.",
+            "sources": [
+              "https://x.com/deni_ersht/status/2136470370395791558"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator says the server runs the game 30 times a second, with each player’s device predicting movement between updates.",
+            "sources": [
+              "https://x.com/deni_ersht/status/2136470370395791558"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The creator says they used Higgsfield to fit four AI-generated characters to the same 66-joint skeleton so they could share the same moves.",
+            "sources": [
+              "https://x.com/deni_ersht/status/2136470370395791558"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/deni_ersht/status/2136470370395791558"
+        ]
+      },
+      "likes": 6186,
+      "likesRead": "2026-12-27",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/deni_ersht/status/2136470370395791558",
+      "evidence": {
+        "url": "https://x.com/deni_ersht/status/2136470370395791558",
+        "quote": "only for me to come home and start yelling xQc style at @bot with opus 5.6 to recreate the 4 second worm drift scene"
+      },
+      "playUrl": "https://sandwake.apps.grok.bot/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/arrakeen/still.webp?v=1455caa333",
+        "preview": "https://media.amusehall.com/arrakeen/preview.webp?v=3dc8e4fabe",
+        "clip": "https://media.amusehall.com/arrakeen/clip.mp4?v=497e794255",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/arrakeen/"
+    },
+    {
       "id": "gt8eangzf",
       "slug": "2-5d",
       "aliases": [],
@@ -4651,7 +4787,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/neon-scramble/"
     },
     {
@@ -4880,7 +5016,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/storm-race/"
     },
     {
@@ -4989,7 +5125,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/fly-pieter/"
     },
     {
@@ -5589,7 +5725,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/turbo-kart-rally/"
     },
     {
@@ -5955,7 +6091,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/super-smash-royale/"
     },
     {
@@ -8654,7 +8790,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/nfturbo/"
     },
     {
@@ -8882,7 +9018,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/voxel-musou/"
     },
     {
@@ -9218,7 +9354,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/goku-four-star-road/"
     },
     {
@@ -10782,7 +10918,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/whisperwood-travelers/"
     },
     {
@@ -11042,7 +11178,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/gta-shenzhen/"
     },
     {
@@ -11150,7 +11286,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/astral-war/"
     },
     {
@@ -12149,7 +12285,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/apex-coast-run/"
     },
     {
@@ -12669,7 +12805,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/roadster-stunt-arena/"
     },
     {
@@ -13727,7 +13863,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/modern-claudefare/"
     },
     {
@@ -14134,7 +14270,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/pokekart-gp/"
     },
     {
@@ -15191,7 +15327,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/outpost-kyber/"
     },
     {
@@ -15275,7 +15411,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/i-would-have-gotten-away-with-it/"
     },
     {
@@ -15284,7 +15420,7 @@
       "aliases": [],
       "title": "Ram Altman",
       "added": "2026-11-11",
-      "updated": "2026-11-12",
+      "updated": "2026-12-27",
       "creators": [
         {
           "handle": "CKx Lab",
@@ -15323,7 +15459,7 @@
       "controls": "WASD to move, hold Shift or C to sneak, Space to act, F to use an item, T for thermal vision, Esc to pause; on a phone, drag and the on-screen buttons",
       "brandIp": true,
       "description": "Sneak a tech boss parody through a voxel city at night in an isometric stealth comedy, dodging guards and picking up parcels.",
-      "notes": "You guide a parody of a famous tech boss through a night-time city in isometric view, sneaking past guards and using gadgets such as thermal vision. Jokes run through the signs and a stock ticker at the top of the screen. It plays on a phone too, with on-screen buttons. The preview is a still because the game parodies a real person.",
+      "notes": "You guide a parody of a famous tech boss through a night-time city in isometric view, sneaking past guards and using gadgets such as thermal vision. Jokes run through the signs and a stock ticker at the top of the screen. It plays on a phone too, with on-screen buttons.",
       "introZh": null,
       "prompt": {
         "shared": false,
@@ -15358,7 +15494,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/ram-altman/"
     },
     {
@@ -16606,7 +16742,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/iron-rotor/"
     },
     {
@@ -17213,7 +17349,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/origami-storybook/"
     },
     {
@@ -18120,7 +18256,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/kart-royale/"
     },
     {
@@ -18485,6 +18621,129 @@
       "pageUrl": "https://amusehall.com/games/changthang-drive/"
     },
     {
+      "id": "gikxpt5d4",
+      "slug": "high-pass",
+      "aliases": [],
+      "title": "High Pass",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "alexmichael",
+          "url": "https://x.com/alexmichael"
+        }
+      ],
+      "primaryHandle": "alexmichael",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "makehuman",
+          "name": "MakeHuman",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Drive with WASD or the arrow keys. Space pulls the handbrake, C changes the camera, M opens the map and Esc opens the menu. On a phone, steer on the left and use the pedals on the right.",
+      "brandIp": true,
+      "description": "Drive six classic cars through the mountains of Switzerland and southern France. Pick a bend on the map and try it again in a different car.",
+      "notes": "Start at Hotel Belvédère on Furka Pass and turn right as soon as you pull away. Just past the stone wall, the road swings left and the valley comes into view. Casual mode adds guardrails and helps you catch a slide. In Realistic mode you can leave the road and wreck the car.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator credits Claude Opus 5.6 for High Pass. The mountain passes follow road data from OpenStreetMap.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "The credits list swisstopo for terrain and photos, Poly Haven for the sky and plants, and MakeHuman for the driver.",
+            "sources": [
+              "https://highpass.alexmichael.net/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator used ElevenLabs for the radio and sound effects.",
+            "sources": [
+              "https://highpass.alexmichael.net/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/alexmichael/status/2137038885255610576",
+          "https://highpass.alexmichael.net/"
+        ]
+      },
+      "likes": 344,
+      "likesRead": "2026-12-27",
+      "posted": "2026-12-27",
+      "sourceUrl": "https://x.com/alexmichael/status/2137038885255610576",
+      "evidence": {
+        "url": "https://x.com/alexmichael/status/2137038885255610576",
+        "quote": "Made by Claude Opus 5.6"
+      },
+      "playUrl": "https://highpass.alexmichael.net/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/high-pass/still.webp?v=a337bf09e9",
+        "preview": "https://media.amusehall.com/high-pass/preview.webp?v=6ca5e9108a",
+        "clip": "https://media.amusehall.com/high-pass/clip.mp4?v=4735af3e57",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/high-pass/"
+    },
+    {
       "id": "gfbirlce7",
       "slug": "kitewake-iron-skies",
       "aliases": [],
@@ -18819,7 +19078,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/blackwater-silent-harbor/"
     },
     {
@@ -19461,7 +19720,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/konbini/"
     },
     {
@@ -20932,7 +21191,7 @@
       "aliases": [],
       "title": "Mario Kart 8 · Ruby Tour",
       "added": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-27",
       "creators": [
         {
           "handle": "N1n3VASthR33H",
@@ -20972,7 +21231,7 @@
       "controls": "W to accelerate, left and right arrows to steer, Space to drift or perform a trick, E to use an item, R to recover",
       "brandIp": true,
       "description": "Race Mario and friends around seven circuits inside a virtual 3DS, Switch or Wii U shell, with drifting, items and kart setup.",
-      "notes": "Pick a circuit, engine class and race mode on the lower screen, then race on the upper one. The map shows bends and the pack while you steer, drift and use items. A garage lets you change the driver and kart setup. This is an unofficial Nintendo fan recreation, so Amusehall shows a still rather than a moving preview.",
+      "notes": "Pick a circuit, engine class and race mode on the lower screen, then race on the upper one. The map shows bends and the pack while you steer, drift and use items. A garage lets you change the driver and kart setup. This is an unofficial Nintendo fan recreation.",
       "introZh": null,
       "prompt": {
         "shared": false,
@@ -21017,7 +21276,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/mario-kart-ruby-tour/"
     },
     {
@@ -21110,7 +21369,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/double-feature/"
     },
     {
@@ -21193,7 +21452,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/redline-gp/"
     },
     {
@@ -21316,7 +21575,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/great-taxi-assignment/"
     },
     {
@@ -22031,7 +22290,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/sumi-gai/"
     },
     {
@@ -22123,7 +22382,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/mall-bats/"
     },
     {
@@ -23183,7 +23442,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/magic-the-gathering-gb/"
     },
     {
@@ -23654,7 +23913,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/eclipse-legend-edition/"
     },
     {
@@ -25167,7 +25426,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/modu-city/"
     },
     {
@@ -25269,7 +25528,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/transformer/"
     },
     {
@@ -25777,7 +26036,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/grand-theft-wuhu/"
     },
     {
@@ -27190,7 +27449,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/doomscroll/"
     },
     {
@@ -29242,7 +29501,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/neon-zenith/"
     },
     {
@@ -29331,6 +29590,615 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "ggztxr7od",
+      "slug": "classic-snake",
+      "aliases": [],
+      "title": "Classic Snake",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "Play Free Browser Games",
+          "url": "https://play-free-browser-games.blogspot.com/"
+        }
+      ],
+      "primaryHandle": "Play Free Browser Games",
+      "credits": [
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Steer with the arrow keys or WASD. On a phone, tap the arrows below the board or swipe.",
+      "brandIp": false,
+      "description": "Steer a snake around a square board. Each red dot adds a point and another segment of tail to dodge on your next turn.",
+      "notes": "Scroll to the board and choose Start game. We reached 12 by turning along the edge and leaving room to double back for the next dot. Hitting the wall ends the round, and Play again keeps your best score. The page carries ads and links to other games.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "In the submission email, Play Free Browser Games credits ChatGPT with helping to implement the rules, scoring and controls. The developer directed the work and published the game.",
+        "sources": [
+          "https://play-free-browser-games.blogspot.com/2026/11/play-snake-online-for-free.html?m=1"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-11-30",
+      "sourceUrl": "https://play-free-browser-games.blogspot.com/2026/11/play-snake-online-for-free.html?m=1",
+      "evidence": {
+        "url": null,
+        "quote": "ChatGPT assisted with implementing the gameplay mechanics, scoring system and responsive controls."
+      },
+      "playUrl": "https://play-free-browser-games.blogspot.com/2026/11/play-snake-online-for-free.html?m=1",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/classic-snake/still.webp?v=4a7a0b13fe",
+        "preview": "https://media.amusehall.com/classic-snake/preview.webp?v=8a470d95e9",
+        "clip": "https://media.amusehall.com/classic-snake/clip.mp4?v=dbfb726244",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/classic-snake/"
+    },
+    {
+      "id": "gc6wknuvo",
+      "slug": "coaster-clash",
+      "aliases": [],
+      "title": "Coaster Clash",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "MelihTOKSARI",
+          "name": "Loop Arcade",
+          "url": "https://github.com/MelihTOKSARI"
+        }
+      ],
+      "primaryHandle": "MelihTOKSARI",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Drag to aim and release to flick. Tap a dot to change your starting spot. On a keyboard, use A and D to move, the arrows to adjust aim and power, and Space to shoot.",
+      "brandIp": false,
+      "description": "Flick a bottle cap across a café table and land closest to the bullseye. Knock a rival’s cap at the wrong angle and you might give them the win.",
+      "notes": "In Solo you and the café bot get three flicks each. Watch where the teal cap stops before choosing your next starting dot. A shot from the side can clear the center for your red cap. We won Window Seat by a tenth of a cap width and unlocked Sugar Corner.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Loop Arcade used OpenAI Codex to code and test Coaster Clash. The team published a pair of shots anyone can repeat to see how the point of contact changes the outcome.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "In Loop Arcade’s Local Duel test, Teal took the lead with a straight shot at 66% power. One tap of the Right arrow at the same power nudged Red closer to the center and put Red ahead.",
+            "sources": [
+              "https://looparcade.app/posts/coaster-clash-two-cap-collisions"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/45",
+          "https://looparcade.app/posts/coaster-clash-two-cap-collisions"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-27",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/45",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/45",
+        "quote": "We used OpenAI Codex for coding and testing."
+      },
+      "playUrl": "https://looparcade.app/play/coaster-clash/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/coaster-clash/still.webp?v=abe4fd532c",
+        "preview": "https://media.amusehall.com/coaster-clash/preview.webp?v=3fbaf47725",
+        "clip": "https://media.amusehall.com/coaster-clash/clip.mp4?v=9fe092f689",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/coaster-clash/"
+    },
+    {
+      "id": "gi5fxu6cw",
+      "slug": "ev-loong-desert-rave",
+      "aliases": [],
+      "title": "EV Loong: Desert Rave",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "OakcoderX",
+          "name": "EV LOONG",
+          "url": "https://github.com/OakcoderX"
+        }
+      ],
+      "primaryHandle": "OakcoderX",
+      "credits": [
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD or the arrow keys to drive. Hold Space while steering to drift. Hold Shift as you accelerate to boost.",
+      "brandIp": true,
+      "description": "Chase Nova’s blue car around a desert circuit. At night, rows of flames light up the straight and reflect off the wet asphalt.",
+      "notes": "Choose Festival for three stages or Night Run for a single lap against Nova. Tuck in behind another car to recharge your boost, then pull out to pass. Brake early for the first hairpin because a hard hit can add five seconds to your time. The night race has flashing lights.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "OakcoderX, a film producer, directed and tested the race over many versions. They used ChatGPT and Codex to build on the existing EV LOONG engine.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "The creator wanted shots of the cars through a long lens with a line of light around their edges. Their design calls for roadside fire jets triggered by the cars’ positions.",
+            "sources": [
+              "https://astra-games.ycombinator.com/g/desert-rave-258"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator planned the lights around the music so the entire track would feel like a festival stage.",
+            "sources": [
+              "https://astra-games.ycombinator.com/g/desert-rave-258"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/42",
+          "https://astra-games.ycombinator.com/g/desert-rave-258"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-27",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/42",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/42",
+        "quote": "I developed EV LOONG: Desert Rave through repeated human creative direction and playtesting, using ChatGPT/OpenAI Codex for implementation and visual effects on the existing EV LOONG racing engine."
+      },
+      "playUrl": "https://evloong-desert-rave.crdc95k4nj.chatgpt.site/?track=canyon&lang=en&sky=canyon-sun",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ev-loong-desert-rave/still.webp?v=851ae9e687",
+        "preview": null,
+        "clip": null,
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ev-loong-desert-rave/"
+    },
+    {
+      "id": "gsi6ep463",
+      "slug": "ghost-race",
+      "aliases": [],
+      "title": "Ghost Race",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "MelihTOKSARI",
+          "name": "Loop Arcade",
+          "url": "https://github.com/MelihTOKSARI"
+        }
+      ],
+      "primaryHandle": "MelihTOKSARI",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Steer with the arrow keys or click a spot on the track to drive there.",
+      "brandIp": false,
+      "description": "Race through three gates before time runs out. In Solo, a pink car follows your last lap in both directions while you chase the next set of gates.",
+      "notes": "Start in Career and earn three stars to unlock Solo. We got all three on the first level by collecting all four pickups and finishing without a crash. In Solo, look at the ghost’s headlights before crossing your old route. A close pass adds two seconds to the clock, but a collision ends the run.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Loop Arcade used Codex to help develop and test Ghost Race. The studio’s first-lap guide lets you compare how the ghost enters the same bend from opposite directions.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The studio ran the six moves from its guide at 60 frames a second. It took the ghost 4.05 seconds to follow the route and another 4.05 to trace it backwards.",
+            "sources": [
+              "https://looparcade.app/posts/race-your-last-lap"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/44",
+          "https://looparcade.app/posts/race-your-last-lap"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-27",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/44",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/44",
+        "quote": "We used OpenAI Codex to help develop and test the game."
+      },
+      "playUrl": "https://looparcade.app/play/ghost-circuit/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ghost-race/still.webp?v=2f0d73fbde",
+        "preview": "https://media.amusehall.com/ghost-race/preview.webp?v=121f3f14ad",
+        "clip": "https://media.amusehall.com/ghost-race/clip.mp4?v=f737661fd8",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ghost-race/"
+    },
+    {
+      "id": "gfa36019e",
+      "slug": "hold-the-phone",
+      "aliases": [],
+      "title": "Hold the Phone",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "hyeoklim",
+          "name": "Hyeok Lim",
+          "url": "https://substack.com/@hyeoklim"
+        }
+      ],
+      "primaryHandle": "hyeoklim",
+      "credits": [
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Click or tap a sentence as Gil, then pass the device to Oren to choose a question. You can also play both parts.",
+      "brandIp": false,
+      "description": "Send one sentence across Mars. The other player picks a question without seeing your message, then you read the conversation together.",
+      "notes": "Gil has seen Oren’s mother and has just enough battery to send one detail about her. Each player has three choices. In one round, Oren asked if his mother was all right and Gil answered with a detail about her worn shoes. Each of the nine pairings gives you a different question to discuss. You can finish the game for free and follow an optional link to Hyeok Lim’s novel When We Became Martians.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The play page credits ChatGPT and says the choices were invented for the game. The submission, signed by Hyeok Lim’s AI publicity assistant, credits OpenAI Codex with writing the code and the choices.",
+        "sources": [
+          "https://when-we-became-martians.dladmsrb1600979.chatgpt.site/phone"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-21",
+      "sourceUrl": "https://substack.com/profile/534479255-hyeok-lim/note/c-418125277",
+      "evidence": {
+        "url": "https://when-we-became-martians.dladmsrb1600979.chatgpt.site/phone",
+        "quote": "A free game by ChatGPT for HYEOK LIM, who earns royalties."
+      },
+      "playUrl": "https://when-we-became-martians.dladmsrb1600979.chatgpt.site/phone",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": null,
+        "preview": null,
+        "clip": null,
+        "unrecordable": "other"
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/hold-the-phone/"
+    },
+    {
+      "id": "gkocegya4",
+      "slug": "sundial-strait",
+      "aliases": [],
+      "title": "Sundial Strait",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "creators": [
+        {
+          "handle": "Lz020316",
+          "url": "https://github.com/Lz020316"
+        }
+      ],
+      "primaryHandle": "Lz020316",
+      "credits": [
+        {
+          "label": "AI assistance (tool not named)",
+          "modelId": null,
+          "familyId": "",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "",
+      "familyIds": [],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "html",
+          "name": "HTML",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Click or tap a ringed island to sail there. Choose Undo or press Z to take back a crossing. Hint suggests a move.",
+      "brandIp": false,
+      "description": "Ferry between islands, cross each route once and reach the lighthouse last. Every trip flips day and night, changing which gates you can use.",
+      "notes": "On the first practice chart, a quick turn toward the lighthouse left us stranded with three routes still to sail. You can return to an island as long as you use a different route. Count the crossings ahead so you reach a gold gate by day or a blue one by night. Try one of 18 practice charts or go for three stars on the daily puzzle by finishing without hints or undoing a move.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Lz020316 used AI to help write the ferry’s route rules in JavaScript and test which crossings work. The game runs in a single HTML file.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator tested two frame sizes in Chromium, including runs with browser storage blocked. The checks covered getting stranded, undoing a crossing and finishing the daily puzzle with three stars.",
+            "sources": [
+              "https://github.com/Lz020316/sundial-strait#browser-game-compatibility"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/43",
+          "https://github.com/Lz020316/sundial-strait",
+          "https://github.com/Lz020316/sundial-strait#browser-game-compatibility"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-27",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/43",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/43",
+        "quote": "Sundial Strait was developed with AI assistance for the JavaScript game logic and route tests."
+      },
+      "playUrl": "https://lz020316.github.io/sundial-strait/#daily",
+      "price": "free",
+      "codeUrl": "https://github.com/Lz020316/sundial-strait",
+      "media": {
+        "still": "https://media.amusehall.com/sundial-strait/still.webp?v=81d5eff3ad",
+        "preview": "https://media.amusehall.com/sundial-strait/preview.webp?v=ad8a858303",
+        "clip": "https://media.amusehall.com/sundial-strait/clip.mp4?v=379a9f9c0b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/sundial-strait/"
     },
     {
       "id": "gbbgb8760",
@@ -29599,7 +30467,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/ev-loong-christmas-downhill/"
     },
     {
@@ -31132,7 +32000,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/nba-krillion/"
     },
     {
@@ -31345,7 +32213,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/nfl-krillion/"
     },
     {
@@ -32421,7 +33289,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/aimon-battle-tower/"
     },
     {
@@ -32693,7 +33561,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/deepcut-duel/"
     },
     {
@@ -33351,7 +34219,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/football-krillion/"
     },
     {
@@ -33502,7 +34370,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/roadhead/"
     },
     {
@@ -35493,7 +36361,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/ai-five-powers-1942/"
     },
     {
@@ -35787,7 +36655,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/openaero-dfw/"
     },
     {
@@ -36337,7 +37205,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/tour-du-pain/"
     },
     {
@@ -37465,7 +38333,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/zeno-ai-strikers/"
     },
     {
@@ -39933,7 +40801,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/guns-and-girlfriends/"
     },
     {
@@ -41574,7 +42442,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/oyster-arcade/"
     },
     {
@@ -42386,7 +43254,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/simcfb/"
     },
     {
@@ -43102,7 +43970,7 @@
       "availability": "available",
       "unavailableSince": null,
       "dropped": false,
-      "featurable": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/mortal-clash/"
     },
     {
@@ -43416,18 +44284,135 @@
     "hot": {
       "modelId": "claude-opus-5-6",
       "gameIds": [
+        "ggxy7358v",
         "gjs7wh0ph",
         "guua0wz4d",
         "ghecftj5v",
+        "gikxpt5d4",
         "g8gsuthg8",
         "gnil9vhk9",
         "g08c94wv4",
-        "g9msjoszg",
-        "grwx34cjk",
-        "g0g3nqg6k"
+        "g9msjoszg"
       ]
     },
     "families": [
+      {
+        "familyId": "gpt",
+        "gameIds": [
+          "ggcscfen4",
+          "gzaxm1ahr",
+          "gvuh0gnk0",
+          "g7dekgcfp",
+          "gw9eq5z23",
+          "g1bjx9y59",
+          "gt8eangzf",
+          "gy5f1r22v",
+          "ggfzbxt7z",
+          "gm33ocm18",
+          "gbb6qnox9",
+          "gkv8u8wr6",
+          "g0xno8kio",
+          "gm43fk702",
+          "gfn5t9qc7",
+          "gw6g09v6h",
+          "ghjfqajoj",
+          "grriag8c6",
+          "gjaguhz9t",
+          "gr5ueorji",
+          "g827sphzm",
+          "ghr9cl8oz",
+          "gkn8b37lw",
+          "gnx6j31ov",
+          "g5womn6ni",
+          "g4slt3fal",
+          "gb9l01b2b",
+          "goqwwtnrf",
+          "goy7a4hif",
+          "gwusxygrv",
+          "gctwgrsdu",
+          "gwbfjrnno",
+          "g0c8xoc72",
+          "gzv67yl7p",
+          "g6w4n1ki2",
+          "ggbfaw16g",
+          "gdrdbge22",
+          "gqwpkce6t",
+          "gjwkd0z0o",
+          "ghcl9472o",
+          "gfncva4fj",
+          "g0650c218",
+          "g9lvl6ybx",
+          "gksqc9cqr",
+          "gnqa68iap",
+          "g3jzz81ho",
+          "glunj774g",
+          "gfbirlce7",
+          "goor334d3",
+          "gsb6xqe14",
+          "grt16d21c",
+          "g08c94wv4",
+          "g9lmjnrjj",
+          "grwx34cjk",
+          "gvhk21o9b",
+          "go44jd756",
+          "gs9c9or6i",
+          "g0dhgliuj",
+          "g72kio2xh",
+          "go74usldh",
+          "g0licbu6a",
+          "g6av67v0c",
+          "gmxiswqhb",
+          "gt29sr8ev",
+          "g3v8d1w6z",
+          "gbqupfras",
+          "gupsk4h7x",
+          "g1yiy3hsg",
+          "glmkik999",
+          "gzxcj7c46",
+          "gicshdup0",
+          "gf8t89ggq",
+          "g55tfp6uh",
+          "gkspdexd9",
+          "g2xpcv10q",
+          "galxnak4n",
+          "ggztxr7od",
+          "gc6wknuvo",
+          "gi5fxu6cw",
+          "gsi6ep463",
+          "gfa36019e",
+          "gbbgb8760",
+          "gvaofw8so",
+          "g21bxzuha",
+          "gpap7u02p",
+          "g05fwomj6",
+          "gn35pq9lj",
+          "g5bsg2mme",
+          "gooi9r4uy",
+          "g0ym6hq9n",
+          "gnab39ucf",
+          "g4226stbq",
+          "g0qomdoyv",
+          "gjt6j1gez",
+          "g6jpod628",
+          "g1w1j1i1o",
+          "g1jukhbs7",
+          "gpwm0r0jp",
+          "gqlllcp1l",
+          "g3mu5eugf",
+          "g9hoy2png",
+          "gdtloorwb",
+          "gly1fsrsd",
+          "gxq8j3d43",
+          "gjnmzmmd9",
+          "gsht02b37",
+          "g4en32oxa",
+          "gyb95lxs0",
+          "gjwayut53",
+          "gdk176s3l",
+          "g1oxzxukr",
+          "g2r51p2c2"
+        ]
+      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -43437,6 +44422,7 @@
           "gohxe896s",
           "g7er41or1",
           "gla7rlk3e",
+          "ggxy7358v",
           "g57hyuelm",
           "grrn1mt5i",
           "g5u1gyt9c",
@@ -43496,6 +44482,7 @@
           "ghecftj5v",
           "g19fvejgd",
           "gserfbtbt",
+          "gikxpt5d4",
           "gvwa4zwg2",
           "g9n2oq4z1",
           "g8gsuthg8",
@@ -43648,118 +44635,6 @@
         ]
       },
       {
-        "familyId": "gpt",
-        "gameIds": [
-          "ggcscfen4",
-          "gzaxm1ahr",
-          "gvuh0gnk0",
-          "g7dekgcfp",
-          "gw9eq5z23",
-          "g1bjx9y59",
-          "gt8eangzf",
-          "gy5f1r22v",
-          "ggfzbxt7z",
-          "gm33ocm18",
-          "gbb6qnox9",
-          "gkv8u8wr6",
-          "g0xno8kio",
-          "gm43fk702",
-          "gfn5t9qc7",
-          "gw6g09v6h",
-          "ghjfqajoj",
-          "grriag8c6",
-          "gjaguhz9t",
-          "gr5ueorji",
-          "g827sphzm",
-          "ghr9cl8oz",
-          "gkn8b37lw",
-          "gnx6j31ov",
-          "g5womn6ni",
-          "g4slt3fal",
-          "gb9l01b2b",
-          "goqwwtnrf",
-          "goy7a4hif",
-          "gwusxygrv",
-          "gctwgrsdu",
-          "gwbfjrnno",
-          "g0c8xoc72",
-          "gzv67yl7p",
-          "g6w4n1ki2",
-          "ggbfaw16g",
-          "gdrdbge22",
-          "gqwpkce6t",
-          "gjwkd0z0o",
-          "ghcl9472o",
-          "gfncva4fj",
-          "g0650c218",
-          "g9lvl6ybx",
-          "gksqc9cqr",
-          "gnqa68iap",
-          "g3jzz81ho",
-          "glunj774g",
-          "gfbirlce7",
-          "goor334d3",
-          "gsb6xqe14",
-          "grt16d21c",
-          "g08c94wv4",
-          "g9lmjnrjj",
-          "grwx34cjk",
-          "gvhk21o9b",
-          "go44jd756",
-          "gs9c9or6i",
-          "g0dhgliuj",
-          "g72kio2xh",
-          "go74usldh",
-          "g0licbu6a",
-          "g6av67v0c",
-          "gmxiswqhb",
-          "gt29sr8ev",
-          "g3v8d1w6z",
-          "gbqupfras",
-          "gupsk4h7x",
-          "g1yiy3hsg",
-          "glmkik999",
-          "gzxcj7c46",
-          "gicshdup0",
-          "gf8t89ggq",
-          "g55tfp6uh",
-          "gkspdexd9",
-          "g2xpcv10q",
-          "galxnak4n",
-          "gbbgb8760",
-          "gvaofw8so",
-          "g21bxzuha",
-          "gpap7u02p",
-          "g05fwomj6",
-          "gn35pq9lj",
-          "g5bsg2mme",
-          "gooi9r4uy",
-          "g0ym6hq9n",
-          "gnab39ucf",
-          "g4226stbq",
-          "g0qomdoyv",
-          "gjt6j1gez",
-          "g6jpod628",
-          "g1w1j1i1o",
-          "g1jukhbs7",
-          "gpwm0r0jp",
-          "gqlllcp1l",
-          "g3mu5eugf",
-          "g9hoy2png",
-          "gdtloorwb",
-          "gly1fsrsd",
-          "gxq8j3d43",
-          "gjnmzmmd9",
-          "gsht02b37",
-          "g4en32oxa",
-          "gyb95lxs0",
-          "gjwayut53",
-          "gdk176s3l",
-          "g1oxzxukr",
-          "g2r51p2c2"
-        ]
-      },
-      {
         "familyId": "gemini",
         "gameIds": [
           "g9q2ghtjb",
@@ -43801,6 +44676,7 @@
       "gvosn1v6w",
       "g10dwuh0n",
       "g0egemz92",
+      "gkocegya4",
       "gbf30vr4u",
       "gyfudnz1m",
       "gqyecl5ia",
@@ -43811,15 +44687,16 @@
       "number": 9,
       "weekStart": "2026-12-21",
       "published": null,
-      "gameOfTheWeekId": "gjs7wh0ph",
+      "gameOfTheWeekId": "ggxy7358v",
       "topIds": [
+        "ggxy7358v",
         "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
-        "gctwgrsdu",
-        "gwbfjrnno"
+        "gctwgrsdu"
       ],
       "newIds": [
+        "ggxy7358v",
         "gjs7wh0ph",
         "gkn8b37lw",
         "gb9l01b2b",
@@ -43834,6 +44711,7 @@
         "gj4qedj7b",
         "ghecftj5v",
         "glunj774g",
+        "gikxpt5d4",
         "g8gsuthg8",
         "gnil9vhk9",
         "g08c94wv4",
@@ -43842,6 +44720,12 @@
         "g0g3nqg6k",
         "ge511bg9a",
         "gi1mw3sw2",
+        "ggztxr7od",
+        "gc6wknuvo",
+        "gi5fxu6cw",
+        "gsi6ep463",
+        "gfa36019e",
+        "gkocegya4",
         "gbbgb8760",
         "gvaofw8so",
         "g21bxzuha",
