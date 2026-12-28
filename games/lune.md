@@ -2,7 +2,7 @@
 
 **[▶ Play LUNE](https://amusehall.com/games/lune/)** · [Original post](https://www.reddit.com/r/playmygame/comments/1yn6qgz/)
 
-<a href="https://amusehall.com/games/lune/"><img src="https://media.amusehall.com/lune/preview.webp?v=d9e8d07001" alt="LUNE by @ThePeopleofCX" width="100%"></a>
+<a href="https://amusehall.com/games/lune/"><img src="https://media.amusehall.com/lune/preview.webp?v=41468a7c64" alt="LUNE by @ThePeopleofCX" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Codex
 - **Where they name the AI:** [“I made it with Astra 6.3 in Codex and Three.js, with Midjourney for the original illustrations and ElevenLabs for the narration.”](https://www.reddit.com/r/playmygame/comments/1yn6qgz/)

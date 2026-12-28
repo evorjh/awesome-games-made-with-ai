@@ -2,7 +2,7 @@
 
 **[▶ Play Hell Yeah! Marines Drift](https://amusehall.com/games/marines-drift/)** · [Original post](https://x.com/TheDudee/status/2133964125839687759)
 
-<a href="https://amusehall.com/games/marines-drift/"><img src="https://media.amusehall.com/marines-drift/preview.webp?v=45490f3875" alt="Hell Yeah! Marines Drift by @TheDudee" width="100%"></a>
+<a href="https://amusehall.com/games/marines-drift/"><img src="https://media.amusehall.com/marines-drift/preview.webp?v=0b26db075a" alt="Hell Yeah! Marines Drift by @TheDudee" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“The entire game was made with @OpenAI Astra 6.3 and @TripoAI”](https://x.com/TheDudee/status/2133964125839687759)

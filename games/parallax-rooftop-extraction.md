@@ -2,7 +2,7 @@
 
 **[▶ Play Parallax](https://amusehall.com/games/parallax-rooftop-extraction/)** · [Original post](https://x.com/DannyLimanseta/status/2132134233363873956)
 
-<a href="https://amusehall.com/games/parallax-rooftop-extraction/"><img src="https://media.amusehall.com/parallax-rooftop-extraction/preview.webp?v=06f2f85d20" alt="Parallax by @DannyLimanseta" width="100%"></a>
+<a href="https://amusehall.com/games/parallax-rooftop-extraction/"><img src="https://media.amusehall.com/parallax-rooftop-extraction/preview.webp?v=aa2afb2728" alt="Parallax by @DannyLimanseta" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Codex
 - **Where they name the AI:** [“I did more tests with Astra 6.3, including this ThreeJS parkour demo.”](https://x.com/DannyLimanseta/status/2132134233363873956)

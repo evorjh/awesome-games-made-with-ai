@@ -2,7 +2,7 @@
 
 **[▶ Play 1on1 JAM](https://amusehall.com/games/1on1-jam/)** · [Original post](https://x.com/cemnahit/status/2134012526132179212)
 
-<a href="https://amusehall.com/games/1on1-jam/"><img src="https://media.amusehall.com/1on1-jam/preview.webp?v=d935845cfb" alt="1on1 JAM by @cemnahit" width="100%"></a>
+<a href="https://amusehall.com/games/1on1-jam/"><img src="https://media.amusehall.com/1on1-jam/preview.webp?v=ee524df7cf" alt="1on1 JAM by @cemnahit" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, ChatGPT
 - **Where they name the AI:** [“we made an arcade basketball game using @ChatGPT Astra 6.3 with @fal and @threejs to play together.”](https://x.com/cemnahit/status/2134012526132179212)

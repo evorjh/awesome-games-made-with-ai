@@ -2,7 +2,7 @@
 
 **[▶ Play 夜市送單王 · Night Market Runner](https://amusehall.com/games/night-market-runner/)** · [Original post](https://www.youtube.com/watch?v=z5EVAG43Tgc)
 
-<a href="https://amusehall.com/games/night-market-runner/"><img src="https://media.amusehall.com/night-market-runner/preview.webp?v=6bc31942db" alt="夜市送單王 · Night Market Runner by @austinchou888" width="100%"></a>
+<a href="https://amusehall.com/games/night-market-runner/"><img src="https://media.amusehall.com/night-market-runner/preview.webp?v=0d5f1bf553" alt="夜市送單王 · Night Market Runner by @austinchou888" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“這集我用Claude Code 搭配 Higgsfield MCP，透過Claude MCP串接 AI 工具，自動生成遊戲美術元件、角色與場景，再一步步完成遊戲開發”](https://www.youtube.com/watch?v=z5EVAG43Tgc)

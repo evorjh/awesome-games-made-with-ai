@@ -2,7 +2,7 @@
 
 **[▶ Play Undertow](https://amusehall.com/games/undertow/)** · [Original post](https://x.com/AravSrinivas/status/2136358465413234784)
 
-<a href="https://amusehall.com/games/undertow/"><img src="https://media.amusehall.com/undertow/preview.webp?v=a8efcd2d2d" alt="Undertow by @AravSrinivas" width="100%"></a>
+<a href="https://amusehall.com/games/undertow/"><img src="https://media.amusehall.com/undertow/preview.webp?v=0d6ac0f17d" alt="Undertow by @AravSrinivas" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Claude Opus 5.6, Perplexity
 - **Where they name the AI:** [“A browser-based first-person survival game built on Perplexity Computer set in ten interconnected liminal spaces using Three.js.”](https://x.com/AravSrinivas/status/2136358465413234784)

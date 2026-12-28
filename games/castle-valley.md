@@ -2,7 +2,7 @@
 
 **[▶ Play Castle Valley](https://amusehall.com/games/castle-valley/)** · [Original post](https://x.com/__morse/status/2122013410309153042)
 
-<a href="https://amusehall.com/games/castle-valley/"><img src="https://media.amusehall.com/castle-valley/preview.webp?v=499c137c0e" alt="Castle Valley by @__morse" width="100%"></a>
+<a href="https://amusehall.com/games/castle-valley/"><img src="https://media.amusehall.com/castle-valley/preview.webp?v=bc2be6e445" alt="Castle Valley by @__morse" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“fable 5.2 created it for real. playable in your browser”](https://x.com/__morse/status/2122013410309153042)

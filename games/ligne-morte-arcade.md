@@ -2,7 +2,7 @@
 
 **[▶ Play Ligne Morte Arcade](https://amusehall.com/games/ligne-morte-arcade/)** · [Original post](https://x.com/Dimillian/status/2136350266886619543)
 
-<a href="https://amusehall.com/games/ligne-morte-arcade/"><img src="https://media.amusehall.com/ligne-morte-arcade/preview.webp?v=f6dff0599f" alt="Ligne Morte Arcade by @Dimillian" width="100%"></a>
+<a href="https://amusehall.com/games/ligne-morte-arcade/"><img src="https://media.amusehall.com/ligne-morte-arcade/preview.webp?v=85866559d6" alt="Ligne Morte Arcade by @Dimillian" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Merry xmas, here is a new zombie game, using GPT-6.3 Astra capabilities, photorealistic graphic, fun gameplay, good zombies (MakeHuman + custom) and using the new sound capabilities for an immersive soundscape and effects!”](https://x.com/Dimillian/status/2136350266886619543)

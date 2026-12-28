@@ -2,7 +2,7 @@
 
 **[▶ Play Pocket Salvage](https://amusehall.com/games/pocket-salvage/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/49)
 
-<a href="https://amusehall.com/games/pocket-salvage/"><img src="https://media.amusehall.com/pocket-salvage/preview.webp?v=e62d69c2b8" alt="Pocket Salvage by @RaresKeY and @dalejmooney" width="100%"></a>
+<a href="https://amusehall.com/games/pocket-salvage/"><img src="https://media.amusehall.com/pocket-salvage/preview.webp?v=0703b62482" alt="Pocket Salvage by @RaresKeY and @dalejmooney" width="100%"></a>
 
 - **Made with:** Claude, Codex
 - **Where they name the AI:** [“Claude, Codex, Dale&#39;s custom https://bitwright.app/ for art”](https://github.com/lappemic/awesome-ai-built-games/issues/49)

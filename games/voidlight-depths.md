@@ -2,7 +2,7 @@
 
 **[▶ Play Voidlight Depths](https://amusehall.com/games/voidlight-depths/)** · [Original post](https://x.com/kevin_t_ngo/status/2125982976483975534)
 
-<a href="https://amusehall.com/games/voidlight-depths/"><img src="https://media.amusehall.com/voidlight-depths/preview.webp?v=9b6c663141" alt="Voidlight Depths by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/voidlight-depths/"><img src="https://media.amusehall.com/voidlight-depths/preview.webp?v=b3732b5c25" alt="Voidlight Depths by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I asked Fable 5.2 to make a space dungeon crawler”](https://x.com/kevin_t_ngo/status/2125982976483975534)

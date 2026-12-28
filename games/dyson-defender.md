@@ -2,7 +2,7 @@
 
 **[▶ Play Dyson Defender](https://amusehall.com/games/dyson-defender/)** · [Original post](https://x.com/hankofalltrades/status/1895422775998959945)
 
-<a href="https://amusehall.com/games/dyson-defender/"><img src="https://media.amusehall.com/dyson-defender/preview.webp?v=8cb3adc5ae" alt="Dyson Defender by @hankofalltrades" width="100%"></a>
+<a href="https://amusehall.com/games/dyson-defender/"><img src="https://media.amusehall.com/dyson-defender/preview.webp?v=0c9690b1c3" alt="Dyson Defender by @hankofalltrades" width="100%"></a>
 
 - **Made with:** Claude Code, Cursor (model not named)
 - **Where they name the AI:** [“Started by playing around in claude code preview”](https://x.com/hankofalltrades/status/1895422780054942141)

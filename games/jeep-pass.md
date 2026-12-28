@@ -2,7 +2,7 @@
 
 **[▶ Play Jeep Pass](https://amusehall.com/games/jeep-pass/)** · [Original post](https://x.com/prasenx/status/2131745326801498354)
 
-<a href="https://amusehall.com/games/jeep-pass/"><img src="https://media.amusehall.com/jeep-pass/preview.webp?v=85350f405e" alt="Jeep Pass by @prasenx" width="100%"></a>
+<a href="https://amusehall.com/games/jeep-pass/"><img src="https://media.amusehall.com/jeep-pass/preview.webp?v=1762f13e1b" alt="Jeep Pass by @prasenx" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, ChatGPT
 - **Where they name the AI:** [“gpt 6.3 astra built a drivable snowy mountain pass in three.js.”](https://x.com/prasenx/status/2131745326801498354)

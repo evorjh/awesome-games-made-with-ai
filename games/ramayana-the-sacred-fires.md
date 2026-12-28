@@ -2,7 +2,7 @@
 
 **[▶ Play Ramayana: The Sacred Fires](https://amusehall.com/games/ramayana-the-sacred-fires/)** · [Original post](https://x.com/Thaxnay/status/2123487166831734894)
 
-<a href="https://amusehall.com/games/ramayana-the-sacred-fires/"><img src="https://media.amusehall.com/ramayana-the-sacred-fires/preview.webp?v=7e05d8f46a" alt="Ramayana: The Sacred Fires by @Thaxnay" width="100%"></a>
+<a href="https://amusehall.com/games/ramayana-the-sacred-fires/"><img src="https://media.amusehall.com/ramayana-the-sacred-fires/preview.webp?v=f59b08a8ee" alt="Ramayana: The Sacred Fires by @Thaxnay" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, GPT and Codex
 - **Where they name the AI:** [“Built in Unity + Blender + Claude + GPT.”](https://x.com/Thaxnay/status/2123487166831734894)

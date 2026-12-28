@@ -2,7 +2,7 @@
 
 **[▶ Play Kereta Malam](https://amusehall.com/games/kereta-malam/)** · [Original post](https://x.com/AlleyBo55/status/2136683494806065374)
 
-<a href="https://amusehall.com/games/kereta-malam/"><img src="https://media.amusehall.com/kereta-malam/preview.webp?v=e479b80a15" alt="Kereta Malam by @AlleyBo55" width="100%"></a>
+<a href="https://amusehall.com/games/kereta-malam/"><img src="https://media.amusehall.com/kereta-malam/preview.webp?v=5de86dd235" alt="Kereta Malam by @AlleyBo55" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Claude Opus 5.6
 - **Where they name the AI:** [“Gameplay · GPT-6.3 Astra @OpenAI Some art · Claude Opus 5.6 @ClaudeAI”](https://x.com/AlleyBo55/status/2136683494806065374)

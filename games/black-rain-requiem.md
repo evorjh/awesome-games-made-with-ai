@@ -2,7 +2,7 @@
 
 **[▶ Play Black Rain: Requiem](https://amusehall.com/games/black-rain-requiem/)** · [Original post](https://x.com/TokenGremlin/status/2131546330287784256)
 
-<a href="https://amusehall.com/games/black-rain-requiem/"><img src="https://media.amusehall.com/black-rain-requiem/preview.webp?v=03cba4c50a" alt="Black Rain: Requiem by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/black-rain-requiem/"><img src="https://media.amusehall.com/black-rain-requiem/preview.webp?v=90f57bafc4" alt="Black Rain: Requiem by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, ChatGPT
 - **Where they name the AI:** [“GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota.”](https://x.com/TokenGremlin/status/2131546330287784256)

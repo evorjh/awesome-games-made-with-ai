@@ -2,7 +2,7 @@
 
 **[▶ Play Changthang Drive](https://amusehall.com/games/changthang-drive/)** · [Original post](https://x.com/BlockInsight214/status/2136658859448234196)
 
-<a href="https://amusehall.com/games/changthang-drive/"><img src="https://media.amusehall.com/changthang-drive/preview.webp?v=57b0f399b4" alt="Changthang Drive by @BlockInsight214" width="100%"></a>
+<a href="https://amusehall.com/games/changthang-drive/"><img src="https://media.amusehall.com/changthang-drive/preview.webp?v=1abc133f18" alt="Changthang Drive by @BlockInsight214" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“GPT 6.3 Astra 带我去了西藏无人区”](https://x.com/BlockInsight214/status/2136658859448234196)

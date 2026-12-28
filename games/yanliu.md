@@ -2,7 +2,7 @@
 
 **[▶ Play 烟柳](https://amusehall.com/games/yanliu/)** · [Original post](https://x.com/elidlicom/status/2132486090645000647)
 
-<a href="https://amusehall.com/games/yanliu/"><img src="https://media.amusehall.com/yanliu/preview.webp?v=1426926579" alt="烟柳 by @elidlicom" width="100%"></a>
+<a href="https://amusehall.com/games/yanliu/"><img src="https://media.amusehall.com/yanliu/preview.webp?v=1eaa70bd1b" alt="烟柳 by @elidlicom" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“我用 GPT-6.3 Astra，花了不少功夫，做了一个能召唤中国东方神龙的仙侠风游戏——乘风御剑、骑着神龙，四处看仙界风景。”](https://x.com/elidlicom/status/2132486090645000647)

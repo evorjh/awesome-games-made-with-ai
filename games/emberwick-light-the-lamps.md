@@ -2,7 +2,7 @@
 
 **[▶ Play Emberwick — Light the Lamps](https://amusehall.com/games/emberwick-light-the-lamps/)** · [Original post](https://x.com/xikhar/status/2127443467651747840)
 
-<a href="https://amusehall.com/games/emberwick-light-the-lamps/"><img src="https://media.amusehall.com/emberwick-light-the-lamps/preview.webp?v=9f47b7d049" alt="Emberwick — Light the Lamps by @xikhar" width="100%"></a>
+<a href="https://amusehall.com/games/emberwick-light-the-lamps/"><img src="https://media.amusehall.com/emberwick-light-the-lamps/preview.webp?v=54dbcb6178" alt="Emberwick — Light the Lamps by @xikhar" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I made a pixel metroidvania using Fable 5.2 and fal MCP in a day.”](https://x.com/xikhar/status/2127443467651747840)

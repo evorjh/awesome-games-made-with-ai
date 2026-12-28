@@ -2,7 +2,7 @@
 
 **[▶ Play Lanternfall](https://amusehall.com/games/lanternfall/)** · [Original post](https://x.com/loktar00/status/2120192761542615271)
 
-<a href="https://amusehall.com/games/lanternfall/"><img src="https://media.amusehall.com/lanternfall/preview.webp?v=fc710b4bfe" alt="Lanternfall by @loktar00" width="100%"></a>
+<a href="https://amusehall.com/games/lanternfall/"><img src="https://media.amusehall.com/lanternfall/preview.webp?v=1ff1016270" alt="Lanternfall by @loktar00" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Fable 5.2 just created this entire game, animations, models, everything.”](https://x.com/loktar00/status/2120192761542615271)

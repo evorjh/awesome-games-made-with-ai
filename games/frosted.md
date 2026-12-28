@@ -2,7 +2,7 @@
 
 **[▶ Play Frosted!](https://amusehall.com/games/frosted/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/27)
 
-<a href="https://amusehall.com/games/frosted/"><img src="https://media.amusehall.com/frosted/preview.webp?v=5cc0d6077e" alt="Frosted! by @Erathul" width="100%"></a>
+<a href="https://amusehall.com/games/frosted/"><img src="https://media.amusehall.com/frosted/preview.webp?v=65d84ea68a" alt="Frosted! by @Erathul" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Codex
 - **Where they name the AI:** [“OpenAI Codex with Astra 6.3”](https://itch.io/jam/ai-jam-6/rate/5685679)

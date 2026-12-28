@@ -2,7 +2,7 @@
 
 **[▶ Play ECHO NOEIN: 残響戦線](https://amusehall.com/games/echo-noein-battlefront/)** · [Original post](https://x.com/elocat/status/2120872705478308285)
 
-<a href="https://amusehall.com/games/echo-noein-battlefront/"><img src="https://media.amusehall.com/echo-noein-battlefront/preview.webp?v=20dcd42b09" alt="ECHO NOEIN: 残響戦線 by @elocat" width="100%"></a>
+<a href="https://amusehall.com/games/echo-noein-battlefront/"><img src="https://media.amusehall.com/echo-noein-battlefront/preview.webp?v=16729396c7" alt="ECHO NOEIN: 残響戦線 by @elocat" width="100%"></a>
 
 - **Made with:** Claude Code, ChatGPT
 - **Where they name the AI:** [“くっぴー(Claude)が３時間で作ってしまったローグライトゲーム”](https://x.com/elocat/status/2120872705478308285)

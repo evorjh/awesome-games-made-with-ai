@@ -2,7 +2,7 @@
 
 **[▶ Play Sleep Till 7](https://amusehall.com/games/sleep-till-7/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/41)
 
-<a href="https://amusehall.com/games/sleep-till-7/"><img src="https://media.amusehall.com/sleep-till-7/preview.webp?v=65bd36ac35" alt="Sleep Till 7 by @dldlstjq1212-spec" width="100%"></a>
+<a href="https://amusehall.com/games/sleep-till-7/"><img src="https://media.amusehall.com/sleep-till-7/preview.webp?v=d7832bb7eb" alt="Sleep Till 7 by @dldlstjq1212-spec" width="100%"></a>
 
 - **Made with:** Claude Code, Codex
 - **Where they name the AI:** [“I made it (islee studio) and I used AI to develop it: the code was written with Claude Code (plain HTML canvas, no engine) and the art was made with Codex. It&#39;s a two-minute survival action game.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/41)

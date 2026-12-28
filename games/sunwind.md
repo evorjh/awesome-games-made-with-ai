@@ -2,7 +2,7 @@
 
 **[▶ Play Sunwind](https://amusehall.com/games/sunwind/)** · [Original post](https://x.com/TokenGremlin/status/2131553197080576035)
 
-<a href="https://amusehall.com/games/sunwind/"><img src="https://media.amusehall.com/sunwind/preview.webp?v=2b058a9c63" alt="Sunwind by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/sunwind/"><img src="https://media.amusehall.com/sunwind/preview.webp?v=08db7ce326" alt="Sunwind by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML file under 15 MB. No external assets.”](https://x.com/TokenGremlin/status/2131553197080576035)

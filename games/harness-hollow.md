@@ -2,7 +2,7 @@
 
 **[▶ Play Harness Hollow](https://amusehall.com/games/harness-hollow/)** · [Original post](https://github.com/KrasimirKralev/harvest-hollow)
 
-<a href="https://amusehall.com/games/harness-hollow/"><img src="https://media.amusehall.com/harness-hollow/preview.webp?v=7187cb522d" alt="Harness Hollow by @KrasimirKralev" width="100%"></a>
+<a href="https://amusehall.com/games/harness-hollow/"><img src="https://media.amusehall.com/harness-hollow/preview.webp?v=4e3b4dd18c" alt="Harness Hollow by @KrasimirKralev" width="100%"></a>
 
 - **Made with:** Claude Code, Codex
 - **Where they name the AI:** [“directing AI coding agents (mostly Claude Code, with OpenAI Codex for second opinions and screenshot reviews)”](https://github.com/KrasimirKralev/harvest-hollow#how-it-was-built)

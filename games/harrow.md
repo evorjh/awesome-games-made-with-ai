@@ -2,7 +2,7 @@
 
 **[▶ Play HARROW](https://amusehall.com/games/harrow/)** · [Original post](https://x.com/TokenGremlin/status/2135207447035854885)
 
-<a href="https://amusehall.com/games/harrow/"><img src="https://media.amusehall.com/harrow/preview.webp?v=6cf2742fa6" alt="HARROW by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/harrow/"><img src="https://media.amusehall.com/harrow/preview.webp?v=f1ebf24997" alt="HARROW by @TokenGremlin" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6, Devin
 - **Where they name the AI:** [“I gave Opus 5.6 one ambitious prompt to build a third-person sci-fi survival horror game in Max effort mode with full autonomy on Devin.”](https://x.com/TokenGremlin/status/2135207447035854885)

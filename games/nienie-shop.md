@@ -2,7 +2,7 @@
 
 **[▶ Play 捏捏小铺](https://amusehall.com/games/nienie-shop/)** · [Original post](https://x.com/DittoJoBrr/status/2135662269837332696)
 
-<a href="https://amusehall.com/games/nienie-shop/"><img src="https://media.amusehall.com/nienie-shop/preview.webp?v=4f299034a0" alt="捏捏小铺 by @DittoJoBrr" width="100%"></a>
+<a href="https://amusehall.com/games/nienie-shop/"><img src="https://media.amusehall.com/nienie-shop/preview.webp?v=69b2b5bc79" alt="捏捏小铺 by @DittoJoBrr" width="100%"></a>
 
 - **Made with:** GPT
 - **Where they name the AI:** [“我给gpt大人录了一小段游戏视频，完全没有给任何外部的资源，大概十分钟就复刻了一个，效果好的离谱，视频是我的复刻版的效果”](https://x.com/DittoJoBrr/status/2135662269837332696)

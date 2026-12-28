@@ -2,7 +2,7 @@
 
 **[▶ Play Turbo Tails](https://amusehall.com/games/turbo-tails/)** · [Original post](https://x.com/petergyang/status/2119901658394358005)
 
-<a href="https://amusehall.com/games/turbo-tails/"><img src="https://media.amusehall.com/turbo-tails/preview.webp?v=d9dbba3159" alt="Turbo Tails by @petergyang" width="100%"></a>
+<a href="https://amusehall.com/games/turbo-tails/"><img src="https://media.amusehall.com/turbo-tails/preview.webp?v=cc38ef847d" alt="Turbo Tails by @petergyang" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Here&#39;s my new 3D kart racer game I built with @claudeai Fable 5.2”](https://x.com/petergyang/status/2119901658394358005)

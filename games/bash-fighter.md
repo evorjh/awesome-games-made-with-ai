@@ -2,7 +2,7 @@
 
 **[▶ Play Bash Fighter](https://amusehall.com/games/bash-fighter/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/pull/56)
 
-<a href="https://amusehall.com/games/bash-fighter/"><img src="https://media.amusehall.com/bash-fighter/preview.webp?v=0920bc5fdf" alt="Bash Fighter by @Bash-Entertainment" width="100%"></a>
+<a href="https://amusehall.com/games/bash-fighter/"><img src="https://media.amusehall.com/bash-fighter/preview.webp?v=67cf5bbeff" alt="Bash Fighter by @Bash-Entertainment" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“All of the code was written by an autonomous Claude-based agent”](https://github.com/lappemic/awesome-ai-built-games/pull/56)

@@ -2,7 +2,7 @@
 
 **[▶ Play Rug Washing](https://amusehall.com/games/rug-washing/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/28)
 
-<a href="https://amusehall.com/games/rug-washing/"><img src="https://media.amusehall.com/rug-washing/preview.webp?v=4d00a91651" alt="Rug Washing by @zhangdashan" width="100%"></a>
+<a href="https://amusehall.com/games/rug-washing/"><img src="https://media.amusehall.com/rug-washing/preview.webp?v=59aaaaa8d5" alt="Rug Washing by @zhangdashan" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“used Claude Code to develop it.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/28)

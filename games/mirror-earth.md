@@ -2,7 +2,7 @@
 
 **[▶ Play Mirror Earth](https://amusehall.com/games/mirror-earth/)** · [Original post](https://x.com/mattshumer_/status/2119877065701036047)
 
-<a href="https://amusehall.com/games/mirror-earth/"><img src="https://media.amusehall.com/mirror-earth/preview.webp?v=4ce7a2d7da" alt="Mirror Earth by @mattshumer_" width="100%"></a>
+<a href="https://amusehall.com/games/mirror-earth/"><img src="https://media.amusehall.com/mirror-earth/preview.webp?v=772cf0ea2a" alt="Mirror Earth by @mattshumer_" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Fable 5.2 created a MIRROR EARTH as a game.”](https://x.com/mattshumer_/status/2119877065701036047)

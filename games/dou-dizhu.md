@@ -2,7 +2,7 @@
 
 **[▶ Play Dou Dizhu](https://amusehall.com/games/dou-dizhu/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/144)
 
-<a href="https://amusehall.com/games/dou-dizhu/"><img src="https://media.amusehall.com/dou-dizhu/preview.webp?v=e2e163a47a" alt="Dou Dizhu by @bigerbigernerd" width="100%"></a>
+<a href="https://amusehall.com/games/dou-dizhu/"><img src="https://media.amusehall.com/dou-dizhu/preview.webp?v=152b23531f" alt="Dou Dizhu by @bigerbigernerd" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code wrote most of the code: rules engine, computer player, server and UI.”](https://github.com/lappemic/awesome-ai-built-games/issues/144)

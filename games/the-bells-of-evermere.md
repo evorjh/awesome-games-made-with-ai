@@ -2,7 +2,7 @@
 
 **[▶ Play The Bells of Evermere](https://amusehall.com/games/the-bells-of-evermere/)** · [Original post](https://www.reddit.com/r/aigamedev/comments/1xjgozi/)
 
-<a href="https://amusehall.com/games/the-bells-of-evermere/"><img src="https://media.amusehall.com/the-bells-of-evermere/preview.webp?v=f1e96b26ba" alt="The Bells of Evermere by @Time_Talk7137" width="100%"></a>
+<a href="https://amusehall.com/games/the-bells-of-evermere/"><img src="https://media.amusehall.com/the-bells-of-evermere/preview.webp?v=fa95d8fec9" alt="The Bells of Evermere by @Time_Talk7137" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“I simply asked Opus 5.5 to create a campaign with 5–10 levels, use its creativity and imagination to build whatever it wants to build.”](https://www.reddit.com/r/aigamedev/comments/1xjgozi/)

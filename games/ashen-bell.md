@@ -2,7 +2,7 @@
 
 **[▶ Play Ashen Bell](https://amusehall.com/games/ashen-bell/)** · [Original post](https://x.com/TokenGremlin/status/2133285790893633568)
 
-<a href="https://amusehall.com/games/ashen-bell/"><img src="https://media.amusehall.com/ashen-bell/preview.webp?v=9bc6c72941" alt="Ashen Bell by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/ashen-bell/"><img src="https://media.amusehall.com/ashen-bell/preview.webp?v=baa2a39dd5" alt="Ashen Bell by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I gave GPT-6.3 Astra THREE PROMPTS to build an open-world medieval RPG inspired by The Witcher 3. In the third one, I asked for dragons.”](https://x.com/TokenGremlin/status/2133285790893633568)

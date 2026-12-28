@@ -2,7 +2,7 @@
 
 **[▶ Play Infinite Roll](https://amusehall.com/games/infinite-roll/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/23)
 
-<a href="https://amusehall.com/games/infinite-roll/"><img src="https://media.amusehall.com/infinite-roll/preview.webp?v=5e5f3238fb" alt="Infinite Roll by @iRockTJ" width="100%"></a>
+<a href="https://amusehall.com/games/infinite-roll/"><img src="https://media.amusehall.com/infinite-roll/preview.webp?v=1c40c48343" alt="Infinite Roll by @iRockTJ" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“I built a 3D toilet paper game with Three.js and OpenAI Codex. Codex helped with the roll physics, swipe controls, sound synthesis and scoring.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/23)

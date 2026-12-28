@@ -2,7 +2,7 @@
 
 **[▶ Play Whitefall · Chugach Freeride](https://amusehall.com/games/whitefall/)** · [Original post](https://x.com/AravSrinivas/status/2134703724790702179)
 
-<a href="https://amusehall.com/games/whitefall/"><img src="https://media.amusehall.com/whitefall/preview.webp?v=0e190a0472" alt="Whitefall · Chugach Freeride by @AravSrinivas" width="100%"></a>
+<a href="https://amusehall.com/games/whitefall/"><img src="https://media.amusehall.com/whitefall/preview.webp?v=2ed8864ee8" alt="Whitefall · Chugach Freeride by @AravSrinivas" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, GPT-6.3 Astra, Perplexity
 - **Where they name the AI:** [“A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents.”](https://x.com/AravSrinivas/status/2134703724790702179)

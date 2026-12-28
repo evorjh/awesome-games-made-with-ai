@@ -2,7 +2,7 @@
 
 **[▶ Play Brushwild](https://amusehall.com/games/brushwild/)** · [Original post](https://x.com/kevin_t_ngo/status/2125321244686029289)
 
-<a href="https://amusehall.com/games/brushwild/"><img src="https://media.amusehall.com/brushwild/preview.webp?v=867c1d49c7" alt="Brushwild by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/brushwild/"><img src="https://media.amusehall.com/brushwild/preview.webp?v=4bf27938e8" alt="Brushwild by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Claude Opus 5.5
 - **Where they name the AI:** [“I asked Fable 5.2 to make a procedural, open-world RPG, playable in your browser”](https://x.com/kevin_t_ngo/status/2125321244686029289)

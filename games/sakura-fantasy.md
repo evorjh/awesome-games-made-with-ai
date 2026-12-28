@@ -2,7 +2,7 @@
 
 **[▶ Play Sakura Fantasy](https://amusehall.com/games/sakura-fantasy/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/32)
 
-<a href="https://amusehall.com/games/sakura-fantasy/"><img src="https://media.amusehall.com/sakura-fantasy/preview.webp?v=ce42ab9f10" alt="Sakura Fantasy by @billpwchan" width="100%"></a>
+<a href="https://amusehall.com/games/sakura-fantasy/"><img src="https://media.amusehall.com/sakura-fantasy/preview.webp?v=d6060a9718" alt="Sakura Fantasy by @billpwchan" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“I made it, with Claude Code (Claude Opus 5.5). I set the direction and reviewed every pass; the model wrote the code and the shaders.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/32)

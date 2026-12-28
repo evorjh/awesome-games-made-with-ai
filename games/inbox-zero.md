@@ -2,7 +2,7 @@
 
 **[▶ Play 收件箱清零](https://amusehall.com/games/inbox-zero/)** · [Original post](https://www.youtube.com/watch?v=q3CpuRXA-sw)
 
-<a href="https://amusehall.com/games/inbox-zero/"><img src="https://media.amusehall.com/inbox-zero/preview.webp?v=97c785aa14" alt="收件箱清零 by @MiaAINews" width="100%"></a>
+<a href="https://amusehall.com/games/inbox-zero/"><img src="https://media.amusehall.com/inbox-zero/preview.webp?v=f258c61ed0" alt="收件箱清零 by @MiaAINews" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Claude Opus 5.5 在 Claude Code 里做的（第一轮开着 Ultracode）”](https://miaainow.com/zh/games/inbox-zero/)

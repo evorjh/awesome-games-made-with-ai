@@ -2,7 +2,7 @@
 
 **[▶ Play LUMINA](https://amusehall.com/games/lumina/)** · [Original post](https://x.com/ToolBraidComp/status/2096348348773028115)
 
-<a href="https://amusehall.com/games/lumina/"><img src="https://media.amusehall.com/lumina/preview.webp?v=77b946a85a" alt="LUMINA by @ToolBraidComp" width="100%"></a>
+<a href="https://amusehall.com/games/lumina/"><img src="https://media.amusehall.com/lumina/preview.webp?v=57f64fe306" alt="LUMINA by @ToolBraidComp" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“GPT-6 Astra built this entire game.”](https://x.com/ToolBraidComp/status/2096348348773028115)

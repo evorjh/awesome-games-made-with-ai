@@ -2,7 +2,7 @@
 
 **[▶ Play My Earth Toy](https://amusehall.com/games/my-earth-toy/)** · [Original post](https://www.reddit.com/r/ClaudeAI/comments/1xou90f/)
 
-<a href="https://amusehall.com/games/my-earth-toy/"><img src="https://media.amusehall.com/my-earth-toy/preview.webp?v=366e3d91f6" alt="My Earth Toy by @monoloni" width="100%"></a>
+<a href="https://amusehall.com/games/my-earth-toy/"><img src="https://media.amusehall.com/my-earth-toy/preview.webp?v=2a0de54247" alt="My Earth Toy by @monoloni" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“I&#39;m just a dad with no coding background, and I built the whole thing with Claude Code (Opus 5.5).”](https://www.reddit.com/r/ClaudeAI/comments/1xou90f/)

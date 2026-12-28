@@ -2,7 +2,7 @@
 
 **[▶ Play Vespers of the Drowned](https://amusehall.com/games/vespers-of-the-drowned/)** · [Original post](https://x.com/TokenGremlin/status/2131539183445446770)
 
-<a href="https://amusehall.com/games/vespers-of-the-drowned/"><img src="https://media.amusehall.com/vespers-of-the-drowned/preview.webp?v=98f2e9183b" alt="Vespers of the Drowned by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/vespers-of-the-drowned/"><img src="https://media.amusehall.com/vespers-of-the-drowned/preview.webp?v=8b1662aac5" alt="Vespers of the Drowned by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with articulated armor and a dynamic cape.”](https://x.com/TokenGremlin/status/2131539183445446770)

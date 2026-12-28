@@ -2,7 +2,7 @@
 
 **[▶ Play Siege Wing](https://amusehall.com/games/siege-wing/)** · [Original post](https://x.com/builderjaydub/status/2120223731520040966)
 
-<a href="https://amusehall.com/games/siege-wing/"><img src="https://media.amusehall.com/siege-wing/preview.webp?v=80fe9659f7" alt="Siege Wing by @builderjaydub" width="100%"></a>
+<a href="https://amusehall.com/games/siege-wing/"><img src="https://media.amusehall.com/siege-wing/preview.webp?v=680d86c2b6" alt="Siege Wing by @builderjaydub" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Every line of code written by Claude.”](https://x.com/builderjaydub/status/2120224434221162499)

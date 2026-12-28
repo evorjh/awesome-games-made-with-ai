@@ -2,7 +2,7 @@
 
 **[▶ Play Afterlight](https://amusehall.com/games/afterlight/)** · [Original post](https://x.com/Dimillian/status/2132519915836088373)
 
-<a href="https://amusehall.com/games/afterlight/"><img src="https://media.amusehall.com/afterlight/preview.webp?v=a31e85c419" alt="Afterlight by @Dimillian" width="100%"></a>
+<a href="https://amusehall.com/games/afterlight/"><img src="https://media.amusehall.com/afterlight/preview.webp?v=6c109d0ffc" alt="Afterlight by @Dimillian" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Still trying to push photorealism with GPT-6.3 Astra and a mix of three.js + custom engine as far as I can with various vibes.”](https://x.com/Dimillian/status/2132519915836088373)

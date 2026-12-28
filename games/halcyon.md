@@ -2,7 +2,7 @@
 
 **[▶ Play Halcyon](https://amusehall.com/games/halcyon/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/33)
 
-<a href="https://amusehall.com/games/halcyon/"><img src="https://media.amusehall.com/halcyon/preview.webp?v=9689032660" alt="Halcyon by @billpwchan" width="100%"></a>
+<a href="https://amusehall.com/games/halcyon/"><img src="https://media.amusehall.com/halcyon/preview.webp?v=51580b49c4" alt="Halcyon by @billpwchan" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“I made it, with Claude Code (Claude Opus 5.5). I set the direction and reviewed every pass; the model wrote the code, the shaders and the asset pipelines.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/33)

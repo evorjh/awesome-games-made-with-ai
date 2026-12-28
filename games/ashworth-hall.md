@@ -2,7 +2,7 @@
 
 **[▶ Play Ashworth Hall](https://amusehall.com/games/ashworth-hall/)** · [Original post](https://www.youtube.com/watch?v=yp7LQRffkqg)
 
-<a href="https://amusehall.com/games/ashworth-hall/"><img src="https://media.amusehall.com/ashworth-hall/preview.webp?v=f6fa2a56ff" alt="Ashworth Hall by @_MaxBlade" width="100%"></a>
+<a href="https://amusehall.com/games/ashworth-hall/"><img src="https://media.amusehall.com/ashworth-hall/preview.webp?v=f73e66bf5b" alt="Ashworth Hall by @_MaxBlade" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon, Katana
 - **Where they name the AI:** [“Google&#39;s brand-new Gemini 4 Neon built its own version in under 30 minutes, for $4.40.”](https://www.youtube.com/watch?v=yp7LQRffkqg)

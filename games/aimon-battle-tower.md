@@ -2,7 +2,7 @@
 
 **[▶ Play AIMON: Battle Tower](https://amusehall.com/games/aimon-battle-tower/)** · [Original post](https://aimon.gg/press-kit/)
 
-<a href="https://amusehall.com/games/aimon-battle-tower/"><img src="https://media.amusehall.com/aimon-battle-tower/still.webp?v=433d261075" alt="AIMON: Battle Tower by @Lucid Twins" width="100%"></a>
+<a href="https://amusehall.com/games/aimon-battle-tower/"><img src="https://media.amusehall.com/aimon-battle-tower/still.webp?v=31ae54a290" alt="AIMON: Battle Tower by @Lucid Twins" width="100%"></a>
 
 - **Made with:** Claude Code
 - **From the creator’s email submission:** “Claude Code assisted development”

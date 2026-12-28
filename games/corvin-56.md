@@ -2,7 +2,7 @@
 
 **[▶ Play Corvin ’56](https://amusehall.com/games/corvin-56/)** · [Original post](https://x.com/bella_artur/status/2131719671632306414)
 
-<a href="https://amusehall.com/games/corvin-56/"><img src="https://media.amusehall.com/corvin-56/preview.webp?v=04fc1197df" alt="Corvin ’56 by @bella_artur" width="100%"></a>
+<a href="https://amusehall.com/games/corvin-56/"><img src="https://media.amusehall.com/corvin-56/preview.webp?v=c90272f659" alt="Corvin ’56 by @bella_artur" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I asked 6.3 Astra to make a game about the 1956 Hungarian revolution and I think it turned out pretty great for a one shot!”](https://x.com/bella_artur/status/2131719671632306414)

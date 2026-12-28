@@ -2,7 +2,7 @@
 
 **[▶ Play Starwatch](https://amusehall.com/games/starwatch/)** · [Original post](https://x.com/kevin_t_ngo/status/2125706215699460335)
 
-<a href="https://amusehall.com/games/starwatch/"><img src="https://media.amusehall.com/starwatch/preview.webp?v=c28b7f960a" alt="Starwatch by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/starwatch/"><img src="https://media.amusehall.com/starwatch/preview.webp?v=aafd5a7b31" alt="Starwatch by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon
 - **Where they name the AI:** [“I asked Gemini 4 Neon to make a tower defense game, playable in your browser.”](https://x.com/kevin_t_ngo/status/2125706215699460335)

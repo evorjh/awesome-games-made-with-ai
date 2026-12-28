@@ -2,7 +2,7 @@
 
 **[▶ Play Tabletop Arena Demo](https://amusehall.com/games/tabletop-arena-demo/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/177)
 
-<a href="https://amusehall.com/games/tabletop-arena-demo/"><img src="https://media.amusehall.com/tabletop-arena-demo/preview.webp?v=9b78dfc075" alt="Tabletop Arena Demo by @OblivionKnight117" width="100%"></a>
+<a href="https://amusehall.com/games/tabletop-arena-demo/"><img src="https://media.amusehall.com/tabletop-arena-demo/preview.webp?v=f54f7736ab" alt="Tabletop Arena Demo by @OblivionKnight117" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code, ChatGPT
 - **Where they name the AI:** [“Most of the code was written by Claude from my design and instructions”](https://github.com/lappemic/awesome-ai-built-games/issues/177)

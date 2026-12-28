@@ -2,7 +2,7 @@
 
 **[▶ Play Starship Rivals](https://amusehall.com/games/warship-workshop/)** · [Original post](https://bsky.app/profile/antgames.bsky.social/post/3n3gcrivgrs2e)
 
-<a href="https://amusehall.com/games/warship-workshop/"><img src="https://media.amusehall.com/warship-workshop/preview.webp?v=7cb89946cc" alt="Starship Rivals by @Ant Games" width="100%"></a>
+<a href="https://amusehall.com/games/warship-workshop/"><img src="https://media.amusehall.com/warship-workshop/preview.webp?v=97fe697313" alt="Starship Rivals by @Ant Games" width="100%"></a>
 
 - **Made with:** Claude, GPT and Codex, Gemini
 - **Where they name the AI:** [“code and game text by AI coding agents (Claude, GPT and Gemini model families)”](https://antgames-ai.itch.io/warship-workshop)

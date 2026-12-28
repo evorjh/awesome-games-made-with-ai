@@ -2,7 +2,7 @@
 
 **[▶ Play Gaga Pit Showdown](https://amusehall.com/games/gaga-pit-showdown/)** · [Original post](https://www.instagram.com/reel/DfZdYgFHLUU/)
 
-<a href="https://amusehall.com/games/gaga-pit-showdown/"><img src="https://media.amusehall.com/gaga-pit-showdown/preview.webp?v=5ee08c4c3d" alt="Gaga Pit Showdown by @Crazyh1803" width="100%"></a>
+<a href="https://amusehall.com/games/gaga-pit-showdown/"><img src="https://media.amusehall.com/gaga-pit-showdown/preview.webp?v=e50fe71319" alt="Gaga Pit Showdown by @Crazyh1803" width="100%"></a>
 
 - **Made with:** Claude Opus 5, GPT-5.6 Sol, Claude Code, Codex
 - **Where they name the AI:** [“Claude Opus 5 with Claude Code, Codex 5.6 Sol”](https://github.com/evorjh/awesome-games-made-with-ai/issues/1)

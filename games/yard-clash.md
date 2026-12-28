@@ -2,7 +2,7 @@
 
 **[▶ Play Yard Clash](https://amusehall.com/games/yard-clash/)** · [Original post](https://x.com/AugustCastilIo/status/2120302122776342865)
 
-<a href="https://amusehall.com/games/yard-clash/"><img src="https://media.amusehall.com/yard-clash/preview.webp?v=b54e4a7300" alt="Yard Clash by @AugustCastilIo" width="100%"></a>
+<a href="https://amusehall.com/games/yard-clash/"><img src="https://media.amusehall.com/yard-clash/preview.webp?v=a0ddfb8b7f" alt="Yard Clash by @AugustCastilIo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Claude Code
 - **Where they name the AI:** [“This is the first game I built with Fable 5.2”](https://x.com/AugustCastilIo/status/2120302122776342865)

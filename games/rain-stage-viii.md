@@ -2,7 +2,7 @@
 
 **[▶ Play Rain Stage VIII](https://amusehall.com/games/rain-stage-viii/)** · [Original post](https://x.com/DhruvvSaroha/status/2136788697819574318)
 
-<a href="https://amusehall.com/games/rain-stage-viii/"><img src="https://media.amusehall.com/rain-stage-viii/preview.webp?v=0a54b79b59" alt="Rain Stage VIII by @DhruvvSaroha" width="100%"></a>
+<a href="https://amusehall.com/games/rain-stage-viii/"><img src="https://media.amusehall.com/rain-stage-viii/preview.webp?v=b4f90d116e" alt="Rain Stage VIII by @DhruvvSaroha" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6
 - **Where they name the AI:** [“22 hours of work, 6 km rainy forest with Opus 5.6 + Blender + Three.js”](https://x.com/DhruvvSaroha/status/2136788697819574318)

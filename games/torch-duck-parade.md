@@ -2,7 +2,7 @@
 
 **[▶ Play Torch Duck Parade](https://amusehall.com/games/torch-duck-parade/)** · [Original post](https://cacc-lab.itch.io/torch-duck-parade)
 
-<a href="https://amusehall.com/games/torch-duck-parade/"><img src="https://media.amusehall.com/torch-duck-parade/preview.webp?v=5059a60326" alt="Torch Duck Parade by @CaCC-Lab" width="100%"></a>
+<a href="https://amusehall.com/games/torch-duck-parade/"><img src="https://media.amusehall.com/torch-duck-parade/preview.webp?v=ac9995a8fc" alt="Torch Duck Parade by @CaCC-Lab" width="100%"></a>
 
 - **Made with:** Gemini, Google Antigravity, Devin, Cursor, Grok Bot, Codex
 - **Where they name the AI:** [“How AI was used: code by Gemini via Antigravity, reviews by Devin and Cursor, playtests by Grok Bot.”](https://cacc-lab.itch.io/torch-duck-parade)

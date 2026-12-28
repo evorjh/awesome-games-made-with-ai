@@ -2,7 +2,7 @@
 
 **[▶ Play 雾锁山门](https://amusehall.com/games/mist-locked-gate/)** · [Original post](https://x.com/op7418/status/2120694045299327187)
 
-<a href="https://amusehall.com/games/mist-locked-gate/"><img src="https://media.amusehall.com/mist-locked-gate/preview.webp?v=b301eccd3b" alt="雾锁山门 by @op7418" width="100%"></a>
+<a href="https://amusehall.com/games/mist-locked-gate/"><img src="https://media.amusehall.com/mist-locked-gate/preview.webp?v=150a71bc0a" alt="雾锁山门 by @op7418" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Fable 5.2 只用了一下午”](https://x.com/op7418/status/2120694045299327187)

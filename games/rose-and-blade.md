@@ -2,7 +2,7 @@
 
 **[▶ Play Rose &amp; Blade](https://amusehall.com/games/rose-and-blade/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/123)
 
-<a href="https://amusehall.com/games/rose-and-blade/"><img src="https://media.amusehall.com/rose-and-blade/preview.webp?v=71d65edccc" alt="Rose &amp; Blade by @danielv8698" width="100%"></a>
+<a href="https://amusehall.com/games/rose-and-blade/"><img src="https://media.amusehall.com/rose-and-blade/preview.webp?v=c95cf5dbd7" alt="Rose &amp; Blade by @danielv8698" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Claude Code (Opus 5.5) wrote nearly all of the code; I directed, designed and tested.”](https://github.com/lappemic/awesome-ai-built-games/issues/123)

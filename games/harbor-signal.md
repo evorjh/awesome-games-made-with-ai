@@ -2,7 +2,7 @@
 
 **[▶ Play Harbor Signal (Demo)](https://amusehall.com/games/harbor-signal/)** · [Original post](https://laughzxc.itch.io/harbor-signal-demo)
 
-<a href="https://amusehall.com/games/harbor-signal/"><img src="https://media.amusehall.com/harbor-signal/preview.webp?v=2497d26575" alt="Harbor Signal (Demo) by @laughzxc" width="100%"></a>
+<a href="https://amusehall.com/games/harbor-signal/"><img src="https://media.amusehall.com/harbor-signal/preview.webp?v=c23e40d071" alt="Harbor Signal (Demo) by @laughzxc" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“made with OpenAI Codex and GPT models. AI wrote most of the code”](https://itch.io/t/7451937/harbor-signal-one-signal-moves-the-fleet-50-free-browser-puzzles)

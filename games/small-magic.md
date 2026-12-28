@@ -2,7 +2,7 @@
 
 **[▶ Play Small Magic](https://amusehall.com/games/small-magic/)** · [Original post](https://x.com/BlendiByl/status/2121594536153718972)
 
-<a href="https://amusehall.com/games/small-magic/"><img src="https://media.amusehall.com/small-magic/preview.webp?v=66e7dd4d14" alt="Small Magic by @BlendiByl" width="100%"></a>
+<a href="https://amusehall.com/games/small-magic/"><img src="https://media.amusehall.com/small-magic/preview.webp?v=5d42176134" alt="Small Magic by @BlendiByl" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“i used fable 5.2 to make this wizard sandbox game in 1 day”](https://x.com/BlendiByl/status/2121594536153718972)

@@ -2,7 +2,7 @@
 
 **[▶ Play Turbo Kart GP](https://amusehall.com/games/turbo-kart-gp/)** · [Original post](https://x.com/EnvolDev/status/2104947552328261810)
 
-<a href="https://amusehall.com/games/turbo-kart-gp/"><img src="https://media.amusehall.com/turbo-kart-gp/preview.webp?v=b2b3a87797" alt="Turbo Kart GP by @EnvolDev" width="100%"></a>
+<a href="https://amusehall.com/games/turbo-kart-gp/"><img src="https://media.amusehall.com/turbo-kart-gp/preview.webp?v=41c156cb36" alt="Turbo Kart GP by @EnvolDev" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“I gave Claude Opus 5.5 ONE prompt and it built a full Mario Kart-style racer game from scratch”](https://x.com/EnvolDev/status/2104947552328261810)

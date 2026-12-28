@@ -2,7 +2,7 @@
 
 **[▶ Play PENIS!](https://amusehall.com/games/penis-game/)** · [Original post](https://x.com/0xDith/status/2136196530549977575)
 
-<a href="https://amusehall.com/games/penis-game/"><img src="https://media.amusehall.com/penis-game/preview.webp?v=1515814b46" alt="PENIS! by @0xDith" width="100%"></a>
+<a href="https://amusehall.com/games/penis-game/"><img src="https://media.amusehall.com/penis-game/preview.webp?v=a6d90fe94c" alt="PENIS! by @0xDith" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“i rebuilt it using Astra 6.3”](https://x.com/0xDith/status/2136196530549977575)

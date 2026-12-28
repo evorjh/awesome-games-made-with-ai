@@ -2,7 +2,7 @@
 
 **[▶ Play Starglade](https://amusehall.com/games/starglade/)** · [Original post](https://x.com/kevin_t_ngo/status/2132577679430037902)
 
-<a href="https://amusehall.com/games/starglade/"><img src="https://media.amusehall.com/starglade/preview.webp?v=2085d95502" alt="Starglade by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/starglade/"><img src="https://media.amusehall.com/starglade/preview.webp?v=1ff215aef4" alt="Starglade by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“GPT-6.3 Astra + three.js + fal”](https://x.com/kevin_t_ngo/status/2132577679430037902)
