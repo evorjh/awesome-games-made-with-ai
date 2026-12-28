@@ -7274,8 +7274,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-27",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/scrapjaw/"
     },
     {
@@ -11175,8 +11175,8 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2026-12-28",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/gta-shenzhen/"
@@ -15634,8 +15634,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-27",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/sky-raiders/"
     },
     {
@@ -15807,8 +15807,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-27",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/iron-maw/"
     },
     {
@@ -18877,8 +18877,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-27",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/kitewake-iron-skies/"
     },
     {
@@ -44311,7 +44311,6 @@
           "gm33ocm18",
           "gbb6qnox9",
           "gkv8u8wr6",
-          "g0xno8kio",
           "gm43fk702",
           "gfn5t9qc7",
           "gw6g09v6h",
@@ -44335,8 +44334,6 @@
           "gzv67yl7p",
           "g6w4n1ki2",
           "ggbfaw16g",
-          "gdrdbge22",
-          "gqwpkce6t",
           "gjwkd0z0o",
           "ghcl9472o",
           "gfncva4fj",
@@ -44346,7 +44343,6 @@
           "gnqa68iap",
           "g3jzz81ho",
           "glunj774g",
-          "gfbirlce7",
           "goor334d3",
           "gsb6xqe14",
           "grt16d21c",
@@ -44704,7 +44700,6 @@
         "gwbfjrnno",
         "gzv67yl7p",
         "guua0wz4d",
-        "gdrdbge22",
         "ghcl9472o",
         "g9lvl6ybx",
         "gksqc9cqr",
