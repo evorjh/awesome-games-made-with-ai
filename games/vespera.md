@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Begin for the story or Explore Lisbon for free movement. Walk with WASD and use the mouse to look around.
-- **Likes on the original post:** 130, counted 2026-12-25
+- **Likes on the original post:** 470, counted 2026-12-28
 
 Follow an apprentice mapmaker through Lisbon two days before the earthquake of 1755, or explore the waterfront at your own pace.
 

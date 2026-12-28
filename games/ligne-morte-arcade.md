@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Click Play Arcade. Aim with the mouse and hold the left button to fire. Use WASD to move, R to reload and G for a flare.
-- **Likes on the original post:** 637, counted 2026-12-25
+- **Likes on the original post:** 947, counted 2026-12-28
 
 Hold off zombies on a Paris Métro platform. Keep a streak alive as the next passengers pour out of the train.
 

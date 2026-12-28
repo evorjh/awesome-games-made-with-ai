@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Use WASD or the arrow keys to drive. Space pulls the handbrake, Shift boosts and R restarts. Press Enter to let the car drive itself.
-- **Likes on the original post:** 461, counted 2026-12-22
+- **Likes on the original post:** 520, counted 2026-12-28
 
 Take the wheel of a rally car on a wet forest road. Watch for the next bend between sweeps of the wipers.
 

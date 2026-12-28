@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Pick a map and select Enter for solo play. Move with WASD, aim and fire with the mouse, switch weapons with 1 to 4 and press F for the machete.
-- **Likes on the original post:** 207, counted 2026-12-24
+- **Likes on the original post:** 660, counted 2026-12-28
 
 Fend off waves of aliens in a jungle or among desert ruins. Switch from a rifle to a machete when one gets inside your sights.
 

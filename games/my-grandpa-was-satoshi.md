@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, hold the left mouse button to dig and press P to check the in-game phone.
-- **Likes on the original post:** 276, counted 2026-12-26
+- **Likes on the original post:** 292, counted 2026-12-28
 
 Grandpa left a million fictional bitcoins somewhere in his house. Your first tool for finding the clues is a wooden spoon.
 

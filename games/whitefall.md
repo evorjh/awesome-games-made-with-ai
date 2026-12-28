@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Hold W for throttle, steer with A and D, brake with S and set an edge with Q or E.
-- **Likes on the original post:** 389, counted 2026-12-21
+- **Likes on the original post:** 403, counted 2026-12-28
 
 Ride a snowmobile down the Chugach slopes. Pick a line through the trees, launch off a ridge and try to land on both skis.
 

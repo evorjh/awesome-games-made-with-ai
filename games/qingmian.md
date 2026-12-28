@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Press a key to skip the opening story. Move with A and D, hold Space to jump higher and use J to swing your sword.
-- **Likes on the original post:** 316, counted 2026-12-24
+- **Likes on the original post:** 789, counted 2026-12-28
 
 A clay soldier wakes beneath the First Emperor’s tomb. Jump through burning ruins and cut through obstacles to find the other soldiers.
 

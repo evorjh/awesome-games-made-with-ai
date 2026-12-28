@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose a shepherd. Move with WASD, turn with the mouse and run with Shift. Use E when prompted and Enter to advance dialogue.
-- **Likes on the original post:** 422, counted 2026-12-25
+- **Likes on the original post:** 504, counted 2026-12-28
 
 Start your day in the hills outside Bethlehem. Your first job as a young shepherd is to count the flock through a gap in a stone wall.
 

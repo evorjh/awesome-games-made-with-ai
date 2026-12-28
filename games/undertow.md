@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Enter. Move with WASD, look with the mouse and press E to interact. Left click fires, right click aims and R reloads.
-- **Likes on the original post:** 311, counted 2026-12-25
+- **Likes on the original post:** 548, counted 2026-12-28
 
 Search a tiled pool hall for the red wheel that opens the door. Ten connected rooms turn a swim into a fight for survival.
 

@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Hold W to walk, drag to look around, use F to interact and press Space to turn around.
-- **Likes on the original post:** 214, counted 2026-12-26
+- **Likes on the original post:** 222, counted 2026-12-28
 
 A blink on the last train out of Jakarta leaves you alone in a carriage that was full a second ago. Can you reach your stop?
 

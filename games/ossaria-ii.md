@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, press Q to summon, hold F to attack and tap Space to dash. G opens the grimoire.
-- **Likes on the original post:** 580, counted 2026-12-21
+- **Likes on the original post:** 622, counted 2026-12-28
 
 Raise skeletons in the courtyard of Vesper Abbey. Between waves, choose a pact that changes how you fight the next pack.
 

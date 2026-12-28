@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** A and D to steer, Space to surge, Q, E or Shift to drift, S to dive
-- **Likes on the original post:** 6,186, counted 2026-12-27
+- **Likes on the original post:** 6,297, counted 2026-12-28
 
 Ride a sandworm through the dunes, grow by eating spice and dive under bigger rivals in this unofficial multiplayer Dune fan game.
 

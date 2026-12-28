@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Drive with WASD or the arrow keys. Space pulls the handbrake, C changes the camera, M opens the map and Esc opens the menu. On a phone, steer on the left and use the pedals on the right.
-- **Likes on the original post:** 344, counted 2026-12-27
+- **Likes on the original post:** 580, counted 2026-12-28
 
 Drive six classic cars through the mountains of Switzerland and southern France. Pick a bend on the map and try it again in a different car.
 

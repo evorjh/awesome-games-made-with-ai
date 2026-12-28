@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Choose Play solo, open Settings and select Button only. Use WASD to move, C to crouch and hold Space to charge. Release inside the yellow band.
-- **Likes on the original post:** 441, counted 2026-12-25
+- **Likes on the original post:** 685, counted 2026-12-28
 
 A shouting game in a library. Get a little louder each turn without alerting the agent patrolling the shelves.
 

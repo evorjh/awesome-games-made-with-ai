@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Drive with WASD or the arrow keys. Space is the handbrake, C changes the camera and R returns you to the route.
-- **Likes on the original post:** 351, counted 2026-12-26
+- **Likes on the original post:** 500, counted 2026-12-28
 
 Follow prayer flags down a gravel road high above a blue lake. Switch to the cab to watch them shrink in the mirror.
 

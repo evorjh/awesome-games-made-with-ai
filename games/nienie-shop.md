@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Press and drag with a mouse or finger. Choose 重捏 to start over or 下一个 for the next toy.
-- **Likes on the original post:** 612, counted 2026-12-24
+- **Likes on the original post:** 621, counted 2026-12-28
 
 Squeeze a salted duck egg until the shell cracks and the yolk spills out. Then try the strawberry cake and the chocolate shell.
 

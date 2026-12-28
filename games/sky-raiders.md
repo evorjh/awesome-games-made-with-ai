@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Hold F to pursue and Space to fire. X fires the special weapon, Q and E roll, Shift boosts and C changes the view.
-- **Likes on the original post:** 513, counted 2026-12-21
+- **Likes on the original post:** 574, counted 2026-12-28
 
 Chase a patrol between towers over the sea. Line up your guns, fire rockets and roll clear of the next platform.
 

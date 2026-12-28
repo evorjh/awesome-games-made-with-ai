@@ -11,7 +11,7 @@
 - **Plays on:** Computer and phone
 - **Price:** Free
 - **Controls:** Choose Drive. Steer with the left and right arrow keys or slide the steering control on a touch screen. The car accelerates on its own.
-- **Likes on the original post:** 318, counted 2026-12-23
+- **Likes on the original post:** 712, counted 2026-12-28
 
 Dodge traffic on a neon street. One crash shatters the scenery and sends you back to 1977, where even the headlights are blocks of pixels.
 

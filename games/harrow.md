@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD and look with the mouse. Hold Shift to run and E to open doors. Press F for your light and B to check the route.
-- **Likes on the original post:** 388, counted 2026-12-22
+- **Likes on the original post:** 444, counted 2026-12-28
 
 The CSV Harrow went silent 19 days ago. Step aboard as an engineer and follow the beam of your lamp through the ship’s dark corridors.
 

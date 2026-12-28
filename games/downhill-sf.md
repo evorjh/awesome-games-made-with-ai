@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Ride with WASD. Press Space to jump, J to flip and K to grab or grind. Combine J and K for a spin.
-- **Likes on the original post:** 1,208, counted 2026-12-25
+- **Likes on the original post:** 4,533, counted 2026-12-28
 
 Skate down San Francisco’s crooked streets. Jump off a roof, catch the landing and keep your score climbing all the way to the bay.
 

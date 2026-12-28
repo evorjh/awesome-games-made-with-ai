@@ -11,7 +11,7 @@
 - **Plays on:** Computer
 - **Price:** Free
 - **Controls:** Move with WASD, click to slash, press Space to dodge and Q to use your ultimate.
-- **Likes on the original post:** 939, counted 2026-12-21
+- **Likes on the original post:** 1,420, counted 2026-12-28
 
 Pick a glowing gate on a mountain path. Fight an ambush to learn a new art or take a quieter route to refill your flask.
 
