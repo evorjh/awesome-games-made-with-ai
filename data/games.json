@@ -11589,8 +11589,8 @@
       },
       "availability": "unavailable",
       "unavailableSince": "2026-12-28",
-      "dropped": false,
-      "featurable": true,
+      "dropped": true,
+      "featurable": false,
       "pageUrl": "https://amusehall.com/games/gta-shenzhen/"
     },
     {
@@ -35915,7 +35915,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -45889,7 +45889,6 @@
           "g0i7857j0",
           "g9s44wx29",
           "gt77xz1pu",
-          "gasxbr44a",
           "g0iluqdib",
           "gron4ulbj",
           "godr2qz4e",
