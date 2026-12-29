@@ -2,7 +2,7 @@
 
 **[▶ Play 爆裂无双](https://amusehall.com/games/baolie-wushuang/)** · [Original post](https://x.com/swordMcCain/status/2133207882628038725)
 
-<a href="https://amusehall.com/games/baolie-wushuang/"><img src="https://media.amusehall.com/baolie-wushuang/preview.webp?v=a853defaa1" alt="爆裂无双 by @swordMcCain" width="100%"></a>
+<a href="https://amusehall.com/games/baolie-wushuang/"><img src="https://media.amusehall.com/baolie-wushuang/preview.webp?v=e5205bcf7e" alt="爆裂无双 by @swordMcCain" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“Claude居然还能生成这类游戏”](https://x.com/swordMcCain/status/2133207882628038725)

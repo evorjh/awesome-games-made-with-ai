@@ -2,7 +2,7 @@
 
 **[▶ Play Saltline](https://amusehall.com/games/saltline/)** · [Original post](https://x.com/felixrieseberg/status/2119925633564463609)
 
-<a href="https://amusehall.com/games/saltline/"><img src="https://media.amusehall.com/saltline/preview.webp?v=f7088e6578" alt="Saltline by @felixrieseberg" width="100%"></a>
+<a href="https://amusehall.com/games/saltline/"><img src="https://media.amusehall.com/saltline/preview.webp?v=ea458a9705" alt="Saltline by @felixrieseberg" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I wanted to test Fable 5.2&#39;s quality with one-shot prompts without human feedback. Everything in this game is from scratch: models, sounds, textures.”](https://x.com/felixrieseberg/status/2119925633564463609)

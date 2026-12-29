@@ -2,7 +2,7 @@
 
 **[▶ Play Grand Theft Tractor](https://amusehall.com/games/grand-theft-tractor/)** · [Original post](https://redneck.hertzmc.com/NOTICE.txt)
 
-<a href="https://amusehall.com/games/grand-theft-tractor/"><img src="https://media.amusehall.com/grand-theft-tractor/preview.webp?v=fed4b618fb" alt="Grand Theft Tractor by @HertzMC" width="100%"></a>
+<a href="https://amusehall.com/games/grand-theft-tractor/"><img src="https://media.amusehall.com/grand-theft-tractor/preview.webp?v=70c8603e39" alt="Grand Theft Tractor by @HertzMC" width="100%"></a>
 
 - **Made with:** Claude Code, Codex
 - **Where they name the AI:** [“Claude Code (Anthropic) wrote most of it and OpenAI Codex a small part.”](https://redneck.hertzmc.com/NOTICE.txt)

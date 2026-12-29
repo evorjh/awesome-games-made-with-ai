@@ -2,7 +2,7 @@
 
 **[▶ Play XIALIFORNIA](https://amusehall.com/games/xialifornia/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/14)
 
-<a href="https://amusehall.com/games/xialifornia/"><img src="https://media.amusehall.com/xialifornia/preview.webp?v=7d5c4a06cc" alt="XIALIFORNIA by @6Yolo6" width="100%"></a>
+<a href="https://amusehall.com/games/xialifornia/"><img src="https://media.amusehall.com/xialifornia/preview.webp?v=e001a41499" alt="XIALIFORNIA by @6Yolo6" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Gemini 4 Neon
 - **Where they name the AI:** [“claude fable5.2 with gemini-4-neon”](https://github.com/evorjh/awesome-games-made-with-ai/issues/14)

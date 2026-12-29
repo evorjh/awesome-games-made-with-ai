@@ -2,7 +2,7 @@
 
 **[▶ Play Skip a Stone](https://amusehall.com/games/skip-a-stone/)** · [Original post](https://x.com/chrisjdimarco/status/2103874824569344327)
 
-<a href="https://amusehall.com/games/skip-a-stone/"><img src="https://media.amusehall.com/skip-a-stone/preview.webp?v=b83ae80e82" alt="Skip a Stone by @chrisjdimarco" width="100%"></a>
+<a href="https://amusehall.com/games/skip-a-stone/"><img src="https://media.amusehall.com/skip-a-stone/preview.webp?v=9e45089ea0" alt="Skip a Stone by @chrisjdimarco" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“Most of it was built with GPT-6 Astra in Codex.”](https://x.com/chrisjdimarco/status/2103874824569344327)

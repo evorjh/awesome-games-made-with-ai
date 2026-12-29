@@ -2,7 +2,7 @@
 
 **[▶ Play Véspera](https://amusehall.com/games/vespera/)** · [Original post](https://x.com/nick_shatilo/status/2136477834059059347)
 
-<a href="https://amusehall.com/games/vespera/"><img src="https://media.amusehall.com/vespera/preview.webp?v=af0e24e932" alt="Véspera by @nick_shatilo" width="100%"></a>
+<a href="https://amusehall.com/games/vespera/"><img src="https://media.amusehall.com/vespera/preview.webp?v=3c379a2b89" alt="Véspera by @nick_shatilo" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6
 - **Where they name the AI:** [“I used Opus 5.6 to recreate Lisbon before the earthquake of 1755 and turned it into a game.”](https://x.com/nick_shatilo/status/2136477834059059347)

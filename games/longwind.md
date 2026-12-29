@@ -2,7 +2,7 @@
 
 **[▶ Play Longwind · 长风](https://amusehall.com/games/longwind/)** · [Original post](https://x.com/op7418/status/2132077646934888751)
 
-<a href="https://amusehall.com/games/longwind/"><img src="https://media.amusehall.com/longwind/preview.webp?v=a14c0b17b7" alt="Longwind · 长风 by @op7418" width="100%"></a>
+<a href="https://amusehall.com/games/longwind/"><img src="https://media.amusehall.com/longwind/preview.webp?v=1ff3fd6a65" alt="Longwind · 长风 by @op7418" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏”](https://x.com/op7418/status/2132077646934888751)

@@ -2,7 +2,7 @@
 
 **[▶ Play VICE ’86](https://amusehall.com/games/vice-86/)** · [Original post](https://x.com/AravSrinivas/status/2122338465648103676)
 
-<a href="https://amusehall.com/games/vice-86/"><img src="https://media.amusehall.com/vice-86/preview.webp?v=3e1fd67937" alt="VICE ’86 by @AravSrinivas" width="100%"></a>
+<a href="https://amusehall.com/games/vice-86/"><img src="https://media.amusehall.com/vice-86/preview.webp?v=8333ef88bd" alt="VICE ’86 by @AravSrinivas" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Perplexity
 - **Where they name the AI:** [“Teammate on Fable 5.2 built an open-world driving game”](https://x.com/AravSrinivas/status/2122338465648103676)

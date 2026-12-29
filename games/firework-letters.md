@@ -2,7 +2,7 @@
 
 **[▶ Play Firework Letters](https://amusehall.com/games/firework-letters/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/22)
 
-<a href="https://amusehall.com/games/firework-letters/"><img src="https://media.amusehall.com/firework-letters/preview.webp?v=9371ce9c46" alt="Firework Letters by @SailToWorld" width="100%"></a>
+<a href="https://amusehall.com/games/firework-letters/"><img src="https://media.amusehall.com/firework-letters/preview.webp?v=d8e25324bd" alt="Firework Letters by @SailToWorld" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Codex
 - **Where they name the AI:** [“We built Firework Letters with GPT-6.3 Astra in Codex, including the drawing controls and the logic that turns a winning stroke into a new puzzle.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/22)

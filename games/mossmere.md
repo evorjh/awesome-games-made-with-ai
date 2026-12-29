@@ -2,7 +2,7 @@
 
 **[▶ Play Mossmere](https://amusehall.com/games/mossmere/)** · [Original post](https://x.com/emollick/status/2131471744556802165)
 
-<a href="https://amusehall.com/games/mossmere/"><img src="https://media.amusehall.com/mossmere/preview.webp?v=c20ae5501f" alt="Mossmere by @emollick" width="100%"></a>
+<a href="https://amusehall.com/games/mossmere/"><img src="https://media.amusehall.com/mossmere/preview.webp?v=225a53a04c" alt="Mossmere by @emollick" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 &amp; is far more pleasant.”](https://x.com/emollick/status/2131471744556802165)

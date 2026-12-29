@@ -2,7 +2,7 @@
 
 **[▶ Play Origami World](https://amusehall.com/games/origami-world/)** · [Original post](https://www.reddit.com/r/threejs/comments/1xm90ly/i_made_a_popup_book_you_can_walk_into/)
 
-<a href="https://amusehall.com/games/origami-world/"><img src="https://media.amusehall.com/origami-world/preview.webp?v=65a3b874da" alt="Origami World by @SuruiMakesGame" width="100%"></a>
+<a href="https://amusehall.com/games/origami-world/"><img src="https://media.amusehall.com/origami-world/preview.webp?v=272761f596" alt="Origami World by @SuruiMakesGame" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Origami World was made by Surui and Claude Opus 5.5”](https://suruimakesgame.itch.io/origami-world/devlog/1689910/folding-a-pop-up-book-with-code-making-origami-world)

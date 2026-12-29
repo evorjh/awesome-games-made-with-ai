@@ -2,7 +2,7 @@
 
 **[▶ Play Show of Hands](https://amusehall.com/games/show-of-hands/)** · [Original post](https://x.com/MeticulAi/status/2117474458671689995)
 
-<a href="https://amusehall.com/games/show-of-hands/"><img src="https://media.amusehall.com/show-of-hands/preview.webp?v=a519d32df3" alt="Show of Hands by @MeticulAi" width="100%"></a>
+<a href="https://amusehall.com/games/show-of-hands/"><img src="https://media.amusehall.com/show-of-hands/preview.webp?v=2aad49dd77" alt="Show of Hands by @MeticulAi" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Here are 15 games I made with it, what will you build? 👇 - no controller, just your webcam - made with Claude Code, @fal , @threejs , @tripoai , and a dream”](https://x.com/MeticulAi/status/2117474458671689995)

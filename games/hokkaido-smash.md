@@ -2,7 +2,7 @@
 
 **[▶ Play Hokkaido Smash (Classic Demo)](https://amusehall.com/games/hokkaido-smash/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/21)
 
-<a href="https://amusehall.com/games/hokkaido-smash/"><img src="https://media.amusehall.com/hokkaido-smash/preview.webp?v=8494db8a2d" alt="Hokkaido Smash (Classic Demo) by @ggsc8888" width="100%"></a>
+<a href="https://amusehall.com/games/hokkaido-smash/"><img src="https://media.amusehall.com/hokkaido-smash/preview.webp?v=d30e8adcf3" alt="Hokkaido Smash (Classic Demo) by @ggsc8888" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“I used Claude Code to help develop Hokkaido Smash, a pixel-art browser game that starts with a snowball fight and leads into co-op challenges and a date in Sapporo.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/21)

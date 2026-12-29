@@ -2,7 +2,7 @@
 
 **[▶ Play Scrapjaw](https://amusehall.com/games/scrapjaw/)** · [Original post](https://x.com/vib3coded/status/2133669351354147004)
 
-<a href="https://amusehall.com/games/scrapjaw/"><img src="https://media.amusehall.com/scrapjaw/preview.webp?v=81a3d66a8f" alt="Scrapjaw by @vib3coded" width="100%"></a>
+<a href="https://amusehall.com/games/scrapjaw/"><img src="https://media.amusehall.com/scrapjaw/preview.webp?v=416e458e4e" alt="Scrapjaw by @vib3coded" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“GPT-6.3 Astra - 22 minutes and $8.58”](https://x.com/vib3coded/status/2133669351354147004)

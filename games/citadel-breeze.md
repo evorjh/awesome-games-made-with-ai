@@ -2,7 +2,7 @@
 
 **[▶ Play Citadel Breeze](https://amusehall.com/games/citadel-breeze/)** · [Original post](https://x.com/thebuggeddev/status/2126560362988527728)
 
-<a href="https://amusehall.com/games/citadel-breeze/"><img src="https://media.amusehall.com/citadel-breeze/preview.webp?v=72b1ccb55d" alt="Citadel Breeze by @thebuggeddev" width="100%"></a>
+<a href="https://amusehall.com/games/citadel-breeze/"><img src="https://media.amusehall.com/citadel-breeze/preview.webp?v=ab81506717" alt="Citadel Breeze by @thebuggeddev" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon
 - **Where they name the AI:** [“Video in. Game out. Gemini 4 Neon is actually nuts 😱”](https://x.com/thebuggeddev/status/2126560362988527728)

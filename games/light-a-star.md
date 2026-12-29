@@ -2,7 +2,7 @@
 
 **[▶ Play Light a Star](https://amusehall.com/games/light-a-star/)** · [Original post](https://x.com/SidraMiconi/status/2120948703095820743)
 
-<a href="https://amusehall.com/games/light-a-star/"><img src="https://media.amusehall.com/light-a-star/preview.webp?v=25ee123709" alt="Light a Star by @SidraMiconi" width="100%"></a>
+<a href="https://amusehall.com/games/light-a-star/"><img src="https://media.amusehall.com/light-a-star/preview.webp?v=cba6db2608" alt="Light a Star by @SidraMiconi" width="100%"></a>
 
 - **Made with:** Gemini 4 Hydrogen
 - **Where they name the AI:** [“Gemini 4 Hydrogen built me a game about hydrogen.”](https://x.com/SidraMiconi/status/2120948703095820743)

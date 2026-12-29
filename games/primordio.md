@@ -2,7 +2,7 @@
 
 **[▶ Play Primordio (Demo)](https://amusehall.com/games/primordio/)** · [Original post](https://www.reddit.com/r/incremental_games/comments/1xp4vwe/i_made_primordio_an_evolution_incremental_where/)
 
-<a href="https://amusehall.com/games/primordio/"><img src="https://media.amusehall.com/primordio/preview.webp?v=9bfdd5ffc1" alt="Primordio (Demo) by @lord-dunsany" width="100%"></a>
+<a href="https://amusehall.com/games/primordio/"><img src="https://media.amusehall.com/primordio/preview.webp?v=7cddd4b854" alt="Primordio (Demo) by @lord-dunsany" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“using claude for translation &#39;cause my primary language is spanish and for coding! everything else is on me”](https://www.reddit.com/r/incremental_games/comments/1xp4vwe/i_made_primordio_an_evolution_incremental_where/)

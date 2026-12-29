@@ -2,7 +2,7 @@
 
 **[▶ Play Inkline Town](https://amusehall.com/games/inkline-town/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/106)
 
-<a href="https://amusehall.com/games/inkline-town/"><img src="https://media.amusehall.com/inkline-town/preview.webp?v=9dd093744d" alt="Inkline Town by @SandroMaglione" width="100%"></a>
+<a href="https://amusehall.com/games/inkline-town/"><img src="https://media.amusehall.com/inkline-town/preview.webp?v=c0b9f040f3" alt="Inkline Town by @SandroMaglione" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Codex, Claude Code
 - **Where they name the AI:** [“Claude Code (Claude Opus 5.5), Codex”](https://github.com/lappemic/awesome-ai-built-games/issues/106)

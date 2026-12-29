@@ -2,7 +2,7 @@
 
 **[▶ Play The House of Velvet](https://amusehall.com/games/the-house-of-velvet/)** · [Original post](https://x.com/thieerrr/status/2132708890643165298)
 
-<a href="https://amusehall.com/games/the-house-of-velvet/"><img src="https://media.amusehall.com/the-house-of-velvet/preview.webp?v=9992413447" alt="The House of Velvet by @thieerrr" width="100%"></a>
+<a href="https://amusehall.com/games/the-house-of-velvet/"><img src="https://media.amusehall.com/the-house-of-velvet/preview.webp?v=807185540f" alt="The House of Velvet by @thieerrr" width="100%"></a>
 
 - **Made with:** Claude, ChatGPT
 - **Where they name the AI:** [“minggu lalu gue coba eksperimen bikin narrative game pake claude, terus pacar gue ngasih ide ceritanya.. nah gue baru aja deploy demo storynya nih... bisa dicobain ya..”](https://x.com/thieerrr/status/2132708890643165298)

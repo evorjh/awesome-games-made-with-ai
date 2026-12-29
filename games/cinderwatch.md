@@ -2,7 +2,7 @@
 
 **[▶ Play Cinderwatch](https://amusehall.com/games/cinderwatch/)** · [Original post](https://x.com/kevin_t_ngo/status/2125119969109418333)
 
-<a href="https://amusehall.com/games/cinderwatch/"><img src="https://media.amusehall.com/cinderwatch/preview.webp?v=7edec82a9c" alt="Cinderwatch by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/cinderwatch/"><img src="https://media.amusehall.com/cinderwatch/preview.webp?v=a4a1ecb42a" alt="Cinderwatch by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I asked Fable 5.2 to make a tower defense game in a single HTML.”](https://x.com/kevin_t_ngo/status/2125119969109418333)

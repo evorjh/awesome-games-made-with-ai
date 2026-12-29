@@ -2,7 +2,7 @@
 
 **[▶ Play Hold the Bridge (Demo)](https://amusehall.com/games/hold-the-bridge/)** · [Original post](https://www.reddit.com/r/ClaudeGameDev/comments/1xqobog/i_got_tired_of_fake_ad_games_so_i_made_one_on_my/)
 
-<a href="https://amusehall.com/games/hold-the-bridge/"><img src="https://media.amusehall.com/hold-the-bridge/preview.webp?v=b3f6c605ef" alt="Hold the Bridge (Demo) by @Legpain" width="100%"></a>
+<a href="https://amusehall.com/games/hold-the-bridge/"><img src="https://media.amusehall.com/hold-the-bridge/preview.webp?v=62ed298ade" alt="Hold the Bridge (Demo) by @Legpain" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code made this entirely”](https://www.reddit.com/r/ClaudeGameDev/comments/1xqobog/i_got_tired_of_fake_ad_games_so_i_made_one_on_my/)

@@ -2,7 +2,7 @@
 
 **[▶ Play Lightkeeper](https://amusehall.com/games/lightkeeper/)** · [Original post](https://thedannos.itch.io/lightkeeper)
 
-<a href="https://amusehall.com/games/lightkeeper/"><img src="https://media.amusehall.com/lightkeeper/preview.webp?v=402067ea08" alt="Lightkeeper by @TheDannos" width="100%"></a>
+<a href="https://amusehall.com/games/lightkeeper/"><img src="https://media.amusehall.com/lightkeeper/preview.webp?v=1639d23a1b" alt="Lightkeeper by @TheDannos" width="100%"></a>
 
 - **Made with:** Claude Sonnet 5.5, Claude Code
 - **Where they name the AI:** [“Code, art and tools: written with Claude (Anthropic) in Claude Code”](https://thedannos.itch.io/lightkeeper)

@@ -2,7 +2,7 @@
 
 **[▶ Play Operation Ironhold](https://amusehall.com/games/operation-ironhold/)** · [Original post](https://x.com/prasenx/status/2081022068561469715)
 
-<a href="https://amusehall.com/games/operation-ironhold/"><img src="https://media.amusehall.com/operation-ironhold/preview.webp?v=12798e1187" alt="Operation Ironhold by @prasenx" width="100%"></a>
+<a href="https://amusehall.com/games/operation-ironhold/"><img src="https://media.amusehall.com/operation-ironhold/preview.webp?v=9c286e043c" alt="Operation Ironhold by @prasenx" width="100%"></a>
 
 - **Made with:** Claude Opus 5
 - **Where they name the AI:** [“built a full FPS game with claude opus 5”](https://x.com/prasenx/status/2081022068561469715)

@@ -2,7 +2,7 @@
 
 **[▶ Play Voltane](https://amusehall.com/games/voltane/)** · [Original post](https://www.reddit.com/r/aigamedev/comments/1xgcszc/)
 
-<a href="https://amusehall.com/games/voltane/"><img src="https://media.amusehall.com/voltane/preview.webp?v=cfa3a74dca" alt="Voltane by @MacXou34" width="100%"></a>
+<a href="https://amusehall.com/games/voltane/"><img src="https://media.amusehall.com/voltane/preview.webp?v=848e320a09" alt="Voltane by @MacXou34" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Code: Claude Code + Opus 5.5, every day. three.js on WebGPU, Rapier physics, a Node server for online play.”](https://www.reddit.com/r/aigamedev/comments/1xgcszc/)

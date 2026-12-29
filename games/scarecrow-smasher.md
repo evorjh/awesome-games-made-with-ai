@@ -2,7 +2,7 @@
 
 **[▶ Play Scarecrow Smasher](https://amusehall.com/games/scarecrow-smasher/)** · [Original post](https://bsky.app/profile/antgames.bsky.social/post/3n3moybyqgg2o)
 
-<a href="https://amusehall.com/games/scarecrow-smasher/"><img src="https://media.amusehall.com/scarecrow-smasher/preview.webp?v=0d1008c758" alt="Scarecrow Smasher by @Ant Games" width="100%"></a>
+<a href="https://amusehall.com/games/scarecrow-smasher/"><img src="https://media.amusehall.com/scarecrow-smasher/preview.webp?v=6bc43929fb" alt="Scarecrow Smasher by @Ant Games" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“primarily Claude models for the code”](https://github.com/evorjh/awesome-games-made-with-ai/issues/12)

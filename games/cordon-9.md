@@ -2,7 +2,7 @@
 
 **[▶ Play CORDON 9](https://amusehall.com/games/cordon-9/)** · [Original post](https://x.com/AravSrinivas/status/2120506245131977026)
 
-<a href="https://amusehall.com/games/cordon-9/"><img src="https://media.amusehall.com/cordon-9/preview.webp?v=2e7c099744" alt="CORDON 9 by @AravSrinivas" width="100%"></a>
+<a href="https://amusehall.com/games/cordon-9/"><img src="https://media.amusehall.com/cordon-9/preview.webp?v=c16ff28ae8" alt="CORDON 9 by @AravSrinivas" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Perplexity
 - **Where they name the AI:** [“Had a Teammate run on Fable 5.2 for a few hours and build an endless zombie shooter that you can play on your browser.”](https://x.com/AravSrinivas/status/2120506245131977026)

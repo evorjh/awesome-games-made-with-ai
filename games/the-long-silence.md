@@ -2,7 +2,7 @@
 
 **[▶ Play The Long Silence](https://amusehall.com/games/the-long-silence/)** · [Original post](https://x.com/anshuc/status/2081801966158811506)
 
-<a href="https://amusehall.com/games/the-long-silence/"><img src="https://media.amusehall.com/the-long-silence/preview.webp?v=c13245d88f" alt="The Long Silence by @anshuc" width="100%"></a>
+<a href="https://amusehall.com/games/the-long-silence/"><img src="https://media.amusehall.com/the-long-silence/preview.webp?v=ef9ff271f5" alt="The Long Silence by @anshuc" width="100%"></a>
 
 - **Made with:** Claude Opus 5
 - **Where they name the AI:** [“I ran Claude Opus 5 in one marathon session for 24 hours straight, and ended up with this game.”](https://x.com/anshuc/status/2081801966158811506)

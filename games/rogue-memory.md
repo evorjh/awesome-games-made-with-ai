@@ -2,7 +2,7 @@
 
 **[▶ Play Rogue Memory](https://amusehall.com/games/rogue-memory/)** · [Original post](https://quantumcodemonk.itch.io/rogue-memory)
 
-<a href="https://amusehall.com/games/rogue-memory/"><img src="https://media.amusehall.com/rogue-memory/preview.webp?v=500d2c5c8d" alt="Rogue Memory by @quantumcodemonk" width="100%"></a>
+<a href="https://amusehall.com/games/rogue-memory/"><img src="https://media.amusehall.com/rogue-memory/preview.webp?v=de35017b7c" alt="Rogue Memory by @quantumcodemonk" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“Created entirely using Claude AI.”](https://quantumcodemonk.itch.io/rogue-memory)

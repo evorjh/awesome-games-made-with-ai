@@ -2,7 +2,7 @@
 
 **[▶ Play Red Shelter](https://amusehall.com/games/red-shelter/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/133)
 
-<a href="https://amusehall.com/games/red-shelter/"><img src="https://media.amusehall.com/red-shelter/preview.webp?v=34c7fa5e2a" alt="Red Shelter by @labiel1" width="100%"></a>
+<a href="https://amusehall.com/games/red-shelter/"><img src="https://media.amusehall.com/red-shelter/preview.webp?v=a647e51004" alt="Red Shelter by @labiel1" width="100%"></a>
 
 - **Made with:** Claude Code, Codex, DeepSeek
 - **Where they name the AI:** [“Most of the game&#39;s code was written with AI coding tools”](https://github.com/lappemic/awesome-ai-built-games/issues/133)

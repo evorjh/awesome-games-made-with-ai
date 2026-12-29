@@ -2,7 +2,7 @@
 
 **[▶ Play Kettu-Vellam](https://amusehall.com/games/kettu-vellam/)** · [Original post](https://x.com/jessinvibe/status/2103565292198838314)
 
-<a href="https://amusehall.com/games/kettu-vellam/"><img src="https://media.amusehall.com/kettu-vellam/preview.webp?v=39d5a4a9be" alt="Kettu-Vellam by @jessinvibe" width="100%"></a>
+<a href="https://amusehall.com/games/kettu-vellam/"><img src="https://media.amusehall.com/kettu-vellam/preview.webp?v=29732652b1" alt="Kettu-Vellam by @jessinvibe" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, v0
 - **Where they name the AI:** [“I asked Claude Opus 5.5 to build a Kerala Snake Boat Race Game.”](https://x.com/jessinvibe/status/2103565292198838314)

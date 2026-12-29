@@ -2,7 +2,7 @@
 
 **[▶ Play Kitewake GP · Iron Skies](https://amusehall.com/games/kitewake-iron-skies/)** · [Original post](https://x.com/vib3coded/status/2133907149994467475)
 
-<a href="https://amusehall.com/games/kitewake-iron-skies/"><img src="https://media.amusehall.com/kitewake-iron-skies/preview.webp?v=4f63b7df18" alt="Kitewake GP · Iron Skies by @vib3coded" width="100%"></a>
+<a href="https://amusehall.com/games/kitewake-iron-skies/"><img src="https://media.amusehall.com/kitewake-iron-skies/preview.webp?v=8053530f2e" alt="Kitewake GP · Iron Skies by @vib3coded" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I asked Astra 6.3 to build a 3D anti-gravity racing game with weapons”](https://x.com/vib3coded/status/2133907149994467475)

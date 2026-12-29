@@ -2,7 +2,7 @@
 
 **[▶ Play HELIOS STATION](https://amusehall.com/games/helios-station/)** · [Original post](https://x.com/ai_for_success/status/2133966732952043903)
 
-<a href="https://amusehall.com/games/helios-station/"><img src="https://media.amusehall.com/helios-station/preview.webp?v=58f1b1c8b0" alt="HELIOS STATION by @ai_for_success" width="100%"></a>
+<a href="https://amusehall.com/games/helios-station/"><img src="https://media.amusehall.com/helios-station/preview.webp?v=67cad8a3f2" alt="HELIOS STATION by @ai_for_success" width="100%"></a>
 
 - **Made with:** Gemini Helium, Google Antigravity
 - **Where they name the AI:** [“I built this HELIOS STATION game in around 3 hours inside Antigravity using Gemini Helium.”](https://x.com/ai_for_success/status/2133966732952043903)

@@ -2,7 +2,7 @@
 
 **[▶ Play Riposte: Frontline](https://amusehall.com/games/riposte-frontline/)** · [Original post](https://www.reddit.com/r/aigamedev/comments/1xf2ip0/)
 
-<a href="https://amusehall.com/games/riposte-frontline/"><img src="https://media.amusehall.com/riposte-frontline/preview.webp?v=fbf5d58622" alt="Riposte: Frontline by @Inevitable_Salad_128" width="100%"></a>
+<a href="https://amusehall.com/games/riposte-frontline/"><img src="https://media.amusehall.com/riposte-frontline/preview.webp?v=7be9d6461b" alt="Riposte: Frontline by @Inevitable_Salad_128" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Last week I posted about Riposte: Frontline, the browser FPS I’ve been building with Claude Code, in a few subreddits.”](https://www.reddit.com/r/aigamedev/comments/1xf2ip0/)

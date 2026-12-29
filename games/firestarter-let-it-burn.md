@@ -2,7 +2,7 @@
 
 **[▶ Play FIRESTARTER - LET IT BURN](https://amusehall.com/games/firestarter-let-it-burn/)** · [Original post](https://todd-dillerson.itch.io/firestarter-let-it-burn)
 
-<a href="https://amusehall.com/games/firestarter-let-it-burn/"><img src="https://media.amusehall.com/firestarter-let-it-burn/preview.webp?v=01c299b0c3" alt="FIRESTARTER - LET IT BURN by @todd_dillerson" width="100%"></a>
+<a href="https://amusehall.com/games/firestarter-let-it-burn/"><img src="https://media.amusehall.com/firestarter-let-it-burn/preview.webp?v=b06e0d7f56" alt="FIRESTARTER - LET IT BURN by @todd_dillerson" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Sonnet 5.5, Cursor (model not named), Claude Code, Grok
 - **Where they name the AI:** [“written with AI coding assistants: Claude Code (Anthropic: Claude Opus 5.5 and Claude Sonnet 5.5) and Cursor.”](https://todd-dillerson.itch.io/firestarter-let-it-burn)

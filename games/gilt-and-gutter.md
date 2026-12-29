@@ -2,7 +2,7 @@
 
 **[▶ Play Gilt &amp; Gutter](https://amusehall.com/games/gilt-and-gutter/)** · [Original post](https://x.com/kevin_t_ngo/status/2119900487688622171)
 
-<a href="https://amusehall.com/games/gilt-and-gutter/"><img src="https://media.amusehall.com/gilt-and-gutter/preview.webp?v=5f2a8d4ef6" alt="Gilt &amp; Gutter by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/gilt-and-gutter/"><img src="https://media.amusehall.com/gilt-and-gutter/preview.webp?v=ae687abee0" alt="Gilt &amp; Gutter by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Claude Fable 5.2 made this game demo, playable in the browser”](https://x.com/kevin_t_ngo/status/2119900487688622171)

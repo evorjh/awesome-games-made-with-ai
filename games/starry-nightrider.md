@@ -2,7 +2,7 @@
 
 **[▶ Play Starry Nightrider](https://amusehall.com/games/starry-nightrider/)** · [Original post](https://x.com/ebbyamir/status/2120284261089673376)
 
-<a href="https://amusehall.com/games/starry-nightrider/"><img src="https://media.amusehall.com/starry-nightrider/preview.webp?v=0bc50b1f30" alt="Starry Nightrider by @ebbyamir" width="100%"></a>
+<a href="https://amusehall.com/games/starry-nightrider/"><img src="https://media.amusehall.com/starry-nightrider/preview.webp?v=c0b7a1e4fc" alt="Starry Nightrider by @ebbyamir" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I turned Van Gogh riding through his Starry Night into a game with Fable 5.2”](https://x.com/ebbyamir/status/2120284261089673376)

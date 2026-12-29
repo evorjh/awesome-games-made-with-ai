@@ -2,7 +2,7 @@
 
 **[▶ Play Floral Escape: Ghost Forest](https://amusehall.com/games/floral-escape/)** · [Original post](https://x.com/nomalex_/status/1895890592179310616)
 
-<a href="https://amusehall.com/games/floral-escape/"><img src="https://media.amusehall.com/floral-escape/preview.webp?v=56ce25ac56" alt="Floral Escape: Ghost Forest by @nomalex_" width="100%"></a>
+<a href="https://amusehall.com/games/floral-escape/"><img src="https://media.amusehall.com/floral-escape/preview.webp?v=bd2739be25" alt="Floral Escape: Ghost Forest by @nomalex_" width="100%"></a>
 
 - **Made with:** Claude, Cursor
 - **Where they name the AI:** [“My turn to create a 3D game with Cursor &amp; Claude (and @threejs!).”](https://x.com/nomalex_/status/1895890592179310616)

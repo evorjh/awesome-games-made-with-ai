@@ -2,7 +2,7 @@
 
 **[▶ Play Sidewinder](https://amusehall.com/games/sidewinder/)** · [Original post](https://www.reddit.com/r/gamedev/comments/1xeontp/)
 
-<a href="https://amusehall.com/games/sidewinder/"><img src="https://media.amusehall.com/sidewinder/preview.webp?v=f33c2c3402" alt="Sidewinder by @dmassena" width="100%"></a>
+<a href="https://amusehall.com/games/sidewinder/"><img src="https://media.amusehall.com/sidewinder/preview.webp?v=2a1aff9392" alt="Sidewinder by @dmassena" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“I pointed Claude Code w/ Opus 5.5 at a dusty collection of Sidewinder directories on my drive”](https://www.reddit.com/r/gamedev/comments/1xeontp/)

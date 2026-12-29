@@ -2,7 +2,7 @@
 
 **[▶ Play Kart Rush](https://amusehall.com/games/kart-rush/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/148)
 
-<a href="https://amusehall.com/games/kart-rush/"><img src="https://media.amusehall.com/kart-rush/preview.webp?v=7703b8a8d0" alt="Kart Rush by @stevkazt" width="100%"></a>
+<a href="https://amusehall.com/games/kart-rush/"><img src="https://media.amusehall.com/kart-rush/preview.webp?v=0e868b6d08" alt="Kart Rush by @stevkazt" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“All of the code was written by Claude Code over many sessions; I directed it and play-tested on my phone.”](https://github.com/lappemic/awesome-ai-built-games/issues/148)

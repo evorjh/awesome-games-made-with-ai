@@ -2,7 +2,7 @@
 
 **[▶ Play Island Adventure](https://amusehall.com/games/island-adventure/)** · [Original post](https://x.com/jasperdeboer/status/1895139346216296611)
 
-<a href="https://amusehall.com/games/island-adventure/"><img src="https://media.amusehall.com/island-adventure/preview.webp?v=3301c6929a" alt="Island Adventure by @jasperdeboer" width="100%"></a>
+<a href="https://amusehall.com/games/island-adventure/"><img src="https://media.amusehall.com/island-adventure/preview.webp?v=afe869ba43" alt="Island Adventure by @jasperdeboer" width="100%"></a>
 
 - **Made with:** Cursor (model not named)
 - **Where they name the AI tool:** [“Inspired by @levelsio i built my own survival island sim game with Cursor!”](https://x.com/jasperdeboer/status/1895139346216296611)

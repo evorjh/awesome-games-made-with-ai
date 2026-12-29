@@ -2,7 +2,7 @@
 
 **[▶ Play Drive to 2077](https://amusehall.com/games/drive-to-2077/)** · [Original post](https://x.com/mkeremturhan/status/2135495623927283985)
 
-<a href="https://amusehall.com/games/drive-to-2077/"><img src="https://media.amusehall.com/drive-to-2077/preview.webp?v=8001dcacd1" alt="Drive to 2077 by @mkeremturhan" width="100%"></a>
+<a href="https://amusehall.com/games/drive-to-2077/"><img src="https://media.amusehall.com/drive-to-2077/preview.webp?v=0676f56440" alt="Drive to 2077 by @mkeremturhan" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6, Claude Sonnet 5.6
 - **Where they name the AI:** [“Claude Opus 5.6 built it in about 3 hours, all in code.”](https://x.com/mkeremturhan/status/2135495623927283985)

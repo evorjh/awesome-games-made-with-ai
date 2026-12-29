@@ -2,7 +2,7 @@
 
 **[▶ Play AGI Racer](https://amusehall.com/games/agi-racer/)** · [Original post](https://x.com/Ainthropos/status/2135139375780430038)
 
-<a href="https://amusehall.com/games/agi-racer/"><img src="https://media.amusehall.com/agi-racer/preview.webp?v=651c1764ac" alt="AGI Racer by @Ainthropos" width="100%"></a>
+<a href="https://amusehall.com/games/agi-racer/"><img src="https://media.amusehall.com/agi-racer/preview.webp?v=f237ee2964" alt="AGI Racer by @Ainthropos" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I asked GPT 6.3 Astra to turn the video from the upcoming GPT-Ada model into a playable game!”](https://x.com/Ainthropos/status/2135139375780430038)

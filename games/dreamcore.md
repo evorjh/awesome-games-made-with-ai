@@ -2,7 +2,7 @@
 
 **[▶ Play dreamcore](https://amusehall.com/games/dreamcore/)** · [Original post](https://www.reddit.com/r/vibecoding/comments/1yof4qr/)
 
-<a href="https://amusehall.com/games/dreamcore/"><img src="https://media.amusehall.com/dreamcore/preview.webp?v=37f6c5a8f6" alt="dreamcore by @Ordinary_Flatworm674" width="100%"></a>
+<a href="https://amusehall.com/games/dreamcore/"><img src="https://media.amusehall.com/dreamcore/preview.webp?v=017a3c8978" alt="dreamcore by @Ordinary_Flatworm674" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“Check out this browser-based game I made with claude.”](https://www.reddit.com/r/vibecoding/comments/1yof4qr/)

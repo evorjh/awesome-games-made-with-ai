@@ -2,7 +2,7 @@
 
 **[▶ Play Ossaria II — Wings of Dusk](https://amusehall.com/games/ossaria-ii/)** · [Original post](https://x.com/TokenGremlin/status/2134734670835364008)
 
-<a href="https://amusehall.com/games/ossaria-ii/"><img src="https://media.amusehall.com/ossaria-ii/preview.webp?v=5c18056cd5" alt="Ossaria II — Wings of Dusk by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/ossaria-ii/"><img src="https://media.amusehall.com/ossaria-ii/preview.webp?v=4621565e80" alt="Ossaria II — Wings of Dusk by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Devin
 - **Where they name the AI:** [“I built it with GPT-6.3 Astra through Devin in a ~4-hour session”](https://x.com/TokenGremlin/status/2134734670835364008)

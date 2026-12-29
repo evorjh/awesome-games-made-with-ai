@@ -2,7 +2,7 @@
 
 **[▶ Play Métro Paris](https://amusehall.com/games/metro-paris/)** · [Original post](https://x.com/Dimillian/status/2131480908460957867)
 
-<a href="https://amusehall.com/games/metro-paris/"><img src="https://media.amusehall.com/metro-paris/preview.webp?v=851a027ef7" alt="Métro Paris by @Dimillian" width="100%"></a>
+<a href="https://amusehall.com/games/metro-paris/"><img src="https://media.amusehall.com/metro-paris/preview.webp?v=446f5bc258" alt="Métro Paris by @Dimillian" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“My favorite demo of the new GPT-6.3 Astra persistent mode is probably Paris Métro, an 1:1 simulation of the Paris Métro, with live data!”](https://x.com/Dimillian/status/2131480908460957867)

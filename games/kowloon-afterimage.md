@@ -2,7 +2,7 @@
 
 **[▶ Play 九龙夜摄 · Kowloon Afterimage](https://amusehall.com/games/kowloon-afterimage/)** · [Original post](https://x.com/0xTanlang/status/2131690583085527332)
 
-<a href="https://amusehall.com/games/kowloon-afterimage/"><img src="https://media.amusehall.com/kowloon-afterimage/preview.webp?v=c9a01e8eea" alt="九龙夜摄 · Kowloon Afterimage by @0xTanlang" width="100%"></a>
+<a href="https://amusehall.com/games/kowloon-afterimage/"><img src="https://media.amusehall.com/kowloon-afterimage/preview.webp?v=79611de3f2" alt="九龙夜摄 · Kowloon Afterimage by @0xTanlang" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“你敢信使用 6.3 Astra 仅仅耗时 18 分钟就能做出这样的游戏来 ？”](https://x.com/0xTanlang/status/2131690583085527332)

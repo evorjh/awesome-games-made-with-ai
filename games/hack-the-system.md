@@ -2,7 +2,7 @@
 
 **[▶ Play Hack://TheSystem](https://amusehall.com/games/hack-the-system/)** · [Original post](https://wietske.itch.io/hackthesystem)
 
-<a href="https://amusehall.com/games/hack-the-system/"><img src="https://media.amusehall.com/hack-the-system/preview.webp?v=085dcd2955" alt="Hack://TheSystem by @wietske" width="100%"></a>
+<a href="https://amusehall.com/games/hack-the-system/"><img src="https://media.amusehall.com/hack-the-system/preview.webp?v=f847548c68" alt="Hack://TheSystem by @wietske" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“This game was entirely made by Claude Opus 5.5.”](https://wietske.itch.io/hackthesystem)

@@ -2,7 +2,7 @@
 
 **[▶ Play Pop-Up Racers](https://amusehall.com/games/kagit-kart/)** · [Original post](https://github.com/BurakErdemci/kagit-kart)
 
-<a href="https://amusehall.com/games/kagit-kart/"><img src="https://media.amusehall.com/kagit-kart/preview.webp?v=8ae1e72ad2" alt="Pop-Up Racers by @BurakErdemci" width="100%"></a>
+<a href="https://amusehall.com/games/kagit-kart/"><img src="https://media.amusehall.com/kagit-kart/preview.webp?v=0dc516b304" alt="Pop-Up Racers by @BurakErdemci" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“gave Claude (Opus 5.5, in Claude Code) a single brief”](https://github.com/BurakErdemci/kagit-kart)

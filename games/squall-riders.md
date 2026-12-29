@@ -2,7 +2,7 @@
 
 **[▶ Play Squall Riders](https://amusehall.com/games/squall-riders/)** · [Original post](https://x.com/jani_penttinen/status/2104696554020114600)
 
-<a href="https://amusehall.com/games/squall-riders/"><img src="https://media.amusehall.com/squall-riders/preview.webp?v=eb011f9770" alt="Squall Riders by @jani_penttinen" width="100%"></a>
+<a href="https://amusehall.com/games/squall-riders/"><img src="https://media.amusehall.com/squall-riders/preview.webp?v=7215596c59" alt="Squall Riders by @jani_penttinen" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Bitmagic + Opus 5.5.”](https://x.com/jani_penttinen/status/2104696554020114600)

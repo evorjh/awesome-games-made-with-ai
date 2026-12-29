@@ -2,7 +2,7 @@
 
 **[▶ Play Neon Siege](https://amusehall.com/games/neon-siege/)** · [Original post](https://github.com/PromptEngineer48/claude-opus-5.5-games)
 
-<a href="https://amusehall.com/games/neon-siege/"><img src="https://media.amusehall.com/neon-siege/preview.webp?v=04b215199a" alt="Neon Siege by @PromptEngineer48" width="100%"></a>
+<a href="https://amusehall.com/games/neon-siege/"><img src="https://media.amusehall.com/neon-siege/preview.webp?v=cbf7f4c204" alt="Neon Siege by @PromptEngineer48" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Three browser games built with Claude Opus 5.5 and three.js.”](https://github.com/PromptEngineer48/claude-opus-5.5-games)

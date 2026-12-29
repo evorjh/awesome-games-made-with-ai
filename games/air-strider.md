@@ -2,7 +2,7 @@
 
 **[▶ Play Air Strider](https://amusehall.com/games/air-strider/)** · [Original post](https://www.reddit.com/r/aigamedev/comments/1xquyde/two_weeks_building_my_dream_mech_game_with_ai_the/)
 
-<a href="https://amusehall.com/games/air-strider/"><img src="https://media.amusehall.com/air-strider/preview.webp?v=e30a8a8ecb" alt="Air Strider by @Chilkus" width="100%"></a>
+<a href="https://amusehall.com/games/air-strider/"><img src="https://media.amusehall.com/air-strider/preview.webp?v=294447c0db" alt="Air Strider by @Chilkus" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“Codex for coding and iteration”](https://www.reddit.com/r/aigamedev/comments/1xquyde/two_weeks_building_my_dream_mech_game_with_ai_the/)

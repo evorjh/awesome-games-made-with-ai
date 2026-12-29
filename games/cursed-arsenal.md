@@ -2,7 +2,7 @@
 
 **[▶ Play CURSED ARSENAL](https://amusehall.com/games/cursed-arsenal/)** · [Original post](https://www.reddit.com/r/playmygame/comments/1yf1oy8/cursed_arsenal_youre_the_hungry_cursed_weapon_not/)
 
-<a href="https://amusehall.com/games/cursed-arsenal/"><img src="https://media.amusehall.com/cursed-arsenal/preview.webp?v=4562222c08" alt="CURSED ARSENAL by @GoodJunghee" width="100%"></a>
+<a href="https://amusehall.com/games/cursed-arsenal/"><img src="https://media.amusehall.com/cursed-arsenal/preview.webp?v=8bdc919a6a" alt="CURSED ARSENAL by @GoodJunghee" width="100%"></a>
 
 - **Made with:** Claude Code, Codex
 - **Where they name the AI:** [“Claude Code and Codex wrote most of the code”](https://github.com/evorjh/awesome-games-made-with-ai/issues/15)

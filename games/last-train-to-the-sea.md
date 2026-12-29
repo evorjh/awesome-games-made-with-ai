@@ -2,7 +2,7 @@
 
 **[▶ Play Last Train to the Sea](https://amusehall.com/games/last-train-to-the-sea/)** · [Original post](https://x.com/aniketjart/status/2102546641253478674)
 
-<a href="https://amusehall.com/games/last-train-to-the-sea/"><img src="https://media.amusehall.com/last-train-to-the-sea/preview.webp?v=aa9d5bc441" alt="Last Train to the Sea by @aniketjart" width="100%"></a>
+<a href="https://amusehall.com/games/last-train-to-the-sea/"><img src="https://media.amusehall.com/last-train-to-the-sea/preview.webp?v=f732708c26" alt="Last Train to the Sea by @aniketjart" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Crayon
 - **Where they name the AI:** [“Opus 5.5 built and updated my ghibli-themed underwater train sim game!”](https://x.com/aniketjart/status/2102546641253478674)

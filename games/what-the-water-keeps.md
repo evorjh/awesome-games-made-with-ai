@@ -2,7 +2,7 @@
 
 **[▶ Play What the Water Keeps](https://amusehall.com/games/what-the-water-keeps/)** · [Original post](https://x.com/kevin_t_ngo/status/2119868968307695818)
 
-<a href="https://amusehall.com/games/what-the-water-keeps/"><img src="https://media.amusehall.com/what-the-water-keeps/preview.webp?v=2534cea18d" alt="What the Water Keeps by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/what-the-water-keeps/"><img src="https://media.amusehall.com/what-the-water-keeps/preview.webp?v=d3c4cd7263" alt="What the Water Keeps by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Claude Fable 5.2 made this game demo, playable in the browser”](https://x.com/kevin_t_ngo/status/2119868968307695818)

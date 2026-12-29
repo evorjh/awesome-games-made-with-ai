@@ -2,7 +2,7 @@
 
 **[▶ Play KUROHANA 黒花](https://amusehall.com/games/kurohana/)** · [Original post](https://x.com/majidmanzarpour/status/2130851204565483679)
 
-<a href="https://amusehall.com/games/kurohana/"><img src="https://media.amusehall.com/kurohana/preview.webp?v=b7a35da0d5" alt="KUROHANA 黒花 by @majidmanzarpour" width="100%"></a>
+<a href="https://amusehall.com/games/kurohana/"><img src="https://media.amusehall.com/kurohana/preview.webp?v=abc4a0d35a" alt="KUROHANA 黒花 by @majidmanzarpour" width="100%"></a>
 
 - **Made with:** Gemini 4 Nano (creator-reported), Google Antigravity
 - **Where they name the AI:** [“Gemini 4 Nano @antigravity code”](https://x.com/majidmanzarpour/status/2130851204565483679)

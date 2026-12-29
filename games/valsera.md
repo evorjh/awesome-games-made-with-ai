@@ -2,7 +2,7 @@
 
 **[▶ Play Valsera](https://amusehall.com/games/valsera/)** · [Original post](https://x.com/kevin_t_ngo/status/2121701020598415465)
 
-<a href="https://amusehall.com/games/valsera/"><img src="https://media.amusehall.com/valsera/preview.webp?v=c2734c4596" alt="Valsera by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/valsera/"><img src="https://media.amusehall.com/valsera/preview.webp?v=6d5378b90a" alt="Valsera by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Claude Fable 5.2 made this game demo, playable in the browser”](https://x.com/kevin_t_ngo/status/2121701020598415465)

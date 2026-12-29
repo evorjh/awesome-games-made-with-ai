@@ -2,7 +2,7 @@
 
 **[▶ Play Vesper · Mechanical Beast Rider](https://amusehall.com/games/vesper-sunfall/)** · [Original post](https://x.com/pradeepXkapoor/status/2133526140291821755)
 
-<a href="https://amusehall.com/games/vesper-sunfall/"><img src="https://media.amusehall.com/vesper-sunfall/preview.webp?v=98df0a989d" alt="Vesper · Mechanical Beast Rider by @pradeepXkapoor" width="100%"></a>
+<a href="https://amusehall.com/games/vesper-sunfall/"><img src="https://media.amusehall.com/vesper-sunfall/preview.webp?v=45835fa286" alt="Vesper · Mechanical Beast Rider by @pradeepXkapoor" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Created a game with GPT Astra 6.3 that can run in a browser, this took 30% of weekly limit.”](https://x.com/pradeepXkapoor/status/2133526140291821755)

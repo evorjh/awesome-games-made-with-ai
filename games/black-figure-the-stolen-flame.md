@@ -2,7 +2,7 @@
 
 **[▶ Play Black-Figure: The Stolen Flame](https://amusehall.com/games/black-figure-the-stolen-flame/)** · [Original post](https://m040xie.itch.io/black-figure-the-stolen-flame)
 
-<a href="https://amusehall.com/games/black-figure-the-stolen-flame/"><img src="https://media.amusehall.com/black-figure-the-stolen-flame/preview.webp?v=6384dec939" alt="Black-Figure: The Stolen Flame by @m040xie" width="100%"></a>
+<a href="https://amusehall.com/games/black-figure-the-stolen-flame/"><img src="https://media.amusehall.com/black-figure-the-stolen-flame/preview.webp?v=872900fda6" alt="Black-Figure: The Stolen Flame by @m040xie" width="100%"></a>
 
 - **Made with:** Claude, ChatGPT
 - **Where they name the AI:** [“Claude (Anthropic, Opus) All game code: the turning-vase engine, eleven levels, the gods&#39; rules”](https://m040xie.itch.io/black-figure-the-stolen-flame)

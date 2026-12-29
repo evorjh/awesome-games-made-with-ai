@@ -2,7 +2,7 @@
 
 **[▶ Play The Way of the Samurai](https://amusehall.com/games/the-way-of-the-samurai/)** · [Original post](https://x.com/knightama/status/2104880496253817021)
 
-<a href="https://amusehall.com/games/the-way-of-the-samurai/"><img src="https://media.amusehall.com/the-way-of-the-samurai/preview.webp?v=801f8a40ca" alt="The Way of the Samurai by @knightama" width="100%"></a>
+<a href="https://amusehall.com/games/the-way-of-the-samurai/"><img src="https://media.amusehall.com/the-way-of-the-samurai/preview.webp?v=b390be76c3" alt="The Way of the Samurai by @knightama" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Codex
 - **Where they name the AI:** [“Now, thanks to Opus 5.5, it’s actually playable.”](https://x.com/knightama/status/2104880496253817021)

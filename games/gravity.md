@@ -2,7 +2,7 @@
 
 **[▶ Play Gravity](https://amusehall.com/games/gravity/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/pull/152)
 
-<a href="https://amusehall.com/games/gravity/"><img src="https://media.amusehall.com/gravity/preview.webp?v=86216fc69a" alt="Gravity by @HertzMC" width="100%"></a>
+<a href="https://amusehall.com/games/gravity/"><img src="https://media.amusehall.com/gravity/preview.webp?v=671a466494" alt="Gravity by @HertzMC" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code wrote all of the code, and the title screen says so”](https://github.com/lappemic/awesome-ai-built-games/pull/152)

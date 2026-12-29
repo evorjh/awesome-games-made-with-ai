@@ -2,7 +2,7 @@
 
 **[▶ Play FOUNDRY SHIFT](https://amusehall.com/games/foundry-shift/)** · [Original post](https://x.com/VraserX/status/2131466276329455851)
 
-<a href="https://amusehall.com/games/foundry-shift/"><img src="https://media.amusehall.com/foundry-shift/preview.webp?v=19cf5e35c4" alt="FOUNDRY SHIFT by @VraserX" width="100%"></a>
+<a href="https://amusehall.com/games/foundry-shift/"><img src="https://media.amusehall.com/foundry-shift/preview.webp?v=5069a3c5ce" alt="FOUNDRY SHIFT by @VraserX" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I used GPT-6.3 Astra to build FOUNDRY SHIFT, a 6v6 robot shooter.”](https://x.com/VraserX/status/2131466276329455851)

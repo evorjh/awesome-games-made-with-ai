@@ -2,7 +2,7 @@
 
 **[▶ Play Monsoon Rally](https://amusehall.com/games/monsoon-rally/)** · [Original post](https://x.com/exploraX_/status/2128583593773473993)
 
-<a href="https://amusehall.com/games/monsoon-rally/"><img src="https://media.amusehall.com/monsoon-rally/preview.webp?v=4cd2417567" alt="Monsoon Rally by @exploraX_" width="100%"></a>
+<a href="https://amusehall.com/games/monsoon-rally/"><img src="https://media.amusehall.com/monsoon-rally/preview.webp?v=66a889e4e1" alt="Monsoon Rally by @exploraX_" width="100%"></a>
 
 - **Made with:** MiniMax M4, MiniMax Code
 - **Where they name the AI:** [“MiniMax M4 built this entire rally game inside MiniMax Code in just 10 hours.”](https://x.com/exploraX_/status/2128761239320859026)

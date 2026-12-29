@@ -2,7 +2,7 @@
 
 **[▶ Play VybeNomad](https://amusehall.com/games/vybenomad/)** · [Original post](https://x.com/AlbertSimonDev/status/2112396571828789329)
 
-<a href="https://amusehall.com/games/vybenomad/"><img src="https://media.amusehall.com/vybenomad/preview.webp?v=3c5711f358" alt="VybeNomad by @AlbertSimonDev" width="100%"></a>
+<a href="https://amusehall.com/games/vybenomad/"><img src="https://media.amusehall.com/vybenomad/preview.webp?v=ce61c21d79" alt="VybeNomad by @AlbertSimonDev" width="100%"></a>
 
 - **Made with:** Claude Code, Claude Sonnet 5.5
 - **Where they name the AI:** [“Made with Claude Code, Grok Bot, Suno”](https://x.com/AlbertSimonDev/status/2112396571828789329)

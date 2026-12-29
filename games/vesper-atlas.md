@@ -2,7 +2,7 @@
 
 **[▶ Play Vesper Atlas — Air &amp; Sea](https://amusehall.com/games/vesper-atlas/)** · [Original post](https://itch.io/t/7569847/vesper-atlas-locate-a-missing-boat-from-the-air-using-two-radio-bearings)
 
-<a href="https://amusehall.com/games/vesper-atlas/"><img src="https://media.amusehall.com/vesper-atlas/preview.webp?v=5a8f54e3fc" alt="Vesper Atlas — Air &amp; Sea by @gatoprd" width="100%"></a>
+<a href="https://amusehall.com/games/vesper-atlas/"><img src="https://media.amusehall.com/vesper-atlas/preview.webp?v=eca98cdac3" alt="Vesper Atlas — Air &amp; Sea by @gatoprd" width="100%"></a>
 
 - **Made with:** AI assistance (tool not named)
 - **Creator’s AI disclosure:** [“The game was developed with AI assistance.”](https://itch.io/t/7569847/vesper-atlas-locate-a-missing-boat-from-the-air-using-two-radio-bearings)

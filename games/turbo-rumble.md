@@ -2,7 +2,7 @@
 
 **[▶ Play Turbo Rumble](https://amusehall.com/games/turbo-rumble/)** · [Original post](https://github.com/dziksu/turbo-rumble)
 
-<a href="https://amusehall.com/games/turbo-rumble/"><img src="https://media.amusehall.com/turbo-rumble/preview.webp?v=07ca11c9f6" alt="Turbo Rumble by @dziksu" width="100%"></a>
+<a href="https://amusehall.com/games/turbo-rumble/"><img src="https://media.amusehall.com/turbo-rumble/preview.webp?v=ebba87a393" alt="Turbo Rumble by @dziksu" width="100%"></a>
 
 - **Made with:** GPT-6.1 Sol, Codex
 - **Where they name the AI:** [“All original application code was written using OpenAI Codex (primarily GPT-6.1 Sol)”](https://github.com/dziksu/turbo-rumble)

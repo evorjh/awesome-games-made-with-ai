@@ -2,7 +2,7 @@
 
 **[▶ Play Felt World](https://amusehall.com/games/felt-world/)** · [Original post](https://github.com/az9713/opus-5.5-open-world-game)
 
-<a href="https://amusehall.com/games/felt-world/"><img src="https://media.amusehall.com/felt-world/preview.webp?v=2523055b00" alt="Felt World by @az9713" width="100%"></a>
+<a href="https://amusehall.com/games/felt-world/"><img src="https://media.amusehall.com/felt-world/preview.webp?v=0a149bb8b0" alt="Felt World by @az9713" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Claude Code with the Opus 5.5 model wrote all the code.”](https://github.com/az9713/opus-5.5-open-world-game)

@@ -2,7 +2,7 @@
 
 **[▶ Play Tidewater](https://amusehall.com/games/tidewater/)** · [Original post](https://x.com/dangreenheck/status/2103004432786993341)
 
-<a href="https://amusehall.com/games/tidewater/"><img src="https://media.amusehall.com/tidewater/preview.webp?v=90e3bce9b5" alt="Tidewater by @dangreenheck" width="100%"></a>
+<a href="https://amusehall.com/games/tidewater/"><img src="https://media.amusehall.com/tidewater/preview.webp?v=635b954a4d" alt="Tidewater by @dangreenheck" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Wanted to see how far I could take Opus 5.5.”](https://x.com/dangreenheck/status/2103004432786993341)

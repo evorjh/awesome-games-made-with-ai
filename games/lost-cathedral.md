@@ -2,7 +2,7 @@
 
 **[▶ Play Lost Cathedral](https://amusehall.com/games/lost-cathedral/)** · [Original post](https://x.com/genex_games/status/2100586874754539672)
 
-<a href="https://amusehall.com/games/lost-cathedral/"><img src="https://media.amusehall.com/lost-cathedral/preview.webp?v=93aa57e0a1" alt="Lost Cathedral by @Rabneba" width="100%"></a>
+<a href="https://amusehall.com/games/lost-cathedral/"><img src="https://media.amusehall.com/lost-cathedral/preview.webp?v=7fa545c755" alt="Lost Cathedral by @Rabneba" width="100%"></a>
 
 - **Made with:** GPT-6 Astra, Claude
 - **Where they name the AI:** [“Souls-like boss fight, built with Astra, Fable + @threejs”](https://x.com/genex_games/status/2100586874754539672)

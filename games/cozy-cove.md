@@ -2,7 +2,7 @@
 
 **[▶ Play Cozy Cove](https://amusehall.com/games/cozy-cove/)** · [Original post](https://x.com/Rubzem/status/2103983670034145726)
 
-<a href="https://amusehall.com/games/cozy-cove/"><img src="https://media.amusehall.com/cozy-cove/preview.webp?v=922b726172" alt="Cozy Cove by @Rubzem" width="100%"></a>
+<a href="https://amusehall.com/games/cozy-cove/"><img src="https://media.amusehall.com/cozy-cove/preview.webp?v=8a32b4d458" alt="Cozy Cove by @Rubzem" width="100%"></a>
 
 - **Made with:** Claude, Claude Opus 5.5, Tesana
 - **Where they name the AI:** [“Made with previous Claude models and Opus 5.5 &amp; Tesana.”](https://x.com/Rubzem/status/2103983670034145726)

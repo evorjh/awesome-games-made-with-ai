@@ -2,7 +2,7 @@
 
 **[▶ Play EV Loong: Christmas Downhill](https://amusehall.com/games/ev-loong-christmas-downhill/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/38)
 
-<a href="https://amusehall.com/games/ev-loong-christmas-downhill/"><img src="https://media.amusehall.com/ev-loong-christmas-downhill/preview.webp?v=a7809b29d7" alt="EV Loong: Christmas Downhill by @OakcoderX" width="100%"></a>
+<a href="https://amusehall.com/games/ev-loong-christmas-downhill/"><img src="https://media.amusehall.com/ev-loong-christmas-downhill/preview.webp?v=cdbdc87f8c" alt="EV Loong: Christmas Downhill by @OakcoderX" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Codex
 - **Where they name the AI:** [“We made this standalone snowy downhill browser game through iterative human direction, AI-assisted implementation and playtesting with GPT-6.3 Astra / Codex, based on Dongchuan’s codebase.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/38)

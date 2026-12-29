@@ -2,7 +2,7 @@
 
 **[▶ Play EBB](https://amusehall.com/games/ebb/)** · [Original post](https://x.com/Rubzem/status/2124142554371502140)
 
-<a href="https://amusehall.com/games/ebb/"><img src="https://media.amusehall.com/ebb/preview.webp?v=9a48953ebc" alt="EBB by @Rubzem" width="100%"></a>
+<a href="https://amusehall.com/games/ebb/"><img src="https://media.amusehall.com/ebb/preview.webp?v=d45253bf36" alt="EBB by @Rubzem" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Tesana
 - **Where they name the AI:** [“Entirely procedural. Only 190 KB. Made with Fable 5.2”](https://x.com/Rubzem/status/2124142554371502140)

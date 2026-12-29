@@ -2,7 +2,7 @@
 
 **[▶ Play Orbit Foundry](https://amusehall.com/games/orbit-foundry/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/94)
 
-<a href="https://amusehall.com/games/orbit-foundry/"><img src="https://media.amusehall.com/orbit-foundry/preview.webp?v=e3989dfe97" alt="Orbit Foundry by @kimchistan" width="100%"></a>
+<a href="https://amusehall.com/games/orbit-foundry/"><img src="https://media.amusehall.com/orbit-foundry/preview.webp?v=ba36d6d9be" alt="Orbit Foundry by @kimchistan" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“Codex CLI”](https://github.com/lappemic/awesome-ai-built-games/issues/94)

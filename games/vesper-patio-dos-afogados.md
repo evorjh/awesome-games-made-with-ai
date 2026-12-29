@@ -2,7 +2,7 @@
 
 **[▶ Play Vesper • Pátio dos Afogados](https://amusehall.com/games/vesper-patio-dos-afogados/)** · [Original post](https://x.com/paulo_caelum/status/2131744373805125762)
 
-<a href="https://amusehall.com/games/vesper-patio-dos-afogados/"><img src="https://media.amusehall.com/vesper-patio-dos-afogados/preview.webp?v=0920aaef2e" alt="Vesper • Pátio dos Afogados by @paulo_caelum" width="100%"></a>
+<a href="https://amusehall.com/games/vesper-patio-dos-afogados/"><img src="https://media.amusehall.com/vesper-patio-dos-afogados/preview.webp?v=97e5efead6" alt="Vesper • Pátio dos Afogados by @paulo_caelum" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Mandei um único prompt pro astra 6.3 high (prompt abaixo) tentando criar algo similar a o que esse colega fez.”](https://x.com/paulo_caelum/status/2131744373805125762)

@@ -2,7 +2,7 @@
 
 **[▶ Play Star Against the Dark](https://amusehall.com/games/star-against-the-dark/)** · [Original post](https://bsky.app/profile/antgames.bsky.social/post/3n3mqnsbfoj2o)
 
-<a href="https://amusehall.com/games/star-against-the-dark/"><img src="https://media.amusehall.com/star-against-the-dark/preview.webp?v=046fa3f521" alt="Star Against the Dark by @Ant Games" width="100%"></a>
+<a href="https://amusehall.com/games/star-against-the-dark/"><img src="https://media.amusehall.com/star-against-the-dark/preview.webp?v=ed19ba9c8c" alt="Star Against the Dark by @Ant Games" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“primarily Claude models for the code”](https://github.com/evorjh/awesome-games-made-with-ai/issues/13)

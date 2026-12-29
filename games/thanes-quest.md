@@ -2,7 +2,7 @@
 
 **[▶ Play Thane&#39;s Quest](https://amusehall.com/games/thanes-quest/)** · [Original post](https://news.ycombinator.com/item?id=50606209)
 
-<a href="https://amusehall.com/games/thanes-quest/"><img src="https://media.amusehall.com/thanes-quest/preview.webp?v=1158e08b8c" alt="Thane&#39;s Quest by @rdhelms" width="100%"></a>
+<a href="https://amusehall.com/games/thanes-quest/"><img src="https://media.amusehall.com/thanes-quest/preview.webp?v=e5e66c67fc" alt="Thane&#39;s Quest by @rdhelms" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I used Fable to make an open source 80s-style Skyrim browser game”](https://news.ycombinator.com/item?id=50606209)

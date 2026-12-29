@@ -2,7 +2,7 @@
 
 **[▶ Play A Game About Capybaras Delivering Food](https://amusehall.com/games/capybaras-delivering-food/)** · [Original post](https://x.com/leocooout/status/2049610251381756307)
 
-<a href="https://amusehall.com/games/capybaras-delivering-food/"><img src="https://media.amusehall.com/capybaras-delivering-food/preview.webp?v=2f746fcd91" alt="A Game About Capybaras Delivering Food by @leocooout" width="100%"></a>
+<a href="https://amusehall.com/games/capybaras-delivering-food/"><img src="https://media.amusehall.com/capybaras-delivering-food/preview.webp?v=856e5395e6" alt="A Game About Capybaras Delivering Food by @leocooout" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“um jogo feito em 15 dias usando claude code”](https://x.com/leocooout/status/2075283340568166858)

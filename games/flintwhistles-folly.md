@@ -2,7 +2,7 @@
 
 **[▶ Play Flintwhistle&#39;s Folly](https://amusehall.com/games/flintwhistles-folly/)** · [Original post](https://x.com/pipisonx/status/2104541322900123800)
 
-<a href="https://amusehall.com/games/flintwhistles-folly/"><img src="https://media.amusehall.com/flintwhistles-folly/preview.webp?v=e32e575fa4" alt="Flintwhistle&#39;s Folly by @pipisonx" width="100%"></a>
+<a href="https://amusehall.com/games/flintwhistles-folly/"><img src="https://media.amusehall.com/flintwhistles-folly/preview.webp?v=a5d59a81d7" alt="Flintwhistle&#39;s Folly by @pipisonx" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“A point-and-click pirate adventure in the style of the early-90s classics, built with Claude Code and Opus 5.5.”](https://x.com/pipisonx/status/2104541322900123800)

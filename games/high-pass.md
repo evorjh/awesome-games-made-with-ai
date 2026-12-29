@@ -2,7 +2,7 @@
 
 **[▶ Play High Pass](https://amusehall.com/games/high-pass/)** · [Original post](https://x.com/alexmichael/status/2137038885255610576)
 
-<a href="https://amusehall.com/games/high-pass/"><img src="https://media.amusehall.com/high-pass/preview.webp?v=6ca5e9108a" alt="High Pass by @alexmichael" width="100%"></a>
+<a href="https://amusehall.com/games/high-pass/"><img src="https://media.amusehall.com/high-pass/preview.webp?v=508eceabd4" alt="High Pass by @alexmichael" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6
 - **Where they name the AI:** [“Made by Claude Opus 5.6”](https://x.com/alexmichael/status/2137038885255610576)

@@ -2,7 +2,7 @@
 
 **[▶ Play Bridge Stress Test](https://amusehall.com/games/bridge-stress-test/)** · [Original post](https://bsky.app/profile/antgames.bsky.social/post/3n3mog5yp5u2j)
 
-<a href="https://amusehall.com/games/bridge-stress-test/"><img src="https://media.amusehall.com/bridge-stress-test/preview.webp?v=6a9155dc29" alt="Bridge Stress Test by @Ant Games" width="100%"></a>
+<a href="https://amusehall.com/games/bridge-stress-test/"><img src="https://media.amusehall.com/bridge-stress-test/preview.webp?v=cb7c90b197" alt="Bridge Stress Test by @Ant Games" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“primarily Claude models for the code”](https://github.com/evorjh/awesome-games-made-with-ai/issues/11)

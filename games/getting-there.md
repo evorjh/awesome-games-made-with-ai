@@ -2,7 +2,7 @@
 
 **[▶ Play Getting There](https://amusehall.com/games/getting-there/)** · [Original post](https://x.com/Rubzem/status/2122013352755126431)
 
-<a href="https://amusehall.com/games/getting-there/"><img src="https://media.amusehall.com/getting-there/preview.webp?v=293b42cfb2" alt="Getting There by @Rubzem" width="100%"></a>
+<a href="https://amusehall.com/games/getting-there/"><img src="https://media.amusehall.com/getting-there/preview.webp?v=75c3389e4d" alt="Getting There by @Rubzem" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Tesana
 - **Where they name the AI:** [“I asked Fable 5.2 for a beautiful &amp; low-cortisol 2D game with a hand-painted feel.”](https://x.com/Rubzem/status/2122013352755126431)

@@ -2,7 +2,7 @@
 
 **[▶ Play Dawnlings](https://amusehall.com/games/dawnlings/)** · [Original post](https://x.com/kevin_t_ngo/status/2122969346935017497)
 
-<a href="https://amusehall.com/games/dawnlings/"><img src="https://media.amusehall.com/dawnlings/preview.webp?v=b1d1bf2f54" alt="Dawnlings by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/dawnlings/"><img src="https://media.amusehall.com/dawnlings/preview.webp?v=eaf9653163" alt="Dawnlings by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Claude Code
 - **Where they name the AI:** [“Fable 5.2 made this game demo, playable in the browser”](https://x.com/kevin_t_ngo/status/2122969346935017497)

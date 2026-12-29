@@ -2,7 +2,7 @@
 
 **[▶ Play Koharu Village](https://amusehall.com/games/koharu-village/)** · [Original post](https://x.com/paarangatrai/status/2131505196941680846)
 
-<a href="https://amusehall.com/games/koharu-village/"><img src="https://media.amusehall.com/koharu-village/preview.webp?v=5355bba111" alt="Koharu Village by @paarangatrai" width="100%"></a>
+<a href="https://amusehall.com/games/koharu-village/"><img src="https://media.amusehall.com/koharu-village/preview.webp?v=bb3b496676" alt="Koharu Village by @paarangatrai" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“gpt-6.3 astra one shotted this”](https://x.com/paarangatrai/status/2131505196941680846)

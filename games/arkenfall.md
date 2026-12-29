@@ -2,7 +2,7 @@
 
 **[▶ Play Arkenfall](https://amusehall.com/games/arkenfall/)** · [Original post](https://x.com/LexnLin/status/2102834362530079093)
 
-<a href="https://amusehall.com/games/arkenfall/"><img src="https://media.amusehall.com/arkenfall/preview.webp?v=a0356a69a6" alt="Arkenfall by @LexnLin" width="100%"></a>
+<a href="https://amusehall.com/games/arkenfall/"><img src="https://media.amusehall.com/arkenfall/preview.webp?v=8d583b4663" alt="Arkenfall by @LexnLin" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Claude Opus 5.5 built a full open world game that runs in your browser”](https://x.com/LexnLin/status/2102834362530079093)

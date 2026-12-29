@@ -2,7 +2,7 @@
 
 **[▶ Play ROLLAPS](https://amusehall.com/games/rollaps/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/26)
 
-<a href="https://amusehall.com/games/rollaps/"><img src="https://media.amusehall.com/rollaps/preview.webp?v=6833455c72" alt="ROLLAPS by @b0ndt" width="100%"></a>
+<a href="https://amusehall.com/games/rollaps/"><img src="https://media.amusehall.com/rollaps/preview.webp?v=069c81ec27" alt="ROLLAPS by @b0ndt" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“I used OpenAI Codex extensively to develop the game in Three.js.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/26)

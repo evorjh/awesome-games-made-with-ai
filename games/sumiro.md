@@ -2,7 +2,7 @@
 
 **[▶ Play Sumiro](https://amusehall.com/games/sumiro/)** · [Original post](https://x.com/xikhar/status/2117776295534997818)
 
-<a href="https://amusehall.com/games/sumiro/"><img src="https://media.amusehall.com/sumiro/preview.webp?v=70126208fa" alt="Sumiro by @xikhar" width="100%"></a>
+<a href="https://amusehall.com/games/sumiro/"><img src="https://media.amusehall.com/sumiro/preview.webp?v=50a104a9f3" alt="Sumiro by @xikhar" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Step 2: Build the world Screenshot the video, rebuild assets in Blender, place it in @threejs Using dynamic workflows in Claude Code, so agents build and check in parallel”](https://x.com/xikhar/status/2117776300236820925)

@@ -2,7 +2,7 @@
 
 **[▶ Play King&#39;s Gambit](https://amusehall.com/games/kings-gambit/)** · [Original post](https://x.com/alexcooldev/status/2083921916935700661)
 
-<a href="https://amusehall.com/games/kings-gambit/"><img src="https://media.amusehall.com/kings-gambit/preview.webp?v=20b80c0f5f" alt="King&#39;s Gambit by @alexcooldev" width="100%"></a>
+<a href="https://amusehall.com/games/kings-gambit/"><img src="https://media.amusehall.com/kings-gambit/preview.webp?v=a93e10ce85" alt="King&#39;s Gambit by @alexcooldev" width="100%"></a>
 
 - **Made with:** Rork (model not named)
 - **Where they name the AI tool:** [“Created by Rork”](https://github.com/alexngdev99/rork-medieval-3d-chess)

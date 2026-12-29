@@ -2,7 +2,7 @@
 
 **[▶ Play No Flat Ground](https://amusehall.com/games/no-flat-ground/)** · [Original post](https://x.com/Split82/status/2133258388536701074)
 
-<a href="https://amusehall.com/games/no-flat-ground/"><img src="https://media.amusehall.com/no-flat-ground/preview.webp?v=a7df1df51f" alt="No Flat Ground by @Split82" width="100%"></a>
+<a href="https://amusehall.com/games/no-flat-ground/"><img src="https://media.amusehall.com/no-flat-ground/preview.webp?v=7632cc3956" alt="No Flat Ground by @Split82" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, ChatGPT
 - **Where they name the AI:** [“My second test of ChatGPT Astra 6.3. This time I tried to recreate urban downhill bike racing, based on youtube videos.”](https://x.com/Split82/status/2133258388536701074)

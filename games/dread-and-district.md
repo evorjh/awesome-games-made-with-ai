@@ -2,7 +2,7 @@
 
 **[▶ Play Dread &amp; District](https://amusehall.com/games/dread-and-district/)** · [Original post](https://x.com/emollick/status/2120248525254742318)
 
-<a href="https://amusehall.com/games/dread-and-district/"><img src="https://media.amusehall.com/dread-and-district/preview.webp?v=8fdf981de4" alt="Dread &amp; District by @emollick" width="100%"></a>
+<a href="https://amusehall.com/games/dread-and-district/"><img src="https://media.amusehall.com/dread-and-district/preview.webp?v=b635c3df41" alt="Dread &amp; District by @emollick" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I gave Claude Fable 5.2 a vague paragraph asking for a fantasy transport sim with heart. Then I left it to a bunch of agents arguing about art, lore and jokes.”](https://x.com/emollick/status/2120248525254742318)

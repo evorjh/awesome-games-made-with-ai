@@ -2,7 +2,7 @@
 
 **[▶ Play Outpost Racer](https://amusehall.com/games/outpost-racer/)** · [Original post](https://news.ycombinator.com/item?id=50589184)
 
-<a href="https://amusehall.com/games/outpost-racer/"><img src="https://media.amusehall.com/outpost-racer/preview.webp?v=93fa0bef19" alt="Outpost Racer by @shash122tfu" width="100%"></a>
+<a href="https://amusehall.com/games/outpost-racer/"><img src="https://media.amusehall.com/outpost-racer/preview.webp?v=81289ba778" alt="Outpost Racer by @shash122tfu" width="100%"></a>
 
 - **Made with:** ChatGPT, Codex
 - **Where they name the AI:** [“Thank you! Yep made with chatgpt codex.”](https://news.ycombinator.com/item?id=50595284)

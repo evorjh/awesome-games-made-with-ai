@@ -2,7 +2,7 @@
 
 **[▶ Play SHUTO / EDENFALL](https://amusehall.com/games/shuto-edenfall/)** · [Original post](https://x.com/TokenGremlin/status/2132062028676112460)
 
-<a href="https://amusehall.com/games/shuto-edenfall/"><img src="https://media.amusehall.com/shuto-edenfall/preview.webp?v=0fd3b50c5e" alt="SHUTO / EDENFALL by @TokenGremlin" width="100%"></a>
+<a href="https://amusehall.com/games/shuto-edenfall/"><img src="https://media.amusehall.com/shuto-edenfall/preview.webp?v=b8adba8369" alt="SHUTO / EDENFALL by @TokenGremlin" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I gave GPT-6.3 Astra two prompts.”](https://x.com/TokenGremlin/status/2132062028676112460)

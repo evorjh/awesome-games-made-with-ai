@@ -2,7 +2,7 @@
 
 **[▶ Play Emberglade](https://amusehall.com/games/emberglade/)** · [Original post](https://x.com/agentcelldotdev/status/2104893456028160336)
 
-<a href="https://amusehall.com/games/emberglade/"><img src="https://media.amusehall.com/emberglade/preview.webp?v=10798cc6a3" alt="Emberglade by @agentcelldotdev" width="100%"></a>
+<a href="https://amusehall.com/games/emberglade/"><img src="https://media.amusehall.com/emberglade/preview.webp?v=51ad3ab33a" alt="Emberglade by @agentcelldotdev" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“We joined the &quot;Claude Opus 5.5 made a game&quot; club.”](https://x.com/agentcelldotdev/status/2104893456028160336)

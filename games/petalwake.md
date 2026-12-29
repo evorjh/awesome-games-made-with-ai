@@ -2,7 +2,7 @@
 
 **[▶ Play Petalwake](https://amusehall.com/games/petalwake/)** · [Original post](https://x.com/pwnies/status/2119987174884143348)
 
-<a href="https://amusehall.com/games/petalwake/"><img src="https://media.amusehall.com/petalwake/preview.webp?v=54ce84831a" alt="Petalwake by @pwnies" width="100%"></a>
+<a href="https://amusehall.com/games/petalwake/"><img src="https://media.amusehall.com/petalwake/preview.webp?v=6b91aad879" alt="Petalwake by @pwnies" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Claude Code
 - **Where they name the AI:** [“Petalwake was built in a day with Claude Code (Claude Fable 5.2)”](https://github.com/jjcm/petalwake#how-it-was-made)

@@ -2,7 +2,7 @@
 
 **[▶ Play Lantern Street](https://amusehall.com/games/lantern-street/)** · [Original post](https://www.reddit.com/r/ClaudeAI/comments/1xn6w4z/asked_claude_for_a_little_boba_shop_game_for_my/)
 
-<a href="https://amusehall.com/games/lantern-street/"><img src="https://media.amusehall.com/lantern-street/preview.webp?v=e07c09b0f9" alt="Lantern Street by @earofgeorge" width="100%"></a>
+<a href="https://amusehall.com/games/lantern-street/"><img src="https://media.amusehall.com/lantern-street/preview.webp?v=d4c0675434" alt="Lantern Street by @earofgeorge" width="100%"></a>
 
 - **Made with:** Claude, OpenRouter
 - **Where they name the AI:** [“Claude asked me lots of design questions, produced a written game bible (~12k words of script so far), a design system, all the code.”](https://www.reddit.com/r/ClaudeAI/comments/1xn6w4z/asked_claude_for_a_little_boba_shop_game_for_my/)

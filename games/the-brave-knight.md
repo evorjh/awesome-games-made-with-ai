@@ -2,7 +2,7 @@
 
 **[▶ Play The Brave Knight](https://amusehall.com/games/the-brave-knight/)** · [Original post](https://news.ycombinator.com/item?id=50326721)
 
-<a href="https://amusehall.com/games/the-brave-knight/"><img src="https://media.amusehall.com/the-brave-knight/preview.webp?v=1265fbea6d" alt="The Brave Knight by @irisguy" width="100%"></a>
+<a href="https://amusehall.com/games/the-brave-knight/"><img src="https://media.amusehall.com/the-brave-knight/preview.webp?v=7fe572facd" alt="The Brave Knight by @irisguy" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Plugged that into claude code with opus 5.5 (opus is unbeatable rn). It thought for 30min, I saw the result, asked for a few changes to the trees and a few stuff.”](https://news.ycombinator.com/item?id=50330866)

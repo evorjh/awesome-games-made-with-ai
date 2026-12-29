@@ -2,7 +2,7 @@
 
 **[▶ Play Hoardborn](https://amusehall.com/games/hoardborn/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/103)
 
-<a href="https://amusehall.com/games/hoardborn/"><img src="https://media.amusehall.com/hoardborn/preview.webp?v=d3f86fd6ac" alt="Hoardborn by @MrBeeLive" width="100%"></a>
+<a href="https://amusehall.com/games/hoardborn/"><img src="https://media.amusehall.com/hoardborn/preview.webp?v=7f61d60743" alt="Hoardborn by @MrBeeLive" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code”](https://github.com/lappemic/awesome-ai-built-games/issues/103)

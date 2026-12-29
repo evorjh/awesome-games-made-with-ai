@@ -2,7 +2,7 @@
 
 **[▶ Play DRAG UP YOUR BAR](https://amusehall.com/games/drag-up-your-bar/)** · [Original post](https://ozaj.itch.io/drag-up-your-bar)
 
-<a href="https://amusehall.com/games/drag-up-your-bar/"><img src="https://media.amusehall.com/drag-up-your-bar/preview.webp?v=684318194e" alt="DRAG UP YOUR BAR by @OzAj" width="100%"></a>
+<a href="https://amusehall.com/games/drag-up-your-bar/"><img src="https://media.amusehall.com/drag-up-your-bar/preview.webp?v=f816340388" alt="DRAG UP YOUR BAR by @OzAj" width="100%"></a>
 
 - **Made with:** Claude, ChatGPT
 - **Where they name the AI:** [“Game code generated with Claude AI.”](https://ozaj.itch.io/drag-up-your-bar)

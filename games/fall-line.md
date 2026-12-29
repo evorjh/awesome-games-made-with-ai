@@ -2,7 +2,7 @@
 
 **[▶ Play Fall Line](https://amusehall.com/games/fall-line/)** · [Original post](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
 
-<a href="https://amusehall.com/games/fall-line/"><img src="https://media.amusehall.com/fall-line/preview.webp?v=5219952f5b" alt="Fall Line by @Nipale-ai" width="100%"></a>
+<a href="https://amusehall.com/games/fall-line/"><img src="https://media.amusehall.com/fall-line/preview.webp?v=e22fb98746" alt="Fall Line by @Nipale-ai" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Claude Opus 5.5 then worked alone in Claude Code”](https://github.com/Nipale-ai/opus-5-5-overnight-builds)

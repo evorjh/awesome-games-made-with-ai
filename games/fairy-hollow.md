@@ -2,7 +2,7 @@
 
 **[▶ Play Fairy Hollow](https://amusehall.com/games/fairy-hollow/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/7)
 
-<a href="https://amusehall.com/games/fairy-hollow/"><img src="https://media.amusehall.com/fairy-hollow/preview.webp?v=088e5d101d" alt="Fairy Hollow by @Laughzxc Games" width="100%"></a>
+<a href="https://amusehall.com/games/fairy-hollow/"><img src="https://media.amusehall.com/fairy-hollow/preview.webp?v=e3d7f0f05a" alt="Fairy Hollow by @Laughzxc Games" width="100%"></a>
 
 - **Made with:** Codex
 - **Where they name the AI:** [“OpenAI Codex wrote most of the HTML, JavaScript, CSS, and procedural graphics code under human direction.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/7)

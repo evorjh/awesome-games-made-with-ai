@@ -2,7 +2,7 @@
 
 **[▶ Play ARRAKEEN](https://amusehall.com/games/arrakeen/)** · [Original post](https://x.com/deni_ersht/status/2136470370395791558)
 
-<a href="https://amusehall.com/games/arrakeen/"><img src="https://media.amusehall.com/arrakeen/preview.webp?v=3dc8e4fabe" alt="ARRAKEEN by @deni_ersht" width="100%"></a>
+<a href="https://amusehall.com/games/arrakeen/"><img src="https://media.amusehall.com/arrakeen/preview.webp?v=3cc13b2791" alt="ARRAKEEN by @deni_ersht" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6, Grok Bot
 - **Where they name the AI:** [“only for me to come home and start yelling xQc style at @bot with opus 5.6 to recreate the 4 second worm drift scene”](https://x.com/deni_ersht/status/2136470370395791558)

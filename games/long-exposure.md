@@ -2,7 +2,7 @@
 
 **[▶ Play Long Exposure](https://amusehall.com/games/long-exposure/)** · [Original post](https://x.com/longmaba/status/2105154719241187809)
 
-<a href="https://amusehall.com/games/long-exposure/"><img src="https://media.amusehall.com/long-exposure/preview.webp?v=38053ea30e" alt="Long Exposure by @longmaba" width="100%"></a>
+<a href="https://amusehall.com/games/long-exposure/"><img src="https://media.amusehall.com/long-exposure/preview.webp?v=e2040417c1" alt="Long Exposure by @longmaba" width="100%"></a>
 
 - **Made with:** Claude Sonnet 5.5
 - **Where they name the AI:** [“I one-shot this cozy game about astrophotography using Sonnet 5.5”](https://x.com/longmaba/status/2105154719241187809)

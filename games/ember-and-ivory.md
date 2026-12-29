@@ -2,7 +2,7 @@
 
 **[▶ Play Ember &amp; Ivory](https://amusehall.com/games/ember-and-ivory/)** · [Original post](https://x.com/jlager/status/2104748429192884380)
 
-<a href="https://amusehall.com/games/ember-and-ivory/"><img src="https://media.amusehall.com/ember-and-ivory/preview.webp?v=799b34a015" alt="Ember &amp; Ivory by @jlager" width="100%"></a>
+<a href="https://amusehall.com/games/ember-and-ivory/"><img src="https://media.amusehall.com/ember-and-ivory/preview.webp?v=ec29171d28" alt="Ember &amp; Ivory by @jlager" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“I recreated the mechanics in an old Android game I loved with Astra”](https://x.com/jlager/status/2104748429192884380)

@@ -2,7 +2,7 @@
 
 **[▶ Play Sofia City](https://amusehall.com/games/sofia-city/)** · [Original post](https://x.com/aantonov_/status/2137514196262597049)
 
-<a href="https://amusehall.com/games/sofia-city/"><img src="https://media.amusehall.com/sofia-city/preview.webp?v=f5089d6533" alt="Sofia City by @aantonov_" width="100%"></a>
+<a href="https://amusehall.com/games/sofia-city/"><img src="https://media.amusehall.com/sofia-city/preview.webp?v=744d11ad0a" alt="Sofia City by @aantonov_" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6, GPT-6.3 Astra, Raycast Agents
 - **Where they name the AI:** [“I built it in a couple of days using @Raycast Agents and a combination of Opus 5.6 and Astra 6.3.”](https://x.com/aantonov_/status/2137514196262597049)

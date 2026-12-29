@@ -2,7 +2,7 @@
 
 **[▶ Play Wildbrush](https://amusehall.com/games/wildbrush/)** · [Original post](https://x.com/DannyLimanseta/status/2104215873120764032)
 
-<a href="https://amusehall.com/games/wildbrush/"><img src="https://media.amusehall.com/wildbrush/preview.webp?v=9f6978b79e" alt="Wildbrush by @DannyLimanseta" width="100%"></a>
+<a href="https://amusehall.com/games/wildbrush/"><img src="https://media.amusehall.com/wildbrush/preview.webp?v=687b52c3be" alt="Wildbrush by @DannyLimanseta" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“I prompt it into Opus 5.5 to build it.”](https://x.com/DannyLimanseta/status/2104215873120764032)

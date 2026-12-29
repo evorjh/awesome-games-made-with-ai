@@ -2,7 +2,7 @@
 
 **[▶ Play Frog Ferry](https://amusehall.com/games/frog-ferry/)** · [Original post](https://x.com/chirovisuals/status/2125938305430688004)
 
-<a href="https://amusehall.com/games/frog-ferry/"><img src="https://media.amusehall.com/frog-ferry/preview.webp?v=ac5f23337f" alt="Frog Ferry by @chirovisuals" width="100%"></a>
+<a href="https://amusehall.com/games/frog-ferry/"><img src="https://media.amusehall.com/frog-ferry/preview.webp?v=308df89cba" alt="Frog Ferry by @chirovisuals" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon, Google Antigravity
 - **Where they name the AI:** [“leave Gemini 4 Neon cooking a game using @threejs”](https://x.com/chirovisuals/status/2125938305430688004)

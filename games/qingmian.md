@@ -2,7 +2,7 @@
 
 **[▶ Play 青面](https://amusehall.com/games/qingmian/)** · [Original post](https://x.com/Saccc_c/status/2135989961950364110)
 
-<a href="https://amusehall.com/games/qingmian/"><img src="https://media.amusehall.com/qingmian/preview.webp?v=52d533cf7d" alt="青面 by @Saccc_c" width="100%"></a>
+<a href="https://amusehall.com/games/qingmian/"><img src="https://media.amusehall.com/qingmian/preview.webp?v=9a563fc752" alt="青面 by @Saccc_c" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6
 - **Where they name the AI:** [“我用 Opus 5.6 + Meshy MCP 48h 内制作了一款兵马俑题材的恶魔城游戏”](https://x.com/Saccc_c/status/2135989961950364110)

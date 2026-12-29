@@ -2,7 +2,7 @@
 
 **[▶ Play Harbor Skirmish](https://amusehall.com/games/harbor-skirmish/)** · [Original post](https://x.com/OpenDesignHQ/status/2097635757917983223)
 
-<a href="https://amusehall.com/games/harbor-skirmish/"><img src="https://media.amusehall.com/harbor-skirmish/preview.webp?v=6bfb11d9b2" alt="Harbor Skirmish by @OpenDesignHQ" width="100%"></a>
+<a href="https://amusehall.com/games/harbor-skirmish/"><img src="https://media.amusehall.com/harbor-skirmish/preview.webp?v=a9062deb5f" alt="Harbor Skirmish by @OpenDesignHQ" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“We built two Three.js games with GPT-6 Astra and DeepSeek V4.1 Flash.”](https://x.com/OpenDesignHQ/status/2097635757917983223)

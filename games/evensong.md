@@ -2,7 +2,7 @@
 
 **[▶ Play Evensong](https://amusehall.com/games/evensong/)** · [Original post](https://x.com/kevin_t_ngo/status/2120238844754923874)
 
-<a href="https://amusehall.com/games/evensong/"><img src="https://media.amusehall.com/evensong/preview.webp?v=e0cd43bfa4" alt="Evensong by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/evensong/"><img src="https://media.amusehall.com/evensong/preview.webp?v=39ccf0e5d4" alt="Evensong by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Claude Fable 5.2 made this game demo, playable in the browser”](https://x.com/kevin_t_ngo/status/2120238844754923874)

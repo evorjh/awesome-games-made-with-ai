@@ -2,7 +2,7 @@
 
 **[▶ Play Expo Tycoon](https://amusehall.com/games/expo-tycoon/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/102)
 
-<a href="https://amusehall.com/games/expo-tycoon/"><img src="https://media.amusehall.com/expo-tycoon/preview.webp?v=226a8bcedf" alt="Expo Tycoon by @MrBeeLive" width="100%"></a>
+<a href="https://amusehall.com/games/expo-tycoon/"><img src="https://media.amusehall.com/expo-tycoon/preview.webp?v=78a264fe8d" alt="Expo Tycoon by @MrBeeLive" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code”](https://github.com/lappemic/awesome-ai-built-games/issues/102)

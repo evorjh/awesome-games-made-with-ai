@@ -2,7 +2,7 @@
 
 **[▶ Play Boring Forest](https://amusehall.com/games/boring-forest/)** · [Original post](https://x.com/AndreiProvkin/status/2090810893080686996)
 
-<a href="https://amusehall.com/games/boring-forest/"><img src="https://media.amusehall.com/boring-forest/preview.webp?v=6420b69757" alt="Boring Forest by @AndreiProvkin" width="100%"></a>
+<a href="https://amusehall.com/games/boring-forest/"><img src="https://media.amusehall.com/boring-forest/preview.webp?v=34742816ca" alt="Boring Forest by @AndreiProvkin" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Boring Forest, built with Opus 5.5”](https://x.com/AndreiProvkin/status/2105566619443589600)

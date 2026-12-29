@@ -2,7 +2,7 @@
 
 **[▶ Play Operation Elsewhere](https://amusehall.com/games/operation-elsewhere/)** · [Original post](https://www.reddit.com/r/threejs/comments/1xkmn2m/)
 
-<a href="https://amusehall.com/games/operation-elsewhere/"><img src="https://media.amusehall.com/operation-elsewhere/preview.webp?v=a7e6fcc1b7" alt="Operation Elsewhere by @technomeg" width="100%"></a>
+<a href="https://amusehall.com/games/operation-elsewhere/"><img src="https://media.amusehall.com/operation-elsewhere/preview.webp?v=78e1831196" alt="Operation Elsewhere by @technomeg" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Grok
 - **Where they name the AI:** [“All of the code was vibed with Opus 5.5 as lead/reviewer, with Grok on the sim gameplay and cameras.”](https://www.reddit.com/r/threejs/comments/1xkmn2m/)

@@ -2,7 +2,7 @@
 
 **[▶ Play backroad rally](https://amusehall.com/games/backroad-rally/)** · [Original post](https://github.com/jason-c-dev/backroad-rally)
 
-<a href="https://amusehall.com/games/backroad-rally/"><img src="https://media.amusehall.com/backroad-rally/preview.webp?v=09203f7c7e" alt="backroad rally by @jason-c-dev" width="100%"></a>
+<a href="https://amusehall.com/games/backroad-rally/"><img src="https://media.amusehall.com/backroad-rally/preview.webp?v=0a94529d8f" alt="backroad rally by @jason-c-dev" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“An AI coding agent, Claude Code with Claude Opus 5.5, wrote almost all of this game.”](https://github.com/jason-c-dev/backroad-rally)

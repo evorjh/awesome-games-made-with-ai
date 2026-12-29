@@ -2,7 +2,7 @@
 
 **[▶ Play Emberfall • The Hollow Below](https://amusehall.com/games/emberfall-the-hollow-below/)** · [Original post](https://x.com/Dimillian/status/2131495034520297508)
 
-<a href="https://amusehall.com/games/emberfall-the-hollow-below/"><img src="https://media.amusehall.com/emberfall-the-hollow-below/preview.webp?v=ab80db5e05" alt="Emberfall • The Hollow Below by @Dimillian" width="100%"></a>
+<a href="https://amusehall.com/games/emberfall-the-hollow-below/"><img src="https://media.amusehall.com/emberfall-the-hollow-below/preview.webp?v=dd498ff1e4" alt="Emberfall • The Hollow Below by @Dimillian" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Here is a new 2D pixel art action RPG built with GPT-6.3 Astra.”](https://x.com/Dimillian/status/2131495034520297508)

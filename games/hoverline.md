@@ -2,7 +2,7 @@
 
 **[▶ Play HoverLine](https://amusehall.com/games/hoverline/)** · [Original post](https://www.reddit.com/r/vibecoding/comments/1xqtucy/hoverline_antigrav_racer_8_player_cross_platform/)
 
-<a href="https://amusehall.com/games/hoverline/"><img src="https://media.amusehall.com/hoverline/preview.webp?v=073900138c" alt="HoverLine by @LucidFir" width="100%"></a>
+<a href="https://amusehall.com/games/hoverline/"><img src="https://media.amusehall.com/hoverline/preview.webp?v=47e9e880ca" alt="HoverLine by @LucidFir" width="100%"></a>
 
 - **Made with:** Claude
 - **Where they name the AI:** [“I used Claude, almost entirely the phone chat app, by initially making a 17kb prototype and, 50 versions later, we have this.”](https://www.reddit.com/r/vibecoding/comments/1xqtucy/hoverline_antigrav_racer_8_player_cross_platform/)

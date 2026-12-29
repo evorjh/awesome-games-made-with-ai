@@ -2,7 +2,7 @@
 
 **[▶ Play Spirit Call](https://amusehall.com/games/spirit-call/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/107)
 
-<a href="https://amusehall.com/games/spirit-call/"><img src="https://media.amusehall.com/spirit-call/preview.webp?v=326b7e93b5" alt="Spirit Call by @SandroMaglione" width="100%"></a>
+<a href="https://amusehall.com/games/spirit-call/"><img src="https://media.amusehall.com/spirit-call/preview.webp?v=6e3a6d7ee3" alt="Spirit Call by @SandroMaglione" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Codex, Claude Code
 - **Where they name the AI:** [“Claude Code (Claude Opus 5.5), Codex”](https://github.com/lappemic/awesome-ai-built-games/issues/107)

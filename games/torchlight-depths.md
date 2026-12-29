@@ -2,7 +2,7 @@
 
 **[▶ Play Torchlight Depths](https://amusehall.com/games/torchlight-depths/)** · [Original post](https://x.com/kevin_t_ngo/status/2125001629850345678)
 
-<a href="https://amusehall.com/games/torchlight-depths/"><img src="https://media.amusehall.com/torchlight-depths/preview.webp?v=bb3c226a38" alt="Torchlight Depths by @kevin_t_ngo" width="100%"></a>
+<a href="https://amusehall.com/games/torchlight-depths/"><img src="https://media.amusehall.com/torchlight-depths/preview.webp?v=73f2579a4b" alt="Torchlight Depths by @kevin_t_ngo" width="100%"></a>
 
 - **Made with:** Gemini 4 Neon
 - **Where they name the AI:** [“Made with Gemini 4 Neon using @loktar00&#39;s prompt.”](https://x.com/kevin_t_ngo/status/2125001629850345678)

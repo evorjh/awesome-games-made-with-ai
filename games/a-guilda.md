@@ -2,7 +2,7 @@
 
 **[▶ Play A Guilda (The Guild)](https://amusehall.com/games/a-guilda/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/134)
 
-<a href="https://amusehall.com/games/a-guilda/"><img src="https://media.amusehall.com/a-guilda/preview.webp?v=ac00ba5bdd" alt="A Guilda (The Guild) by @labiel1" width="100%"></a>
+<a href="https://amusehall.com/games/a-guilda/"><img src="https://media.amusehall.com/a-guilda/preview.webp?v=5db60e2799" alt="A Guilda (The Guild) by @labiel1" width="100%"></a>
 
 - **Made with:** Claude Code, Codex, DeepSeek, Gemini
 - **Where they name the AI:** [“Most of the code was written by AI: Claude Code wrote the bulk of it, with Codex (ChatGPT) and DeepSeek helping along the way”](https://github.com/lappemic/awesome-ai-built-games/issues/134)

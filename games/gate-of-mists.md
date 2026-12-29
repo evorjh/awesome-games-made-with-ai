@@ -2,7 +2,7 @@
 
 **[▶ Play Gate of Mists · 雾隐山门](https://amusehall.com/games/gate-of-mists/)** · [Original post](https://x.com/op7418/status/2134840940666003521)
 
-<a href="https://amusehall.com/games/gate-of-mists/"><img src="https://media.amusehall.com/gate-of-mists/preview.webp?v=7a11b7e5db" alt="Gate of Mists · 雾隐山门 by @op7418" width="100%"></a>
+<a href="https://amusehall.com/games/gate-of-mists/"><img src="https://media.amusehall.com/gate-of-mists/preview.webp?v=9bc9a6d35d" alt="Gate of Mists · 雾隐山门 by @op7418" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》”](https://x.com/op7418/status/2134840940666003521)

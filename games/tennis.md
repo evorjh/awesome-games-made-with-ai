@@ -2,7 +2,7 @@
 
 **[▶ Play Tennis](https://amusehall.com/games/tennis/)** · [Original post](https://x.com/photonstorm/status/2120330010112434313)
 
-<a href="https://amusehall.com/games/tennis/"><img src="https://media.amusehall.com/tennis/preview.webp?v=d5de09f337" alt="Tennis by @photonstorm" width="100%"></a>
+<a href="https://amusehall.com/games/tennis/"><img src="https://media.amusehall.com/tennis/preview.webp?v=810d72e0f1" alt="Tennis by @photonstorm" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“I asked Fable 5.2 to &quot;go wild&quot; making a game, and all I got was this Pong clone.”](https://x.com/photonstorm/status/2120330010112434313)

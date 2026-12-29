@@ -2,7 +2,7 @@
 
 **[▶ Play Hexplorers](https://amusehall.com/games/hexplorers/)** · [Original post](https://www.reddit.com/r/vibecoding/comments/1xo4zp4/just_finished_developing_an_opensource/)
 
-<a href="https://amusehall.com/games/hexplorers/"><img src="https://media.amusehall.com/hexplorers/preview.webp?v=496423bb74" alt="Hexplorers by @KhoslasBiggestOpp" width="100%"></a>
+<a href="https://amusehall.com/games/hexplorers/"><img src="https://media.amusehall.com/hexplorers/preview.webp?v=ce14aacdd2" alt="Hexplorers by @KhoslasBiggestOpp" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Just finished developing an open-source, browser-based 3D Catan alternative using Opus 5.5 in 2 weeks!”](https://www.reddit.com/r/vibecoding/comments/1xo4zp4/just_finished_developing_an_opensource/)

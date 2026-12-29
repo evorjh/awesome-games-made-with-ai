@@ -2,7 +2,7 @@
 
 **[▶ Play 三国兎将志](https://amusehall.com/games/sangoku-rabbit-generals/)** · [Original post](https://x.com/KanaWorks_AI/status/2102684116525437206)
 
-<a href="https://amusehall.com/games/sangoku-rabbit-generals/"><img src="https://media.amusehall.com/sangoku-rabbit-generals/preview.webp?v=d18a9c2127" alt="三国兎将志 by @KanaWorks_AI" width="100%"></a>
+<a href="https://amusehall.com/games/sangoku-rabbit-generals/"><img src="https://media.amusehall.com/sangoku-rabbit-generals/preview.webp?v=238d562e59" alt="三国兎将志 by @KanaWorks_AI" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Opus 5.5、さすがに凄すぎる🤯 2時間でWebサイト＋全8ステージの横スクロール攻城ゲームを作り”](https://x.com/KanaWorks_AI/status/2102684116525437206)

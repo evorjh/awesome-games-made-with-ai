@@ -2,7 +2,7 @@
 
 **[▶ Play Summit Valley](https://amusehall.com/games/summit-valley/)** · [Original post](https://x.com/nateliason/status/2131740942574973122)
 
-<a href="https://amusehall.com/games/summit-valley/"><img src="https://media.amusehall.com/summit-valley/preview.webp?v=6fdcd4a025" alt="Summit Valley by @nateliason" width="100%"></a>
+<a href="https://amusehall.com/games/summit-valley/"><img src="https://media.amusehall.com/summit-valley/preview.webp?v=9f72342b6e" alt="Summit Valley by @nateliason" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I asked Astra 6.3 to make a tycoon game for me.”](https://x.com/nateliason/status/2131740942574973122)

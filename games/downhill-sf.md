@@ -2,7 +2,7 @@
 
 **[▶ Play Downhill SF](https://amusehall.com/games/downhill-sf/)** · [Original post](https://x.com/higgsfield_ai/status/2136478641848463818)
 
-<a href="https://amusehall.com/games/downhill-sf/"><img src="https://media.amusehall.com/downhill-sf/preview.webp?v=aaf44ed445" alt="Downhill SF by @higgsfield_ai" width="100%"></a>
+<a href="https://amusehall.com/games/downhill-sf/"><img src="https://media.amusehall.com/downhill-sf/preview.webp?v=694f906e4a" alt="Downhill SF by @higgsfield_ai" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6
 - **Where they name the AI:** [“We built a playable skateboarding game with Claude Opus 5.6 and Higgsfield MCP.”](https://x.com/higgsfield_ai/status/2136478641848463818)

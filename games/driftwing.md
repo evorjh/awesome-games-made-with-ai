@@ -2,7 +2,7 @@
 
 **[▶ Play DRIFTWING](https://amusehall.com/games/driftwing/)** · [Original post](https://github.com/KyleBuildsAI/driftwing)
 
-<a href="https://amusehall.com/games/driftwing/"><img src="https://media.amusehall.com/driftwing/preview.webp?v=3102edce40" alt="DRIFTWING by @KyleBuildsAI" width="100%"></a>
+<a href="https://amusehall.com/games/driftwing/"><img src="https://media.amusehall.com/driftwing/preview.webp?v=03c64d8a6e" alt="DRIFTWING by @KyleBuildsAI" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“v1 and its tooling came from one prompt, reproduced below. Working in Claude Code, Opus 5.5”](https://github.com/KyleBuildsAI/driftwing)

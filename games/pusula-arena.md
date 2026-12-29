@@ -2,7 +2,7 @@
 
 **[▶ Play Pusula Arena](https://amusehall.com/games/pusula-arena/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/18)
 
-<a href="https://amusehall.com/games/pusula-arena/"><img src="https://media.amusehall.com/pusula-arena/preview.webp?v=5552b605ba" alt="Pusula Arena by @cxkki" width="100%"></a>
+<a href="https://amusehall.com/games/pusula-arena/"><img src="https://media.amusehall.com/pusula-arena/preview.webp?v=1c2131a581" alt="Pusula Arena by @cxkki" width="100%"></a>
 
 - **Made with:** GPT-6, ChatGPT, Codex
 - **Where they name the AI:** [“I used Codex and ChatGPT throughout development, including the Three.js animation code, move timing and Blender scripts.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/18)

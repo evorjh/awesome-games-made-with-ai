@@ -2,7 +2,7 @@
 
 **[▶ Play Iron Maw](https://amusehall.com/games/iron-maw/)** · [Original post](https://x.com/vib3coded/status/2134601915220533466)
 
-<a href="https://amusehall.com/games/iron-maw/"><img src="https://media.amusehall.com/iron-maw/preview.webp?v=57484ad49a" alt="Iron Maw by @vib3coded" width="100%"></a>
+<a href="https://amusehall.com/games/iron-maw/"><img src="https://media.amusehall.com/iron-maw/preview.webp?v=257051e875" alt="Iron Maw by @vib3coded" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Tripo (model not named)
 - **Where they name the AI:** [“GPT-6.3 Astra + Tripo - 2+ hours and $39.35”](https://x.com/vib3coded/status/2134601915220533466)

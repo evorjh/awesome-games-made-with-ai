@@ -2,7 +2,7 @@
 
 **[▶ Play Second Tail](https://amusehall.com/games/second-tail/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/115)
 
-<a href="https://amusehall.com/games/second-tail/"><img src="https://media.amusehall.com/second-tail/preview.webp?v=0c048407bd" alt="Second Tail by @parmuzin1992" width="100%"></a>
+<a href="https://amusehall.com/games/second-tail/"><img src="https://media.amusehall.com/second-tail/preview.webp?v=7e43130899" alt="Second Tail by @parmuzin1992" width="100%"></a>
 
 - **Made with:** Claude Code, Codex
 - **Where they name the AI:** [“Claude Code and Codex agents wrote nearly all of the C# (481 files, 587 commits)”](https://github.com/lappemic/awesome-ai-built-games/issues/115)

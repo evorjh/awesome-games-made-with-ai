@@ -2,7 +2,7 @@
 
 **[▶ Play Splashline](https://amusehall.com/games/splashline/)** · [Original post](https://x.com/KJLKurt/status/2104703514878374288)
 
-<a href="https://amusehall.com/games/splashline/"><img src="https://media.amusehall.com/splashline/preview.webp?v=861f3c8ce2" alt="Splashline by @KJLKurt" width="100%"></a>
+<a href="https://amusehall.com/games/splashline/"><img src="https://media.amusehall.com/splashline/preview.webp?v=25f89fd832" alt="Splashline by @KJLKurt" width="100%"></a>
 
 - **Made with:** GPT-6 Astra
 - **Where they name the AI:** [“This version is using GPT 6 Astra with EXTRA HIGH effort.”](https://github.com/KJLKurt/waterslide-game-astra)

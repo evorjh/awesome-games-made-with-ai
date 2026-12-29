@@ -2,7 +2,7 @@
 
 **[▶ Play Sky Reach](https://amusehall.com/games/sky-reach/)** · [Original post](https://x.com/Rubzem/status/2104253584737230926)
 
-<a href="https://amusehall.com/games/sky-reach/"><img src="https://media.amusehall.com/sky-reach/preview.webp?v=ecda8f6593" alt="Sky Reach by @Rubzem" width="100%"></a>
+<a href="https://amusehall.com/games/sky-reach/"><img src="https://media.amusehall.com/sky-reach/preview.webp?v=38c04e2df1" alt="Sky Reach by @Rubzem" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Tesana
 - **Where they name the AI:** [“Using Opus 5.5 &amp; @threejs on @TesanaAI”](https://x.com/Rubzem/status/2104253584737230926)

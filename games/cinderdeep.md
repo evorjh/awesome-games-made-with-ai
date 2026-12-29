@@ -2,7 +2,7 @@
 
 **[▶ Play CINDERDEEP](https://amusehall.com/games/cinderdeep/)** · [Original post](https://x.com/_nilni/status/2119977575053443467)
 
-<a href="https://amusehall.com/games/cinderdeep/"><img src="https://media.amusehall.com/cinderdeep/preview.webp?v=19daecc3a8" alt="CINDERDEEP by @_nilni" width="100%"></a>
+<a href="https://amusehall.com/games/cinderdeep/"><img src="https://media.amusehall.com/cinderdeep/preview.webp?v=1715ce8ac1" alt="CINDERDEEP by @_nilni" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2
 - **Where they name the AI:** [“Built entirely by Fable 5.2. Free in your browser”](https://x.com/_nilni/status/2119977575053443467)

@@ -2,7 +2,7 @@
 
 **[▶ Play Fighting-Opus](https://amusehall.com/games/fighting-opus/)** · [Original post](https://www.youtube.com/watch?v=Ei57tuaHbJc)
 
-<a href="https://amusehall.com/games/fighting-opus/"><img src="https://media.amusehall.com/fighting-opus/preview.webp?v=12427838c0" alt="Fighting-Opus by @Студия Игор" width="100%"></a>
+<a href="https://amusehall.com/games/fighting-opus/"><img src="https://media.amusehall.com/fighting-opus/preview.webp?v=d5cc1e76c7" alt="Fighting-Opus by @Студия Игор" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Codex, OpenRouter
 - **Where they name the AI:** [“Opus 5.5 собрал файтинг буквально за один заход.”](https://www.youtube.com/watch?v=Ei57tuaHbJc)

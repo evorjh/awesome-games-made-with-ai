@@ -2,7 +2,7 @@
 
 **[▶ Play Wanju Bara](https://amusehall.com/games/wanju-bara/)** · [Original post](https://x.com/awais_builds/status/2104743474549694736)
 
-<a href="https://amusehall.com/games/wanju-bara/"><img src="https://media.amusehall.com/wanju-bara/preview.webp?v=92b03239f1" alt="Wanju Bara by @awais_builds" width="100%"></a>
+<a href="https://amusehall.com/games/wanju-bara/"><img src="https://media.amusehall.com/wanju-bara/preview.webp?v=06815a4618" alt="Wanju Bara by @awais_builds" width="100%"></a>
 
 - **Made with:** Claude Sonnet 5.5, Claude Opus 5.5
 - **Where they name the AI:** [“Claude Sonnet 5.5 + Opus 5.5 are honestly kind of insane.”](https://x.com/awais_builds/status/2104743474549694736)

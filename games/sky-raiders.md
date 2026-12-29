@@ -2,7 +2,7 @@
 
 **[▶ Play Sky Raiders — Metal Storm HD](https://amusehall.com/games/sky-raiders/)** · [Original post](https://x.com/vib3coded/status/2134754926500946239)
 
-<a href="https://amusehall.com/games/sky-raiders/"><img src="https://media.amusehall.com/sky-raiders/preview.webp?v=071e86d687" alt="Sky Raiders — Metal Storm HD by @vib3coded" width="100%"></a>
+<a href="https://amusehall.com/games/sky-raiders/"><img src="https://media.amusehall.com/sky-raiders/preview.webp?v=1f769e4668" alt="Sky Raiders — Metal Storm HD by @vib3coded" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“I asked Astra 6.3 to build a dieselpunk 3D aerial shooter”](https://x.com/vib3coded/status/2134754926500946239)

@@ -2,7 +2,7 @@
 
 **[▶ Play SOL: The Last Imperium](https://amusehall.com/games/sol-the-last-imperium/)** · [Original post](https://x.com/Rubzem/status/2118343870450954318)
 
-<a href="https://amusehall.com/games/sol-the-last-imperium/"><img src="https://media.amusehall.com/sol-the-last-imperium/preview.webp?v=8d585ebaed" alt="SOL: The Last Imperium by @Rubzem" width="100%"></a>
+<a href="https://amusehall.com/games/sol-the-last-imperium/"><img src="https://media.amusehall.com/sol-the-last-imperium/preview.webp?v=71d1f2d14d" alt="SOL: The Last Imperium by @Rubzem" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, Claude Code
 - **Where they name the AI:** [“Graphics, gameplay, concept art, music, sound effects and animation. All made with AI, entirely vibe coded. Built on Three.js.”](https://x.com/Rubzem/status/2118343870450954318)

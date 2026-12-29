@@ -2,7 +2,7 @@
 
 **[▶ Play Rocket Arena](https://amusehall.com/games/rocket-arena/)** · [Original post](https://x.com/LLMJunky/status/2080740121398120655)
 
-<a href="https://amusehall.com/games/rocket-arena/"><img src="https://media.amusehall.com/rocket-arena/preview.webp?v=2137302961" alt="Rocket Arena by @LLMJunky" width="100%"></a>
+<a href="https://amusehall.com/games/rocket-arena/"><img src="https://media.amusehall.com/rocket-arena/preview.webp?v=22e14f2509" alt="Rocket Arena by @LLMJunky" width="100%"></a>
 
 - **Made with:** Claude Opus 5
 - **Where they name the AI:** [“Opus 5 built the best Rocket League clone i&#39;ve ever seen”](https://x.com/LLMJunky/status/2080740121398120655)

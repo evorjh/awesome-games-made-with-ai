@@ -2,7 +2,7 @@
 
 **[▶ Play Hiraeth](https://amusehall.com/games/hiraeth/)** · [Original post](https://www.reddit.com/r/threejs/comments/1xn2uff/)
 
-<a href="https://amusehall.com/games/hiraeth/"><img src="https://media.amusehall.com/hiraeth/preview.webp?v=7c3c362c99" alt="Hiraeth by @4nf" width="100%"></a>
+<a href="https://amusehall.com/games/hiraeth/"><img src="https://media.amusehall.com/hiraeth/preview.webp?v=45b83c776b" alt="Hiraeth by @4nf" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5, GPT-6 Astra
 - **Where they name the AI:** [“I used Opus 5.5 and Astra for development, Midjourney for visual references, Tripo for 3D assets”](https://www.reddit.com/r/threejs/comments/1xn2uff/)

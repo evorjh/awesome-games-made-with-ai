@@ -2,7 +2,7 @@
 
 **[▶ Play Low Sun](https://amusehall.com/games/low-sun/)** · [Original post](https://x.com/OdinLovis/status/2132738320530919862)
 
-<a href="https://amusehall.com/games/low-sun/"><img src="https://media.amusehall.com/low-sun/preview.webp?v=00269f99d1" alt="Low Sun by @OdinLovis" width="100%"></a>
+<a href="https://amusehall.com/games/low-sun/"><img src="https://media.amusehall.com/low-sun/preview.webp?v=e4522c9cfc" alt="Low Sun by @OdinLovis" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra, Claude
 - **Where they name the AI:** [“Made with fal + Astra 6.3”](https://x.com/OdinLovis/status/2132738320530919862)

@@ -2,7 +2,7 @@
 
 **[▶ Play Dusk Patrol — Autumn Lake District](https://amusehall.com/games/dusk-patrol-astra/)** · [Original post](https://x.com/Densitylucky/status/2122834417647513702)
 
-<a href="https://amusehall.com/games/dusk-patrol-astra/"><img src="https://media.amusehall.com/dusk-patrol-astra/preview.webp?v=d85f8e7cdd" alt="Dusk Patrol — Autumn Lake District by @Densitylucky" width="100%"></a>
+<a href="https://amusehall.com/games/dusk-patrol-astra/"><img src="https://media.amusehall.com/dusk-patrol-astra/preview.webp?v=6783b0b266" alt="Dusk Patrol — Autumn Lake District by @Densitylucky" width="100%"></a>
 
 - **Made with:** GPT-6.2 Astra
 - **Where they name the AI:** [“同一套提示词，Claude Fable 5.2 vs GPT-6.2 Astra 实测：各做一款像素风飞行游戏。”](https://x.com/Densitylucky/status/2122834417647513702)

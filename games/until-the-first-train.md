@@ -2,7 +2,7 @@
 
 **[▶ Play Until the First Train — Overtime Survival](https://amusehall.com/games/until-the-first-train/)** · [Original post](https://github.com/lappemic/awesome-ai-built-games/issues/141)
 
-<a href="https://amusehall.com/games/until-the-first-train/"><img src="https://media.amusehall.com/until-the-first-train/preview.webp?v=bc6ea4681a" alt="Until the First Train — Overtime Survival by @hanpan" width="100%"></a>
+<a href="https://amusehall.com/games/until-the-first-train/"><img src="https://media.amusehall.com/until-the-first-train/preview.webp?v=9575c3904d" alt="Until the First Train — Overtime Survival by @hanpan" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Built entirely with Claude (Opus 5.5)”](https://github.com/lappemic/awesome-ai-built-games/issues/141)

@@ -2,7 +2,7 @@
 
 **[▶ Play Fall Up](https://amusehall.com/games/fall-up/)** · [Original post](https://x.com/mkeremturhan/status/2135870933550207080)
 
-<a href="https://amusehall.com/games/fall-up/"><img src="https://media.amusehall.com/fall-up/preview.webp?v=da810a4623" alt="Fall Up by @mkeremturhan" width="100%"></a>
+<a href="https://amusehall.com/games/fall-up/"><img src="https://media.amusehall.com/fall-up/preview.webp?v=6a814c336e" alt="Fall Up by @mkeremturhan" width="100%"></a>
 
 - **Made with:** Claude Opus 5.6, Claude Sonnet 5.6
 - **Where they name the AI:** [“Claude Opus 5.6 built it in about 5 hours.”](https://x.com/mkeremturhan/status/2135870933550207080)

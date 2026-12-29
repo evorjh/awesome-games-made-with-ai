@@ -2,7 +2,7 @@
 
 **[▶ Play Sudestada](https://amusehall.com/games/sudestada/)** · [Original post](https://x.com/maxifirtman/status/2131550554119655506)
 
-<a href="https://amusehall.com/games/sudestada/"><img src="https://media.amusehall.com/sudestada/preview.webp?v=5057171e42" alt="Sudestada by @maxifirtman" width="100%"></a>
+<a href="https://amusehall.com/games/sudestada/"><img src="https://media.amusehall.com/sudestada/preview.webp?v=83cedd3ec7" alt="Sudestada by @maxifirtman" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“🔥 GPT-6.3 ASTRA ES EXCELENTE”](https://x.com/maxifirtman/status/2131550554119655506)

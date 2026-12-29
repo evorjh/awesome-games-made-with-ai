@@ -2,7 +2,7 @@
 
 **[▶ Play Happy Farm](https://amusehall.com/games/happy-farm/)** · [Original post](https://x.com/alexcooldev/status/2118446768006541800)
 
-<a href="https://amusehall.com/games/happy-farm/"><img src="https://media.amusehall.com/happy-farm/preview.webp?v=033ac778d6" alt="Happy Farm by @alexcooldev" width="100%"></a>
+<a href="https://amusehall.com/games/happy-farm/"><img src="https://media.amusehall.com/happy-farm/preview.webp?v=adeea01ced" alt="Happy Farm by @alexcooldev" width="100%"></a>
 
 - **Made with:** Claude Opus 5.5
 - **Where they name the AI:** [“Built entirely with Opus 5.5 + GPT-Image-2.6.”](https://x.com/alexcooldev/status/2118446768006541800)

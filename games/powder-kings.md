@@ -2,7 +2,7 @@
 
 **[▶ Play Powder Kings](https://amusehall.com/games/powder-kings/)** · [Original post](https://www.reddit.com/r/aigamedev/comments/1xkfdv6/)
 
-<a href="https://amusehall.com/games/powder-kings/"><img src="https://media.amusehall.com/powder-kings/preview.webp?v=278592befc" alt="Powder Kings by @turnerskizzle" width="100%"></a>
+<a href="https://amusehall.com/games/powder-kings/"><img src="https://media.amusehall.com/powder-kings/preview.webp?v=4d92ce818d" alt="Powder Kings by @turnerskizzle" width="100%"></a>
 
 - **Made with:** Claude Code
 - **Where they name the AI:** [“Claude Code for general coding”](https://www.reddit.com/r/aigamedev/comments/1xkfdv6/)

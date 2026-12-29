@@ -2,7 +2,7 @@
 
 **[▶ Play Slopwater](https://amusehall.com/games/slopwater/)** · [Original post](https://x.com/theo/status/2131472985521607127)
 
-<a href="https://amusehall.com/games/slopwater/"><img src="https://media.amusehall.com/slopwater/preview.webp?v=b1d2799106" alt="Slopwater by @theo" width="100%"></a>
+<a href="https://amusehall.com/games/slopwater/"><img src="https://media.amusehall.com/slopwater/preview.webp?v=1b4a7e2c4d" alt="Slopwater by @theo" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“Fishslop was too easy for GPT-6.3 Astra. So I went further.”](https://x.com/theo/status/2131472985521607127)

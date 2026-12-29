@@ -2,7 +2,7 @@
 
 **[▶ Play FULL SEND](https://amusehall.com/games/full-send/)** · [Original post](https://x.com/dvassallo/status/2048530791190364374)
 
-<a href="https://amusehall.com/games/full-send/"><img src="https://media.amusehall.com/full-send/preview.webp?v=4ef1728f25" alt="FULL SEND by @dvassallo" width="100%"></a>
+<a href="https://amusehall.com/games/full-send/"><img src="https://media.amusehall.com/full-send/preview.webp?v=44ebc293af" alt="FULL SEND by @dvassallo" width="100%"></a>
 
 - **Made with:** Cursor (model not named)
 - **Where they name the AI tool:** [“They started it in Cursor, sketching the idea and writing the first version”](https://www.producthunt.com/products/full-send)

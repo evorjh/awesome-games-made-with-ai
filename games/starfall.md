@@ -2,7 +2,7 @@
 
 **[▶ Play Starfall](https://amusehall.com/games/starfall/)** · [Original post](https://x.com/mikeluan123/status/2081716631986983093)
 
-<a href="https://amusehall.com/games/starfall/"><img src="https://media.amusehall.com/starfall/preview.webp?v=2334c206b6" alt="Starfall by @mikeluan123" width="100%"></a>
+<a href="https://amusehall.com/games/starfall/"><img src="https://media.amusehall.com/starfall/preview.webp?v=fa3ec6c888" alt="Starfall by @mikeluan123" width="100%"></a>
 
 - **Made with:** Claude Opus 5
 - **Where they name the AI:** [“Homeworld Style Space RTS with OPUS 5 (workflow)”](https://x.com/mikeluan123/status/2081716631986983093)

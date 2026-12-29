@@ -2,7 +2,7 @@
 
 **[▶ Play SUBLEVEL 07](https://amusehall.com/games/sublevel-07/)** · [Original post](https://x.com/wquguru/status/2120382704030261437)
 
-<a href="https://amusehall.com/games/sublevel-07/"><img src="https://media.amusehall.com/sublevel-07/preview.webp?v=0ef733b8f6" alt="SUBLEVEL 07 by @wquguru" width="100%"></a>
+<a href="https://amusehall.com/games/sublevel-07/"><img src="https://media.amusehall.com/sublevel-07/preview.webp?v=c8fb76f249" alt="SUBLEVEL 07 by @wquguru" width="100%"></a>
 
 - **Made with:** Claude Fable 5.2, Claude Code
 - **Where they name the AI:** [“Build a 3D FPS from a single prompt: 4 standalone code-generation experiments with Fable 5.2 (Anthropic&#39;s large model)”](https://github.com/wquguru/fable52-fps-repro/blob/main/README.en.md)

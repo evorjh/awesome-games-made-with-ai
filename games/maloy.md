@@ -2,7 +2,7 @@
 
 **[▶ Play Måløy](https://amusehall.com/games/maloy/)** · [Original post](https://x.com/wilhelmsenchris/status/2135365055130607946)
 
-<a href="https://amusehall.com/games/maloy/"><img src="https://media.amusehall.com/maloy/preview.webp?v=ed97bd7078" alt="Måløy by @wilhelmsenchris" width="100%"></a>
+<a href="https://amusehall.com/games/maloy/"><img src="https://media.amusehall.com/maloy/preview.webp?v=0c819ce0bf" alt="Måløy by @wilhelmsenchris" width="100%"></a>
 
 - **Made with:** Astra, Ryft
 - **Where they name the AI:** [“Multiplayer fishing game I cooked up in 30min on plane WiFi using voice prompts in RYFT x Astra”](https://x.com/wilhelmsenchris/status/2135365055130607946)

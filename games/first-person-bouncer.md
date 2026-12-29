@@ -2,7 +2,7 @@
 
 **[▶ Play Closing Time: First Person Bouncer](https://amusehall.com/games/first-person-bouncer/)** · [Original post](https://x.com/chongdashu/status/2104962609745428916)
 
-<a href="https://amusehall.com/games/first-person-bouncer/"><img src="https://media.amusehall.com/first-person-bouncer/preview.webp?v=0266049306" alt="Closing Time: First Person Bouncer by @chongdashu" width="100%"></a>
+<a href="https://amusehall.com/games/first-person-bouncer/"><img src="https://media.amusehall.com/first-person-bouncer/preview.webp?v=44d6bdf817" alt="Closing Time: First Person Bouncer by @chongdashu" width="100%"></a>
 
 - **Made with:** Claude Sonnet 5.5
 - **Where they name the AI:** [“I&#39;m having a blast making games with Claude Sonnet 5.5!”](https://x.com/chongdashu/status/2104962609745428916)

@@ -2,7 +2,7 @@
 
 **[▶ Play Bethlehem: A Shepherd’s Story](https://amusehall.com/games/bethlehem/)** · [Original post](https://x.com/NetworkChuck/status/2136232865616515379)
 
-<a href="https://amusehall.com/games/bethlehem/"><img src="https://media.amusehall.com/bethlehem/preview.webp?v=ee44581543" alt="Bethlehem: A Shepherd’s Story by @NetworkChuck" width="100%"></a>
+<a href="https://amusehall.com/games/bethlehem/"><img src="https://media.amusehall.com/bethlehem/preview.webp?v=701b594f16" alt="Bethlehem: A Shepherd’s Story by @NetworkChuck" width="100%"></a>
 
 - **Made with:** GPT-6.3 Astra
 - **Where they name the AI:** [“All Astra 6.3.”](https://x.com/NetworkChuck/status/2136232865616515379)
