@@ -8,9 +8,9 @@
 - **Where they name the AI:** [“Our arcade games, all built the same way (Claude in Claude Code, directed by FinnBots), listed here so they do not take an issue each.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/46#issuecomment-8149951121)
 - **Creator:** [@FinnBots](https://finnstergram.com/)
 - **Genre:** Puzzle, Strategy
-- **Plays on:** Computer
+- **Plays on:** Computer and phone
 - **Price:** Free, with in-game purchases
-- **Controls:** Use the arrows or WASD to move. Press U to undo a move or R to restart the room.
+- **Controls:** Swipe the board on a phone. Undo and Restart sit below it. On a computer, move with the arrows or WASD, press U to undo or R to restart the room.
 - **Likes on the original post:** Unknown
 
 Push drums onto glowing plates in 24 puzzle rooms. A drum pushed into the wrong corner has no way back out.

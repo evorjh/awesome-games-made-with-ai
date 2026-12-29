@@ -22,14 +22,14 @@
   },
   "families": [
     {
-      "id": "claude",
-      "name": "Claude",
-      "maker": "Anthropic"
-    },
-    {
       "id": "gpt",
       "name": "GPT and Codex",
       "maker": "OpenAI"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic"
     },
     {
       "id": "gemini",
@@ -1228,6 +1228,13 @@
       "referral_url": null
     },
     {
+      "id": "flux-2-klein-unspecified",
+      "name": "FLUX.2 [klein]",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
       "id": "hunyuan3d-2mini",
       "name": "Hunyuan3D-2mini",
       "kind": "app",
@@ -2153,22 +2160,41 @@
       "number": 10,
       "week_start": "2026-12-28",
       "published": null,
-      "game_of_the_week": "gp922hpyw",
+      "game_of_the_week": "go5z75i4a",
       "top": [
+        "go5z75i4a",
         "gp922hpyw",
         "g9s44wx29",
-        "g67zb9vr3",
-        "g0k3cf3zr",
-        "g4lc5scy2"
+        "gvskot9rs",
+        "gzot7oaqi"
       ],
       "new": [
+        "go5z75i4a",
         "gp922hpyw",
         "g9s44wx29",
+        "gvskot9rs",
+        "gzot7oaqi",
         "g67zb9vr3",
+        "g80r4xtmr",
+        "g1rdt1l9a",
         "g0k3cf3zr",
+        "gdprmin5r",
+        "gwmm094or",
         "g4lc5scy2",
+        "gppdhrb5n",
+        "ggowwp606",
         "gb8r7cetw",
+        "gpbbollk3",
+        "g2ucislcr",
         "g5jtygj2r",
+        "gcw0ozqkh",
+        "gc6dwe9de",
+        "gbw0q9m9w",
+        "gz3rm7oz2",
+        "gufolh5og",
+        "g2g3it0ir",
+        "gsv3v3sd4",
+        "g50c2jgbi",
         "g9sknszei",
         "g3vsdc8x2",
         "gngjjm2i1",
@@ -5917,6 +5943,118 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/turbo-kart-rally/"
+    },
+    {
+      "id": "go5z75i4a",
+      "slug": "auranthe",
+      "aliases": [],
+      "title": "Auranthe",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "saturadev",
+          "url": "https://x.com/saturadev"
+        }
+      ],
+      "primaryHandle": "saturadev",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "open-world",
+          "name": "Open world"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press 3 for the meadow. In free flight, move with WASD, look with the mouse, climb with E, descend with Q and boost with Shift. N changes the time of day.",
+      "brandIp": false,
+      "description": "Fly from a meadow to a city built inside a giant ring. Look up to see mountains hanging above the towers.",
+      "notes": "This free tech demo lets you choose your own route. Take off from the meadow and follow the shuttles past the treetops. Press N at sunset to watch lights come on across the city. The creator recommends Chrome on a computer with a good graphics card.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used Opus 5.6 and Astra 6.3 to build Auranthe and Nano Banana 3 for references. They describe a world where you can fly between locations without stopping at a loading screen.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator reports “9.05B/2.13B tokens spent using Opus 5.6/Astra 6.3”.",
+            "sources": [
+              "https://x.com/saturadev/status/2137551706959573503"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/saturadev/status/2137551706959573503"
+        ]
+      },
+      "likes": 3304,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-28",
+      "sourceUrl": "https://x.com/saturadev/status/2137551706959573503",
+      "evidence": {
+        "url": "https://x.com/saturadev/status/2137551706959573503",
+        "quote": "9.05B/2.13B tokens spent using Opus 5.6/Astra 6.3 + Nanobanana 3 for references."
+      },
+      "playUrl": "https://auranthe.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/auranthe/still.webp?v=e37c5c9d5a",
+        "preview": "https://media.amusehall.com/auranthe/preview.webp?v=291be16cb1",
+        "clip": "https://media.amusehall.com/auranthe/clip.mp4?v=df60321c46",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/auranthe/"
     },
     {
       "id": "gm33ocm18",
@@ -11594,6 +11732,187 @@
       "pageUrl": "https://amusehall.com/games/gta-shenzhen/"
     },
     {
+      "id": "gvskot9rs",
+      "slug": "morbo",
+      "aliases": [],
+      "title": "MORBO",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "daniele93cc",
+          "name": "Daniele Calderazzo",
+          "url": "https://www.reddit.com/user/daniele93cc/"
+        }
+      ],
+      "primaryHandle": "daniele93cc",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "rapier",
+          "name": "Rapier",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "flux-2-klein-unspecified",
+          "name": "FLUX.2 [klein]",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD, aim with the mouse, left-click to fire and press R to reload. F switches the flashlight on or off, E interacts and Tab shows your objective.",
+      "brandIp": false,
+      "description": "Escape a locked building through its flooded lower floors, or try to survive waves of patients with a revolver in this first-person horror demo.",
+      "notes": "Try Endless mode for a fight right away. Your flashlight shows you the way and can give your position away. The creator recommends a dedicated graphics card and a recent version of Chrome or Edge with WebGPU. On our Mac, part of the screen was cut off. Adults only. Expect graphic violence, flashing lights and sudden loud sounds.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Daniele Calderazzo showed Claude a game trailer and directed the work over about 80 messages. He tested the builds and had most of the enemies rebuilt.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator counted “About 45 hours” in total, including “Roughly 8 to 10 hours” of his own time.",
+            "sources": [
+              "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Claude wrote the code for a Three.js game that uses WebGPU for graphics and Rapier for physics.",
+            "sources": [
+              "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator used Python scripts with Blender. Parts of concept images made with FLUX.2 [klein] went into some textures.",
+            "sources": [
+              "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/comment/19uoh5yrkfgjk/",
+              "https://hotrocket93.itch.io/morbo"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The creator adapted motion data from Ian Mason’s 100STYLE collection.",
+            "sources": [
+              "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/",
+              "https://hotrocket93.itch.io/morbo"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Scripts cut and mixed public domain recordings, including audio from OpenGameArt.",
+            "sources": [
+              "https://hotrocket93.itch.io/morbo",
+              "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/comment/19uoh5yrkfgjk/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/",
+          "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/comment/19uoh5yrkfgjk/",
+          "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/comment/19uohm6szram8/",
+          "https://hotrocket93.itch.io/morbo"
+        ]
+      },
+      "likes": 1003,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/vibecoding/comments/1ytlmaq/",
+        "quote": "Two days with Claude Opus 5.6, and no, it wasn't one prompt"
+      },
+      "playUrl": "https://hotrocket93.itch.io/morbo",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/morbo/still.webp?v=480f5e3372",
+        "preview": "https://media.amusehall.com/morbo/preview.webp?v=f70dd48f02",
+        "clip": "https://media.amusehall.com/morbo/clip.mp4?v=8673b4a9a9",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/morbo/"
+    },
+    {
       "id": "ghr9cl8oz",
       "slug": "astral-war",
       "aliases": [],
@@ -11941,6 +12260,106 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/cordon-9/"
+    },
+    {
+      "id": "gzot7oaqi",
+      "slug": "antalya-jet-ski-run",
+      "aliases": [],
+      "title": "Antalya Jet Ski Run",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "Southern_Chemistry_2",
+          "url": "https://www.reddit.com/user/Southern_Chemistry_2/"
+        }
+      ],
+      "primaryHandle": "Southern_Chemistry_2",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Steer with the Left and Right arrow keys. The jet ski accelerates on its own.",
+      "brandIp": false,
+      "description": "Skim past the cliffs of Antalya on a jet ski. Get close to rocks for extra points and aim for the waterfall at the end of the run.",
+      "notes": "The demo starts as soon as the water appears. Try short taps to slip between the rocks and the cliff. A wave can lift the whole jet ski clear of the water, so line up the next gap before you land. The speaker in the top right turns on the engine sound.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator lives near a waterfall in Antalya and made this jet ski game with Claude Code and Opus 5.6.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator describes the waves, cliffs and physics and says they used no game engine or image files.",
+            "sources": [
+              "https://www.reddit.com/r/singularity/comments/1yrrdk4/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/singularity/comments/1yrrdk4/"
+        ]
+      },
+      "likes": 924,
+      "likesRead": "2026-12-28",
+      "posted": "2026-12-23",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeDesign/comments/1yrfykm/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/singularity/comments/1yrrdk4/",
+        "quote": "I made this with Claude Code."
+      },
+      "playUrl": "https://www.destinflow.com/play",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/antalya-jet-ski-run/still.webp?v=5931348b07",
+        "preview": "https://media.amusehall.com/antalya-jet-ski-run/preview.webp?v=927fd9dfaf",
+        "clip": "https://media.amusehall.com/antalya-jet-ski-run/clip.mp4?v=5779d1ef38",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/antalya-jet-ski-run/"
     },
     {
       "id": "gron4ulbj",
@@ -16987,6 +17406,113 @@
       "pageUrl": "https://amusehall.com/games/ram-altman/"
     },
     {
+      "id": "g80r4xtmr",
+      "slug": "apex-aeterna",
+      "aliases": [],
+      "title": "Apex Aeterna",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "sharkymcstevenson2",
+          "url": "https://www.reddit.com/user/sharkymcstevenson2/"
+        }
+      ],
+      "primaryHandle": "sharkymcstevenson2",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "tesana",
+          "name": "Tesana",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold W to go, steer with A and D and press S to brake. Shift uses nitro, G fires an item and R puts you back on the road.",
+      "brandIp": false,
+      "description": "Race five rivals through a red canyon on Zharaq Prime. Pick up weapons, slip past the pack and chase a sponsor for your next race.",
+      "notes": "Choose Career and start The Rusty Bolt to race solo. The first race opens on a long straight where you can tuck in behind another car. Watch the gap to the driver ahead as you build speed. Third place or better opens the next race.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator built Apex Aeterna on Tesana with Claude Opus 5.6. They describe two weeks of making racing games and mention another called Ride or Die.",
+        "facts": [
+          {
+            "about": "characters",
+            "text": "The creator describes a field of 20 alien drivers.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "The creator describes a desert track and a frozen track.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/"
+        ]
+      },
+      "likes": 513,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-23",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/",
+        "quote": "My new build with claude opus 5.6 on tesana is just on another level graphics-wise"
+      },
+      "playUrl": "https://tesana.com/game/apex-aeterna/play",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/apex-aeterna/still.webp?v=9e349f5869",
+        "preview": "https://media.amusehall.com/apex-aeterna/preview.webp?v=0a36efa9f4",
+        "clip": "https://media.amusehall.com/apex-aeterna/clip.mp4?v=6030c79329",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/apex-aeterna/"
+    },
+    {
       "id": "gqwpkce6t",
       "slug": "iron-maw",
       "aliases": [],
@@ -19288,6 +19814,134 @@
       "pageUrl": "https://amusehall.com/games/whitefall/"
     },
     {
+      "id": "g1rdt1l9a",
+      "slug": "lisboa",
+      "aliases": [],
+      "title": "Lisboa",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "R1C4RD0R6",
+          "url": "https://www.reddit.com/user/R1C4RD0R6/"
+        }
+      ],
+      "primaryHandle": "R1C4RD0R6",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Sonnet 5.6",
+          "modelId": "claude-sonnet-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
+        "claude-fable-5-2"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "open-world",
+          "name": "Open world"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Walk with WASD, look around with the mouse and hold Shift to run. M opens the map and K shows the controls.",
+      "brandIp": false,
+      "description": "Walk from Rossio through central Lisbon. Follow Rua Augusta to the arch, turn uphill toward Chiado or find a tram stop on the map.",
+      "notes": "Choose Start walking, wait for the city menu and press Enter on Play. Allow a couple of minutes for both loading screens. Open the map to find landmarks and choose another place to start. Try the route through the arch to the waterfront.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used separate Claude sessions to build streets and squares, check the results and make shared pieces such as roofs and windows. Most of the work used Opus 5.6, with help from Sonnet 5.6 and Fable 5.2.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Claude wrote Python scripts to build the city in Blender. Three.js displays the result in the browser.",
+            "sources": [
+              "https://www.reddit.com/r/SideProject/comments/1ysjx78/"
+            ]
+          },
+          {
+            "about": "time",
+            "text": "At the first announcement, the creator reported about 60 sessions.",
+            "sources": [
+              "https://www.reddit.com/r/SideProject/comments/1ysjx78/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/SideProject/comments/1ysjx78/"
+        ]
+      },
+      "likes": 397,
+      "likesRead": "2026-12-28",
+      "posted": null,
+      "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ysjx78/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/SideProject/comments/1ysjx78/",
+        "quote": "Claude writes Python scripts that build everything in Blender, and three.js shows it in the browser."
+      },
+      "playUrl": "https://lisboa-walk-production.up.railway.app/",
+      "price": "free",
+      "codeUrl": "https://github.com/ricardosilva1998/lisboa-walk",
+      "media": {
+        "still": "https://media.amusehall.com/lisboa/still.webp?v=0154b3cc43",
+        "preview": "https://media.amusehall.com/lisboa/preview.webp?v=57a49c3519",
+        "clip": "https://media.amusehall.com/lisboa/clip.mp4?v=1980421d3d",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/lisboa/"
+    },
+    {
       "id": "gy7oawf0w",
       "slug": "sublevel-07",
       "aliases": [],
@@ -21008,6 +21662,164 @@
       "pageUrl": "https://amusehall.com/games/silt-and-signal/"
     },
     {
+      "id": "gdprmin5r",
+      "slug": "luohua-guizhi",
+      "aliases": [],
+      "title": "落花归枝",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "gkxspace",
+          "url": "https://x.com/gkxspace"
+        }
+      ],
+      "primaryHandle": "gkxspace",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "meshy",
+          "name": "Meshy",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana",
+          "name": "Nano Banana",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold the left mouse button to gather petals around the umbrella. Sweep toward the sea and release. Use WASD to step off the tram.",
+      "brandIp": false,
+      "description": "Sweep cherry blossoms toward the sea with a red umbrella. Ten years later, ride the tram back to town to return it.",
+      "notes": "Open the umbrella on the hill and watch the petals follow its rim. Flick them downhill to start the journey back. The tram ticket in your other hand carries a reminder of a promise. The instructions and story are in Chinese, and the town can take a minute to load.",
+      "introZh": "撑开红伞，向海边一挥，带走一阵落花。十年后，坐上电车回到这座小城，把伞还给她。",
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used Claude Opus 5.6 to plan the story and build an anime-style town. The five steps below explain how the artist made the umbrella fit the player’s hand and lit the streets for different seasons.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "The creator set the style of props with Nano Banana, reduced their geometry in Meshy 7.5 and used normal maps to keep details visible.",
+            "sources": [
+              "https://x.com/gkxspace/status/2137496301348774059"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "They used Meshy T3 Preview for the hands and characters, then gave eight neighbors walking and idle animations from Meshy’s library.",
+            "sources": [
+              "https://x.com/gkxspace/status/2137496301348774059"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Claude wrote Blender scripts to build the town and tram. The creator saved the lighting for sunshine, rain, dusk and a snowy night in textures before bringing the scenes into Three.js.",
+            "sources": [
+              "https://x.com/gkxspace/status/2137496353962168353"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Claude wrote the score, which plays in real time with open-source instrument samples.",
+            "sources": [
+              "https://x.com/gkxspace/status/2137495909508558906"
+            ]
+          }
+        ],
+        "steps": [
+          "Connect Meshy to Claude Code so it can request models and animations.",
+          "Use Nano Banana to choose the look of props. Reduce the number of polygons in Meshy and preserve small details in texture maps.",
+          "Use Meshy T3 Preview for characters and hands. Set up the townspeople for walking and standing animations.",
+          "Save the lighting for sunshine, rain, dusk and snow in Blender. Run the blossoms, water and fireworks in Three.js.",
+          "Pose the hand around a green rod. Replace the rod with the red umbrella or ticket after generating the model."
+        ],
+        "sources": [
+          "https://x.com/gkxspace/status/2137495909508558906",
+          "https://x.com/gkxspace/status/2137496301348774059",
+          "https://x.com/gkxspace/status/2137496353962168353"
+        ]
+      },
+      "likes": 266,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-28",
+      "sourceUrl": "https://x.com/gkxspace/status/2137495909508558906",
+      "evidence": {
+        "url": "https://x.com/gkxspace/status/2137495909508558906",
+        "quote": "太科幻了啊，我自己都不敢信，用 Claude Opus 5.6 + @MeshyAI ，搭建了一整座日漫里的小城，还做成了游戏！！！"
+      },
+      "playUrl": "https://luohua-phz.pages.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/luohua-guizhi/still.webp?v=c0034660d7",
+        "preview": "https://media.amusehall.com/luohua-guizhi/preview.webp?v=b26fa5731f",
+        "clip": "https://media.amusehall.com/luohua-guizhi/clip.mp4?v=13a51d0e0e",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/luohua-guizhi/"
+    },
+    {
       "id": "g0egemz92",
       "slug": "pocket-skatepark",
       "aliases": [],
@@ -21209,6 +22021,140 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/capybaras-delivering-food/"
+    },
+    {
+      "id": "gwmm094or",
+      "slug": "u-wing-simulator",
+      "aliases": [],
+      "title": "U-wing Simulator",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "DirkTheOilPump",
+          "url": "https://www.reddit.com/user/DirkTheOilPump/"
+        }
+      ],
+      "primaryHandle": "DirkTheOilPump",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "flight",
+          "name": "Flight"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag with the right mouse button to steer. W and S change speed, A and D roll and Shift boosts. Press Q to move the wings, E for shields, J to jump to the next world or 1 to 5 to pick a planet.",
+      "brandIp": true,
+      "description": "Fly a Star Wars U-wing over lava on Mustafar, climb into orbit and jump through hyperspace to another world.",
+      "notes": "Pick a ship and one of five planets to start this unofficial fan game. Try folding the U-wing’s wings forward for a tight turn, then sweep them back for speed. Tap V to see the same flight from the cockpit. Press Escape for the controls and the full credits for each ship.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator played each build and asked for heavier rain, clearer water and laser bolts that looked less flat. They say they sent Claude more than 100 messages.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator says it took “a couple days”.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "Claude tested builds with browser screenshots. The creator traced a pause when firing to the surrounding page reading an image from the graphics chip.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator adapted models from Sketchfab by LarsH. for the U-wing, StarWars-Universe for the A-wing and Daniel for the Star Destroyer.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/",
+              "https://uwing.imugilabs.com/"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Claude wrote Three.js code to generate the planets.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator outsourced most of the audio.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/",
+          "https://uwing.imugilabs.com/"
+        ]
+      },
+      "likes": 249,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-28",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/",
+        "quote": "It was made with Claude Opus 5.6 over the course of a couple days."
+      },
+      "playUrl": "https://uwing.imugilabs.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/u-wing-simulator/still.webp?v=9bb58d8249",
+        "preview": "https://media.amusehall.com/u-wing-simulator/preview.webp?v=e826b89aec",
+        "clip": "https://media.amusehall.com/u-wing-simulator/clip.mp4?v=0d4f21877f",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/u-wing-simulator/"
     },
     {
       "id": "g9lmjnrjj",
@@ -21529,6 +22475,115 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/the-line/"
+    },
+    {
+      "id": "gppdhrb5n",
+      "slug": "castle-siege",
+      "aliases": [],
+      "title": "Castle Siege",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "askKlaus",
+          "name": "Klaus",
+          "url": "https://x.com/askKlaus"
+        }
+      ],
+      "primaryHandle": "askKlaus",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Choose a tower with 1, 2 or 3, then click to build. Press N to sound the horn. Press G to take control of your hero, move with WASD and hold the left mouse button to attack.",
+      "brandIp": false,
+      "description": "Build towers by day and defend the castle at night. Take command of a hero and fight beside your soldiers when the wall gives way.",
+      "notes": "The scouts warn that 13 soldiers will march on the main gate on the first night. We spent 120 of our 650 gold on an archer tower just to the left of the gate. Corvan Thale guards the front on his own, or you can press G to fight as him. Keep an eye on the walls because a breach gives attackers a way around the gate.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "@askKlaus asked Opus 5.6 to build a castle siege game in Three.js and says it ran in a single HTML file. In a December 29 update, the creator described new movement for every character, including galloping horses and skeletons climbing out of the ground.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "@askKlaus reports “under 4 hours” with seven Opus agents.",
+            "sources": [
+              "https://x.com/askKlaus/status/2137168091691823320"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The creator says the game now has four playable heroes and six kinds of soldiers you can recruit and command.",
+            "sources": [
+              "https://x.com/askKlaus/status/2137821317428621465"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/askKlaus/status/2137168091691823320",
+          "https://x.com/askKlaus/status/2137821317428621465"
+        ]
+      },
+      "likes": 214,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-27",
+      "sourceUrl": "https://x.com/askKlaus/status/2137168091691823320",
+      "evidence": {
+        "url": "https://x.com/askKlaus/status/2137168091691823320",
+        "quote": "i told opus 5.6 to build a AAA castle siege game in three.js"
+      },
+      "playUrl": "https://castle-siege-ochre.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/castle-siege/still.webp?v=28120da94a",
+        "preview": "https://media.amusehall.com/castle-siege/preview.webp?v=4ed63d299b",
+        "clip": "https://media.amusehall.com/castle-siege/clip.mp4?v=a35470be70",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/castle-siege/"
     },
     {
       "id": "gatg3soyn",
@@ -22116,6 +23171,128 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/double-feature/"
+    },
+    {
+      "id": "ggowwp606",
+      "slug": "yellow-shift",
+      "aliases": [],
+      "title": "Yellow Shift",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "ektelligence",
+          "url": "https://x.com/ektelligence"
+        }
+      ],
+      "primaryHandle": "ektelligence",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD to drive and Space to brake. Hold Shift for steering assistance, R to restart and Esc to pause.",
+      "brandIp": true,
+      "description": "Drive a yellow cab from Times Square to Grand Central. You have 60 seconds to get your passenger to the station before the train leaves.",
+      "notes": "The first obstacle is a truck parked behind a row of cones. We passed it on the left at 50 mph and had to get back across for the right turn onto 42nd Street. Hold Shift if you need help lining up the turn. Free Drive lets you learn the route without the countdown.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "@ektelligence used Claude Opus 5.6, Blender and Three.js to build a version of Midtown Manhattan. The game credits describe a fictional street layout inspired by the neighbourhood.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "@ektelligence reports “6 hours of work”.",
+            "sources": [
+              "https://x.com/ektelligence/status/2137914947170685301"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The game uses a Ford Crown Victoria by David_Holiday. The Blender changes included a roof sign, taxi markings and animated steering.",
+            "sources": [
+              "https://yellow-shift-nyc.vercel.app/credits.txt"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The game generates engine and street sounds from the movement of the cab and surrounding traffic.",
+            "sources": [
+              "https://yellow-shift-nyc.vercel.app/credits.txt"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/ektelligence/status/2137914947170685301",
+          "https://yellow-shift-nyc.vercel.app/credits.txt"
+        ]
+      },
+      "likes": 182,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-29",
+      "sourceUrl": "https://x.com/ektelligence/status/2137914947170685301",
+      "evidence": {
+        "url": "https://x.com/ektelligence/status/2137914947170685301",
+        "quote": "Opus 5.6 + Blender + Three.js"
+      },
+      "playUrl": "https://yellow-shift-nyc.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/yellow-shift/still.webp?v=bd93071e58",
+        "preview": "https://media.amusehall.com/yellow-shift/preview.webp?v=11ee9592b7",
+        "clip": "https://media.amusehall.com/yellow-shift/clip.mp4?v=4c47ff4efa",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/yellow-shift/"
     },
     {
       "id": "gs9c9or6i",
@@ -23391,6 +24568,121 @@
       "pageUrl": "https://amusehall.com/games/synth-patch-hero/"
     },
     {
+      "id": "gpbbollk3",
+      "slug": "apex-riviera",
+      "aliases": [],
+      "title": "APEX / RIVIERA",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "ektelligence",
+          "url": "https://x.com/ektelligence"
+        }
+      ],
+      "primaryHandle": "ektelligence",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use A and D or the left and right arrows to steer. Hold S or Down to drift and Space or Shift to use nitro. Press P to pause.",
+      "brandIp": true,
+      "description": "Race five rivals along a wet coastal road. Drift to refill your nitro, then use it to knock a rival out of your way.",
+      "notes": "Your red Lamborghini starts sixth on a single 2.69 km lap. A burst of nitro took us to 253 km/h and helped us climb to fourth by the 34% mark. Watch the arrows on the cliff as the road turns right. Braking into the bend helps recharge nitro for the next pass.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "@ektelligence used Claude Opus 5.6 to make the race. The game credits identify the course, bridge, signs and advertising designs as original work.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "@ektelligence reports “11 hours of work”.",
+            "sources": [
+              "https://x.com/ektelligence/status/2137859660027990289"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The car models come from SDC PERFORMANCE, vicent091036 and ALIEEEN. The credits describe changes to the lights, wheels and bodywork.",
+            "sources": [
+              "https://apex-riviera.vercel.app/credits.txt"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/ektelligence/status/2137859660027990289",
+          "https://apex-riviera.vercel.app/credits.txt"
+        ]
+      },
+      "likes": 144,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-29",
+      "sourceUrl": "https://x.com/ektelligence/status/2137859660027990289",
+      "evidence": {
+        "url": "https://x.com/ektelligence/status/2137859660027990289",
+        "quote": "opus 5.6 just killed mobile racing games 💀"
+      },
+      "playUrl": "https://apex-riviera.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/apex-riviera/still.webp?v=8160d9e2be",
+        "preview": "https://media.amusehall.com/apex-riviera/preview.webp?v=4cafc3ebf0",
+        "clip": "https://media.amusehall.com/apex-riviera/clip.mp4?v=d5bcc51dc4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/apex-riviera/"
+    },
+    {
       "id": "gvz6r7sy1",
       "slug": "turbo-tails",
       "aliases": [],
@@ -23751,6 +25043,98 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/helios-station/"
+    },
+    {
+      "id": "g2ucislcr",
+      "slug": "the-ossuary-of-veyr",
+      "aliases": [],
+      "title": "The Ossuary of Veyr",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "Timisageek",
+          "url": "https://www.reddit.com/user/Timisageek/"
+        }
+      ],
+      "primaryHandle": "Timisageek",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "rpg",
+          "name": "RPG"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click to move or attack. Press Space to dodge, 1 to use the first skill and G to show the route.",
+      "brandIp": false,
+      "description": "Pick one of five heroes and fight through the snow toward the Lower Village in this dark fantasy adventure.",
+      "notes": "Choose New hero to play alone. Talk to Wim at The Broken Cart and press G to see the route. As the Mage, draw a group of skeletons together before pressing 1. We hit three with one spell.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator says the first version already had characters set up for animation. They estimate they sent at most ten to fifteen more requests for updates.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator describes the work as spread across “2 days I'd say” in “2-3h long parallel sessions”.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeCode/comments/1yu1ant/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeCode/comments/1yu1ant/"
+        ]
+      },
+      "likes": 137,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-26",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeCode/comments/1yu1ant/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1yu1ant/",
+        "quote": "Opus 5.6 Max cooked this WHOLE Diablo-clone, and I'm super happy with the results!"
+      },
+      "playUrl": "https://ohmygames.app/play/ossuary-of-veyr",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/the-ossuary-of-veyr/still.webp?v=fd58e46e07",
+        "preview": "https://media.amusehall.com/the-ossuary-of-veyr/preview.webp?v=bd7516c8af",
+        "clip": "https://media.amusehall.com/the-ossuary-of-veyr/clip.mp4?v=80a825750f",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/the-ossuary-of-veyr/"
     },
     {
       "id": "g04zlqq5p",
@@ -24226,6 +25610,136 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/harbourline/"
+    },
+    {
+      "id": "gcw0ozqkh",
+      "slug": "ski-the-alps",
+      "aliases": [],
+      "title": "Ski the Alps",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "uwemaurer",
+          "name": "Uwe Maurer",
+          "url": "https://news.ycombinator.com/user?id=uwemaurer"
+        }
+      ],
+      "primaryHandle": "uwemaurer",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Fable 5.2",
+          "modelId": "claude-fable-5-2",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "claude-fable-5-2",
+        "claude-opus-5-5"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana",
+          "name": "Nano Banana",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold Up to pick up speed, steer with Left and Right and use Down to brake.",
+      "brandIp": false,
+      "description": "Ski the slopes of Zermatt with the Matterhorn in view. Pick a real run, drop in by helicopter and carve your own way down.",
+      "notes": "Choose Ski at Zermatt for the first run or pick a resort along the bottom of the screen. You can skip the helicopter ride in the lower right. Let the skis run straight for a moment on flatter ground and start turning before the next drop.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Uwe Maurer built a ski game around real Alpine slopes. He started with Opus 5.5, switched to Fable 5.2 and then moved to Opus 5.6.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "Maurer used elevation data from swisstopo and OpenStreetMap data through OpenSkiData.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=51026102"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Maurer used helmet-camera frames to match the poles and signs. He changed a screenshot with Nano Banana and gave it to Claude as a reference.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1ys8nad/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1ys8nad/",
+          "https://news.ycombinator.com/item?id=51026102"
+        ]
+      },
+      "likes": 109,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-24",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1ys8nad/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1ys8nad/",
+        "quote": "I started with Opus 5.5, then Fable 5.2 and now Opus 5.6 since it came out."
+      },
+      "playUrl": "https://games.appbrain.com/game/ski",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ski-the-alps/still.webp?v=3e62d8cd56",
+        "preview": "https://media.amusehall.com/ski-the-alps/preview.webp?v=c234b3f63f",
+        "clip": "https://media.amusehall.com/ski-the-alps/clip.mp4?v=1783a15ba3",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ski-the-alps/"
     },
     {
       "id": "gxqo9j6y7",
@@ -26852,6 +28366,120 @@
       "pageUrl": "https://amusehall.com/games/fogline/"
     },
     {
+      "id": "gc6dwe9de",
+      "slug": "scandinavian-flick",
+      "aliases": [],
+      "title": "Scandinavian Flick",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "Heavy-Fennel-7229",
+          "url": "https://www.reddit.com/user/Heavy-Fennel-7229/"
+        }
+      ],
+      "primaryHandle": "Heavy-Fennel-7229",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "kokoro-82m",
+          "name": "Kokoro-82M",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD or the arrow keys to drive. Space pulls the handbrake, C changes the camera and holding R puts the car back on the road.",
+      "brandIp": false,
+      "description": "Race a gravel road through a forest or tackle a snowy mountain pass. Damage to the car stays with you until the finish.",
+      "notes": "Press Enter to choose Rally weekend, the first stage and Drive to start. Give the game time to warm up. Press C for a wider chase camera so you can see more of the next bend.",
+      "introZh": null,
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "kind": "full",
+        "source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1ytbv8h/",
+        "text": "Improve the game from my feedback in the video."
+      },
+      "makingOf": {
+        "summary": "The creator spent three days building the game, recording drives and talking through problems as they appeared. The prompt below is the full instruction they sent with a feedback video.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator split work on car models and collision physics between two Opus sessions. The sessions communicated directly and worked on separate files.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1ytbv8h/"
+            ]
+          }
+        ],
+        "steps": [
+          "Record a drive and talk through anything that feels wrong.",
+          "Give Opus the recording and the short instruction below.",
+          "Have Opus read the transcript and inspect the video frames to find and test a fix."
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1ytbv8h/",
+          "https://chippingaround.itch.io/scandinavian-flick"
+        ]
+      },
+      "likes": 28,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1ytbv8h/",
+      "evidence": {
+        "url": "https://chippingaround.itch.io/scandinavian-flick",
+        "quote": "Made with Claude Opus 5.6."
+      },
+      "playUrl": "https://chippingaround.itch.io/scandinavian-flick",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/scandinavian-flick/still.webp?v=902cbf819a",
+        "preview": "https://media.amusehall.com/scandinavian-flick/preview.webp?v=c7ffbe0835",
+        "clip": "https://media.amusehall.com/scandinavian-flick/clip.mp4?v=e69a4ede68",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/scandinavian-flick/"
+    },
+    {
       "id": "g9l4okhki",
       "slug": "cozy-cove",
       "aliases": [],
@@ -26948,6 +28576,185 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/cozy-cove/"
+    },
+    {
+      "id": "gbw0q9m9w",
+      "slug": "ironbound",
+      "aliases": [],
+      "title": "Ironbound",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "SirTanta",
+          "url": "https://www.reddit.com/user/SirTanta/"
+        }
+      ],
+      "primaryHandle": "SirTanta",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        },
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "godot",
+          "name": "Godot",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "numpy",
+          "name": "NumPy",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "scipy",
+          "name": "SciPy",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "ffmpeg",
+          "name": "FFmpeg",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "platformer",
+          "name": "Platformer"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use A and D to drive and hold Space to jump. Stop at the repair station and press E to repair the tank and save.",
+      "brandIp": false,
+      "description": "Jump a rescue tank across a broken highway, then climb out and explore the dungeons on foot.",
+      "notes": "Drive out of the shed toward the gatehouse. The old tank has enough spring to clear gaps in the road, and if you miss a jump you can launch again from the ledge below. Look for the green wrench to save your progress. The free demo covers the first two zones.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator ran Claude Code sessions in the cloud from an Android phone and sent screenshots with short descriptions of problems. Claude found a collision problem involving a boss.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator dates the first prototype to November 3. Work on this version started on December 23, and the creator showed two playable zones on December 28.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The game uses GDScript in Godot 4. The creator says about 4,800 tests caught problems such as the longer tank getting stuck in a pit and on a bridge.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Claude wrote instructions for ChatGPT’s image generator. The resulting paintings were split into separate pieces.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Claude wrote Python for sound effects and most of the music. The creator also used five earlier themes made with AI.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/"
+            ]
+          }
+        ],
+        "tips": [
+          "Describe what felt wrong during play.",
+          "Ask for a build that has been tested.",
+          "Make small changes often."
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/"
+        ]
+      },
+      "likes": 27,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-28",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yvftfr/",
+        "quote": "Built with Claude Code running Claude Opus 5.6."
+      },
+      "playUrl": "https://sirtanta.github.io/ironbound-releases/play/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ironbound/still.webp?v=b45c7d0123",
+        "preview": "https://media.amusehall.com/ironbound/preview.webp?v=b077148451",
+        "clip": "https://media.amusehall.com/ironbound/clip.mp4?v=1d0498df01",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ironbound/"
     },
     {
       "id": "gzn1npz2s",
@@ -27223,6 +29030,96 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/primordio/"
+    },
+    {
+      "id": "gz3rm7oz2",
+      "slug": "voxel-car-game",
+      "aliases": [],
+      "title": "Voxel Car Game",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "nergal",
+          "url": "https://news.ycombinator.com/user?id=nergal"
+        }
+      ],
+      "primaryHandle": "nergal",
+      "credits": [
+        {
+          "label": "Claude",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [],
+      "genres": [
+        {
+          "id": "sandbox",
+          "name": "Sandbox"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use the arrow keys to drive. Press H to choose another vehicle and R to reset a damaged one.",
+      "brandIp": false,
+      "description": "Drive a blocky sedan across hills made of tiny cubes. Take a slope too fast and you can land on your roof.",
+      "notes": "Give the terrain a moment to load before setting off. Start with short turns on a gentle slope and watch the small map as you climb. Press H for a garage of cars, buses and trucks. A reset gets you moving again after a rollover.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator returned to an older project that represented scenes as collections of points. They used Claude to help generate content for the driving game.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator links the earlier pointcloud project as the basis for this game.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=50964438"
+            ]
+          }
+        ],
+        "sources": [
+          "https://news.ycombinator.com/item?id=50964438"
+        ]
+      },
+      "likes": 20,
+      "likesRead": "2026-12-29",
+      "posted": "2026-12-19",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50963595",
+      "evidence": {
+        "url": "https://news.ycombinator.com/item?id=50964438",
+        "quote": "with some claude help it was quite easy to generate content based on it."
+      },
+      "playUrl": "https://nergal.se",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/voxel-car-game/still.webp?v=dd8d3aba7a",
+        "preview": "https://media.amusehall.com/voxel-car-game/preview.webp?v=704d24c1a9",
+        "clip": "https://media.amusehall.com/voxel-car-game/clip.mp4?v=4a7042afd4",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/voxel-car-game/"
     },
     {
       "id": "gzigii21e",
@@ -30587,6 +32484,399 @@
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
     },
     {
+      "id": "gufolh5og",
+      "slug": "a-kittens-way-home",
+      "aliases": [],
+      "title": "A Kitten’s Way Home",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "SoloPup",
+          "name": "Li Zhen / SoloPup",
+          "url": "https://a-kittens-way-home.crdc95k4nj.chatgpt.site/"
+        }
+      ],
+      "primaryHandle": "SoloPup",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use A and D to move sideways. Hold Space to duck, press S to stop and C to switch cameras.",
+      "brandIp": false,
+      "description": "Guide a kitten through oncoming traffic on a rainy Manhattan Bridge. Slip between lanes or duck low as a bus rolls overhead.",
+      "notes": "The first crossing is 200 metres long. From the kitten’s height, the headlights fill the screen well before you can see the gap between the wheels. We waited until the bus was almost on top of us and lost the run at 22 metres. Watch for the warning and duck early.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Li Zhen directed development with GPT-6.3 Astra, refining the game in stages. Li Zhen also credits Codex.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/49"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-29",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/49",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/49",
+        "quote": "I developed this free cinematic 3D browser arcade game with GPT-6.3 Astra in an iterative, human-directed process."
+      },
+      "playUrl": "https://a-kittens-way-home.crdc95k4nj.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/a-kittens-way-home/still.webp?v=208938af03",
+        "preview": null,
+        "clip": null,
+        "unrecordable": "other"
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": false,
+      "pageUrl": "https://amusehall.com/games/a-kittens-way-home/"
+    },
+    {
+      "id": "g2g3it0ir",
+      "slug": "daydiver",
+      "aliases": [],
+      "title": "DAYDIVER",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "itsmatedev",
+          "name": "Mate Dev",
+          "url": "https://itsmatedev.itch.io/"
+        }
+      ],
+      "primaryHandle": "itsmatedev",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "higgsfield",
+          "name": "Higgsfield",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD and look with the mouse. Hold Space in the air to swing and release to let go. Shift dives, Q throws a line and a left click attacks.",
+      "brandIp": false,
+      "description": "Swing above a sunlit city as Halfday, a window cleaner with a squeegee. Dive into the dark streets to rescue people before night reaches the rooftops.",
+      "notes": "Choose Run game and click to begin. Aim for the theatre mirror on your first swing. Release on the way up to keep your height. If you land in the street, hold W and Shift against a wall to run back up. The creator recommends the Light picture setting on slower computers.",
+      "introZh": null,
+      "prompt": {
+        "shared": true,
+        "partial": false,
+        "kind": "multiple",
+        "label": "City style A, lantern houses",
+        "followups": [
+          {
+            "label": "City style B, stacked houses",
+            "text": "Bold comic drawing, thick dark violet outlines, flat colours in two tones, warm morning light from above, deep indigo night below, chunky top-heavy shapes, no text, no logos. Use the two reference pictures only for the drawing style: line weight, flat colours, fine print dots. Do not copy their buildings. One street in the theatre quarter of an invented city, seen from the edge of a roof, looking along the street. Light only exists high up, so the whole city grew towards it. The upper third is sunny morning: roofs where people live, with gardens, laundry lines, a breakfast table, beehives, painted water tanks. The lower two thirds sink into blue night: lantern stalls, glowing shop signs with pictures instead of letters, steam, puddles, ladders going up, small round lantern cars. Shape idea of this version, stacked houses: every building is a crooked stack of boxes, each floor a bit wider than the one below, extra rooms nailed on at the top, slanted walls, big wooden brackets, outside stairs, steep little roofs, walls in coral, cream and teal.",
+            "source_url": "https://itsmatedev.itch.io/daydiver"
+          }
+        ],
+        "source_url": "https://itsmatedev.itch.io/daydiver",
+        "text": "Bold comic drawing, thick dark violet outlines, flat colours in two tones, warm morning light from above, deep indigo night below, chunky top-heavy shapes, no text, no logos. Use the two reference pictures only for the drawing style: line weight, flat colours, fine print dots. Do not copy their buildings. One street in the theatre quarter of an invented city, seen from the edge of a roof, looking along the street. Light only exists high up, so the whole city grew towards it. The upper third is sunny morning: roofs where people live, with gardens, laundry lines, a breakfast table, beehives, painted water tanks. The lower two thirds sink into blue night: lantern stalls, glowing shop signs with pictures instead of letters, steam, puddles, ladders going up, small round lantern cars. Shape idea of this version, lantern houses: every building is a soft round lantern on a narrow stem, the upper floors swell out like a bulb, curved wooden balconies, round bay windows, domed roofs in coral and teal."
+      },
+      "makingOf": {
+        "summary": "Mate Dev designed the game and chose which changes to keep. Claude Opus 5.6 wrote the code. Higgsfield sponsored the video about making it. These two city design prompts come from the creator’s download on itch.io. Each used two reference pictures. The complete collection contains story spoilers.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "Mate Dev used AI tools through Higgsfield for the pictures, 3D models and film.",
+            "sources": [
+              "https://itsmatedev.itch.io/daydiver"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The music and voices also came from AI tools through Higgsfield.",
+            "sources": [
+              "https://itsmatedev.itch.io/daydiver"
+            ]
+          }
+        ],
+        "sources": [
+          "https://itsmatedev.itch.io/daydiver"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": null,
+      "sourceUrl": "https://www.youtube.com/watch?v=cSQKRV2SGqQ",
+      "evidence": {
+        "url": "https://itsmatedev.itch.io/daydiver",
+        "quote": "The code is written by Claude Opus 5.6."
+      },
+      "playUrl": "https://itsmatedev.itch.io/daydiver",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/daydiver/still.webp?v=854e6f88dd",
+        "preview": "https://media.amusehall.com/daydiver/preview.webp?v=3dde22f716",
+        "clip": "https://media.amusehall.com/daydiver/clip.mp4?v=cbb8627988",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/daydiver/"
+    },
+    {
+      "id": "gsv3v3sd4",
+      "slug": "second-crown",
+      "aliases": [],
+      "title": "Second Crown",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "MelihTOKSARI",
+          "name": "Loop Arcade",
+          "url": "https://github.com/MelihTOKSARI"
+        }
+      ],
+      "primaryHandle": "MelihTOKSARI",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Drag from a gold planet to a target with a finger or mouse. Use the percentage buttons to choose how many ships to send.",
+      "brandIp": false,
+      "description": "Send fleets between planets as three rivals spread across the map. In Landfall, you need to hold five planets for ten seconds.",
+      "notes": "Start by dragging from Cael to Serein. Our first fleet left ten ships at home, enough to start building a second wave for Pyre. Taking both planets put us in the lead, but two more captures still stood between us and the countdown.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Loop Arcade wrote the game code with help from OpenAI Codex.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/48"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-28",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/48",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/48",
+        "quote": "We used OpenAI Codex to help write the game code."
+      },
+      "playUrl": "https://looparcade.app/play/second-crown/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/second-crown/still.webp?v=af29604856",
+        "preview": "https://media.amusehall.com/second-crown/preview.webp?v=f74f22bcb6",
+        "clip": "https://media.amusehall.com/second-crown/clip.mp4?v=9daf2dd8ba",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/second-crown/"
+    },
+    {
+      "id": "g50c2jgbi",
+      "slug": "sprout-patrol",
+      "aliases": [],
+      "title": "Sprout Patrol",
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "creators": [
+        {
+          "handle": "MelihTOKSARI",
+          "name": "Loop Arcade",
+          "url": "https://github.com/MelihTOKSARI"
+        }
+      ],
+      "primaryHandle": "MelihTOKSARI",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Drive with the arrow keys or WASD. Hold Space to shoot in the direction the tank faces. On a phone, use the stick and fire button.",
+      "brandIp": false,
+      "description": "Defend a star from 20 tanks in a garden maze. Shoot a gap in a brick wall and you may expose your star to enemy fire.",
+      "notes": "In Clover Creek, start by firing up the path beside your star while the shield lasts. We took out two tanks and scored 400 points. Watch where you turn with Space held down. A single shot from your own tank can destroy the star.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Loop Arcade used OpenAI Codex to help write the code for Sprout Patrol.",
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/47"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-28",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/47",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/47",
+        "quote": "We used OpenAI Codex to help write the game code."
+      },
+      "playUrl": "https://looparcade.app/play/sprout-patrol/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/sprout-patrol/still.webp?v=109b6c3fc2",
+        "preview": "https://media.amusehall.com/sprout-patrol/preview.webp?v=42904a4b10",
+        "clip": "https://media.amusehall.com/sprout-patrol/clip.mp4?v=5290c6eac1",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/sprout-patrol/"
+    },
+    {
       "id": "g9sknszei",
       "slug": "botburner",
       "aliases": [],
@@ -30692,7 +32982,7 @@
       "aliases": [],
       "title": "DRUM PUSH",
       "added": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "creators": [
         {
           "handle": "FinnBots",
@@ -30733,9 +33023,10 @@
         }
       ],
       "devices": [
-        "desktop"
+        "desktop",
+        "phone"
       ],
-      "controls": "Use the arrows or WASD to move. Press U to undo a move or R to restart the room.",
+      "controls": "Swipe the board on a phone. Undo and Restart sit below it. On a computer, move with the arrows or WASD, press U to undo or R to restart the room.",
       "brandIp": false,
       "description": "Push drums onto glowing plates in 24 puzzle rooms. A drum pushed into the wrong corner has no way back out.",
       "notes": "You need an empty square behind a drum to push it in the direction you want. We tried a detour in the first room, undid the bad move and cleared the bay with a single push. The results showed 1,015 points for five moves. Free play needs no wallet. The separate paid ranking option is for adults with a crypto wallet.",
@@ -35776,7 +38067,7 @@
       "aliases": [],
       "title": "RoadHead",
       "added": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-12-29",
       "creators": [
         {
           "handle": "TombStoneDash",
@@ -45834,16 +48125,133 @@
       "gameIds": [
         "ggxy7358v",
         "gjs7wh0ph",
+        "go5z75i4a",
         "gp922hpyw",
         "g9s44wx29",
+        "gvskot9rs",
+        "gzot7oaqi",
         "gnil9vhk9",
-        "g8gsuthg8",
-        "guua0wz4d",
-        "g0g3nqg6k",
-        "gikxpt5d4"
+        "g8gsuthg8"
       ]
     },
     "families": [
+      {
+        "familyId": "gpt",
+        "gameIds": [
+          "ggcscfen4",
+          "gzaxm1ahr",
+          "gvuh0gnk0",
+          "g7dekgcfp",
+          "gw9eq5z23",
+          "g1bjx9y59",
+          "gt8eangzf",
+          "gy5f1r22v",
+          "ggfzbxt7z",
+          "gm33ocm18",
+          "gbb6qnox9",
+          "gkv8u8wr6",
+          "gm43fk702",
+          "gfn5t9qc7",
+          "gw6g09v6h",
+          "ghjfqajoj",
+          "gkn8b37lw",
+          "grriag8c6",
+          "gjaguhz9t",
+          "gr5ueorji",
+          "g827sphzm",
+          "ghr9cl8oz",
+          "gctwgrsdu",
+          "gnx6j31ov",
+          "g5womn6ni",
+          "g4slt3fal",
+          "gb9l01b2b",
+          "g9lvl6ybx",
+          "goqwwtnrf",
+          "goy7a4hif",
+          "gwusxygrv",
+          "gzv67yl7p",
+          "gwbfjrnno",
+          "g0c8xoc72",
+          "g6w4n1ki2",
+          "ggbfaw16g",
+          "g08c94wv4",
+          "g67zb9vr3",
+          "ghcl9472o",
+          "gjwkd0z0o",
+          "gksqc9cqr",
+          "glunj774g",
+          "gfncva4fj",
+          "g0650c218",
+          "gnqa68iap",
+          "g3jzz81ho",
+          "goor334d3",
+          "gsb6xqe14",
+          "grt16d21c",
+          "g9lmjnrjj",
+          "grwx34cjk",
+          "gvhk21o9b",
+          "go44jd756",
+          "gs9c9or6i",
+          "g0dhgliuj",
+          "g72kio2xh",
+          "go74usldh",
+          "g0licbu6a",
+          "g6av67v0c",
+          "gmxiswqhb",
+          "gt29sr8ev",
+          "g3v8d1w6z",
+          "gbqupfras",
+          "gupsk4h7x",
+          "g1yiy3hsg",
+          "glmkik999",
+          "gzxcj7c46",
+          "gicshdup0",
+          "gf8t89ggq",
+          "g55tfp6uh",
+          "gkspdexd9",
+          "g2xpcv10q",
+          "galxnak4n",
+          "gufolh5og",
+          "gsv3v3sd4",
+          "g50c2jgbi",
+          "ggztxr7od",
+          "gc6wknuvo",
+          "gi5fxu6cw",
+          "gsi6ep463",
+          "gfa36019e",
+          "gbbgb8760",
+          "gvaofw8so",
+          "g21bxzuha",
+          "gpap7u02p",
+          "g05fwomj6",
+          "gn35pq9lj",
+          "g5bsg2mme",
+          "gooi9r4uy",
+          "g0ym6hq9n",
+          "gnab39ucf",
+          "g4226stbq",
+          "g0qomdoyv",
+          "gjt6j1gez",
+          "g6jpod628",
+          "g1w1j1i1o",
+          "g1jukhbs7",
+          "gpwm0r0jp",
+          "gqlllcp1l",
+          "g3mu5eugf",
+          "g9hoy2png",
+          "gdtloorwb",
+          "gly1fsrsd",
+          "gxq8j3d43",
+          "gjnmzmmd9",
+          "gsht02b37",
+          "g4en32oxa",
+          "gyb95lxs0",
+          "gjwayut53",
+          "gdk176s3l",
+          "g1oxzxukr",
+          "g2r51p2c2"
+        ]
+      },
       {
         "familyId": "claude",
         "gameIds": [
@@ -45863,6 +48271,7 @@
           "gng0kobry",
           "g0u52kl87",
           "gjh98608z",
+          "go5z75i4a",
           "gifjcc37f",
           "gx5hn08iw",
           "g48m4vidg",
@@ -45889,7 +48298,9 @@
           "g0i7857j0",
           "g9s44wx29",
           "gt77xz1pu",
+          "gvskot9rs",
           "g0iluqdib",
+          "gzot7oaqi",
           "gron4ulbj",
           "godr2qz4e",
           "gqdquwa11",
@@ -45911,12 +48322,14 @@
           "g361pfe4r",
           "gyhgrysj4",
           "g8svijhf1",
+          "g80r4xtmr",
           "gcvm55qzn",
           "go02vh83b",
           "gi1mw3sw2",
           "ghecftj5v",
           "giswxhrh4",
           "gj4qedj7b",
+          "g1rdt1l9a",
           "gy7oawf0w",
           "g19fvejgd",
           "gserfbtbt",
@@ -45926,10 +48339,14 @@
           "g17kxz4cm",
           "g9msjoszg",
           "gj0w80p9f",
+          "gdprmin5r",
           "g1xjn72p6",
+          "gwmm094or",
           "g4lc5scy2",
+          "gppdhrb5n",
           "gatg3soyn",
           "g66ibbf9z",
+          "ggowwp606",
           "gy0933kol",
           "gb5kg9kry",
           "gle9npeju",
@@ -45937,10 +48354,13 @@
           "gb8r7cetw",
           "g36yaqj7f",
           "gnfted216",
+          "gpbbollk3",
           "gvz6r7sy1",
+          "g2ucislcr",
           "g04zlqq5p",
           "g5jtygj2r",
           "gdjlcx9uv",
+          "gcw0ozqkh",
           "gh79jcfs0",
           "g53li02ac",
           "gfivzz7nn",
@@ -45956,10 +48376,13 @@
           "g8yrk1kwa",
           "g5rh4w236",
           "gqojoxunu",
+          "gc6dwe9de",
           "g9l4okhki",
+          "gbw0q9m9w",
           "gzn1npz2s",
           "gb5j9de7w",
           "g949awofn",
+          "gz3rm7oz2",
           "gzigii21e",
           "gassta9mp",
           "gdisbhrqr",
@@ -45981,6 +48404,7 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "g2g3it0ir",
           "g9sknszei",
           "g3vsdc8x2",
           "gngjjm2i1",
@@ -46075,120 +48499,6 @@
         ]
       },
       {
-        "familyId": "gpt",
-        "gameIds": [
-          "ggcscfen4",
-          "gzaxm1ahr",
-          "gvuh0gnk0",
-          "g7dekgcfp",
-          "gw9eq5z23",
-          "g1bjx9y59",
-          "gt8eangzf",
-          "gy5f1r22v",
-          "ggfzbxt7z",
-          "gm33ocm18",
-          "gbb6qnox9",
-          "gkv8u8wr6",
-          "gm43fk702",
-          "gfn5t9qc7",
-          "gw6g09v6h",
-          "ghjfqajoj",
-          "gkn8b37lw",
-          "grriag8c6",
-          "gjaguhz9t",
-          "gr5ueorji",
-          "g827sphzm",
-          "ghr9cl8oz",
-          "gctwgrsdu",
-          "gnx6j31ov",
-          "g5womn6ni",
-          "g4slt3fal",
-          "gb9l01b2b",
-          "g9lvl6ybx",
-          "goqwwtnrf",
-          "goy7a4hif",
-          "gwusxygrv",
-          "gzv67yl7p",
-          "gwbfjrnno",
-          "g0c8xoc72",
-          "g6w4n1ki2",
-          "ggbfaw16g",
-          "g08c94wv4",
-          "g67zb9vr3",
-          "ghcl9472o",
-          "gjwkd0z0o",
-          "gksqc9cqr",
-          "glunj774g",
-          "gfncva4fj",
-          "g0650c218",
-          "gnqa68iap",
-          "g3jzz81ho",
-          "goor334d3",
-          "gsb6xqe14",
-          "grt16d21c",
-          "g9lmjnrjj",
-          "grwx34cjk",
-          "gvhk21o9b",
-          "go44jd756",
-          "gs9c9or6i",
-          "g0dhgliuj",
-          "g72kio2xh",
-          "go74usldh",
-          "g0licbu6a",
-          "g6av67v0c",
-          "gmxiswqhb",
-          "gt29sr8ev",
-          "g3v8d1w6z",
-          "gbqupfras",
-          "gupsk4h7x",
-          "g1yiy3hsg",
-          "glmkik999",
-          "gzxcj7c46",
-          "gicshdup0",
-          "gf8t89ggq",
-          "g55tfp6uh",
-          "gkspdexd9",
-          "g2xpcv10q",
-          "galxnak4n",
-          "ggztxr7od",
-          "gc6wknuvo",
-          "gi5fxu6cw",
-          "gsi6ep463",
-          "gfa36019e",
-          "gbbgb8760",
-          "gvaofw8so",
-          "g21bxzuha",
-          "gpap7u02p",
-          "g05fwomj6",
-          "gn35pq9lj",
-          "g5bsg2mme",
-          "gooi9r4uy",
-          "g0ym6hq9n",
-          "gnab39ucf",
-          "g4226stbq",
-          "g0qomdoyv",
-          "gjt6j1gez",
-          "g6jpod628",
-          "g1w1j1i1o",
-          "g1jukhbs7",
-          "gpwm0r0jp",
-          "gqlllcp1l",
-          "g3mu5eugf",
-          "g9hoy2png",
-          "gdtloorwb",
-          "gly1fsrsd",
-          "gxq8j3d43",
-          "gjnmzmmd9",
-          "gsht02b37",
-          "g4en32oxa",
-          "gyb95lxs0",
-          "gjwayut53",
-          "gdk176s3l",
-          "g1oxzxukr",
-          "g2r51p2c2"
-        ]
-      },
-      {
         "familyId": "gemini",
         "gameIds": [
           "g9q2ghtjb",
@@ -46241,22 +48551,41 @@
       "number": 10,
       "weekStart": "2026-12-28",
       "published": null,
-      "gameOfTheWeekId": "gp922hpyw",
+      "gameOfTheWeekId": "go5z75i4a",
       "topIds": [
+        "go5z75i4a",
         "gp922hpyw",
         "g9s44wx29",
-        "g67zb9vr3",
-        "g0k3cf3zr",
-        "g4lc5scy2"
+        "gvskot9rs",
+        "gzot7oaqi"
       ],
       "newIds": [
+        "go5z75i4a",
         "gp922hpyw",
         "g9s44wx29",
+        "gvskot9rs",
+        "gzot7oaqi",
         "g67zb9vr3",
+        "g80r4xtmr",
+        "g1rdt1l9a",
         "g0k3cf3zr",
+        "gdprmin5r",
+        "gwmm094or",
         "g4lc5scy2",
+        "gppdhrb5n",
+        "ggowwp606",
         "gb8r7cetw",
+        "gpbbollk3",
+        "g2ucislcr",
         "g5jtygj2r",
+        "gcw0ozqkh",
+        "gc6dwe9de",
+        "gbw0q9m9w",
+        "gz3rm7oz2",
+        "gufolh5og",
+        "g2g3it0ir",
+        "gsv3v3sd4",
+        "g50c2jgbi",
         "g9sknszei",
         "g3vsdc8x2",
         "gngjjm2i1",
