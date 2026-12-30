@@ -11725,10 +11725,10 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "unavailable",
-      "unavailableSince": "2026-12-28",
-      "dropped": true,
-      "featurable": false,
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/gta-shenzhen/"
     },
     {
@@ -33510,7 +33510,7 @@
         "clip": "https://media.amusehall.com/classic-snake/clip.mp4?v=dbfb726244",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -34475,7 +34475,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
@@ -38206,7 +38206,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -48298,6 +48298,7 @@
           "g0i7857j0",
           "g9s44wx29",
           "gt77xz1pu",
+          "gasxbr44a",
           "gvskot9rs",
           "g0iluqdib",
           "gzot7oaqi",
