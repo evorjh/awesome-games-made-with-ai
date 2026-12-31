@@ -1562,6 +1562,34 @@
       "kind": "ai",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "bge-large",
+      "name": "BGE large",
+      "kind": "ai",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "bge-small",
+      "name": "BGE small",
+      "kind": "ai",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "mpnet",
+      "name": "MPNet",
+      "kind": "ai",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "jolt",
+      "name": "Jolt Physics",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -2163,17 +2191,20 @@
       "game_of_the_week": "go5z75i4a",
       "top": [
         "go5z75i4a",
+        "g3xp0a0f4",
         "gp922hpyw",
-        "g9s44wx29",
-        "gvskot9rs",
-        "gzot7oaqi"
+        "gs9z4394u",
+        "g9s44wx29"
       ],
       "new": [
         "go5z75i4a",
+        "g3xp0a0f4",
         "gp922hpyw",
+        "gs9z4394u",
         "g9s44wx29",
         "gvskot9rs",
         "gzot7oaqi",
+        "ghmq2uy03",
         "g67zb9vr3",
         "g80r4xtmr",
         "g1rdt1l9a",
@@ -2186,11 +2217,19 @@
         "gb8r7cetw",
         "gpbbollk3",
         "g2ucislcr",
+        "gt33d0zb2",
         "g5jtygj2r",
         "gcw0ozqkh",
+        "gfnvyi3on",
+        "ge7xgonov",
+        "gv0ef97pg",
+        "gbjugu3t8",
         "gc6dwe9de",
         "gbw0q9m9w",
+        "gmmwan3zo",
         "gz3rm7oz2",
+        "gmb6s21dk",
+        "g2zhlfh4h",
         "gufolh5og",
         "g2g3it0ir",
         "gsv3v3sd4",
@@ -6283,6 +6322,155 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/tennis/"
+    },
+    {
+      "id": "g3xp0a0f4",
+      "slug": "breakline-speedball",
+      "aliases": [],
+      "title": "Breakline",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "jankrom123",
+          "name": "Justin Ankrom",
+          "url": "https://x.com/jankrom123"
+        }
+      ],
+      "primaryHandle": "jankrom123",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "shooter",
+          "name": "Shooter"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press Space to start. Move with WASD, aim with the mouse and hold the left button to fire. Hold the right button to focus. Q and E lean, Shift sprints, C slides at speed and R reloads. Press F at the far buzzer.",
+      "brandIp": true,
+      "description": "Play five-a-side paintball from inside the mask. Tag every opponent or race across the field to hit the far buzzer.",
+      "notes": "One hit puts you out, even if it lands on your paintball gun. Start in Club and lean around the edge of a bunker to catch a runner in the open. Watch your teammates before you fire. The first team to win two points takes the match. Use a desktop browser with WebGPU.",
+      "introZh": null,
+      "prompt": {
+        "shared": true,
+        "partial": true,
+        "kind": "excerpt",
+        "source_url": "https://x.com/jankrom123/status/2136987218535129126",
+        "text": "- \"should be 1st person POV from inside the mask and should look EXACTLY as if someone is playing paintball in real life\"\n- \"focus on sounds, most importantly heavy breathing, shooting, and comms. i should hear people shouting out comms like they would in real life SNAKE 1, SNAKE 2, D1, DORITO 2, etc.\"\n- \"focus on small details. paintball fields have muddy / more worn out terrain along common sprint / slide paths. there are paintball balls EVERYWHERE on the floor. there is always pain on the bunkers form previous matches and people test shooting\"\n- \"really analyze the reference footage I gave you and try to get it looking exactly like that\"\n- council technique. I told the model it has to get a council of 3 subagents to keep going and not stop until the council all give it a 10/10 on vfx, audio, graphics, animations, lighting, gameplay, performance, looks, and photorealism.\n- \"remember you're aiming for hyper-realistic photorealistic professional paintball game first person from within the mask. we really want to emphasize all the small details that people experience when playing paintball such as all the shouting from players, the sounds the paintball markers make, the heavy breathing, the running, the visuals, everything\"\n- \"I really want you to study exactly how paintball looks and feels and get it looking 1:1\""
+      },
+      "makingOf": {
+        "summary": "Justin Ankrom says Breakline reminds him of his competitive paintball days. He gave Astra footage of real matches and first-person play, then kept describing what he wanted to see and hear from inside the mask.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Ankrom says WebAssembly updates all ten players and every paintball at “120 Hz”. He used a custom WebGPU renderer.",
+            "sources": [
+              "https://x.com/jankrom123/status/2136607035428839619"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "Ankrom describes a system that adds wear to the turf where players often sprint as matches go on. He later revisited the lighting and how players move and slide.",
+            "sources": [
+              "https://x.com/jankrom123/status/2136607035428839619",
+              "https://x.com/jankrom123/status/2137584157056192611"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Ankrom started with a field layout he wanted to use. He later made a separate map for one-on-one play.",
+            "sources": [
+              "https://x.com/jankrom123/status/2136987218535129126",
+              "https://x.com/jankrom123/status/2137432371884666893"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "Ankrom says the game uses spatial audio with about 800 sounds. He asked for heavy breathing, the sound of paintball guns and teammates shouting bunker positions.",
+            "sources": [
+              "https://x.com/jankrom123/status/2136607035428839619",
+              "https://x.com/jankrom123/status/2136987218535129126"
+            ]
+          }
+        ],
+        "steps": [
+          "Gather photos, professional match footage, first-person clips and a field layout.",
+          "Describe the view through the mask, the sounds of play and small signs of wear on the field.",
+          "Ask the model to study the footage and have three AI reviewers check the result."
+        ],
+        "tips": [
+          "Ankrom usually dictates his ideas. If the look, play or sound starts moving away from what you wanted, describe exactly what needs to change."
+        ],
+        "sources": [
+          "https://x.com/jankrom123/status/2136607035428839619",
+          "https://x.com/jankrom123/status/2136987218535129126",
+          "https://x.com/jankrom123/status/2136655903915200619",
+          "https://x.com/jankrom123/status/2137432371884666893",
+          "https://x.com/jankrom123/status/2137584157056192611"
+        ]
+      },
+      "likes": 2986,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-25",
+      "sourceUrl": "https://x.com/jankrom123/status/2136607035428839619",
+      "evidence": {
+        "url": "https://x.com/jankrom123/status/2136607035428839619",
+        "quote": "Built with 6.3 Astra. WASM SIMD simulates all ten players and every paintball at 120 Hz."
+      },
+      "playUrl": "https://breakline-speedball.openai.chatgpt.site/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/breakline-speedball/still.webp?v=b061117504",
+        "preview": "https://media.amusehall.com/breakline-speedball/preview.webp?v=0d8cb44b8f",
+        "clip": "https://media.amusehall.com/breakline-speedball/clip.mp4?v=bdfdb92b19",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/breakline-speedball/"
     },
     {
       "id": "gbb6qnox9",
@@ -11020,6 +11208,146 @@
       "pageUrl": "https://amusehall.com/games/happy-farm/"
     },
     {
+      "id": "gs9z4394u",
+      "slug": "down-the-wall",
+      "aliases": [],
+      "title": "Down the Wall",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "anstapnever",
+          "name": "anstap",
+          "url": "https://x.com/anstapnever"
+        }
+      ],
+      "primaryHandle": "anstapnever",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "jolt",
+          "name": "Jolt Physics",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "racing",
+          "name": "Racing"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold W to pedal and S to brake. Steer with A and D. Hold Space and release at the edge to jump. Press R to return to the last tower.",
+      "brandIp": false,
+      "description": "Ride a mountain bike down the steps of the Great Wall. Time a jump and line up the landing before the next watchtower.",
+      "notes": "The lake comes into view just as the stairs drop away. Hold Space on the approach and let go at the lip. Your longest jump appears in metres beside the speedometer. The wall bends right after the first drop, so start turning before the arch fills the screen.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator asked Claude Opus 5.6 for a downhill cycling game that runs in a browser. They built it without a game engine.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator reports “9 hours of work” and mentions 12 prompts.",
+            "sources": [
+              "https://x.com/anstapnever/status/2138278962166181956"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator credits Claude with all the code. They used Three.js for the scene and Jolt for the physics.",
+            "sources": [
+              "https://x.com/anstapnever/status/2138284849446445542",
+              "https://x.com/anstapnever/status/2138305567718531460"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator used Blender for the bike and rider and free stone scans from Poly Haven for the scenery.",
+            "sources": [
+              "https://x.com/anstapnever/status/2138284849446445542",
+              "https://x.com/anstapnever/status/2138305567718531460"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/anstapnever/status/2138278962166181956",
+          "https://x.com/anstapnever/status/2138284849446445542",
+          "https://x.com/anstapnever/status/2138305567718531460"
+        ]
+      },
+      "likes": 1134,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-30",
+      "sourceUrl": "https://x.com/anstapnever/status/2138278962166181956",
+      "evidence": {
+        "url": "https://x.com/anstapnever/status/2138278962166181956",
+        "quote": "I asked Opus 5.6 to build me a hyperrealistic downhill biking game"
+      },
+      "playUrl": "https://anstap-ride.pages.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/down-the-wall/still.webp?v=a88494c1ce",
+        "preview": "https://media.amusehall.com/down-the-wall/preview.webp?v=d680347d4c",
+        "clip": "https://media.amusehall.com/down-the-wall/clip.mp4?v=f9447eed46",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/down-the-wall/"
+    },
+    {
       "id": "g0i7857j0",
       "slug": "lost-marbles",
       "aliases": [],
@@ -14844,6 +15172,114 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/vesper-sunfall/"
+    },
+    {
+      "id": "ghmq2uy03",
+      "slug": "what-the-water-gives-back",
+      "aliases": [],
+      "title": "What the water gives back",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "kevin_t_ngo",
+          "name": "Kevin Ngo",
+          "url": "https://x.com/kevin_t_ngo"
+        }
+      ],
+      "primaryHandle": "kevin_t_ngo",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "fal",
+          "name": "fal",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use WASD or the arrow keys to row and steer. Hold Shift to row harder and drag to look around. Press V to change the camera.",
+      "brandIp": false,
+      "description": "Row through eight painted worlds. Circle the reflection of a broken piece of porcelain to see its fragments come back together.",
+      "notes": "Allow a minute for the first river to load, then choose Push off. Look to the left of the boat for a broken bowl and a tree. Row around the reflection to put the bowl back together, or rest close by and let the current help. You can also drift on to explore the river at your own pace.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Kevin Ngo used Opus 5.6 and fal to build the browser demo.",
+        "facts": [
+          {
+            "about": "characters",
+            "text": "The creator used code and Blender to model and animate the characters.",
+            "sources": [
+              "https://x.com/kevin_t_ngo/status/2135235385257271552"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/kevin_t_ngo/status/2135235385257271552"
+        ]
+      },
+      "likes": 641,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-22",
+      "sourceUrl": "https://x.com/kevin_t_ngo/status/2135235385257271552",
+      "evidence": {
+        "url": "https://x.com/kevin_t_ngo/status/2135235385257271552",
+        "quote": "opus 5.6 and fal were used to make this game demo, playable in the browser"
+      },
+      "playUrl": "https://water-boat-ride.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/what-the-water-gives-back/still.webp?v=8a6ff86f4b",
+        "preview": "https://media.amusehall.com/what-the-water-gives-back/preview.webp?v=5a0015b99d",
+        "clip": "https://media.amusehall.com/what-the-water-gives-back/clip.mp4?v=0afcf32575",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/what-the-water-gives-back/"
     },
     {
       "id": "gngb89yyb",
@@ -25327,6 +25763,106 @@
       "pageUrl": "https://amusehall.com/games/no-moat/"
     },
     {
+      "id": "gt33d0zb2",
+      "slug": "qwertyuiop",
+      "aliases": [],
+      "title": "QWERTYUIOP",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "danluu",
+          "name": "Dan Luu",
+          "url": "https://x.com/danluu"
+        }
+      ],
+      "primaryHandle": "danluu",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold the up arrow and U to lean right, then press Q and M to step. Shift left with the up arrow and R, then press W and N. Reach forward with A and L.",
+      "brandIp": false,
+      "description": "Walk twelve metres by moving one muscle at a time. A mistimed step can leave you face down on the pavement.",
+      "notes": "The yellow circle looks close until you try to lift a foot. Wait for your weight to shift before you switch legs. Watch the letters light up along the bottom as you move. After a fall, the game keeps your best distance and sets you back on your feet.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Dan Luu wanted to play a game like QWOP with more muscles to control and a 3D world to explore. He used Claude Opus 5.6.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Dan Luu reports “34 minutes”.",
+            "sources": [
+              "https://x.com/danluu/status/2138035377843880130"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "Luu puts the cost at “$8 at API rate”.",
+            "sources": [
+              "https://x.com/danluu/status/2138035377843880130"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/danluu/status/2138035377843880130"
+        ]
+      },
+      "likes": 126,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-29",
+      "sourceUrl": "https://x.com/danluu/status/2138035377843880130",
+      "evidence": {
+        "url": "https://x.com/danluu/status/2138035377843880130",
+        "quote": "A friend of mine tried to make something like this a month ago and it didn't work, but Opus 5.6 can just do it (34 minutes, $8 at API rate)."
+      },
+      "playUrl": "https://danluu.com/game/qwertyuiop/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/qwertyuiop/still.webp?v=787ff91c90",
+        "preview": "https://media.amusehall.com/qwertyuiop/preview.webp?v=e9373399e5",
+        "clip": "https://media.amusehall.com/qwertyuiop/clip.mp4?v=20c968f02b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/qwertyuiop/"
+    },
+    {
       "id": "g5jtygj2r",
       "slug": "helike",
       "aliases": [],
@@ -25866,6 +26402,99 @@
       "pageUrl": "https://amusehall.com/games/monsoon-rally/"
     },
     {
+      "id": "gfnvyi3on",
+      "slug": "shatterhog",
+      "aliases": [],
+      "title": "Shatterhog",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "Jeremybtc",
+          "url": "https://x.com/Jeremybtc"
+        }
+      ],
+      "primaryHandle": "Jeremybtc",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Drag down to pull back the sling. Aim with the dotted line, then release. Click or tap in flight to fire a burst of quills.",
+      "brandIp": false,
+      "description": "Fling a hedgehog at a fort full of garden gnomes. Pick a weak spot and fire a burst of quills before you hit.",
+      "notes": "The title is your first target. Pull the sling back until the flower reads 100, then line up the dots with the O in HOG. We sent both gnomes flying in a single shot and set off the fireworks.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator asked Claude Opus 5.6 for a 3D version of Angry Birds.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator says the game took “just 5 hours” to build.",
+            "sources": [
+              "https://x.com/Jeremybtc/status/2138230193273835598"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Jeremybtc/status/2138230193273835598"
+        ]
+      },
+      "likes": 104,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-30",
+      "sourceUrl": "https://x.com/Jeremybtc/status/2138230193273835598",
+      "evidence": {
+        "url": "https://x.com/Jeremybtc/status/2138230193273835598",
+        "quote": "I asked Opus 5.6 to make me a 3D version of Angry Birds"
+      },
+      "playUrl": "https://shatterhog.com/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/shatterhog/still.webp?v=08d0420e1d",
+        "preview": "https://media.amusehall.com/shatterhog/preview.webp?v=d49b92613f",
+        "clip": "https://media.amusehall.com/shatterhog/clip.mp4?v=d73f881786",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/shatterhog/"
+    },
+    {
       "id": "gh79jcfs0",
       "slug": "magic-the-gathering-gb",
       "aliases": [],
@@ -25953,6 +26582,98 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/magic-the-gathering-gb/"
+    },
+    {
+      "id": "ge7xgonov",
+      "slug": "salty-knuckles",
+      "aliases": [],
+      "title": "Salty Knuckles",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "radomird",
+          "url": "https://www.reddit.com/user/radomird/"
+        }
+      ],
+      "primaryHandle": "radomird",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD, press J to punch and K to jump. Press J in the air for a jumping attack, U to roll and L for a special move.",
+      "brandIp": false,
+      "description": "Brawl your way through a flooded city. Line up a street gang beside a parked van and send the whole crowd flying.",
+      "notes": "Choose Play and pick one of three fighters. On Canal Street, move up or down the road to line yourself up with an enemy before throwing a punch. With Quill, wait for the gang to bunch up and use the special move to knock several people down at once. Follow the yellow Go arrow when the street clears.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator wanted to see how much of a brawler inspired by Streets of Rage they could make with a single request to Claude Opus 5.6. They also had an old controller they wanted to play with.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator asked for a browser game with enemies and a character who could move, jump and punch. They say Opus set up support for their controller too.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yrd050/opus_56_made_a_full_streets_of_rage_brawler_from/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1yrd050/opus_56_made_a_full_streets_of_rage_brawler_from/"
+        ]
+      },
+      "likes": 91,
+      "likesRead": "2026-12-28",
+      "posted": null,
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrd050/opus_56_made_a_full_streets_of_rage_brawler_from/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrd050/opus_56_made_a_full_streets_of_rage_brawler_from/",
+        "quote": "Opus 5.6 made a full Streets of Rage brawler from a single prompt (with controller support)"
+      },
+      "playUrl": "https://indieailabs.com/saltyknuckles/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/salty-knuckles/still.webp?v=76cc40cf3c",
+        "preview": "https://media.amusehall.com/salty-knuckles/preview.webp?v=fc6823bceb",
+        "clip": "https://media.amusehall.com/salty-knuckles/clip.mp4?v=d33d173da6",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/salty-knuckles/"
     },
     {
       "id": "gmxiswqhb",
@@ -26535,6 +27256,186 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/lantern-street/"
+    },
+    {
+      "id": "gv0ef97pg",
+      "slug": "great-library-of-alexandria",
+      "aliases": [],
+      "title": "Great Library of Alexandria (48 BC)",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "protortyp_3d",
+          "url": "https://news.ycombinator.com/user?id=protortyp_3d"
+        }
+      ],
+      "primaryHandle": "protortyp_3d",
+      "credits": [
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": null
+        },
+        {
+          "label": "Claude Opus",
+          "modelId": "claude-opus",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Astra",
+          "modelId": "gpt-astra",
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gemini",
+      "familyIds": [
+        "gemini",
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [
+        "gemini-4-neon",
+        "claude-opus",
+        "gpt-astra"
+      ],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgl2",
+          "name": "WebGL2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "cycles",
+          "name": "Cycles",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "optix",
+          "name": "OptiX",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag to look around. Click the floor to walk or use WASD. Keys 1 to 5 jump to landmarks and R opens a scroll.",
+      "brandIp": false,
+      "description": "Explore a grand library above Alexandria’s harbor. Find seven scrolls, then use the sixth to see the ships catch fire.",
+      "notes": "Choose Interactive 3D to step inside the library. Start at the desk and use the arrows on the open scroll to read the next text. The sixth scroll takes you out to the harbor, where you can watch the glow of the fire spread across the water. The library is an imagined version of the ancient building, and one of its books comes from the future.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator switched between Gemini Neon, Opus and Astra in Codex while building the library. They made two versions, a hall you can explore in Three.js and a matching camera flight made with Python and Blender.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator estimates “roughly a full day end to end”, including “about 5-6 hours” for the interactive hall and “another ~3 hours” to script and light the film. They report “a couple hours” more on fixes and said work on stairs and shelves was still under way. The film took “6m 34s” to render on one RTX 3090.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=51025191",
+              "https://news.ycombinator.com/item?id=51023191"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator reduced flicker in an arch by moving overlapping surfaces a few millimeters apart and switching on “4x MSAA” to smooth the edges in WebGL2.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=51023191"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "JavaScript builds the columns, shelves and lighthouse as the hall loads. The creator used hidden canvases to paint the surface detail on the marble, bronze and papyrus, and Cycles with OptiX for the separate film.",
+            "sources": [
+              "https://news.ycombinator.com/item?id=51023191"
+            ]
+          }
+        ],
+        "tips": [
+          "For repeated renders in Blender, the creator kept “use_persistent_data = True” and avoided setting the render engine again between frames. This let OptiX reuse its stored scene data."
+        ],
+        "sources": [
+          "https://news.ycombinator.com/item?id=51023191",
+          "https://news.ycombinator.com/item?id=51025191"
+        ]
+      },
+      "likes": 63,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-23",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51022771",
+      "evidence": {
+        "url": "https://news.ycombinator.com/item?id=51025191",
+        "quote": "roughly a full day end to end, cycling between gemini neon, opus, and codex (astra)."
+      },
+      "playUrl": "https://sunfield.dev/alexandria",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/great-library-of-alexandria/still.webp?v=8afed32c78",
+        "preview": "https://media.amusehall.com/great-library-of-alexandria/preview.webp?v=ad072e0c8a",
+        "clip": "https://media.amusehall.com/great-library-of-alexandria/clip.mp4?v=f50f600654",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/great-library-of-alexandria/"
     },
     {
       "id": "gy98g0zma",
@@ -28366,6 +29267,160 @@
       "pageUrl": "https://amusehall.com/games/fogline/"
     },
     {
+      "id": "gbjugu3t8",
+      "slug": "shatterdrive",
+      "aliases": [],
+      "title": "Shatterdrive",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "langbenj",
+          "name": "Mumblypeg",
+          "url": "https://www.reddit.com/user/langbenj/"
+        }
+      ],
+      "primaryHandle": "langbenj",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "ChatGPT",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "chatgpt"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "suno",
+          "name": "Suno",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drive with WASD or the arrow keys. Hold Shift to boost, press Space to slide and hold C to look back.",
+      "brandIp": false,
+      "description": "Race a stained-glass car or take it into a demolition derby where you can bring the roof down on your rivals.",
+      "notes": "For a quick solo match, pick Demolition Derby and Single player, then drive the Prism Phantom in Rose Cathedral. Boost into the cluster of cars around the pillars. When the roof comes down, steer through the falling glass and look for another hit. We played against the computer. The online mode is untested.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator started Shatterdrive with ChatGPT and switched to Claude Opus 5.6. They kept refining the game with Opus.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator said they had been working on it for “a couple of weeks”.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator made concept art with Nano Banana 3 and gave Opus instructions for using the art. They used Claude to control Blender for the 3D models.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator used Suno for the songs. For comic lyrics, they had Claude draft lines about each level and rewrote them.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/"
+            ]
+          },
+          {
+            "about": "cost",
+            "text": "The creator estimated “about $250” for Claude plans and credits and “Probably about $50” for animations and songs. They put Suno at “about $3 for each download”.",
+            "sources": [
+              "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/"
+        ]
+      },
+      "likes": 28,
+      "likesRead": "2026-12-28",
+      "posted": null,
+      "sourceUrl": "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/",
+      "evidence": {
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yuw4ng/",
+        "quote": "I use Opus 5.6 primarily."
+      },
+      "playUrl": "https://opengame.io/g/ifdkqzdrgi",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/shatterdrive/still.webp?v=2609b926d5",
+        "preview": "https://media.amusehall.com/shatterdrive/preview.webp?v=d6ec25bad3",
+        "clip": "https://media.amusehall.com/shatterdrive/clip.mp4?v=f1b14ccda7",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/shatterdrive/"
+    },
+    {
       "id": "gc6dwe9de",
       "slug": "scandinavian-flick",
       "aliases": [],
@@ -28755,6 +29810,169 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ironbound/"
+    },
+    {
+      "id": "gmmwan3zo",
+      "slug": "nyc-overworld",
+      "aliases": [],
+      "title": "NYC Overworld",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "volkopat2",
+          "url": "https://news.ycombinator.com/user?id=volkopat2"
+        }
+      ],
+      "primaryHandle": "volkopat2",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "modelId": "gemini-4-neon",
+          "familyId": "gemini",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "gpt-astra-6-3",
+        "gemini-4-neon"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "openstreetmap",
+          "name": "OpenStreetMap",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "open-world",
+          "name": "Open world"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Use Space to choose Free roam and confirm a character. Use WASD or the arrow keys to move, Shift to run, B to get on or off a bike and Space to interact. M opens the map.",
+      "brandIp": false,
+      "description": "Explore Manhattan on foot, ride the subway or take a car and see how far you can get with the police on your tail.",
+      "notes": "Try the paths near Central Park South on a bike. We threaded through the crowd and got off beside a street musician. Watch for what pedestrians say if you ride too close to them. This free beta can be buggy. Use a computer with a keyboard and mouse.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "A pixel art map by cannoneyed made the creator wonder what it would be like to play in that city. The creator says they wrote none of the code. They directed the work, played the game repeatedly and pointed out bugs.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The first version was saved “at 1 AM on Tuesday” and the creator could stand in Times Square “an hour later”. They built the core of the game “within 2 days of the doubled limits”.",
+            "sources": [
+              "https://volkopat.me/vibe/nyc-overworld"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The creator used Claude Opus 5.6 in Claude Code for most of the programming and Gemini Neon to improve performance. They say GPT 6.3 Astra returned with over a hundred fixes after testing overnight.",
+            "sources": [
+              "https://volkopat.me/vibe/nyc-overworld"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator found the original top-down style hard to carry into 3D and kept some of the pixel art. They used Astra to draw artwork and review the look of the city.",
+            "sources": [
+              "https://volkopat.me/vibe/nyc-overworld"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The creator tried flat characters that turned to face the player, then tried building people out of blocks.",
+            "sources": [
+              "https://volkopat.me/vibe/nyc-overworld"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "The creator used OpenStreetMap and NYC Open Data to map streets and about 41,000 buildings at full scale. Bus and subway schedules come from the MTA’s public feeds.",
+            "sources": [
+              "https://volkopat.me/vibe/nyc-overworld"
+            ]
+          }
+        ],
+        "sources": [
+          "https://news.ycombinator.com/item?id=51065080",
+          "https://volkopat.me/vibe/nyc-overworld"
+        ]
+      },
+      "likes": 25,
+      "likesRead": "2026-12-30",
+      "posted": "2026-12-26",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51065080",
+      "evidence": {
+        "url": "https://volkopat.me/vibe/nyc-overworld",
+        "quote": "Claude Opus 5.6 in Claude Code wrote most of it."
+      },
+      "playUrl": "https://nycoverworld.volkopat.me/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/nyc-overworld/still.webp?v=53e3153e92",
+        "preview": "https://media.amusehall.com/nyc-overworld/preview.webp?v=b1113e0643",
+        "clip": "https://media.amusehall.com/nyc-overworld/clip.mp4?v=9d464cc466",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/nyc-overworld/"
     },
     {
       "id": "gzn1npz2s",
@@ -32482,6 +33700,265 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "gmb6s21dk",
+      "slug": "pictionarybot",
+      "aliases": [],
+      "title": "PictionaryBot",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "jhffmn82",
+          "url": "https://jhffmn82.itch.io"
+        }
+      ],
+      "primaryHandle": "jhffmn82",
+      "credits": [
+        {
+          "label": "Claude Code",
+          "modelId": null,
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "openai-image-generation",
+          "name": "OpenAI Image Generation",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "bge-large",
+          "name": "BGE large",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "mpnet",
+          "name": "MPNet",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "bge-small",
+          "name": "BGE small",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Hold the left mouse button and drag to draw. Click flames or ice cubes to guide the robot. On its turn, type a guess and press Enter.",
+      "brandIp": true,
+      "description": "Draw a word while a robot guesses each new line. Then trade places and try to name its sketch before it finishes painting.",
+      "notes": "You and the robot share a score. Draw the biggest clue first and watch the guesses on the right. Give a close guess a flame or a wild one an ice cube to point the robot in a better direction. Each drawing gets a minute, and quick answers from both of you earn more points.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used Claude Code for the design, programming, icons and words. They trained three small programs from scratch for the game. All three run on the player’s device, where they recognize drawings, sketch and paint.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The creator used BGE large and MPNet to measure how closely words are related before play and BGE small for testing. The three word models and the image model only helped with development.",
+            "sources": [
+              "https://itch.io/jam/prompt-to-play-2026/rate/5759157",
+              "https://jhffmn82.itch.io/pictionarybot"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The creator trained the first two programs on Google’s Quick, Draw! dataset (CC BY 4.0). The drawing program then practiced while the guesser graded it. The creator says the painter learned from 33,000 sketches colored with an OpenAI image model.",
+            "sources": [
+              "https://jhffmn82.itch.io/pictionarybot"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creator made the game’s sounds with Claude Code.",
+            "sources": [
+              "https://itch.io/jam/prompt-to-play-2026/rate/5759157",
+              "https://jhffmn82.itch.io/pictionarybot"
+            ]
+          }
+        ],
+        "sources": [
+          "https://itch.io/jam/prompt-to-play-2026/rate/5759157",
+          "https://jhffmn82.itch.io/pictionarybot"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": null,
+      "sourceUrl": "https://itch.io/jam/prompt-to-play-2026/rate/5759157",
+      "evidence": {
+        "url": "https://jhffmn82.itch.io/pictionarybot",
+        "quote": "Claude (Claude Code) for the code, design, icons, sounds and words."
+      },
+      "playUrl": "https://jhffmn82.itch.io/pictionarybot",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/pictionarybot/still.webp?v=f0dcd5b6ae",
+        "preview": "https://media.amusehall.com/pictionarybot/preview.webp?v=c265e12c04",
+        "clip": "https://media.amusehall.com/pictionarybot/clip.mp4?v=0f2d3f1fc9",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/pictionarybot/"
+    },
+    {
+      "id": "g2zhlfh4h",
+      "slug": "ski-season",
+      "aliases": [],
+      "title": "Ski Season",
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "creators": [
+        {
+          "handle": "zoomygames",
+          "name": "ZoomyGames",
+          "url": "https://github.com/zoomygames"
+        }
+      ],
+      "primaryHandle": "zoomygames",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": "claude-code"
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "kind": "ai",
+          "family": "claude",
+          "referral_url": null
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Steer with Left and Right. Tuck with Up or brake with Down. Hold Space and release to jump. Steer in the air to spin. On a phone, steer with your left thumb and use Jump and Grab on the right.",
+      "brandIp": false,
+      "description": "Ski through 100 days of winter. Land a jump facing backward, then spin back around on the next jump for a double trick bonus.",
+      "notes": "Try two small jumps on the opening slope. Hold Space, release it and tap Right in the air for a half turn. We landed backward, then spun back on the next jump for a Switch 180 and 2,700 points. Let go of the arrows before touching down so the skier can straighten up.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "ZoomyGames says a person at the studio decides which games to make and which to release.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "ZoomyGames used Claude Opus 5.6 in Claude Code to write the code with TypeScript and Three.js.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/51"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/51"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-30",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/51",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/51",
+        "quote": "We made it, and we used AI to develop it: Claude Opus 5.6 wrote the code in Claude Code, with TypeScript and three.js. A person at ZoomyGames chooses the games and decides what is released."
+      },
+      "playUrl": "https://zoomygames.com/games/ski-season",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/ski-season/still.webp?v=9b6bff17cc",
+        "preview": "https://media.amusehall.com/ski-season/preview.webp?v=2b7890642f",
+        "clip": "https://media.amusehall.com/ski-season/clip.mp4?v=655a5fa2f3",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/ski-season/"
     },
     {
       "id": "gufolh5og",
@@ -48127,11 +49604,11 @@
         "gjs7wh0ph",
         "go5z75i4a",
         "gp922hpyw",
+        "gs9z4394u",
         "g9s44wx29",
         "gvskot9rs",
         "gzot7oaqi",
-        "gnil9vhk9",
-        "g8gsuthg8"
+        "gnil9vhk9"
       ]
     },
     "families": [
@@ -48148,6 +49625,7 @@
           "gy5f1r22v",
           "ggfzbxt7z",
           "gm33ocm18",
+          "g3xp0a0f4",
           "gbb6qnox9",
           "gkv8u8wr6",
           "gm43fk702",
@@ -48295,6 +49773,7 @@
           "go98yri36",
           "g4y3l2qcs",
           "gmewfnndy",
+          "gs9z4394u",
           "g0i7857j0",
           "g9s44wx29",
           "gt77xz1pu",
@@ -48315,6 +49794,7 @@
           "guua0wz4d",
           "g7k2m9q4x",
           "g0g3nqg6k",
+          "ghmq2uy03",
           "gngb89yyb",
           "gd0whgrdo",
           "gikxpt5d4",
@@ -48359,10 +49839,13 @@
           "gvz6r7sy1",
           "g2ucislcr",
           "g04zlqq5p",
+          "gt33d0zb2",
           "g5jtygj2r",
           "gdjlcx9uv",
           "gcw0ozqkh",
+          "gfnvyi3on",
           "gh79jcfs0",
+          "ge7xgonov",
           "g53li02ac",
           "gfivzz7nn",
           "gy98g0zma",
@@ -48377,9 +49860,11 @@
           "g8yrk1kwa",
           "g5rh4w236",
           "gqojoxunu",
+          "gbjugu3t8",
           "gc6dwe9de",
           "g9l4okhki",
           "gbw0q9m9w",
+          "gmmwan3zo",
           "gzn1npz2s",
           "gb5j9de7w",
           "g949awofn",
@@ -48405,6 +49890,8 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "gmb6s21dk",
+          "g2zhlfh4h",
           "g2g3it0ir",
           "g9sknszei",
           "g3vsdc8x2",
@@ -48515,6 +50002,7 @@
           "g7lsoeejk",
           "gv4zk9va6",
           "g55prszcc",
+          "gv0ef97pg",
           "gampjvyad",
           "gzjxjhrw6",
           "gyf6is48g",
@@ -48555,17 +50043,20 @@
       "gameOfTheWeekId": "go5z75i4a",
       "topIds": [
         "go5z75i4a",
+        "g3xp0a0f4",
         "gp922hpyw",
-        "g9s44wx29",
-        "gvskot9rs",
-        "gzot7oaqi"
+        "gs9z4394u",
+        "g9s44wx29"
       ],
       "newIds": [
         "go5z75i4a",
+        "g3xp0a0f4",
         "gp922hpyw",
+        "gs9z4394u",
         "g9s44wx29",
         "gvskot9rs",
         "gzot7oaqi",
+        "ghmq2uy03",
         "g67zb9vr3",
         "g80r4xtmr",
         "g1rdt1l9a",
@@ -48578,11 +50069,19 @@
         "gb8r7cetw",
         "gpbbollk3",
         "g2ucislcr",
+        "gt33d0zb2",
         "g5jtygj2r",
         "gcw0ozqkh",
+        "gfnvyi3on",
+        "ge7xgonov",
+        "gv0ef97pg",
+        "gbjugu3t8",
         "gc6dwe9de",
         "gbw0q9m9w",
+        "gmmwan3zo",
         "gz3rm7oz2",
+        "gmb6s21dk",
+        "g2zhlfh4h",
         "gufolh5og",
         "g2g3it0ir",
         "gsv3v3sd4",
