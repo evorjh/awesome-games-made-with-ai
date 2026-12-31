@@ -1,8 +1,8 @@
-# Otterhop — The Daily Skip
+# Otterhop — The Daily Skip (independent of otterhop.io)
 
-**[▶ Play Otterhop — The Daily Skip](https://amusehall.com/games/otterhop/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/35)
+**[▶ Play Otterhop — The Daily Skip (independent of otterhop.io)](https://amusehall.com/games/otterhop/)** · [Original post](https://github.com/evorjh/awesome-games-made-with-ai/issues/35)
 
-<a href="https://amusehall.com/games/otterhop/"><img src="https://media.amusehall.com/otterhop/preview.webp?v=98e7d4173d" alt="Otterhop — The Daily Skip by @Alexlovereading" width="100%"></a>
+<a href="https://amusehall.com/games/otterhop/"><img src="https://media.amusehall.com/otterhop/preview.webp?v=98e7d4173d" alt="Otterhop — The Daily Skip (independent of otterhop.io) by @Alexlovereading" width="100%"></a>
 
 - **Made with:** Google Antigravity, Gemini, Claude
 - **Where they name the AI:** [“Its code and client-side matching engine were built with AI coding agent assistance under our direction, review, and manual testing.”](https://github.com/evorjh/awesome-games-made-with-ai/issues/35)

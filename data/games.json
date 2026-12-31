@@ -5,14 +5,14 @@
     "media_base_url": "https://media.amusehall.com",
     "repo_url": "https://github.com/evorjh/awesome-games-made-with-ai",
     "contact_email": "hello@amusehall.com",
-    "mosaic": "mosaic.webp?v=00bf280370&release=20261227",
+    "mosaic": "mosaic.webp?v=7235673f6a",
     "mosaic_games": [
+      "g36savvib",
       "gqsly543o",
       "gk62onht3",
       "gq9bdgg2i",
       "gohxe896s",
-      "gxtq68mg8",
-      "ggcscfen4"
+      "gxtq68mg8"
     ],
     "utm": {
       "source": "github",
@@ -2188,15 +2188,16 @@
       "number": 10,
       "week_start": "2026-12-28",
       "published": null,
-      "game_of_the_week": "go5z75i4a",
+      "game_of_the_week": "g36savvib",
       "top": [
+        "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
         "gp922hpyw",
-        "gs9z4394u",
-        "g9s44wx29"
+        "gs9z4394u"
       ],
       "new": [
+        "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
         "gp922hpyw",
@@ -2228,6 +2229,8 @@
         "gbw0q9m9w",
         "gmmwan3zo",
         "gz3rm7oz2",
+        "gh3pay70b",
+        "gvz557tdn",
         "gmb6s21dk",
         "g2zhlfh4h",
         "gufolh5og",
@@ -2242,6 +2245,115 @@
     }
   ],
   "games": [
+    {
+      "id": "g36savvib",
+      "slug": "still",
+      "aliases": [],
+      "title": "STILL",
+      "added": "2026-12-31",
+      "updated": "2026-12-31",
+      "creators": [
+        {
+          "handle": "jankrom123",
+          "name": "Justin Ankrom",
+          "url": "https://x.com/jankrom123"
+        }
+      ],
+      "primaryHandle": "jankrom123",
+      "credits": [
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "cpp",
+          "name": "C++",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "webgpu",
+          "name": "WebGPU",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        },
+        {
+          "id": "sandbox",
+          "name": "Sandbox"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press P to play. Walk with WASD and aim with the mouse or arrow keys. Hold F for a wide beam or H for a spot. Press R to restart.",
+      "brandIp": false,
+      "description": "A rescue truck hangs in a wave. Shine your flashlight to set it moving, then switch off the light and walk around the suspended spray.",
+      "notes": "Walk toward the truck before switching on the light. Hold F to bring the wave down around it, then release to freeze the fall. Try a narrower beam with H to move a smaller patch of water. This is a short interactive demo that needs a browser with WebGPU.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Justin Ankrom wanted to make time pass only where a flashlight shines. He used Astra 6.3 to build the game and describes it as a playable technology demo.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "Ankrom describes a C++ engine that checks how much light reaches individual droplets and pockets of fire 120 times a second. The amount of light determines how quickly time passes for each one.",
+            "sources": [
+              "https://x.com/jankrom123/status/2138474705061310571"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/jankrom123/status/2138474705061310571",
+          "https://x.com/jankrom123/status/2138571831590182943"
+        ]
+      },
+      "likes": 49212,
+      "likesRead": "2026-12-31",
+      "posted": "2026-12-31",
+      "sourceUrl": "https://x.com/jankrom123/status/2138474705061310571",
+      "evidence": {
+        "url": "https://x.com/jankrom123/status/2138474705061310571",
+        "quote": "I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3."
+      },
+      "playUrl": "https://jankrom-games.openai.chatgpt.site/Still",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/still/still.webp?v=5a89a34073",
+        "preview": "https://media.amusehall.com/still/preview.webp?v=aa66a86ed0",
+        "clip": "https://media.amusehall.com/still/clip.mp4?v=dddcef1646",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/still/"
+    },
     {
       "id": "gqsly543o",
       "slug": "starry-nightrider",
@@ -33702,6 +33814,195 @@
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
     },
     {
+      "id": "gh3pay70b",
+      "slug": "mistlake-field-notes",
+      "aliases": [],
+      "title": "Mistlake · Field Notes",
+      "added": "2026-12-31",
+      "updated": "2026-12-31",
+      "creators": [
+        {
+          "handle": "lml1",
+          "name": "Jamie (LML1)",
+          "url": "https://lml1.itch.io/"
+        }
+      ],
+      "primaryHandle": "lml1",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "cozy",
+          "name": "Cozy"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drag and release to cast. Hold Space when the float dives. Use the arrow keys to pull against a dash or let go to ease tension.",
+      "brandIp": false,
+      "description": "Cast beside a shadow in a moonlit lake. Wait for the float to dive, then pull against the fish to discover which spirit took the bait.",
+      "notes": "Keep the lure still when a shy shadow approaches. A nibble is your cue to wait a little longer. When the float dives, reel in and watch for an arrow that tells you which way to pull. One well-timed counter brought us a 2.09 kg Lotus Turtle and 63 coins. The browser demo is free and the downloadable edition is sold separately.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used AI tools for programming, illustrations, interface art and text. The game generates its sound effects in code.",
+        "sources": [
+          "https://lml1.itch.io/mistlake-field-notes"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-31",
+      "sourceUrl": "https://lml1.itch.io/mistlake-field-notes",
+      "evidence": {
+        "url": null,
+        "quote": "OpenAI Codex wrote the gameplay code."
+      },
+      "playUrl": "https://mistlake-fieldnotes-8q.purple-spice-2668.chatgpt.site/",
+      "price": "free-demo",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/mistlake-field-notes/still.webp?v=dca67b9a17",
+        "preview": "https://media.amusehall.com/mistlake-field-notes/preview.webp?v=2b4fb9a790",
+        "clip": "https://media.amusehall.com/mistlake-field-notes/clip.mp4?v=3f288ba5f1",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/mistlake-field-notes/"
+    },
+    {
+      "id": "gvz557tdn",
+      "slug": "splitpush-io",
+      "aliases": [],
+      "title": "Splitpush.io",
+      "added": "2026-12-31",
+      "updated": "2026-12-31",
+      "creators": [
+        {
+          "handle": "splitpushio",
+          "url": "https://x.com/splitpushio"
+        }
+      ],
+      "primaryHandle": "splitpushio",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        },
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Click to move or attack. Aim with the mouse and press Q to fire. Use W, E and R for abilities. Space centers the camera.",
+      "brandIp": false,
+      "description": "Push two lanes with a teammate and break four towers to reach the enemy core. Try a new weapon in solo practice first.",
+      "notes": "Pick Vector and try Gun Battery in solo practice. Aim straight through the red triangle to land five shots across its face. Turn a little and the outer shots can miss. The barrage fires from all three corners, so position matters even when your aim is right. Live games pair two teams of two, with bots filling empty slots.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator started with a moving dot in 2022. Years later, they returned to the project with Codex to finish the game and keep refining it.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The first version moved the dot two pixels at a time. The creator added enemies that same day and used that original movement code in the opening of the development video.",
+            "sources": [
+              "https://splitpush.io/blog/four-years.html"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/52",
+          "https://splitpush.io/blog/four-years.html"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2026-12-31",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/52",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/52",
+        "quote": "I wrote the first version by hand in 2022. I used OpenAI Codex to finish the game and keep iterating on it."
+      },
+      "playUrl": "https://splitpush.io/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/splitpush-io/still.webp?v=88ca658a70",
+        "preview": "https://media.amusehall.com/splitpush-io/preview.webp?v=b0286279db",
+        "clip": "https://media.amusehall.com/splitpush-io/clip.mp4?v=a3f79f1ab2",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/splitpush-io/"
+    },
+    {
       "id": "gmb6s21dk",
       "slug": "pictionarybot",
       "aliases": [],
@@ -36128,9 +36429,9 @@
       "id": "gampjvyad",
       "slug": "otterhop",
       "aliases": [],
-      "title": "Otterhop — The Daily Skip",
+      "title": "Otterhop — The Daily Skip (independent of otterhop.io)",
       "added": "2026-12-26",
-      "updated": "2026-12-26",
+      "updated": "2026-12-31",
       "creators": [
         {
           "handle": "Alexlovereading",
@@ -36189,7 +36490,7 @@
       "controls": "Type an answer and press Enter. Choose Next Round to continue or Skip Round to see examples.",
       "brandIp": false,
       "description": "Each letter in a correct answer buys one more skip across the water. Find a long word before the 25-second clock runs out.",
-      "notes": "You get seven categories and a fresh clock on every round. Ocean acidification earned us 18 skips because the space didn’t count. After each throw you can see three of the longest answers in the dictionary. Its dictionary is selective, so try a different term if a familiar one fails.",
+      "notes": "This version runs at otterhopgame.com and has a different publisher from otterhop.io. You get seven categories and a fresh clock on every round. Ocean acidification earned us 18 skips because the space didn’t count. After each throw you can see three of the longest answers in the dictionary.",
       "introZh": null,
       "prompt": {
         "shared": false,
@@ -49615,6 +49916,7 @@
       {
         "familyId": "gpt",
         "gameIds": [
+          "g36savvib",
           "ggcscfen4",
           "gzaxm1ahr",
           "gvuh0gnk0",
@@ -49689,6 +49991,8 @@
           "gkspdexd9",
           "g2xpcv10q",
           "galxnak4n",
+          "gh3pay70b",
+          "gvz557tdn",
           "gufolh5og",
           "gsv3v3sd4",
           "g50c2jgbi",
@@ -50040,15 +50344,16 @@
       "number": 10,
       "weekStart": "2026-12-28",
       "published": null,
-      "gameOfTheWeekId": "go5z75i4a",
+      "gameOfTheWeekId": "g36savvib",
       "topIds": [
+        "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
         "gp922hpyw",
-        "gs9z4394u",
-        "g9s44wx29"
+        "gs9z4394u"
       ],
       "newIds": [
+        "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
         "gp922hpyw",
@@ -50080,6 +50385,8 @@
         "gbw0q9m9w",
         "gmmwan3zo",
         "gz3rm7oz2",
+        "gh3pay70b",
+        "gvz557tdn",
         "gmb6s21dk",
         "g2zhlfh4h",
         "gufolh5og",
