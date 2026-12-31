@@ -34987,7 +34987,7 @@
         "clip": "https://media.amusehall.com/classic-snake/clip.mp4?v=dbfb726244",
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -35952,7 +35952,7 @@
         "clip": null,
         "unrecordable": null
       },
-      "availability": "unknown",
+      "availability": "available",
       "unavailableSince": null,
       "dropped": false,
       "featurable": false,
