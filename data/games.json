@@ -27,6 +27,11 @@
       "maker": "OpenAI"
     },
     {
+      "id": "grok",
+      "name": "Grok",
+      "maker": "xAI"
+    },
+    {
       "id": "claude",
       "name": "Claude",
       "maker": "Anthropic"
@@ -35,11 +40,6 @@
       "id": "gemini",
       "name": "Gemini",
       "maker": "Google"
-    },
-    {
-      "id": "grok",
-      "name": "Grok",
-      "maker": "xAI"
     },
     {
       "id": "muse",
@@ -462,6 +462,18 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "grok-5",
+      "name": "Grok 5",
+      "family": "grok",
+      "released": null,
+      "major": true,
+      "aliases": [
+        "grok5",
+        "grok 5 beta"
+      ],
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "grok-4-7",
       "name": "Grok 4.7",
       "family": "grok",
@@ -553,6 +565,13 @@
       "name": "ChatGPT",
       "kind": "ai",
       "family": "gpt",
+      "referral_url": null
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "kind": "ai",
+      "family": null,
       "referral_url": null
     },
     {
@@ -1590,6 +1609,41 @@
       "kind": "library",
       "family": null,
       "referral_url": null
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "node-postgres",
+      "name": "node-postgres",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "ambientcg",
+      "name": "ambientCG",
+      "kind": "app",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "universal-animation-library",
+      "name": "Universal Animation Library",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
+    },
+    {
+      "id": "universal-animation-library-2",
+      "name": "Universal Animation Library 2",
+      "kind": "library",
+      "family": null,
+      "referral_url": null
     }
   ],
   "genres": [
@@ -2193,15 +2247,17 @@
         "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
-        "gp922hpyw",
-        "gs9z4394u"
+        "g3sbnntac",
+        "gp922hpyw"
       ],
       "new": [
         "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
+        "g3sbnntac",
         "gp922hpyw",
         "gs9z4394u",
+        "gpd6x9kxm",
         "g9s44wx29",
         "gvskot9rs",
         "gzot7oaqi",
@@ -2209,17 +2265,23 @@
         "g67zb9vr3",
         "g80r4xtmr",
         "g1rdt1l9a",
+        "g5aax2w9z",
         "g0k3cf3zr",
         "gdprmin5r",
         "gwmm094or",
         "g4lc5scy2",
         "gppdhrb5n",
         "ggowwp606",
+        "gkat0sivk",
         "gb8r7cetw",
         "gpbbollk3",
+        "gyjspa58h",
         "g2ucislcr",
         "gt33d0zb2",
         "g5jtygj2r",
+        "g3p8p10vi",
+        "gb3ftsmlj",
+        "gna0ryyed",
         "gcw0ozqkh",
         "gfnvyi3on",
         "ge7xgonov",
@@ -2229,6 +2291,8 @@
         "gbw0q9m9w",
         "gmmwan3zo",
         "gz3rm7oz2",
+        "gs5z1w1id",
+        "g11st9lw0",
         "gh3pay70b",
         "gvz557tdn",
         "gmb6s21dk",
@@ -10004,6 +10068,106 @@
       "pageUrl": "https://amusehall.com/games/gate-of-mists/"
     },
     {
+      "id": "g3sbnntac",
+      "slug": "titanbreak",
+      "aliases": [],
+      "title": "TITANBREAK",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "Teknium",
+          "url": "https://x.com/Teknium"
+        }
+      ],
+      "primaryHandle": "Teknium",
+      "credits": [
+        {
+          "label": "Hermes (model not named)",
+          "modelId": null,
+          "familyId": "",
+          "toolId": "hermes"
+        }
+      ],
+      "primaryFamily": "",
+      "familyIds": [],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "hermes",
+          "name": "Hermes",
+          "kind": "ai",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "meshy",
+          "name": "Meshy",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD. Shift boosts, Space lifts you off the water and Tab changes targets. Press J for a sword combo, Q for missiles and G to guard.",
+      "brandIp": false,
+      "description": "Pilot a giant mech through a flooded city. Pick a limb on the monster above the skyline and break it before the next wave hits.",
+      "notes": "Start with Quick launch and aim at a claw. Fire missiles on the approach, then boost close enough to swing the blade. Watch for a red patch on the water and dash out of its path. A well-timed guard can turn a blow into a parry.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Teknium used Hermes with the Meshy plugin and says the game took three prompts.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "Teknium estimates the first build took “like 30 minutes.”",
+            "sources": [
+              "https://x.com/Teknium/status/2138915283033268307"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/Teknium/status/2138915283033268307",
+          "https://x.com/Teknium/status/2138915958450450506"
+        ]
+      },
+      "likes": 1396,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/Teknium/status/2138915283033268307",
+      "evidence": {
+        "url": "https://x.com/Teknium/status/2138915283033268307",
+        "quote": "A certain unnamed model made this game in like 30 minutes in Hermes + Meshy Plugin"
+      },
+      "playUrl": "https://game.teknium.io/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/titanbreak/still.webp?v=e24cc6b9eb",
+        "preview": "https://media.amusehall.com/titanbreak/preview.webp?v=febef3dec6",
+        "clip": "https://media.amusehall.com/titanbreak/clip.mp4?v=50b2d3e19a",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/titanbreak/"
+    },
+    {
       "id": "gx3u923bt",
       "slug": "goku-four-star-road",
       "aliases": [],
@@ -11575,6 +11739,107 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/lost-marbles/"
+    },
+    {
+      "id": "gpd6x9kxm",
+      "slug": "kill-the-sky",
+      "aliases": [],
+      "title": "Kill the Sky",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "tetsuoai",
+          "url": "https://x.com/tetsuoai"
+        }
+      ],
+      "primaryHandle": "tetsuoai",
+      "credits": [
+        {
+          "label": "Grok 5",
+          "modelId": "grok-5",
+          "familyId": "grok",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "grok",
+      "familyIds": [
+        "grok"
+      ],
+      "modelIds": [
+        "grok-5"
+      ],
+      "tools": [
+        {
+          "id": "grok-build",
+          "name": "Grok Build",
+          "kind": "ai",
+          "family": "grok",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD and look with the mouse. Q locks on. J strikes, K lunges and Shift dodges.",
+      "brandIp": false,
+      "description": "Hunt the Rust Hound under a giant red eye. Defeat a creature to take its shape and climb toward the next opponent.",
+      "notes": "Close the gap on the Rust Hound and lock on. Dodge when the red circle spreads under your feet, then lunge back into range. Use quick blade strikes between its attacks. Each transformation changes how you fight.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator started with a few sentences in Grok Build and used Grok 5 to make the 3D game.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator says “About 30 minutes later I had a playable game.”",
+            "sources": [
+              "https://x.com/tetsuoai/status/2138966417479549200"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/tetsuoai/status/2138966417479549200",
+          "https://x.com/tetsuoai/status/2138966419354394814"
+        ]
+      },
+      "likes": 1090,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/tetsuoai/status/2138966417479549200",
+      "evidence": {
+        "url": "https://x.com/tetsuoai/status/2138966417479549200",
+        "quote": "I gave Grok 5 a few sentences and it built me a full 3D game."
+      },
+      "playUrl": "https://kill-the-sky.apps.grok.bot/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/kill-the-sky/still.webp?v=9368673374",
+        "preview": "https://media.amusehall.com/kill-the-sky/preview.webp?v=fb11532825",
+        "clip": "https://media.amusehall.com/kill-the-sky/clip.mp4?v=3fa377d716",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/kill-the-sky/"
     },
     {
       "id": "g9s44wx29",
@@ -20699,6 +20964,98 @@
       "pageUrl": "https://amusehall.com/games/wenware/"
     },
     {
+      "id": "g5aax2w9z",
+      "slug": "toy-car",
+      "aliases": [],
+      "title": "Toy Car",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "notjazii",
+          "url": "https://x.com/notjazii"
+        }
+      ],
+      "primaryHandle": "notjazii",
+      "credits": [
+        {
+          "label": "Grok 5",
+          "modelId": "grok-5",
+          "familyId": "grok",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "grok",
+      "familyIds": [
+        "grok"
+      ],
+      "modelIds": [
+        "grok-5"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Drive with WASD or the arrow keys. Space pulls the handbrake. Press R to recover.",
+      "brandIp": false,
+      "description": "Drive a tiny red car across a family home. Thread between furniture legs and find a way up the stairs.",
+      "notes": "Look just past the front wheels for the next gap. A small turn takes you around the blocks, but a long one can leave you staring at a cupboard. Press R to get back on course. The interactive version needs WebGPU.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator asked Grok 5 for a playable car ride through a family home, with the camera close to the floor.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator says the model returned the game after “about 2 hours of working”.",
+            "sources": [
+              "https://x.com/notjazii/status/2138955308810879108"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/notjazii/status/2138955308810879108"
+        ]
+      },
+      "likes": 368,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/notjazii/status/2138955308810879108",
+      "evidence": {
+        "url": "https://x.com/notjazii/status/2138955308810879108",
+        "quote": "Toy Car Game made with Grok 5"
+      },
+      "playUrl": "https://tests.jazii.dev/tests/grok-5-toy-car/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/toy-car/still.webp?v=795d836e4d",
+        "preview": "https://media.amusehall.com/toy-car/preview.webp?v=2915633942",
+        "clip": "https://media.amusehall.com/toy-car/clip.mp4?v=1df5367b1b",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/toy-car/"
+    },
+    {
       "id": "g19fvejgd",
       "slug": "kart-royale",
       "aliases": [],
@@ -24231,6 +24588,120 @@
       "pageUrl": "https://amusehall.com/games/hexplorers/"
     },
     {
+      "id": "gkat0sivk",
+      "slug": "chemist-quest-survivors",
+      "aliases": [],
+      "title": "Chemist Quest: Survivors",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "ChemistDeFi",
+          "url": "https://x.com/ChemistDeFi"
+        }
+      ],
+      "primaryHandle": "ChemistDeFi",
+      "credits": [
+        {
+          "label": "Claude Opus 5.5",
+          "modelId": "claude-opus-5-5",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-5",
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "webgl",
+          "name": "WebGL",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Move with WASD or the arrow keys. Weapons fire automatically. Click a card to pick an upgrade.",
+      "brandIp": false,
+      "description": "Weave between bats and collect gems in a pixel art survival game. Each run starts in a different world.",
+      "notes": "Keep a gap open behind you as enemies close in. Your weapons fire on their own, so circle back for the gems when the path clears. Each level gives you a choice of upgrades. The creator calls this a demo.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "ChemistDeFi asked two versions of Claude to improve the same game. Opus 5.5 refined the original art. Opus 5.6 started from that work and moved the rendering to WebGL.",
+        "facts": [
+          {
+            "about": "art",
+            "text": "The creator says Opus 5.6 changed the lighting, shadows and impact effects for individual weapons.",
+            "sources": [
+              "https://x.com/ChemistDeFi/status/2138988687140462706"
+            ]
+          },
+          {
+            "about": "levels",
+            "text": "Later requests added worlds, a city and mini games. The creator reports 120 worlds with different bosses, music and buildings.",
+            "sources": [
+              "https://x.com/ChemistDeFi/status/2138988687140462706"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/ChemistDeFi/status/2138988687140462706"
+        ]
+      },
+      "likes": 168,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/ChemistDeFi/status/2138988687140462706",
+      "evidence": {
+        "url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+        "quote": "I gave two Claude models the same little browser game and asked each one to make it look better."
+      },
+      "playUrl": "https://chemistdefi.com/games/chemist-quest-survivors",
+      "price": "free-demo",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/chemist-quest-survivors/still.webp?v=571a7c0eaa",
+        "preview": "https://media.amusehall.com/chemist-quest-survivors/preview.webp?v=e63e9477d7",
+        "clip": "https://media.amusehall.com/chemist-quest-survivors/clip.mp4?v=3204af7123",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/chemist-quest-survivors/"
+    },
+    {
       "id": "gywgtfpc3",
       "slug": "sangoku-rabbit-generals",
       "aliases": [],
@@ -25593,6 +26064,90 @@
       "pageUrl": "https://amusehall.com/games/helios-station/"
     },
     {
+      "id": "gyjspa58h",
+      "slug": "last-second",
+      "aliases": [],
+      "title": "Last Second",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "HelloVyom",
+          "url": "https://x.com/HelloVyom"
+        }
+      ],
+      "primaryHandle": "HelloVyom",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press Space to jump. Steer with WASD. Hold Space with a direction to flip. Press E to open the parachute.",
+      "brandIp": false,
+      "description": "Skydive toward a plume of orange smoke. The longer you wait to open your parachute, the less room you have to steer.",
+      "notes": "Start above Rio de Janeiro or Bassano del Grappa. Aim for the smoke while you still have height to make corrections. Open the canopy before the ground fills the screen, then line up the landing.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator says they used a single prompt with Claude Opus 5.6 and referred to additional images when discussing the process.",
+        "sources": [
+          "https://x.com/HelloVyom/status/2138969674985750938",
+          "https://x.com/HelloVyom/status/2139057785770029156"
+        ]
+      },
+      "likes": 139,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/HelloVyom/status/2138969674985750938",
+      "evidence": {
+        "url": "https://x.com/HelloVyom/status/2138969674985750938",
+        "quote": "Bye Bye game devs, Opus 5.6 just killed your careers 😂 \nmade this with just 1 prompt "
+      },
+      "playUrl": "https://skydiveshot.vercel.app/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/last-second/still.webp?v=61f6e00250",
+        "preview": "https://media.amusehall.com/last-second/preview.webp?v=048e559e2b",
+        "clip": "https://media.amusehall.com/last-second/clip.mp4?v=2588fd7cde",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/last-second/"
+    },
+    {
       "id": "g2ucislcr",
       "slug": "the-ossuary-of-veyr",
       "aliases": [],
@@ -26165,6 +26720,376 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/helike/"
+    },
+    {
+      "id": "g3p8p10vi",
+      "slug": "omenfire",
+      "aliases": [],
+      "title": "Omenfire",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "larsencc",
+          "url": "https://x.com/larsencc"
+        }
+      ],
+      "primaryHandle": "larsencc",
+      "credits": [
+        {
+          "label": "Grok 5",
+          "modelId": "grok-5",
+          "familyId": "grok",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "grok",
+      "familyIds": [
+        "grok"
+      ],
+      "modelIds": [
+        "grok-5"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "nextjs",
+          "name": "Next.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "node-postgres",
+          "name": "node-postgres",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "makehuman",
+          "name": "MakeHuman",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "ambientcg",
+          "name": "ambientCG",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "universal-animation-library",
+          "name": "Universal Animation Library",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        },
+        {
+          "id": "universal-animation-library-2",
+          "name": "Universal Animation Library 2",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Press 3 for Earthbridge, 2 for Summon or 1 for Fireblast, then click a target. Press F and click to send your warriors into battle.",
+      "brandIp": false,
+      "description": "Raise a bridge out of the sea to reach your tribe. Blast the lookouts into the water and lead your warriors to the prison camp.",
+      "notes": "In the first campaign mission, Ayra starts on an island cut off from her village. Aim Earthbridge at the opposite shore, then use Summon by the ruined camp to call the survivors out of hiding. Aim Fireblast just inland of the lookouts so the blast throws them toward the water. Send your warriors ahead as you approach the prison camp.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Larsen Cundric used Grok 5 to make a game inspired by Populous: The Beginning. As in the creator’s favorite game, zooming out reveals a whole world wrapped around a tiny planet.",
+        "facts": [
+          {
+            "about": "code",
+            "text": "The game credits list Three.js, React, Next.js and node-postgres.",
+            "sources": [
+              "https://omenfire.apps.grok.bot/"
+            ]
+          },
+          {
+            "about": "art",
+            "text": "The vegetation, rocks and props use assets from Poly Haven, ambientCG and tevy.",
+            "sources": [
+              "https://omenfire.apps.grok.bot/"
+            ]
+          },
+          {
+            "about": "characters",
+            "text": "The creator adapted character movements from two animation libraries by Quaternius and used MakeHuman assets for the hands and skeletons.",
+            "sources": [
+              "https://omenfire.apps.grok.bot/"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The choir mixes samples from VocalSet and epic-choir by thepok. The creator cut, retuned and layered the recordings.",
+            "sources": [
+              "https://omenfire.apps.grok.bot/"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/larsencc/status/2139040201976750547",
+          "https://omenfire.apps.grok.bot/"
+        ]
+      },
+      "likes": 124,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/larsencc/status/2139040201976750547",
+      "evidence": {
+        "url": "https://x.com/larsencc/status/2139040201976750547",
+        "quote": "So I had Grok 5 make me one."
+      },
+      "playUrl": "https://omenfire.apps.grok.bot/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/omenfire/still.webp?v=e000c8ce96",
+        "preview": "https://media.amusehall.com/omenfire/preview.webp?v=aa1db48691",
+        "clip": "https://media.amusehall.com/omenfire/clip.mp4?v=119661bb81",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/omenfire/"
+    },
+    {
+      "id": "gb3ftsmlj",
+      "slug": "canggu-ride",
+      "aliases": [],
+      "title": "Canggu Ride",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "VictorMetelskiy",
+          "url": "https://x.com/VictorMetelskiy"
+        }
+      ],
+      "primaryHandle": "VictorMetelskiy",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "exploration",
+          "name": "Exploration"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "Ride with WASD. Press Space to slide, C to change the camera and H to sound the horn.",
+      "brandIp": false,
+      "description": "Ride a scooter through Canggu in Bali. Collect a pizza order from Luigi’s and follow the route through the evening traffic.",
+      "notes": "Look for the pink light outside the restaurant. Ease off the throttle to stop beside it, then set off for the delivery. Change the camera to see around the next bend. There are five missions.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator used Claude Opus 5.6 to recreate Canggu. They report using more than 200 agents to rebuild 40 kilometres of streets and places.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "The creator describes the reference trip this way. “I drove for 4 hours recording the main streets on my phone”",
+            "sources": [
+              "https://x.com/VictorMetelskiy/status/2139025179762475355"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/VictorMetelskiy/status/2138901259692437701",
+          "https://x.com/VictorMetelskiy/status/2138901262011969580",
+          "https://x.com/VictorMetelskiy/status/2139025179762475355"
+        ]
+      },
+      "likes": 123,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/VictorMetelskiy/status/2138901259692437701",
+      "evidence": {
+        "url": "https://x.com/VictorMetelskiy/status/2138901259692437701",
+        "quote": "I spent 11.7 billion Opus 5.6 tokens to recreate Canggu (Bali) and make a game about it."
+      },
+      "playUrl": "https://canggu.cc/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/canggu-ride/still.webp?v=f5c91c98c9",
+        "preview": "https://media.amusehall.com/canggu-ride/preview.webp?v=c25d6d45bc",
+        "clip": "https://media.amusehall.com/canggu-ride/clip.mp4?v=ea63651895",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/canggu-ride/"
+    },
+    {
+      "id": "gna0ryyed",
+      "slug": "low-orbit",
+      "aliases": [],
+      "title": "Low Orbit",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "anstapnever",
+          "url": "https://x.com/anstapnever"
+        }
+      ],
+      "primaryHandle": "anstapnever",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude"
+      ],
+      "modelIds": [
+        "claude-opus-5-6"
+      ],
+      "tools": [
+        {
+          "id": "threejs",
+          "name": "Three.js",
+          "kind": "library",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "racing",
+          "name": "Racing"
+        },
+        {
+          "id": "arcade",
+          "name": "Arcade"
+        }
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "controls": "W accelerates and S brakes. Steer with A and D. Hold Space through a turn to drift and press Shift to boost.",
+      "brandIp": false,
+      "description": "Race a kart down a glass road above Earth. Drift through a bend and use the side jets to stay on the track.",
+      "notes": "Line up the kart before the first turn. Hold Space as you steer, then let go as the road straightens. Save your boost until you can see the next stretch of glass. Tap R if you fall.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creator asked Claude Opus 5.6 for a realistic racing track above Earth. They used Three.js and developed the game through multiple prompts.",
+        "facts": [
+          {
+            "about": "time",
+            "text": "The creator reports “10 hours of work”.",
+            "sources": [
+              "https://x.com/anstapnever/status/2138983600230174834"
+            ]
+          }
+        ],
+        "sources": [
+          "https://x.com/anstapnever/status/2138983600230174834",
+          "https://x.com/anstapnever/status/2138983602662850575",
+          "https://x.com/anstapnever/status/2139032739877957689"
+        ]
+      },
+      "likes": 123,
+      "likesRead": "2027-01-01",
+      "posted": "2027-01-01",
+      "sourceUrl": "https://x.com/anstapnever/status/2138983600230174834",
+      "evidence": {
+        "url": "https://x.com/anstapnever/status/2138983600230174834",
+        "quote": "I asked Opus 5.6 to make a hyperrealistic Rainbow Road, 420 km above Earth"
+      },
+      "playUrl": "https://anstap-kart.pages.dev/",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/low-orbit/still.webp?v=5d455c5118",
+        "preview": "https://media.amusehall.com/low-orbit/preview.webp?v=f4f914c8aa",
+        "clip": "https://media.amusehall.com/low-orbit/clip.mp4?v=29f43cd746",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/low-orbit/"
     },
     {
       "id": "gdjlcx9uv",
@@ -33812,6 +34737,231 @@
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/ember-and-ivory/"
+    },
+    {
+      "id": "gs5z1w1id",
+      "slug": "lantern-leaps",
+      "aliases": [],
+      "title": "Lantern Leaps",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "poyeshsoftware",
+          "name": "Poyesh Software",
+          "url": "https://github.com/poyeshsoftware"
+        }
+      ],
+      "primaryHandle": "poyeshsoftware",
+      "credits": [
+        {
+          "label": "Codex",
+          "modelId": null,
+          "familyId": "gpt",
+          "toolId": "codex"
+        }
+      ],
+      "primaryFamily": "gpt",
+      "familyIds": [
+        "gpt"
+      ],
+      "modelIds": [],
+      "tools": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "kind": "ai",
+          "family": "gpt",
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "puzzle",
+          "name": "Puzzle"
+        },
+        {
+          "id": "strategy",
+          "name": "Strategy"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Click or tap a square with a light outline. Undo takes back one jump. Hint shows a possible next move.",
+      "brandIp": false,
+      "description": "Guide a knight to three lanterns in seven jumps. Save a square beside the gate for the last move.",
+      "notes": "Look for a square one knight move from the gate, then work backwards. The knight can leap over a rock or an old footprint, but it cannot land on either. A move with a light outline is legal even if it leaves you stranded. Undo lets you try another route, and practice boards give you five or nine jumps.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "Poyesh Software used OpenAI Codex for help with the code, writing and vector artwork. The creators build a path through the board before placing a single rock.",
+        "facts": [
+          {
+            "about": "levels",
+            "text": "The date determines the daily board. Three squares along the path become lanterns. The creators put rocks only on squares outside that route, leaving at least one way through.",
+            "sources": [
+              "https://github.com/poyeshsoftware/board-study-lab/tree/main/lantern-leaps#generation-and-verification"
+            ]
+          },
+          {
+            "about": "code",
+            "text": "The hint solver searches from the trail you have already made. It can find a different finish from the one used to build the puzzle.",
+            "sources": [
+              "https://github.com/poyeshsoftware/board-study-lab/tree/main/lantern-leaps#generation-and-verification"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/54",
+          "https://github.com/poyeshsoftware/board-study-lab/tree/main/lantern-leaps#generation-and-verification"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2027-01-01",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/54",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/54",
+        "quote": "We made this puzzle at Poyesh Software with OpenAI Codex assisting with the code, text and vector graphics."
+      },
+      "playUrl": "https://poyeshsoftware.github.io/board-study-lab/lantern-leaps/",
+      "price": "free",
+      "codeUrl": "https://github.com/poyeshsoftware/board-study-lab/tree/main/lantern-leaps",
+      "media": {
+        "still": "https://media.amusehall.com/lantern-leaps/still.webp?v=602dcf4b5e",
+        "preview": "https://media.amusehall.com/lantern-leaps/preview.webp?v=c057de98d9",
+        "clip": "https://media.amusehall.com/lantern-leaps/clip.mp4?v=c08e6e6e75",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/lantern-leaps/"
+    },
+    {
+      "id": "g11st9lw0",
+      "slug": "tarkam-xyz",
+      "aliases": [],
+      "title": "Tarkam XYZ",
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "creators": [
+        {
+          "handle": "tarkam.xyz",
+          "name": "beeyour.studio",
+          "url": "https://www.instagram.com/tarkam.xyz/"
+        }
+      ],
+      "primaryHandle": "tarkam.xyz",
+      "credits": [
+        {
+          "label": "Claude Opus 5.6",
+          "modelId": "claude-opus-5-6",
+          "familyId": "claude",
+          "toolId": null
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "modelId": "gpt-astra-6-3",
+          "familyId": "gpt",
+          "toolId": null
+        }
+      ],
+      "primaryFamily": "claude",
+      "familyIds": [
+        "claude",
+        "gpt"
+      ],
+      "modelIds": [
+        "claude-opus-5-6",
+        "gpt-astra-6-3"
+      ],
+      "tools": [
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "kind": "app",
+          "family": null,
+          "referral_url": null
+        }
+      ],
+      "genres": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "simulation",
+          "name": "Simulation"
+        }
+      ],
+      "devices": [
+        "desktop",
+        "phone"
+      ],
+      "controls": "Use the arrow keys to aim. Hold Z for power and release to shoot. On a phone, turn the screen sideways and use the touch controls.",
+      "brandIp": true,
+      "description": "Take penalties on a village pitch in Indonesia, then pick a club for an eleven-a-side match.",
+      "notes": "Pick Play, then Penalty for a shot at the keeper. A quick release keeps the ball down. Hold too long and you can send it over the bar. Beyond the pitch, a vendor stands beside a food cart and a motorbike waits by the scoreboard.",
+      "introZh": null,
+      "prompt": {
+        "shared": false,
+        "partial": false,
+        "source_url": null,
+        "text": null
+      },
+      "makingOf": {
+        "summary": "The creators at beeyour.studio used Claude Opus 5.6 to code the match engine and animate the action.",
+        "facts": [
+          {
+            "about": "characters",
+            "text": "The studio used GPT-6.3 Astra for faces, hairstyles and 3D player portraits.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/53"
+            ]
+          },
+          {
+            "about": "sound",
+            "text": "The creators used ElevenLabs for the voices.",
+            "sources": [
+              "https://github.com/evorjh/awesome-games-made-with-ai/issues/53"
+            ]
+          }
+        ],
+        "sources": [
+          "https://github.com/evorjh/awesome-games-made-with-ai/issues/53"
+        ]
+      },
+      "likes": null,
+      "likesRead": null,
+      "posted": "2027-01-01",
+      "sourceUrl": "https://github.com/evorjh/awesome-games-made-with-ai/issues/53",
+      "evidence": {
+        "url": "https://github.com/evorjh/awesome-games-made-with-ai/issues/53",
+        "quote": "I made this game and used AI to develop it. Code, match engine and animation: Claude Opus 5.6. Player graphics (faces, hairstyles and 3D portraits): GPT-6.3 Astra. Voices: ElevenLabs."
+      },
+      "playUrl": "https://www.tarkam.xyz",
+      "price": "free",
+      "codeUrl": null,
+      "media": {
+        "still": "https://media.amusehall.com/tarkam-xyz/still.webp?v=bf47a64636",
+        "preview": "https://media.amusehall.com/tarkam-xyz/preview.webp?v=96fd5de587",
+        "clip": "https://media.amusehall.com/tarkam-xyz/clip.mp4?v=808b7d2e57",
+        "unrecordable": null
+      },
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
+      "pageUrl": "https://amusehall.com/games/tarkam-xyz/"
     },
     {
       "id": "gh3pay70b",
@@ -49899,17 +51049,11 @@
   ],
   "sections": {
     "hot": {
-      "modelId": "claude-opus-5-6",
+      "modelId": "grok-5",
       "gameIds": [
-        "ggxy7358v",
-        "gjs7wh0ph",
-        "go5z75i4a",
-        "gp922hpyw",
-        "gs9z4394u",
-        "g9s44wx29",
-        "gvskot9rs",
-        "gzot7oaqi",
-        "gnil9vhk9"
+        "gpd6x9kxm",
+        "g5aax2w9z",
+        "g3p8p10vi"
       ]
     },
     "families": [
@@ -49991,6 +51135,7 @@
           "gkspdexd9",
           "g2xpcv10q",
           "galxnak4n",
+          "gs5z1w1id",
           "gh3pay70b",
           "gvz557tdn",
           "gufolh5og",
@@ -50032,6 +51177,16 @@
           "gdk176s3l",
           "g1oxzxukr",
           "g2r51p2c2"
+        ]
+      },
+      {
+        "familyId": "grok",
+        "gameIds": [
+          "gxtq68mg8",
+          "gpd6x9kxm",
+          "g5aax2w9z",
+          "g3p8p10vi",
+          "g9pm0riru"
         ]
       },
       {
@@ -50135,16 +51290,20 @@
           "gy0933kol",
           "gb5kg9kry",
           "gle9npeju",
+          "gkat0sivk",
           "gywgtfpc3",
           "gb8r7cetw",
           "g36yaqj7f",
           "gnfted216",
           "gpbbollk3",
           "gvz6r7sy1",
+          "gyjspa58h",
           "g2ucislcr",
           "g04zlqq5p",
           "gt33d0zb2",
           "g5jtygj2r",
+          "gb3ftsmlj",
+          "gna0ryyed",
           "gdjlcx9uv",
           "gcw0ozqkh",
           "gfnvyi3on",
@@ -50194,6 +51353,7 @@
           "g5camq0si",
           "gbl2jj2mv",
           "gzfrlomi9",
+          "g11st9lw0",
           "gmb6s21dk",
           "g2zhlfh4h",
           "g2g3it0ir",
@@ -50326,9 +51486,9 @@
       }
     ],
     "other": [
-      "gxtq68mg8",
       "g477dj0wj",
       "g8p6ybzyp",
+      "g3sbnntac",
       "gth5ddt8o",
       "guawsizlo",
       "gvosn1v6w",
@@ -50338,7 +51498,6 @@
       "gbf30vr4u",
       "gyfudnz1m",
       "gqyecl5ia",
-      "g9pm0riru",
       "g99ww49gc"
     ],
     "latestIssue": {
@@ -50350,15 +51509,17 @@
         "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
-        "gp922hpyw",
-        "gs9z4394u"
+        "g3sbnntac",
+        "gp922hpyw"
       ],
       "newIds": [
         "g36savvib",
         "go5z75i4a",
         "g3xp0a0f4",
+        "g3sbnntac",
         "gp922hpyw",
         "gs9z4394u",
+        "gpd6x9kxm",
         "g9s44wx29",
         "gvskot9rs",
         "gzot7oaqi",
@@ -50366,17 +51527,23 @@
         "g67zb9vr3",
         "g80r4xtmr",
         "g1rdt1l9a",
+        "g5aax2w9z",
         "g0k3cf3zr",
         "gdprmin5r",
         "gwmm094or",
         "g4lc5scy2",
         "gppdhrb5n",
         "ggowwp606",
+        "gkat0sivk",
         "gb8r7cetw",
         "gpbbollk3",
+        "gyjspa58h",
         "g2ucislcr",
         "gt33d0zb2",
         "g5jtygj2r",
+        "g3p8p10vi",
+        "gb3ftsmlj",
+        "gna0ryyed",
         "gcw0ozqkh",
         "gfnvyi3on",
         "ge7xgonov",
@@ -50386,6 +51553,8 @@
         "gbw0q9m9w",
         "gmmwan3zo",
         "gz3rm7oz2",
+        "gs5z1w1id",
+        "g11st9lw0",
         "gh3pay70b",
         "gvz557tdn",
         "gmb6s21dk",
