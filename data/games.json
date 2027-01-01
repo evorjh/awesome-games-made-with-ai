@@ -7000,8 +7000,8 @@
         "clip": "https://media.amusehall.com/number-five-over-the-valley/clip.mp4?v=087ea13fbe",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2027-01-01",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/number-five-over-the-valley/"
@@ -20144,10 +20144,10 @@
         "clip": "https://media.amusehall.com/kurohana/clip.mp4?v=47b0db969a",
         "unrecordable": null
       },
-      "availability": "unavailable",
-      "unavailableSince": "2026-12-23",
-      "dropped": true,
-      "featurable": false,
+      "availability": "available",
+      "unavailableSince": null,
+      "dropped": false,
+      "featurable": true,
       "pageUrl": "https://amusehall.com/games/kurohana/"
     },
     {
@@ -21157,8 +21157,8 @@
         "clip": "https://media.amusehall.com/meridian-stormfront/clip.mp4?v=acd0839317",
         "unrecordable": null
       },
-      "availability": "available",
-      "unavailableSince": null,
+      "availability": "unavailable",
+      "unavailableSince": "2027-01-01",
       "dropped": false,
       "featurable": true,
       "pageUrl": "https://amusehall.com/games/meridian-stormfront/"
@@ -35288,7 +35288,7 @@
         "clip": "https://media.amusehall.com/classic-snake/clip.mp4?v=dbfb726244",
         "unrecordable": null
       },
-      "availability": "available",
+      "availability": "unknown",
       "unavailableSince": null,
       "dropped": false,
       "featurable": true,
@@ -50302,6 +50302,7 @@
           "g440sxnsq",
           "gah31vsol",
           "gv4gl4zeb",
+          "gwv5ahow8",
           "gld22k702",
           "g7lsoeejk",
           "gv4zk9va6",
